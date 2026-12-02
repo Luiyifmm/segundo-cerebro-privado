@@ -14,14 +14,18 @@ Reglas de upstream en `AGENTS.md` (sala limpia: los `.aep` de Luis se abren como
 - [x] **0 · Prueba medida** con los 71 `.aep` de los MOGRT favoritos (`editor-propio-pruebas/xfx/informe-69*.json`):
   - tal cual: 305 pérdidas, 10 limpios;
   - + opciones de menú en español (Glow, Ramp, Exposure, Turbulent…): 104 pérdidas, 23 limpios;
-  - + selector de expresión importado y nombres de parámetro en español en expresiones (`Deslizador`…): **93 pérdidas, 27 limpios**.
+  - + selector de expresión importado y nombres de parámetro en español en expresiones (`Deslizador`…): 93 pérdidas, 27 limpios;
+  - + Vibrance, Posterize Time, «Más opciones» del texto (agrupación, alineación, relleno y trazo) y estrechamiento de trazo (02-12): **57 pérdidas, 55 limpios**.
   - Controles: «Texto Rebote Dinámico», «Texto Cinemático» y «Texto Elegante» se ven como en AE (rebote por palabra o letra, subrayado con trazado recortado, desenfoque de movimiento). «Texto Escrito»: animación bien; falta el «bloque» de luz (comparar con un render real de AE, no con la miniatura).
 - [x] **1 · Render con alfa al editor**: `propio/mogrt_a_mov.py`; comprobado en XTrainer Editor sobre un mate de color (transparencia y sombras bien).
 - [ ] **2 · Plantillas vivas en el editor**: el editor llama a `effectcraft-cli render --template` como proceso externo (o crates) y cambia textos/colores desde Gráficos esenciales.
 - [ ] **3 · Scripts y plugins de AE de Luis rehechos como funciones propias** (comportamiento, nunca código): rebote/elástico (BOUNCr, Smart Bounce), copiar ease (EaseCopy), Motion Tools, trim-pack, textevo, parallax, rayo tipo Saber.
 
-## Lo que falta en el importador (por frecuencia, de 71)
-Vibrance 12 y Posterize Time 5 (se importan sin dibujar), «Más opciones» del texto 11, estrechamiento de trazo 6, fuentes que no están instaladas (Sequel Sans Black Disp, Alex Brush, Balboa ExtraCondensed, Inter 18pt Bold/SemiBold/ExtraBold: solo está la Medium), selectores de ondulación.
+## Lo que falta (de 71)
+- Fuentes no instaladas (10 plantillas): Sequel Sans Black Disp, Alex Brush, Balboa ExtraCondensed, Inter 18pt Bold/SemiBold/ExtraBold (solo está la Medium).
+- 3D básico (2), campos de estilo de carácter/párrafo (2), expresión en la opacidad de Sombra paralela (2), ease de Relleno (2), pseudo-efectos (2), resto sueltos.
+- Fidelidad sin resolver: el «resplandor en mancha» del subrayado de «Texto Elegante» (Glow + 2 CC Light Sweep) y el bloque de luz de «Texto Escrito». Probado: cambiar «Original compuesto» no lo explica. Hace falta un render de referencia de AE (tarea aparte: abrir AE y escribir código no van en la misma tarea).
 
 ## Traspaso (≤ 10 líneas por sesión)
 - 02-12: fork creado y compilado; 3 arreglos propios en el importador/expresiones (español) con tests; medidor y `mogrt_a_mov.py`. Siguiente: fase 2 (plantillas vivas) o tapar Vibrance/Posterize/«Más opciones». Sin probar: la app con interfaz.
+- 02-12 (2): Vibrance, Posterize Time, «Más opciones» y estrechamiento de trazo importados; 55/71 limpios; 509 tests del importador en verde. Siguiente: render de referencia en AE para Elegante/Escrito y repaso con hojas de las 55 limpias.

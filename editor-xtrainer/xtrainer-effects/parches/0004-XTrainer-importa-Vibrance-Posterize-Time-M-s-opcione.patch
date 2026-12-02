@@ -1,0 +1,172 @@
+From 930f9b27264819fbd76ae93c42c9a67a2cb40042 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 10:35:30 -0500
+Subject: [PATCH 4/5] =?UTF-8?q?XTrainer:=20importa=20Vibrance,=20Posterize?=
+ =?UTF-8?q?=20Time,=20=C2=ABM=C3=A1s=20opciones=C2=BB=20del=20texto=20y=20?=
+ =?UTF-8?q?estrechamiento=20de=20trazo=20(55/71=20MOGRT=20sin=20p=C3=A9rdi?=
+ =?UTF-8?q?das)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/aep/src/container/effect_map.rs |  9 ++++++++
+ crates/aep/src/import/build.rs         |  3 +++
+ crates/aep/src/import/shapes.rs        | 31 +++++++++++++++++++++++++-
+ crates/aep/src/import/text.rs          | 16 ++++++++++++-
+ crates/aep/src/import/text_anim.rs     | 16 +++++++++++++
+ crates/aep/tests/it/import/effects.rs  |  4 +++-
+ 6 files changed, 76 insertions(+), 3 deletions(-)
+
+diff --git a/crates/aep/src/container/effect_map.rs b/crates/aep/src/container/effect_map.rs
+index 49916d5f..e0180df6 100644
+--- a/crates/aep/src/container/effect_map.rs
++++ b/crates/aep/src/container/effect_map.rs
+@@ -392,6 +392,15 @@ pub const EFFECTS: &[EffectMap] = &[
+         "ec.color.tint",
+         &[pm(1, K::Color, "black", Conv::Color), pm(2, K::Color, "white", Conv::Color), pm(3, K::FixedSlider, "amount", Conv::Percent { valid_max: 100.0 })],
+     ),
++    // Vibrance (XTrainer, 12 of Luis's saved text templates): Vibrance and Saturation, percent
++    // as shown (-100..100).
++    fx(
++        "ADBE Vibrance",
++        "ec.color.vibrance",
++        &[pm(1, K::FloatSlider, "vibrance", Conv::Plain { valid_max: 100.0 }), pm(2, K::FloatSlider, "saturation", Conv::Plain { valid_max: 100.0 })],
++    ),
++    // Posterize Time (XTrainer, 5 of Luis's saved text templates): Frame Rate.
++    fx("ADBE Posterize Time", "ec.time.posterizetime", &[pm_limited(1, K::FixedSlider, "frameRate", Conv::Plain { valid_max: 999.0 }, 0.1, 99.0)]),
+     // Gradient Ramp (368-383): 8 = Swap Colors (a button).
+     fx(
+         "ADBE Ramp",
+diff --git a/crates/aep/src/import/build.rs b/crates/aep/src/import/build.rs
+index 4113c6c9..8c2b1760 100644
+--- a/crates/aep/src/import/build.rs
++++ b/crates/aep/src/import/build.rs
+@@ -740,6 +740,9 @@ fn import_source_text(l: &mut Layer, layer: &AepLayer<'_, '_>, what: &str, cx: &
+ /// The text animators of a text layer into its `text/animators` group.
+ fn import_text_animators(l: &mut Layer, layer: &AepLayer<'_, '_>, what: &str, tm: &TimeMap, ids: &mut Ids<'_>, col: &mut Collector) {
+     let Some(PropNode::Group(text)) = layer.properties().and_then(|p| p.get("ADBE Text Properties")) else { return };
++    if let (Some(PropNode::Group(more)), Some(target)) = (text.get("ADBE Text More Options"), l.props.group_mut("text/moreOptions")) {
++        crate::import::text_anim::import_more_options(&more, what, tm, ids, target, col);
++    }
+     let Some(PropNode::Group(animators)) = text.get("ADBE Text Animators") else { return };
+     if animators.entries().is_empty() {
+         return;
+diff --git a/crates/aep/src/import/shapes.rs b/crates/aep/src/import/shapes.rs
+index 83e2fdc9..c1bc943c 100644
+--- a/crates/aep/src/import/shapes.rs
++++ b/crates/aep/src/import/shapes.rs
+@@ -336,7 +336,36 @@ fn stroke_common(s: &mut PropGroup, g: &AepGroup<'_, '_>, cx: &mut Cx<'_, '_>) {
+         set(s, id, g, m, Kind::EffectPopup(3), cx);
+     }
+     set(s, "miter", g, "ADBE Vector Stroke Miter Limit", Kind::Number, cx);
+-    for (m, what) in [("ADBE Vector Stroke Dashes", "dashes"), ("ADBE Vector Stroke Taper", "taper"), ("ADBE Vector Stroke Wave", "wave")] {
++    // Taper (XTrainer): lengths, widths and eases. A file that does not store the Length Units
++    // keeps After Effects' default, Percent (EffectCraft's own default is Pixels).
++    if let (Some(PropNode::Group(t)), Some(target)) = (g.get("ADBE Vector Stroke Taper"), s.sub_mut("taper")) {
++        // Only a taper that is used (any value stored) takes After Effects' default units.
++        let used = t.entries().iter().any(|e| matches!(e.node, PropNode::Property(p) if stored(&p)));
++        if used && let Some(u) = target.get_mut("units") {
++            u.value = effectcraft_project::Value::Enum(1);
++        }
++        const TAPER: [(&str, &str, Kind); 7] = [
++            ("ADBE Vector Taper Length Units", "units", Kind::EffectPopup(2)),
++            ("ADBE Vector Taper Start Length", "startLength", Kind::Number),
++            ("ADBE Vector Taper End Length", "endLength", Kind::Number),
++            ("ADBE Vector Taper Start Width", "startWidth", Kind::Number),
++            ("ADBE Vector Taper End Width", "endWidth", Kind::Number),
++            ("ADBE Vector Taper Start Ease", "startEase", Kind::Number),
++            ("ADBE Vector Taper End Ease", "endEase", Kind::Number),
++        ];
++        for (m, id, kind) in TAPER {
++            set(target, id, &t, m, kind, cx);
++        }
++        for e in t.entries() {
++            if let PropNode::Property(p) = e.node
++                && stored(&p)
++                && !TAPER.iter().any(|(m, ..)| e.match_name == *m)
++            {
++                cx.col.lose(LossCategory::ShapeLayers, format!("{}: stroke taper {} not imported", cx.what, e.match_name));
++            }
++        }
++    }
++    for (m, what) in [("ADBE Vector Stroke Dashes", "dashes"), ("ADBE Vector Stroke Wave", "wave")] {
+         if let Some(PropNode::Group(sub)) = g.get(m)
+             && sub.entries().iter().any(|e| !matches!(e.node, PropNode::Property(p) if !stored(&p)))
+         {
+diff --git a/crates/aep/src/import/text.rs b/crates/aep/src/import/text.rs
+index dd0f469e..53e8460c 100644
+--- a/crates/aep/src/import/text.rs
++++ b/crates/aep/src/import/text.rs
+@@ -375,7 +375,21 @@ pub(crate) fn report_text_extras(layer: &AepLayer<'_, '_>, what: &str, col: &mut
+             // Imported by `text_anim::import_animators`.
+             "ADBE Text Animators" => {}
+             "ADBE Text Path Options" if has_stored(&g, 0) => col.lose(LossCategory::TextLayers, format!("{what}: Path Options are not imported")),
+-            "ADBE Text More Options" if has_stored(&g, 0) => col.lose(LossCategory::TextLayers, format!("{what}: More Options are not imported")),
++            // Grouping, its alignment and Fill & Stroke are imported (`text_anim::import_more_options`);
++            // anything else set there is reported by name.
++            "ADBE Text More Options" => {
++                for o in g.entries() {
++                    let known = crate::import::text_anim::MORE_OPTIONS.iter().any(|(m, ..)| *m == o.match_name);
++                    let stored = match o.node {
++                        PropNode::Group(sub) => has_stored(&sub, 1),
++                        PropNode::Property(p) => p.flags() == Some(1) || p.is_animated() || p.expression().is_some(),
++                        PropNode::Other(_) => false,
++                    };
++                    if stored && !known {
++                        col.lose(LossCategory::TextLayers, format!("{what}: More Options › {} is not imported", o.match_name));
++                    }
++                }
++            }
+             _ => {}
+         }
+     }
+diff --git a/crates/aep/src/import/text_anim.rs b/crates/aep/src/import/text_anim.rs
+index 694888d1..05f8f01b 100644
+--- a/crates/aep/src/import/text_anim.rs
++++ b/crates/aep/src/import/text_anim.rs
+@@ -94,6 +94,22 @@ pub(crate) fn import_animators(animators: &AepGroup<'_, '_>, what: &str, tm: &Ti
+     }
+ }
+ 
++/// More Options of a text layer (`ADBE Text More Options`) into its `text/moreOptions` group:
++/// Anchor Point Grouping, Grouping Alignment and Fill & Stroke (popups 1-based in the file).
++pub(crate) fn import_more_options(more: &AepGroup<'_, '_>, what: &str, tm: &TimeMap, ids: &mut Ids<'_>, target: &mut PropGroup, col: &mut Collector) {
++    let mut cx = Cx { what, tm, ids, col };
++    for (m, id, kind) in MORE_OPTIONS {
++        set(target, id, more, m, *kind, what, &mut cx);
++    }
++}
++
++/// More Options read by [`import_more_options`] (match name, EffectCraft id, kind).
++pub(crate) const MORE_OPTIONS: &[(&str, &str, Kind)] = &[
++    ("ADBE Text Anchor Point Option", "anchorGrouping", Kind::EffectPopup(4)),
++    ("ADBE Text Anchor Point Align", "groupingAlignment", Kind::Vec2),
++    ("ADBE Text Render Order", "fillStroke", Kind::EffectPopup(3)),
++];
++
+ fn animator(g: &AepGroup<'_, '_>, index: usize, cx: &mut Cx<'_, '_>) -> Option<PropGroup> {
+     let name = g.user_name().filter(|n| !n.is_empty()).unwrap_or_else(|| format!("Animator {}", index.saturating_add(1)));
+     let here = format!("{}: animator '{name}'", cx.what);
+diff --git a/crates/aep/tests/it/import/effects.rs b/crates/aep/tests/it/import/effects.rs
+index 52f61852..168761b7 100644
+--- a/crates/aep/tests/it/import/effects.rs
++++ b/crates/aep/tests/it/import/effects.rs
+@@ -69,10 +69,12 @@ fn the_table_names_tint_gradient_ramp_and_exposure() {
+         ("ADBE Glo2", "ec.stylize.glow"),
+         ("ADBE Easy Levels2", "ec.color.levels"),
+         ("ADBE Timewarp", "ec.time.timewarp"),
++        ("ADBE Vibrance", "ec.color.vibrance"),
++        ("ADBE Posterize Time", "ec.time.posterizetime"),
+     ] {
+         assert!(t.contains(&want), "{want:?}");
+     }
+-    assert_eq!(t.len(), 67);
++    assert_eq!(t.len(), 69);
+     for (_, id) in t {
+         assert!(effectcraft_effects::find(id).is_some(), "{id}");
+     }
+-- 
+2.50.1 (Apple Git-155)
+

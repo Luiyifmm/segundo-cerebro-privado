@@ -1,7 +1,7 @@
 From 20d2b2ddf58080562939bd478fbbec6621bddc3f Mon Sep 17 00:00:00 2001
 From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
 Date: Wed, 2 Dec 2026 00:09:13 -0500
-Subject: [PATCH 2/3] =?UTF-8?q?XTrainer:=20importa=20selectores=20de=20exp?=
+Subject: [PATCH 2/5] =?UTF-8?q?XTrainer:=20importa=20selectores=20de=20exp?=
  =?UTF-8?q?resi=C3=B3n=20de=20.aep;=20nombres=20de=20par=C3=A1metro=20en?=
  =?UTF-8?q?=20espa=C3=B1ol=20en=20expresiones=20(Deslizador=E2=80=A6)?=
 MIME-Version: 1.0

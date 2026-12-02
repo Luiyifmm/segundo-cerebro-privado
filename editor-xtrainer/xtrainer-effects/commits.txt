@@ -1,3 +1,5 @@
+c2b38a1b 2026-12-02 LEEME: medidas 02-12 (55/71) y pendientes
+930f9b27 2026-12-02 XTrainer: importa Vibrance, Posterize Time, «Más opciones» del texto y estrechamiento de trazo (55/71 MOGRT sin pérdidas)
 1d509b7e 2026-12-02 XTrainer: mogrt_a_mov.py (MOGRT → .mov con alfa y textos) y LEEME con fases y medidas
 20d2b2dd 2026-12-02 XTrainer: importa selectores de expresión de .aep; nombres de parámetro en español en expresiones (Deslizador…)
 68e7e963 2026-12-01 XTrainer: opciones de menú de AE en español en el importador .aep, fuentes por Familia-Estilo, medidor de MOGRT
