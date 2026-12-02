@@ -1,0 +1,13 @@
+{
+ "mogrt": "Boince Left",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "Relleno → color de la capa",
+  "capa de texto «Boince Left» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«Boince Left»: desenfoque de movimiento no soportado",
+  "selector de expresión «Expression Selector 1»: patrón no reconocido"
+ ],
+ "completo": false
+}

@@ -1,0 +1,20 @@
+{
+ "mogrt": "Three Aesthetic Words",
+ "convertido": [
+  "«words»: entrada/salida → opacidad con retención",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «words» (Sequel Sans Light Disp)",
+  "capa de texto «Three» (Sequel Sans Light Disp)",
+  "«Aesthetic»: entrada/salida → opacidad con retención",
+  "capa de texto «Aesthetic» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«words»: desenfoque de movimiento no soportado",
+  "efecto Transformar (ADBE Geometry2) no soportado",
+  "efecto Desenfoque gaussiano en «words»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«Three»: desenfoque de movimiento no soportado",
+  "efecto Desenfoque gaussiano en «Three»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«Aesthetic»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

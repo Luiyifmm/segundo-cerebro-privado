@@ -1,0 +1,836 @@
+From 8b7070cff25370c31666f2ef153a9cc56432be7c Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 19:17:15 -0500
+Subject: [PATCH 09/14] Mis MOGRT: lista los MOGRT instalados para Premiere
+ (favoritos primero)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Motor: módulo mogrt (lee solo definition.json y thumb.png del zip, con caché), favoritos
+  desde las preferencias de Premiere, comandos graphics.mogrt.list / graphics.mogrt.thumbnail
+- UI: pestaña «Mis MOGRT» en Gráficos esenciales; Aplicar solo para los ya convertidos a .fcgt
+- miniz_oxide (ya en el árbol de dependencias, MIT) como dependencia directa del motor
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ Cargo.lock                                    |   1 +
+ FASES.md                                      |   2 +
+ crates/engine/Cargo.toml                      |   1 +
+ crates/engine/src/commands.rs                 |   1 +
+ crates/engine/src/lib.rs                      |   1 +
+ crates/engine/src/mogrt.rs                    | 395 ++++++++++++++++++
+ crates/engine/src/mogrt/tests.rs              | 103 +++++
+ crates/ui-egui/src/i18n/es.tsv                |   6 +
+ .../ui-egui/src/panels/graphics_templates.rs  | 170 +++++++-
+ 9 files changed, 678 insertions(+), 2 deletions(-)
+ create mode 100644 crates/engine/src/mogrt.rs
+ create mode 100644 crates/engine/src/mogrt/tests.rs
+
+diff --git a/Cargo.lock b/Cargo.lock
+index 186c14c..db454d9 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -3054,6 +3054,7 @@ dependencies = [
+  "filmcraft-tts",
+  "image",
+  "log",
++ "miniz_oxide 0.8.9",
+  "rayon",
+  "roxmltree",
+  "serde",
+diff --git a/FASES.md b/FASES.md
+index 0460b5d..212205c 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -51,6 +51,7 @@ Prueba: comparar con la versión de Premiere fotograma a fotograma y con el relo
+ - [x] Lector: efectos GPU de Premiere 27 (`AE.Impact_Blur_FX`, `Impact_Directional_Blur_FX`, `ADBE_Noise_FX`) → efectos propios; ids ≥ 8000 y «Muestreo» ignorados; controles extra solo avisan si no son neutros. Test `premiere_27_gpu_gaussian_blur…`
+ - [ ] Compresor de banda única de Premiere (uuid 2da3e2bc…): valores normalizados 0–1, falta saber los rangos → hoy se salta
+ - [x] `Subtitulo Amin v12.fcgt` (en `editor-propio-pruebas/mogrt/`), rehecho desde `ae/mogrt-amin-v12.jsx`: 2 capas, sombra, entrada, 11 controles. Sin glow (falta efecto por capa) ni recentrado automático (faltan expresiones)
++- [x] Pestaña «Mis MOGRT» en Gráficos esenciales (01-12): lee los 404 MOGRT instalados para Premiere (solo `definition.json` + `thumb.png`, sin abrir el .aegraphic), favoritos de Premiere primero (69), miniatura, controles y fuentes. Comandos `graphics.mogrt.list` / `graphics.mogrt.thumbnail`. «Aplicar» solo si existe un .fcgt con el mismo nombre (convertido)
+ - [ ] Inventario MOGRT: 1090 únicos = 1030 de AE (.aegraphic) + 60 de Premiere (.prgraphic = zip con .prproj XML gzip → traducibles a texto/formas). 209 son de la biblioteca de Adobe (no convertir: licencia)
+ - [ ] `.ffx` y MOGRT de AE → necesitan animadores de texto (Fase 4) + convertidor vía AE por script
+ 
+@@ -64,3 +65,4 @@ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+ - 01-12: presets de Premiere instalados en la app (34, en `~/Library/Application Support/FilmCraft/Effect Presets/Premiere (Luis)`) y plantilla `Subtitulo Amin v12.fcgt` en `Graphics Templates/`. Siguiente: convertidor .prgraphic (60 MOGRT de Premiere) → .fcgt; luego animadores de texto + .ffx + MOGRT de AE.
+ - Prueba: `cd ~/Videos-Remotion/editor-propio-pruebas && ../editor-propio/propio/reel.sh IMG_6131.MOV --exportar`
+ - 01-12 (2): rebranding XTrainer Editor hecho y comprobado en captura (`editor-propio-pruebas/xtrainer-app.png`). El azul de fábrica guardado en preferencias se migra solo al morado (test).
++- 01-12 (3): «Mis MOGRT» funciona (captura `editor-propio-pruebas/xtrainer-mogrt.png`). Siguiente (aprobado por Luis): convertidor AE→.fcgt por script para los 69 favoritos (Creator Club Subtítulos V2/V3 + packs «Texto…», «Apple…»), luego glow/animadores/expresiones según lo que pidan.
+diff --git a/crates/engine/Cargo.toml b/crates/engine/Cargo.toml
+index cbdef9e..183d0ef 100644
+--- a/crates/engine/Cargo.toml
++++ b/crates/engine/Cargo.toml
+@@ -47,6 +47,7 @@ chrono = { workspace = true }
+ craft-docpath = { workspace = true }
+ web-time = "1"
+ image = { version = "0.25", default-features = false, features = ["png", "gif"] }
++miniz_oxide = "0.8"
+ 
+ [dev-dependencies]
+ filmcraft-testkit = { workspace = true }
+diff --git a/crates/engine/src/commands.rs b/crates/engine/src/commands.rs
+index bcba371..a6a17f3 100644
+--- a/crates/engine/src/commands.rs
++++ b/crates/engine/src/commands.rs
+@@ -4267,6 +4267,7 @@ fn build() -> Vec<CommandSpec> {
+     v.extend(crate::color::commands());
+     v.extend(crate::graphics::commands());
+     v.extend(crate::graphic_templates::commands());
++    v.extend(crate::mogrt::commands());
+     v.extend(crate::shortcuts::commands());
+     v.extend(crate::relink::commands());
+     v.extend(crate::proxies::commands());
+diff --git a/crates/engine/src/lib.rs b/crates/engine/src/lib.rs
+index 03128f3..0d7c843 100644
+--- a/crates/engine/src/lib.rs
++++ b/crates/engine/src/lib.rs
+@@ -34,6 +34,7 @@ pub mod media_pool;
+ mod media_queue;
+ pub mod media_watch;
+ pub mod mixer;
++pub mod mogrt;
+ pub mod multicam;
+ pub mod narration;
+ mod palette;
+diff --git a/crates/engine/src/mogrt.rs b/crates/engine/src/mogrt.rs
+new file mode 100644
+index 0000000..808fa70
+--- /dev/null
++++ b/crates/engine/src/mogrt.rs
+@@ -0,0 +1,395 @@
++//! The user's installed Adobe Motion Graphics Templates (`.mogrt`), read-only (XTrainer).
++//!
++//! Lists the templates installed for Premiere (`~/Library/Application Support/Adobe/Common/Motion
++//! Graphics Templates`, recursively), with the name, editable controls, fonts and thumbnail each
++//! package's `definition.json` / `thumb.png` declare, and marks the ones starred in Premiere's
++//! Essential Graphics (Premiere's preferences, `be.prefs.capsules.favorites`).
++//!
++//! Only those two small entries are read: the files are opened, the ZIP central directory is
++//! parsed and the two entries are inflated, without loading the package (the animation itself,
++//! `project.aegraphic`, is an After Effects project this module never reads). A MOGRT becomes
++//! usable once it has been converted to an `.fcgt` with the same name in the user templates
++//! folder; `converted` names that template and `graphics.template.apply` applies it.
++
++use std::collections::{HashMap, HashSet};
++use std::io::{Read, Seek, SeekFrom};
++use std::path::{Path, PathBuf};
++use std::sync::{Arc, Mutex, OnceLock};
++
++use serde_json::{Value, json};
++
++use crate::commands::{CommandSpec, always, bad, bool_p, str_p, u64_p};
++use crate::{Result, Session};
++
++/// One editable control a MOGRT declares.
++#[derive(Clone, Debug, PartialEq)]
++pub struct MogrtControl {
++    pub name: String,
++    /// `text` | `color` | `slider` | `checkbox` | `point` | `other` (Adobe's numeric type kept in `type_id`).
++    pub kind: &'static str,
++    pub type_id: i64,
++}
++
++/// One installed MOGRT.
++#[derive(Clone, Debug, PartialEq)]
++pub struct MogrtEntry {
++    pub name: String,
++    pub path: String,
++    /// Sub-folder inside the templates folder ("" at the top level).
++    pub folder: String,
++    /// `ae` (made in After Effects) | `premiere` | `unknown`.
++    pub app: &'static str,
++    pub favorite: bool,
++    pub controls: Vec<MogrtControl>,
++    pub fonts: Vec<String>,
++    pub has_thumbnail: bool,
++    /// Id of the converted `.fcgt` (same name) in the user templates folder, if any.
++    pub converted: Option<String>,
++}
++
++// ------------------------------------------------------------------------------------------------
++// ZIP: read one entry without loading the archive
++// ------------------------------------------------------------------------------------------------
++
++const MAX_ENTRY: usize = 32 << 20;
++
++fn le16(b: &[u8], i: usize) -> Option<usize> {
++    b.get(i..i + 2).map(|x| u16::from_le_bytes([x[0], x[1]]) as usize)
++}
++fn le32(b: &[u8], i: usize) -> Option<usize> {
++    b.get(i..i + 4).map(|x| u32::from_le_bytes([x[0], x[1], x[2], x[3]]) as usize)
++}
++
++/// The names and (method, compressed size, local header offset) of every entry.
++fn zip_directory<R: Read + Seek>(f: &mut R) -> Option<HashMap<String, (usize, usize, usize)>> {
++    let len = f.seek(SeekFrom::End(0)).ok()? as usize;
++    let tail = len.min(66 * 1024 + 22);
++    f.seek(SeekFrom::Start((len - tail) as u64)).ok()?;
++    let mut t = vec![0u8; tail];
++    f.read_exact(&mut t).ok()?;
++    let e = (0..t.len().saturating_sub(21)).rev().find(|&i| t[i..i + 4] == [0x50, 0x4b, 5, 6])?;
++    let (n, cd_size, cd_off) = (le16(&t, e + 10)?, le32(&t, e + 12)?, le32(&t, e + 16)?);
++    if cd_off.checked_add(cd_size)? > len || cd_size > MAX_ENTRY {
++        return None;
++    }
++    f.seek(SeekFrom::Start(cd_off as u64)).ok()?;
++    let mut cd = vec![0u8; cd_size];
++    f.read_exact(&mut cd).ok()?;
++    let mut out = HashMap::new();
++    let mut p = 0;
++    for _ in 0..n {
++        if le32(&cd, p)? != 0x0201_4b50 {
++            return None;
++        }
++        let (method, csize) = (le16(&cd, p + 10)?, le32(&cd, p + 20)?);
++        let (nlen, xlen, clen, lho) = (le16(&cd, p + 28)?, le16(&cd, p + 30)?, le16(&cd, p + 32)?, le32(&cd, p + 42)?);
++        let name = String::from_utf8_lossy(cd.get(p + 46..p + 46 + nlen)?).to_string();
++        out.insert(name, (method, csize, lho));
++        p += 46 + nlen + xlen + clen;
++    }
++    Some(out)
++}
++
++fn zip_entry<R: Read + Seek>(f: &mut R, (method, csize, lho): (usize, usize, usize)) -> Option<Vec<u8>> {
++    if csize > MAX_ENTRY {
++        return None;
++    }
++    f.seek(SeekFrom::Start(lho as u64)).ok()?;
++    let mut h = [0u8; 30];
++    f.read_exact(&mut h).ok()?;
++    if le32(&h, 0)? != 0x0403_4b50 {
++        return None;
++    }
++    let skip = le16(&h, 26)? + le16(&h, 28)?;
++    f.seek(SeekFrom::Current(skip as i64)).ok()?;
++    let mut data = vec![0u8; csize];
++    f.read_exact(&mut data).ok()?;
++    match method {
++        0 => Some(data),
++        8 => miniz_oxide::inflate::decompress_to_vec_with_limit(&data, MAX_ENTRY).ok(),
++        _ => None,
++    }
++}
++
++/// Read the named entries of a ZIP file (missing ones are left out).
++pub fn read_entries(path: &Path, names: &[&str]) -> HashMap<String, Vec<u8>> {
++    let mut out = HashMap::new();
++    let Ok(mut f) = std::fs::File::open(path) else { return out };
++    let Some(dir) = zip_directory(&mut f) else { return out };
++    for n in names {
++        if let Some(&e) = dir.get(*n)
++            && let Some(b) = zip_entry(&mut f, e)
++        {
++            out.insert(n.to_string(), b);
++        }
++    }
++    out
++}
++
++// ------------------------------------------------------------------------------------------------
++// definition.json
++// ------------------------------------------------------------------------------------------------
++
++/// The Spanish string of an Adobe `strDB`, else English, else the first one.
++fn localized(v: &Value) -> Option<String> {
++    let db = v.get("strDB")?.as_array()?;
++    let pick = |loc: &str| db.iter().find(|s| s.get("localeString").and_then(Value::as_str).is_some_and(|l| l.starts_with(loc)));
++    pick("es").or_else(|| pick("en")).or_else(|| db.first())?.get("str")?.as_str().map(str::to_string).filter(|s| !s.is_empty())
++}
++
++fn control_kind(type_id: i64) -> &'static str {
++    match type_id {
++        0 => "checkbox",
++        2 => "slider",
++        3 => "point",
++        4 => "color",
++        6 => "text",
++        _ => "other",
++    }
++}
++
++/// Parse a `definition.json` into (name, app, controls, fonts).
++pub fn parse_definition(b: &[u8]) -> Option<(Option<String>, &'static str, Vec<MogrtControl>, Vec<String>)> {
++    let d: Value = serde_json::from_slice(b).ok()?;
++    let name = d.get("capsuleNameLocalized").and_then(localized).or_else(|| d.get("capsuleName").and_then(Value::as_str).map(str::to_string));
++    let app = match d.get("authorApp").and_then(Value::as_str).unwrap_or("") {
++        "aefx" => "ae",
++        a if a.to_ascii_lowercase().contains("ppro") || a.to_ascii_lowercase().contains("premiere") => "premiere",
++        _ => "unknown",
++    };
++    let mut controls = Vec::new();
++    let mut fonts = Vec::new();
++    fn walk(cs: &[Value], controls: &mut Vec<MogrtControl>, fonts: &mut Vec<String>) {
++        for c in cs {
++            let type_id = c.get("type").and_then(Value::as_i64).unwrap_or(-1);
++            if let Some(f) = c.pointer("/fonteditinfo/fontEditValue").and_then(Value::as_str)
++                && !fonts.iter().any(|x| x == f)
++            {
++                fonts.push(f.to_string());
++            }
++            if let Some(name) = c.get("uiName").and_then(localized) {
++                controls.push(MogrtControl { name, kind: control_kind(type_id), type_id });
++            }
++            if let Some(sub) = c.get("groupControls").and_then(Value::as_array) {
++                walk(sub, controls, fonts);
++            }
++        }
++    }
++    if let Some(cs) = d.get("clientControls").and_then(Value::as_array) {
++        walk(cs, &mut controls, &mut fonts);
++    }
++    Some((name, app, controls, fonts))
++}
++
++// ------------------------------------------------------------------------------------------------
++// Folders, favorites, library
++// ------------------------------------------------------------------------------------------------
++
++fn home() -> Option<PathBuf> {
++    std::env::var_os("HOME").map(PathBuf::from)
++}
++
++/// Premiere's installed-templates folder.
++pub fn default_dir() -> Option<PathBuf> {
++    home().map(|h| h.join("Library/Application Support/Adobe/Common/Motion Graphics Templates"))
++}
++
++/// File names (lower case) of the MOGRTs starred in the newest Premiere profile.
++pub fn premiere_favorites() -> HashSet<String> {
++    let Some(root) = home().map(|h| h.join("Documents/Adobe/Premiere Pro")) else { return HashSet::new() };
++    let mut versions: Vec<(Vec<u32>, PathBuf)> = std::fs::read_dir(&root)
++        .into_iter()
++        .flatten()
++        .flatten()
++        .filter_map(|e| {
++            let n = e.file_name().to_string_lossy().to_string();
++            let v: Vec<u32> = n.split('.').map(|x| x.parse().ok()).collect::<Option<_>>()?;
++            Some((v, e.path()))
++        })
++        .collect();
++    versions.sort();
++    for (_, dir) in versions.into_iter().rev() {
++        for prof in std::fs::read_dir(&dir).into_iter().flatten().flatten() {
++            if !prof.file_name().to_string_lossy().starts_with("Profile-") {
++                continue;
++            }
++            if let Ok(b) = std::fs::read(prof.path().join("Adobe Premiere Pro Prefs")) {
++                let s = String::from_utf8_lossy(&b);
++                let favs = favorites_from_prefs(&s);
++                if !favs.is_empty() {
++                    return favs;
++                }
++            }
++        }
++    }
++    HashSet::new()
++}
++
++/// The favorites in the text of Premiere's preferences file.
++pub fn favorites_from_prefs(s: &str) -> HashSet<String> {
++    const TAG: &str = "be.prefs.capsules.favorites>";
++    let Some(a) = s.find(&format!("<{TAG}")) else { return HashSet::new() };
++    let body = &s[a + TAG.len() + 1..];
++    let Some(z) = body.find(&format!("</{TAG}")) else { return HashSet::new() };
++    let Ok(v) = serde_json::from_str::<Value>(body[..z].trim()) else { return HashSet::new() };
++    v.get("capsuleFavoriteVector")
++        .and_then(Value::as_array)
++        .into_iter()
++        .flatten()
++        .filter_map(Value::as_str)
++        .filter(|p| !p.is_empty())
++        .filter_map(|p| p.rsplit(['/', '\\']).next().map(str::to_lowercase))
++        .collect()
++}
++
++type Cached = (std::time::SystemTime, u64, MogrtEntry);
++
++fn cache() -> &'static Mutex<HashMap<PathBuf, Cached>> {
++    static C: OnceLock<Mutex<HashMap<PathBuf, Cached>>> = OnceLock::new();
++    C.get_or_init(Default::default)
++}
++
++fn read_one(path: &Path, root: &Path) -> MogrtEntry {
++    let stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default();
++    let folder = path.parent().and_then(|p| p.strip_prefix(root).ok()).map(|p| p.to_string_lossy().to_string()).unwrap_or_default();
++    let e = read_entries(path, &["definition.json", "thumb.png"]);
++    let (name, app, controls, fonts) = e.get("definition.json").and_then(|b| parse_definition(b)).unwrap_or((None, "unknown", Vec::new(), Vec::new()));
++    MogrtEntry {
++        name: name.unwrap_or(stem),
++        path: path.to_string_lossy().to_string(),
++        folder,
++        app,
++        favorite: false,
++        controls,
++        fonts,
++        has_thumbnail: e.contains_key("thumb.png"),
++        converted: None,
++    }
++}
++
++fn walk_dir(dir: &Path, out: &mut Vec<PathBuf>, depth: usize) {
++    let Ok(rd) = std::fs::read_dir(dir) else { return };
++    for e in rd.flatten() {
++        let p = e.path();
++        if p.is_dir() && depth < 6 {
++            walk_dir(&p, out, depth + 1);
++        } else if p.extension().is_some_and(|x| x.eq_ignore_ascii_case("mogrt")) {
++            out.push(p);
++        }
++    }
++}
++
++/// Every MOGRT under `dir` (default: Premiere's folder), favorites first, then by name. Entries
++/// are cached by file size and modification time, so a re-list only opens changed files.
++pub fn library(s: &Session, dir: Option<&Path>) -> Vec<MogrtEntry> {
++    let Some(root) = dir.map(Path::to_path_buf).or_else(default_dir) else { return Vec::new() };
++    let mut files = Vec::new();
++    walk_dir(&root, &mut files, 0);
++    let favs = premiere_favorites();
++    let converted: HashMap<String, String> =
++        crate::graphic_templates::library(s).into_iter().filter(|e| e.path.is_some()).map(|e| (e.template.name.to_lowercase(), e.template.id)).collect();
++    let mut c = cache().lock().unwrap_or_else(|e| e.into_inner());
++    let mut v: Vec<MogrtEntry> = files
++        .iter()
++        .map(|p| {
++            let md = std::fs::metadata(p).ok();
++            let key = (md.as_ref().and_then(|m| m.modified().ok()).unwrap_or(std::time::UNIX_EPOCH), md.map(|m| m.len()).unwrap_or(0));
++            let mut e = match c.get(p) {
++                Some((t, l, e)) if (*t, *l) == key => e.clone(),
++                _ => {
++                    let e = read_one(p, &root);
++                    c.insert(p.clone(), (key.0, key.1, e.clone()));
++                    e
++                }
++            };
++            let file = p.file_name().map(|n| n.to_string_lossy().to_lowercase()).unwrap_or_default();
++            e.favorite = favs.contains(&file);
++            e.converted = converted.get(&e.name.to_lowercase()).cloned();
++            e
++        })
++        .collect();
++    v.sort_by(|a, b| b.favorite.cmp(&a.favorite).then_with(|| a.name.to_lowercase().cmp(&b.name.to_lowercase())));
++    v
++}
++
++/// A MOGRT's `thumb.png` decoded to straight RGBA8, `w` pixels wide (cached).
++pub fn thumbnail(path: &str, w: u32) -> Option<Arc<(u32, u32, Vec<u8>)>> {
++    static C: OnceLock<Mutex<HashMap<(String, u32), Option<Arc<(u32, u32, Vec<u8>)>>>>> = OnceLock::new();
++    let c = C.get_or_init(Default::default);
++    let key = (path.to_string(), w);
++    if let Some(v) = c.lock().unwrap_or_else(|e| e.into_inner()).get(&key) {
++        return v.clone();
++    }
++    let v = read_entries(Path::new(path), &["thumb.png"])
++        .remove("thumb.png")
++        .and_then(|b| image::load_from_memory_with_format(&b, image::ImageFormat::Png).ok())
++        .map(|img| {
++            let w = w.clamp(16, 1024).min(img.width().max(16));
++            let h = ((img.height() as f64 * w as f64 / img.width().max(1) as f64).round() as u32).max(1);
++            let r = image::imageops::thumbnail(&img.to_rgba8(), w, h);
++            Arc::new((r.width(), r.height(), r.into_raw()))
++        });
++    c.lock().unwrap_or_else(|e| e.into_inner()).insert(key, v.clone());
++    v
++}
++
++// ------------------------------------------------------------------------------------------------
++// Commands
++// ------------------------------------------------------------------------------------------------
++
++pub fn entry_json(e: &MogrtEntry) -> Value {
++    json!({
++        "name": e.name, "path": e.path, "folder": e.folder, "app": e.app, "favorite": e.favorite,
++        "controls": e.controls.iter().map(|c| json!({"name": c.name, "kind": c.kind, "type": c.type_id})).collect::<Vec<_>>(),
++        "fonts": e.fonts, "thumbnail": e.has_thumbnail, "converted": e.converted,
++        "status": if e.converted.is_some() { "converted" } else { "not converted" },
++    })
++}
++
++fn list(s: &mut Session, p: &Value) -> Result<Value> {
++    let q = str_p(p, "query").unwrap_or("").to_lowercase();
++    let only_favs = bool_p(p, "favorites").unwrap_or(false);
++    let dir = str_p(p, "dir").map(PathBuf::from);
++    let v: Vec<Value> = library(s, dir.as_deref())
++        .iter()
++        .filter(|e| (!only_favs || e.favorite) && (q.is_empty() || e.name.to_lowercase().contains(&q) || e.folder.to_lowercase().contains(&q)))
++        .map(entry_json)
++        .collect();
++    Ok(Value::Array(v))
++}
++
++fn thumb(_s: &mut Session, p: &Value) -> Result<Value> {
++    let path = str_p(p, "path").ok_or_else(|| bad("graphics.mogrt.thumbnail", "need `path`"))?;
++    let w = u64_p(p, "width").unwrap_or(192) as u32;
++    let t = thumbnail(path, w).ok_or_else(|| bad("graphics.mogrt.thumbnail", "the MOGRT has no readable thumb.png"))?;
++    if let Some(out) = str_p(p, "out") {
++        image::save_buffer(out, &t.2, t.0, t.1, image::ExtendedColorType::Rgba8).map_err(|e| bad("graphics.mogrt.thumbnail", e.to_string()))?;
++    }
++    Ok(json!({"width": t.0, "height": t.1, "out": str_p(p, "out")}))
++}
++
++pub fn commands() -> Vec<CommandSpec> {
++    let q = |id, label, params, run| CommandSpec {
++        id,
++        label,
++        menu: &[],
++        shortcut: None,
++        params,
++        enabled: always,
++        run,
++        journal: false,
++        named: crate::commands::NamedKeys::NONE,
++    };
++    vec![
++        q(
++            "graphics.mogrt.list",
++            "List Installed MOGRTs",
++            r#"{"query":str?,"favorites":bool? (only the ones starred in Premiere),"dir":str? (default: Premiere's Motion Graphics Templates folder)}"#,
++            list,
++        ),
++        q("graphics.mogrt.thumbnail", "MOGRT Thumbnail", r#"{"path":str,"width":int?,"out":str? (write a PNG)}"#, thumb),
++    ]
++}
++
++#[cfg(test)]
++mod tests;
+diff --git a/crates/engine/src/mogrt/tests.rs b/crates/engine/src/mogrt/tests.rs
+new file mode 100644
+index 0000000..d812f23
+--- /dev/null
++++ b/crates/engine/src/mogrt/tests.rs
+@@ -0,0 +1,103 @@
++use super::*;
++
++/// A minimal ZIP: `(name, data, deflate)` entries (CRC left at 0: the reader does not check it).
++fn zip(entries: &[(&str, &[u8], bool)]) -> Vec<u8> {
++    let (mut out, mut cd) = (Vec::new(), Vec::new());
++    for (name, data, deflate) in entries {
++        let body = if *deflate { miniz_oxide::deflate::compress_to_vec(data, 6) } else { data.to_vec() };
++        let method: u16 = if *deflate { 8 } else { 0 };
++        let off = out.len() as u32;
++        out.extend_from_slice(&[0x50, 0x4b, 3, 4, 20, 0, 0, 0]);
++        out.extend_from_slice(&method.to_le_bytes());
++        out.extend_from_slice(&[0; 8]);
++        out.extend_from_slice(&(body.len() as u32).to_le_bytes());
++        out.extend_from_slice(&(data.len() as u32).to_le_bytes());
++        out.extend_from_slice(&(name.len() as u16).to_le_bytes());
++        out.extend_from_slice(&[0, 0]);
++        out.extend_from_slice(name.as_bytes());
++        out.extend_from_slice(&body);
++        cd.extend_from_slice(&[0x50, 0x4b, 1, 2, 20, 0, 20, 0, 0, 0]);
++        cd.extend_from_slice(&method.to_le_bytes());
++        cd.extend_from_slice(&[0; 8]);
++        cd.extend_from_slice(&(body.len() as u32).to_le_bytes());
++        cd.extend_from_slice(&(data.len() as u32).to_le_bytes());
++        cd.extend_from_slice(&(name.len() as u16).to_le_bytes());
++        cd.extend_from_slice(&[0; 12]);
++        cd.extend_from_slice(&off.to_le_bytes());
++        cd.extend_from_slice(name.as_bytes());
++    }
++    let cd_off = out.len() as u32;
++    out.extend_from_slice(&cd);
++    out.extend_from_slice(&[0x50, 0x4b, 5, 6, 0, 0, 0, 0]);
++    let n = (entries.len() as u16).to_le_bytes();
++    out.extend_from_slice(&n);
++    out.extend_from_slice(&n);
++    out.extend_from_slice(&(cd.len() as u32).to_le_bytes());
++    out.extend_from_slice(&cd_off.to_le_bytes());
++    out.extend_from_slice(&[0, 0]);
++    out
++}
++
++const DEF: &str = r#"{"authorApp":"aefx","capsuleName":"Texto liquido",
++ "capsuleNameLocalized":{"strDB":[{"localeString":"en_US","str":"Liquid Text"},{"localeString":"es_ES","str":"Texto líquido"}]},
++ "clientControls":[
++  {"type":6,"uiName":{"strDB":[{"localeString":"en_US","str":"Cambiar texto"}]},"fonteditinfo":{"fontEditValue":"Poppins-ExtraBold"}},
++  {"type":4,"uiName":{"strDB":[{"localeString":"en_US","str":"Color"}]}},
++  {"type":10,"uiName":{"strDB":[{"localeString":"en_US","str":"Grupo"}]},"groupControls":[
++    {"type":2,"uiName":{"strDB":[{"localeString":"en_US","str":"Amount"}]}}]}]}"#;
++
++#[test]
++fn definition_gives_spanish_name_controls_and_fonts() {
++    let (name, app, controls, fonts) = parse_definition(DEF.as_bytes()).unwrap();
++    assert_eq!(name.as_deref(), Some("Texto líquido"));
++    assert_eq!(app, "ae");
++    let kinds: Vec<_> = controls.iter().map(|c| (c.name.as_str(), c.kind)).collect();
++    assert_eq!(kinds, [("Cambiar texto", "text"), ("Color", "color"), ("Grupo", "other"), ("Amount", "slider")]);
++    assert_eq!(fonts, ["Poppins-ExtraBold"]);
++}
++
++#[test]
++fn reads_stored_and_deflated_entries_without_the_rest() {
++    let d = crate::media_test_util::tmp_dir("mogrt-zip");
++    let p = d.join("a.mogrt");
++    let big = vec![7u8; 100_000];
++    std::fs::write(&p, zip(&[("project.aegraphic", &big, true), ("definition.json", DEF.as_bytes(), true), ("thumb.png", b"png!", false)])).unwrap();
++    let e = read_entries(&p, &["definition.json", "thumb.png", "missing"]);
++    assert_eq!(e["definition.json"], DEF.as_bytes());
++    assert_eq!(e["thumb.png"], b"png!");
++    assert!(!e.contains_key("missing"));
++    // not a zip → nothing, no panic
++    std::fs::write(&p, b"PK\x03\x04 broken").unwrap();
++    assert!(read_entries(&p, &["definition.json"]).is_empty());
++    let _ = std::fs::remove_dir_all(&d);
++}
++
++#[test]
++fn favorites_come_from_premiere_prefs_by_file_name() {
++    let prefs = r#"<x><be.prefs.capsules.favorites>{"capsuleFavoriteVector":["","/Users/u/Library/Application Support/Adobe/Common/Motion Graphics Templates/Texto Líquido.mogrt"]}
++</be.prefs.capsules.favorites></x>"#;
++    let f = favorites_from_prefs(prefs);
++    assert_eq!(f.len(), 1);
++    assert!(f.contains("texto líquido.mogrt"));
++    assert!(favorites_from_prefs("<nothing/>").is_empty());
++}
++
++#[test]
++fn lists_a_folder_recursively_with_names_from_the_definition() {
++    let d = crate::media_test_util::tmp_dir("mogrt-lib");
++    std::fs::create_dir_all(d.join("Sub")).unwrap();
++    std::fs::write(d.join("Sub/liquido.mogrt"), zip(&[("definition.json", DEF.as_bytes(), true)])).unwrap();
++    std::fs::write(d.join("broken.mogrt"), b"nope").unwrap();
++    std::fs::write(d.join("other.txt"), b"x").unwrap();
++    let mut s = Session::default();
++    let v = s.execute("graphics.mogrt.list", json!({"dir": d.to_string_lossy()})).unwrap();
++    let a = v.as_array().unwrap();
++    assert_eq!(a.len(), 2);
++    let liq = a.iter().find(|e| e["name"] == "Texto líquido").unwrap();
++    assert_eq!(liq["folder"], "Sub");
++    assert_eq!(liq["app"], "ae");
++    assert_eq!(liq["controls"].as_array().unwrap().len(), 4);
++    assert_eq!(liq["status"], "not converted");
++    assert!(a.iter().any(|e| e["name"] == "broken" && e["app"] == "unknown"));
++    let _ = std::fs::remove_dir_all(&d);
++}
+diff --git a/crates/ui-egui/src/i18n/es.tsv b/crates/ui-egui/src/i18n/es.tsv
+index 585b790..661a79a 100644
+--- a/crates/ui-egui/src/i18n/es.tsv
++++ b/crates/ui-egui/src/i18n/es.tsv
+@@ -3760,3 +3760,9 @@
+ 	Toggle Color Grading Section	Alternar sección de gradación de color
+ 	Color Grading Section	Sección de gradación de color
+ 	Read Video Scopes	Leer medidores de vídeo
++	My MOGRTs	Mis MOGRT
++	Favorites ({n})	Favoritos ({n})
++	No MOGRTs found.	No hay MOGRT.
++	Not converted yet	Sin convertir
++	This MOGRT still needs converting from After Effects.	Este MOGRT aún hay que convertirlo desde After Effects.
++	{n} controls	{n} controles
+diff --git a/crates/ui-egui/src/panels/graphics_templates.rs b/crates/ui-egui/src/panels/graphics_templates.rs
+index 2daedcb..5cd0225 100644
+--- a/crates/ui-egui/src/panels/graphics_templates.rs
++++ b/crates/ui-egui/src/panels/graphics_templates.rs
+@@ -22,6 +22,7 @@ use std::sync::Arc;
+ 
+ use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
+ use filmcraft_engine::graphic_templates::{LibraryEntry, library, thumbnail_cached};
++use filmcraft_engine::mogrt::{self, MogrtEntry};
+ use filmcraft_project::graphic::{self, layer_display_name, layer_indices};
+ use filmcraft_project::gtemplate::ControlKind;
+ use filmcraft_project::{ClipId, ParamValue, RollMode, TrackItem};
+@@ -72,6 +73,10 @@ pub struct GfxTemplatesState {
+     /// Category filter ("" = all).
+     pub category: String,
+     pub selected: Option<String>,
++    /// "My MOGRTs" tab: show every installed MOGRT, not only Premiere's favorites.
++    pub mogrt_all: bool,
++    /// "My MOGRTs" tab: the selected MOGRT's path.
++    pub mogrt_selected: Option<String>,
+     pub export: Option<ExportDraft>,
+     pub replace: Option<ReplaceDraft>,
+ }
+@@ -139,14 +144,15 @@ pub fn essential_graphics(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect)
+     let tab = match app.ui.gfx_templates.tab.as_str() {
+         "browse" => "browse",
+         "edit" => "edit",
++        "mogrt" => "mogrt",
+         _ if crate::panels::graphics::graphic_selected(app) => "edit",
+         _ => "browse",
+     };
+     let head = Rect::from_min_size(rect.min, vec2(rect.width(), 30.0));
+     ui.painter().line_segment([head.left_bottom(), head.right_bottom()], Stroke::new(1.0, t.separator));
+     let mut elems: Elems = Vec::new();
+-    for (i, (id, label)) in [("browse", tl!("Browse")), ("edit", tl!("Edit"))].into_iter().enumerate() {
+-        let r = Rect::from_min_size(pos2(head.min.x + 8.0 + i as f32 * 80.0, head.min.y), vec2(76.0, 30.0));
++    for (i, (id, label)) in [("browse", tl!("Browse")), ("edit", tl!("Edit")), ("mogrt", tl!("My MOGRTs"))].into_iter().enumerate() {
++        let r = Rect::from_min_size(pos2(head.min.x + 8.0 + i as f32 * 80.0, head.min.y), vec2(if id == "mogrt" { 96.0 } else { 76.0 }, 30.0));
+         if tab_button(ui, r, label, tab == id, &t).clicked() {
+             app.ui.gfx_templates.tab = id.into();
+         }
+@@ -158,6 +164,8 @@ pub fn essential_graphics(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect)
+     let body = Rect::from_min_max(pos2(rect.min.x, head.max.y + 1.0), rect.max);
+     if tab == "edit" {
+         crate::panels::graphics::properties(app, ui, body);
++    } else if tab == "mogrt" {
++        browse_mogrt(app, ui, body);
+     } else {
+         browse(app, ui, body);
+     }
+@@ -315,6 +323,164 @@ fn browse(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+     }
+ }
+ 
++// ------------------------------------------------------------------------------------------------
++// My MOGRTs tab (XTrainer): the MOGRTs installed for Premiere, favorites first
++// ------------------------------------------------------------------------------------------------
++
++#[derive(Clone)]
++struct MogrtLib(Arc<(f64, Vec<MogrtEntry>)>);
++
++fn mogrt_lib_id() -> egui::Id {
++    egui::Id::unique("gfx-mogrt-library")
++}
++
++/// The installed MOGRTs, re-scanned at most every five seconds (files are cached by the engine).
++fn cached_mogrts(app: &FilmcraftApp, ctx: &egui::Context) -> Vec<MogrtEntry> {
++    let now = ctx.input(|i| i.time);
++    if let Some(MogrtLib(l)) = ctx.data(|d| d.get_temp::<MogrtLib>(mogrt_lib_id()))
++        && now - l.0 < 5.0
++    {
++        return l.1.clone();
++    }
++    let v = mogrt::library(&app.session, None);
++    ctx.data_mut(|d| d.insert_temp(mogrt_lib_id(), MogrtLib(Arc::new((now, v.clone())))));
++    v
++}
++
++fn mogrt_texture(ctx: &egui::Context, path: &str) -> Option<egui::TextureHandle> {
++    let key = egui::Id::unique(("gfx-mogrt-thumb", path));
++    if let Some(t) = ctx.data(|d| d.get_temp::<egui::TextureHandle>(key)) {
++        return Some(t);
++    }
++    let px = mogrt::thumbnail(path, 320)?;
++    let img = egui::ColorImage::from_rgba_unmultiplied([px.0 as usize, px.1 as usize], &px.2);
++    let t = ctx.load_texture(format!("gfx-mogrt-{path}"), img, egui::TextureOptions::LINEAR);
++    ctx.data_mut(|d| d.insert_temp(key, t.clone()));
++    Some(t)
++}
++
++fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
++    let t = app.tokens;
++    let ctx = ui.ctx().clone();
++    let lib = cached_mogrts(app, &ctx);
++    let mut elems: Elems = Vec::new();
++    let mut apply: Option<String> = None;
++    let mut b = ui.new_child(egui::UiBuilder::new().max_rect(rect.shrink2(vec2(10.0, 6.0))).id_salt("gfx-mogrt"));
++    b.set_clip_rect(rect);
++    let st = &mut app.ui.gfx_templates;
++    let favs = lib.iter().filter(|e| e.favorite).count();
++    b.horizontal(|ui| {
++        let r = crate::widgets::accessible_name(
++            ui.add(egui::TextEdit::singleline(&mut st.query).hint_text(tl!("Search templates")).desired_width((ui.available_width() - 190.0).max(110.0))),
++            "Search templates",
++        );
++        elems.push(("gfxMogrt.search".into(), r.rect, "Search".into()));
++        let mut only = !st.mogrt_all;
++        let r = ui.checkbox(&mut only, tlf!("Favorites ({n})", n = favs));
++        elems.push(("gfxMogrt.favorites".into(), r.rect, "Favorites".into()));
++        st.mogrt_all = !only;
++    });
++    b.add_space(6.0);
++    let q = st.query.trim();
++    let shown: Vec<&MogrtEntry> =
++        lib.iter().filter(|e| (st.mogrt_all || e.favorite) && (crate::i18n::matches_query(&e.name, q) || crate::i18n::matches_query(&e.folder, q))).collect();
++    let selected = st.mogrt_selected.clone();
++    let mut new_sel: Option<String> = None;
++    let card = vec2(160.0, 90.0 + 34.0);
++    let avail = b.available_width().max(card.x);
++    let cols = ((avail + 8.0) / (card.x + 8.0)).floor().max(1.0) as usize;
++    egui::ScrollArea::vertical().id_salt("gfx-mogrt-scroll").max_height((rect.max.y - b.cursor().min.y - 58.0).max(60.0)).auto_shrink([false, false]).show(
++        &mut b,
++        |ui| {
++            if shown.is_empty() {
++                ui.label(egui::RichText::new(tl!("No MOGRTs found.")).color(t.text_faint));
++            }
++            for row in shown.chunks(cols) {
++                ui.horizontal(|ui| {
++                    for e in row {
++                        let (r, resp) = ui.allocate_exact_size(card, Sense::click());
++                        let on = selected.as_deref() == Some(e.path.as_str());
++                        ui.painter().rect_filled(
++                            r,
++                            4.0,
++                            if on {
++                                t.row_selected
++                            } else if resp.hovered() {
++                                t.hover
++                            } else {
++                                t.field_bg
++                            },
++                        );
++                        let ir = Rect::from_min_size(r.min + vec2(5.0, 5.0), vec2(card.x - 10.0, 84.0));
++                        ui.painter().rect_filled(ir, 2.0, Color32::from_rgb(0x16, 0x14, 0x1c));
++                        if let Some(tex) = mogrt_texture(ui.ctx(), &e.path) {
++                            let sz = tex.size_vec2();
++                            let k = (ir.width() / sz.x).min(ir.height() / sz.y);
++                            let tr = Rect::from_center_size(ir.center(), sz * k);
++                            let tint = if e.converted.is_some() { Color32::WHITE } else { Color32::from_gray(150) };
++                            ui.painter().image(tex.id(), tr, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), tint);
++                        }
++                        if e.favorite {
++                            ui.painter().text(ir.right_top() + vec2(-5.0, 3.0), Align2::RIGHT_TOP, "★", Tokens::ui(12.0), t.accent_hover);
++                        }
++                        ui.painter().text(pos2(r.min.x + 6.0, ir.max.y + 6.0), Align2::LEFT_TOP, &e.name, Tokens::ui(11.5), t.text);
++                        let sub = if e.converted.is_some() { tl!("Ready").to_string() } else { tl!("Not converted yet").to_string() };
++                        ui.painter().text(
++                            pos2(r.min.x + 6.0, ir.max.y + 20.0),
++                            Align2::LEFT_TOP,
++                            sub,
++                            Tokens::ui(10.0),
++                            if e.converted.is_some() { t.hot_text } else { t.text_faint },
++                        );
++                        if on {
++                            ui.painter().rect_stroke(r, 4.0, Stroke::new(1.5, t.accent), StrokeKind::Inside);
++                        }
++                        elems.push((format!("gfxMogrt.item.{}", e.name), r, e.name.clone()));
++                        let resp = resp.on_hover_text(if e.folder.is_empty() { e.name.clone() } else { format!("{} · {}", e.folder, e.name) });
++                        if resp.double_clicked() && e.converted.is_some() {
++                            apply = e.converted.clone();
++                        } else if resp.clicked() {
++                            new_sel = Some(e.path.clone());
++                        }
++                    }
++                });
++                ui.add_space(6.0);
++            }
++        },
++    );
++    b.add_space(4.0);
++    let sel = selected.as_ref().and_then(|p| lib.iter().find(|e| &e.path == p));
++    b.horizontal(|ui| {
++        let ready = sel.and_then(|e| e.converted.clone());
++        let r = ui.add_enabled(ready.is_some(), egui::Button::new(tl!("Apply")));
++        let r = if sel.is_some() && ready.is_none() { r.on_disabled_hover_text(tl!("This MOGRT still needs converting from After Effects.")) } else { r };
++        elems.push(("gfxMogrt.apply".into(), r.rect, "Apply".into()));
++        if r.clicked() {
++            apply = ready;
++        }
++        if let Some(e) = sel {
++            let names: Vec<&str> = e.controls.iter().map(|c| c.name.as_str()).take(4).collect();
++            let more = if e.controls.len() > 4 { "…" } else { "" };
++            ui.label(egui::RichText::new(tlf!("{n} controls", n = e.controls.len())).color(t.text_faint)).on_hover_text(format!("{}{more}", names.join(", ")));
++            if !e.fonts.is_empty() {
++                ui.label(egui::RichText::new(e.fonts.join(", ")).color(t.text_faint));
++            }
++        }
++    });
++    if let Some(s) = new_sel {
++        app.ui.gfx_templates.mogrt_selected = Some(s);
++    }
++    for (id, r, l) in elems {
++        app.auto.add(&id, r, &l);
++    }
++    if let Some(id) = apply {
++        match app.session.execute("graphics.template.apply", json!({"template": id})) {
++            Ok(_) => app.ui.gfx_templates.tab = "edit".into(),
++            Err(e) => app.ui.status = e.to_string(),
++        }
++    }
++}
++
+ // ------------------------------------------------------------------------------------------------
+ // Edit tab sections (called from `graphics::properties`)
+ // ------------------------------------------------------------------------------------------------
+-- 
+2.50.1 (Apple Git-155)
+

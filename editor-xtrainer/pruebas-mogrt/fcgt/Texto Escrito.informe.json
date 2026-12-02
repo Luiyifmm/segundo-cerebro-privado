@@ -1,0 +1,17 @@
+{
+ "mogrt": "Texto Escrito",
+ "convertido": [
+  "animador «Animator 1» (opacity)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Resplandor → efecto de clip alpha_glow",
+  "expresión time*900 → keys lineales",
+  "Desplazamiento turbulento → efecto de clip turbulent_displace",
+  "Tiempo de posterización → efecto de clip posterize_time",
+  "capa de texto «Texto escrito» (Papyrus Regular)"
+ ],
+ "no_convertido": [
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)"
+ ],
+ "completo": false
+}

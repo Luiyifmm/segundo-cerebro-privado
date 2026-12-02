@@ -1,0 +1,31 @@
+{
+ "mogrt": "Comentario Destacado",
+ "convertido": [
+  "«“Destacar”»: entrada/salida → opacidad con retención",
+  "animador «Animator 2» (position, opacity, tracking)",
+  "animador «Animator 3» (tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «“Destacar”» (Apple Garamond Bold Italic)",
+  "selector de expresión «Selector de expresión 1» → rebote inercial por characters",
+  "animador «Animación 1» (position, scale, rotation, blur)",
+  "animador «Animator 1» (tracking)",
+  "animador «Animator 2» (tracking)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Comment» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "«“Destacar”»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 1» › Espaciado interlinear: sin hornear",
+  "animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto #1 Shine (CC Light Sweep) no soportado",
+  "efecto #2 Shine (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «“Destacar”»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Exposición (ADBE Exposure2) no soportado",
+  "efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado",
+  "efecto Intensidad (ADBE Vibrance) no soportado",
+  "Gradación radial → lineal",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado"
+ ],
+ "completo": false
+}

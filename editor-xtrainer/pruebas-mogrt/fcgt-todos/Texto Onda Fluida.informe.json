@@ -1,0 +1,15 @@
+{
+ "mogrt": "Texto Onda Fluida",
+ "convertido": [
+  "animador «Animator 1» (position, rotation, opacity)",
+  "animador «Animator 3» (tracking)",
+  "Tinción → efecto de clip tint",
+  "capa de texto «Wave Text Animation» (Inter SemiBold)"
+ ],
+ "no_convertido": [
+  "«Wave Text Animation»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 4» › Espaciado interlinear: sin hornear",
+  "animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada"
+ ],
+ "completo": false
+}

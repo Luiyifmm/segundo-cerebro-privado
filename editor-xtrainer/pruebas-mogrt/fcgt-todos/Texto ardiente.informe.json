@@ -1,0 +1,21 @@
+{
+ "mogrt": "Texto ardiente",
+ "convertido": [
+  "«ardiente»: entrada/salida → opacidad con retención",
+  "animador «Animación 1» (position, opacity, blur)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "expresión time*900 → keys lineales",
+  "capa de texto «ardiente» (Poppins ExtraBold)",
+  "capa de texto «Texto» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "selector «Selector de rango 1»: orden aleatorio no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Desplazamiento turbulento en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Tiempo de posterización en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Transformar (ADBE Geometry2) no soportado"
+ ],
+ "completo": false
+}

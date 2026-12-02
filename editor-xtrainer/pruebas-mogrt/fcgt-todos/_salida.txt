@@ -1,0 +1,432 @@
+3D Basic: 1 capas, 0 efectos; pendiente: 1
+   · efecto 3D básico (ADBE Basic 3D) no soportado
+3D Metal: 1 capas, 1 efectos; pendiente: 5
+   · «3D Metal»: desenfoque de movimiento no soportado
+   · efecto 3D básico (ADBE Basic 3D) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+Animación Limpia Rápida: 1 capas, 1 efectos; pendiente: 4
+   · «Sparvol »: desenfoque de movimiento no soportado
+   · expresión en animador «Line Spacing» › Espaciado interlinear: sin hornear
+   · animador «Line Spacing»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Animación Regular: 1 capas, 1 efectos; pendiente: 4
+   · «Sparvol »: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Animación Rápida Con Brillo: 1 capas, 1 efectos; pendiente: 9
+   · «Shine »: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Apple Degradado Premium: 1 capas, 0 efectos; pendiente: 3
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto Degradado de 4 colores (ADBE 4ColorGradient) no soportado
+Apple Escritura Fluida: 1 capas, 1 efectos; pendiente: 3
+   · «Text»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 2» › Espaciado interlinear: sin hornear
+   · animador «Animator 2»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+Apple Giro Dinámico: 0 capas, 0 efectos; pendiente: 2
+   · capa av «Apple Rotation Animation» no soportada (precomp)
+   · sin capas de texto convertibles
+Apple Línea Elegante: 0 capas, 0 efectos; pendiente: 2
+   · capa shape «Underline» no soportada
+   · sin capas de texto convertibles
+Apple Selección Dinámica: 3 capas, 0 efectos; pendiente: 8
+   · «Dinámica»: desenfoque de movimiento no soportado
+   · expresión en animador «Cursor Blink» › Opacidad: sin hornear
+   · selector de expresión «Expression Selector 1»: patrón no reconocido
+   · «Selección»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · capa shape «Selection Shape» no soportada
+   · «apple»: desenfoque de movimiento no soportado
+Apple Texto Deslizante 2: 1 capas, 1 efectos; pendiente: 2
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+Apple Texto Deslizante: 1 capas, 1 efectos; pendiente: 2
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+Apple Texto Rebote Pro: 0 capas, 0 efectos; pendiente: 2
+   · capa av «Apple Bounce Animation» no soportada (precomp)
+   · sin capas de texto convertibles
+Barrido Rápido de Brillo: 1 capas, 1 efectos; pendiente: 9
+   · «Barrido Fast»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Blur Text: 1 capas, 0 efectos; pendiente: 2
+   · capa av «Capa de ajuste 1» no soportada
+   · «Blur Text»: desenfoque de movimiento no soportado
+Boince Left: 1 capas, 0 efectos; pendiente: 2
+   · «Boince Left»: desenfoque de movimiento no soportado
+   · selector de expresión «Expression Selector 1»: patrón no reconocido
+Comentario Destacado: 2 capas, 0 efectos; pendiente: 12
+   · «“Destacar”»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «“Destacar”»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+   · Gradación radial → lineal
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+Degradado Premium: 1 capas, 0 efectos; pendiente: 2
+   · efecto Degradado de 4 colores (ADBE 4ColorGradient) no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+Desenfoque Cinemático: 1 capas, 1 efectos; pendiente: 4
+   · «Sparvol »: desenfoque de movimiento no soportado
+   · expresión en animador «Line Spacing» › Espaciado interlinear: sin hornear
+   · animador «Line Spacing»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Desenfoque Con Brillo: 1 capas, 1 efectos; pendiente: 9
+   · «Shine»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Drawn Revelation: 2 capas, 0 efectos; pendiente: 6
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «revelation»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «drawn»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · capa shape «Shape Layer 1» no soportada
+Drug Text: 1 capas, 2 efectos; pendiente: 6
+   · «Drug Text»: desenfoque de movimiento no soportado
+   · efecto Degradado de 4 colores (ADBE 4ColorGradient) no soportado
+   · efecto Tono/Saturación (ADBE HUE SATURATION) no soportado
+   · efecto Compensación óptica (ADBE Optics Compensation) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+Dúo Cinemático: 2 capas, 0 efectos; pendiente: 5
+   · «Cinematic»: desenfoque de movimiento no soportado
+   · efecto Light Sweep 1 (CC Light Sweep) no soportado
+   · efecto Light Sweep 2 (CC Light Sweep) no soportado
+   · fuente Inter18pt-SemiBold no instalada exacta → Inter 18pt Medium
+   · «Crea tu texto»: desenfoque de movimiento no soportado
+Efecto Brillo: 1 capas, 1 efectos; pendiente: 8
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Efecto Flicker Con Brillo: 1 capas, 1 efectos; pendiente: 10
+   · «Shine»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · selector «Range Selector 1»: orden aleatorio no soportado
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Entrada Blur Suave con Destello: 1 capas, 1 efectos; pendiente: 9
+   · «Blur Suave»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Entrada Magnética: 2 capas, 0 efectos; pendiente: 13
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto Tinción en «de fuentes»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «Alta Calidad»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Alta Calidad»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Error Highlight: 3 capas, 0 efectos; pendiente: 7
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «I»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto Resplandor en «highlight»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Resplandor en «error»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Estilo Instagram Pro: 3 capas, 0 efectos; pendiente: 3
+   · «Crea un»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto Transformar (ADBE Geometry2) no soportado
+Estilo Viral Pro: 3 capas, 0 efectos; pendiente: 9
+   · «Viral Pro»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Viral Pro»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «estilo»: desenfoque de movimiento no soportado
+   · efecto Resplandor en «estilo»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «$$$»: desenfoque de movimiento no soportado
+   · efecto Transformar (ADBE Geometry2) no soportado
+Focus Revelation: 2 capas, 0 efectos; pendiente: 5
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «revelation»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «focus»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Focus Rising Draw: 2 capas, 0 efectos; pendiente: 6
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «rising»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «focus»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · capa shape «Shape Layer 1» no soportada
+Focus Rising: 2 capas, 0 efectos; pendiente: 5
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «rising»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «focus»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Impacto Brutal: 2 capas, 0 efectos; pendiente: 1
+   · efecto Bordes rugosos (ADBE Roughen Edges) no soportado
+Letras Doradas: 1 capas, 0 efectos; pendiente: 3
+   · selector «Selector de rango 1»: orden aleatorio no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+Línea Circular: 1 capas, 0 efectos; pendiente: 3
+   · capa shape «Shape Layer 3» no soportada
+   · fuente SFPro-Semibold no instalada exacta → SF Pro Regular
+   · «Línea Circular»: desenfoque de movimiento no soportado
+Mask Text: 1 capas, 0 efectos; pendiente: 1
+   · «Mask Text»: desenfoque de movimiento no soportado
+Metal Slide: 2 capas, 0 efectos; pendiente: 6
+   · capa shape «Shape Layer 1» no soportada
+   · efecto Transformar (ADBE Geometry2) no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «slide»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «Metal»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Metal Slide: 2 capas, 0 efectos; pendiente: 5
+   · efecto Transformar (ADBE Geometry2) no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «slide»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «Metal»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Metallic Rise: 2 capas, 0 efectos; pendiente: 5
+   · «Rise»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Rise»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «Metallic»: desenfoque de movimiento no soportado
+Neón Intenso: 2 capas, 0 efectos; pendiente: 8
+   · «Creative»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 3 (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Creative»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «text layer»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · «text layer»: desenfoque de movimiento no soportado
+Pop Up Animation: 1 capas, 1 efectos; pendiente: 2
+   · expresión en pop up animation › Posición: sin hornear
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Premium Text: 2 capas, 0 efectos; pendiente: 8
+   · «Premium Text»: desenfoque de movimiento no soportado
+   · selector «Selector de rango 1»: orden aleatorio no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Premium Text»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · «$$$»: desenfoque de movimiento no soportado
+   · efecto Resplandor en «$$$»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Rebote con Destello: 1 capas, 1 efectos; pendiente: 11
+   · «Rebote Shine»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Subtítulos Fáciles: 2 capas, 0 efectos; pendiente: 6
+   · fuente jullianPersonalUseOnly no instalada exacta → jullian Personal Use Only Regular
+   · «Faciles»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 3 (CC Light Sweep) no soportado
+   · «Easy»: desenfoque de movimiento no soportado
+Tachar Texto Doble: 3 capas, 0 efectos; pendiente: 4
+   · «I 2»: desenfoque de movimiento no soportado
+   · «I»: desenfoque de movimiento no soportado
+   · «tachar»: desenfoque de movimiento no soportado
+   · efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado
+Tachar Texto: 2 capas, 0 efectos; pendiente: 3
+   · «I»: desenfoque de movimiento no soportado
+   · «tachar»: desenfoque de movimiento no soportado
+   · efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado
+Drawn Revelation: 2 capas, 0 efectos; pendiente: 6
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «highlight»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Resplandor en «text»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · capa shape «Shape Layer 1» no soportada
+Text List 1: 0 capas, 0 efectos; pendiente: 11
+   · capa av «Controls» no soportada
+   · capa shape «Stroke» no soportada
+   · capa av «Text 1» no soportada (precomp)
+   · capa av «Text 2» no soportada (precomp)
+   · capa av «Text 3» no soportada (precomp)
+   · capa av «Text 4» no soportada (precomp)
+   · capa av «Text 5» no soportada (precomp)
+   · capa av «Text 6» no soportada (precomp)
+   · capa shape «Glass» no soportada
+   · capa av «Castom BG» no soportada (precomp)
+   · sin capas de texto convertibles
+Texto 3D (avanzado): 1 capas, 0 efectos; pendiente: 2
+   · «Texto 3D »: desenfoque de movimiento no soportado
+   · capas 3D: se tratan como 2D
+Texto 3D (básico): 1 capas, 0 efectos; pendiente: 2
+   · «Texto 3D»: desenfoque de movimiento no soportado
+   · capas 3D: se tratan como 2D
+Texto 3D (avanzado): 1 capas, 0 efectos; pendiente: 2
+   · «Texto 3D »: desenfoque de movimiento no soportado
+   · capas 3D: se tratan como 2D
+Texto Cinemático: 2 capas, 0 efectos; pendiente: 4
+   · «Texto 2»: desenfoque de movimiento no soportado
+   · «Texto 2»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)
+   · «Cinemático»: desenfoque de movimiento no soportado
+   · «Cinemático»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)
+Texto Círculo: 1 capas, 1 efectos; pendiente: 5
+   · fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · capa shape «Shape Layer 1» no soportada
+   · capas 3D: se tratan como 2D
+Texto Destello Premium: 1 capas, 1 efectos; pendiente: 8
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Texto Elegante Animado: 3 capas, 0 efectos; pendiente: 7
+   · «Textos»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Textos»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado
+   · «destaquen»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+Texto Elegante: 1 capas, 0 efectos; pendiente: 2
+   · capa shape «Marker» no soportada
+   · «Undelined Text»: desenfoque de movimiento no soportado
+Texto Escrito: 1 capas, 3 efectos; pendiente: 2
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Texto Impacto Supremo: 3 capas, 0 efectos; pendiente: 15
+   · «Quality»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «Quality»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+   · «Alta»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · efecto Tinción en «Alta»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Tinción en «بالمونتاج»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+Texto Onda Fluida: 1 capas, 1 efectos; pendiente: 3
+   · «Wave Text Animation»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 4» › Espaciado interlinear: sin hornear
+   · animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+Texto Premium Animado: 3 capas, 0 efectos; pendiente: 8
+   · «animados»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · «animados»: desenfoque de movimiento no soportado
+   · efecto Transformar (ADBE Geometry2) no soportado
+   · «seconds»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · «seconds»: desenfoque de movimiento no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · «Elementos»: desenfoque de movimiento no soportado
+Texto Pulso Dinámico: 1 capas, 1 efectos; pendiente: 10
+   · «Shine»: desenfoque de movimiento no soportado
+   · expresión en animador «Animator 1» › Espaciado interlinear: sin hornear
+   · animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada
+   · selector «Range Selector 1»: orden aleatorio no soportado
+   · efecto #1 Shine (CC Light Sweep) no soportado
+   · efecto #2 Shine (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Exposición (ADBE Exposure2) no soportado
+   · efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado
+   · efecto Intensidad (ADBE Vibrance) no soportado
+Texto Rebote Dinámico: 1 capas, 0 efectos; pendiente: 1
+   · «Bounce Text By Robert 2»: desenfoque de movimiento no soportado
+Texto Ruptura Explosiva: 4 capas, 0 efectos; pendiente: 8
+   · capa av «Shake Effect» no soportada
+   · «Text Effect (Shatter Effects)»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto Dispersión (APC Shatter) no soportado
+   · efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado
+   · efecto Tritono (ADBE Tritone) no soportado
+   · efecto Transformar (ADBE Geometry2) no soportado
+   · «Shatter (Shatter Effects)»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)
+Texto Turbulento: 1 capas, 2 efectos; pendiente: 0
+Texto ardiente: 2 capas, 0 efectos; pendiente: 7
+   · selector «Selector de rango 1»: orden aleatorio no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+   · efecto Resplandor en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Desplazamiento turbulento en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Tiempo de posterización en «ardiente»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · efecto Transformar (ADBE Geometry2) no soportado
+Texto con Número: 3 capas, 0 efectos; pendiente: 6
+   · «Animations»: desenfoque de movimiento no soportado
+   · «Top 2»: desenfoque de movimiento no soportado
+   · «Top 2»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · efecto CC Light Sweep 2 (CC Light Sweep) no soportado
+   · «3»: desenfoque de movimiento no soportado
+Texto líquido: 1 capas, 3 efectos; pendiente: 3
+   · selector «Selector de rango 1»: orden aleatorio no soportado
+   · efecto CC Light Sweep (CC Light Sweep) no soportado
+   · Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)
+Three Aesthetic Words: 3 capas, 0 efectos; pendiente: 6
+   · «words»: desenfoque de movimiento no soportado
+   · efecto Transformar (ADBE Geometry2) no soportado
+   · efecto Desenfoque gaussiano en «words»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «Three»: desenfoque de movimiento no soportado
+   · efecto Desenfoque gaussiano en «Three»: hay varias capas y el efecto de clip las afectaría a todas (omitido)
+   · «Aesthetic»: desenfoque de movimiento no soportado

@@ -1,0 +1,22 @@
+{
+ "mogrt": "Entrada Blur Suave con Destello",
+ "convertido": [
+  "animador «Animator 2» (opacity, blur)",
+  "animador «Animator 3» (tracking)",
+  "Relleno → color de la capa",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «Blur Suave» (Inter Black)"
+ ],
+ "no_convertido": [
+  "«Blur Suave»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 1» › Espaciado interlinear: sin hornear",
+  "animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto #1 Shine (CC Light Sweep) no soportado",
+  "efecto #2 Shine (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Exposición (ADBE Exposure2) no soportado",
+  "efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado",
+  "efecto Intensidad (ADBE Vibrance) no soportado"
+ ],
+ "completo": false
+}

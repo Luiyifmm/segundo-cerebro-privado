@@ -1,0 +1,26 @@
+{
+ "mogrt": "Texto con Número",
+ "convertido": [
+  "«Animations»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (opacity)",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "animador «Animator 2» (position)",
+  "capa de texto «Animations» (Inter 18pt Bold)",
+  "«Top 2»: entrada/salida → opacidad con retención",
+  "animador «Blur & Fade» (position, scale, rotation, opacity, blur)",
+  "Relleno → color de la capa",
+  "capa de texto «Top 2» (Inter 18pt Bold)",
+  "animador «Animator 1»: color de relleno fijo → color de la capa",
+  "animador «Animator 1» (position)",
+  "capa de texto «3» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«Animations»: desenfoque de movimiento no soportado",
+  "«Top 2»: desenfoque de movimiento no soportado",
+  "«Top 2»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "«3»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

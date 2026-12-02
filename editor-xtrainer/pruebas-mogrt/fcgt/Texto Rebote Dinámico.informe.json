@@ -1,0 +1,13 @@
+{
+ "mogrt": "Texto Rebote Dinámico",
+ "convertido": [
+  "selector de expresión «Expression Selector 1» → rebote inercial por words",
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "capa de texto «Bounce Text By Robert 2» (Inter ExtraBold)"
+ ],
+ "no_convertido": [
+  "«Bounce Text By Robert 2»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

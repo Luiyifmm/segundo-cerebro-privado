@@ -1,0 +1,11 @@
+{
+ "mogrt": "Texto 3D (avanzado)",
+ "convertido": [
+  "capa de texto «Texto 3D » (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«Texto 3D »: desenfoque de movimiento no soportado",
+  "capas 3D: se tratan como 2D"
+ ],
+ "completo": false
+}

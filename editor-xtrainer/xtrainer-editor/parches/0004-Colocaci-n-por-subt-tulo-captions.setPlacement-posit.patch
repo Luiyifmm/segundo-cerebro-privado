@@ -1,0 +1,232 @@
+From 9ccac8ff3666734271eb202424ffd06538c4941b Mon Sep 17 00:00:00 2001
+From: Luis <luis@local>
+Date: Mon, 30 Nov 2026 21:42:27 -0500
+Subject: [PATCH 04/14] =?UTF-8?q?Colocaci=C3=B3n=20por=20subt=C3=ADtulo=20?=
+ =?UTF-8?q?(captions.setPlacement,=20position:%)=20y=20colocar=5Fsubs.py?=
+ =?UTF-8?q?=20con=20Vision?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/captions/src/burn.rs   | 21 +++++++-
+ crates/engine/src/captions.rs | 52 +++++++++++++++++++
+ propio/colocar_subs.py        | 96 +++++++++++++++++++++++++++++++++++
+ 3 files changed, 168 insertions(+), 1 deletion(-)
+ create mode 100644 propio/colocar_subs.py
+
+diff --git a/crates/captions/src/burn.rs b/crates/captions/src/burn.rs
+index 154e8c0..eb76d90 100644
+--- a/crates/captions/src/burn.rs
++++ b/crates/captions/src/burn.rs
+@@ -85,6 +85,14 @@ fn wrap(line: &str, ts: &TextStyle, max_w: f32) -> Vec<String> {
+     out
+ }
+ 
++/// Horizontal anchor from a WebVTT `position:N%` cue setting (fraction of the width).
++fn vtt_position(settings: &str) -> Option<f32> {
++    settings.split_whitespace().find_map(|kv| {
++        let v = kv.strip_prefix("position:")?.split(',').next()?;
++        v.strip_suffix('%')?.parse::<f32>().ok().map(|p| (p / 100.0).clamp(0.0, 1.0))
++    })
++}
++
+ /// Placement overrides from WebVTT cue settings.
+ fn vtt_overrides(settings: &str) -> (Option<f32>, Option<CaptionAlign>) {
+     let mut line = None;
+@@ -253,7 +261,7 @@ pub fn render_caption_at(c: &Caption, style: &CaptionStyle, w: usize, h: usize,
+         + rise;
+     let top = top.round();
+     let side = w as f32 * 0.05;
+-    let anchor_x = style.x.map(|x| x.clamp(0.0, 1.0) * w as f32);
++    let anchor_x = vtt_position(&c.settings).or(style.x.map(|x| x.clamp(0.0, 1.0))).map(|x| x * w as f32);
+     let xs: Vec<f32> = lines
+         .iter()
+         .map(|l| match (align, anchor_x) {
+@@ -495,6 +503,17 @@ mod tests {
+         assert_eq!(end, still);
+     }
+ 
++    #[test]
++    fn cue_position_overrides_the_track_x() {
++        let st = CaptionStyle { align: CaptionAlign::Left, x: Some(0.1), background: false, ..Default::default() };
++        let mut c = cap("hola");
++        let base = render_caption(&c, &st, 1080, 1920).unwrap();
++        c.settings = "line:60% position:50%".into();
++        let moved = render_caption(&c, &st, 1080, 1920).unwrap();
++        assert!(moved.x > base.x + 300, "position:50% moves the block right of x 0.1");
++        assert!((moved.y - 1152).abs() < 20, "line:60% puts the block top at 60% of the height");
++    }
++
+     #[test]
+     fn x_and_y_place_the_block() {
+         let st = CaptionStyle { align: CaptionAlign::Left, x: Some(0.5), y: Some(0.25), background: false, ..Default::default() };
+diff --git a/crates/engine/src/captions.rs b/crates/engine/src/captions.rs
+index 8b4cd8a..d34ca59 100644
+--- a/crates/engine/src/captions.rs
++++ b/crates/engine/src/captions.rs
+@@ -565,6 +565,58 @@ pub fn commands() -> Vec<CommandSpec> {
+             s.edit_sequence("Edit Caption", |q, _, _| Ok(edit::captions::set_caption(q, id, text.as_deref(), speaker.as_ref().map(|o| o.as_deref()))?))?;
+             Ok(Value::Null)
+         }),
++        spec(
++            "captions.setPlacement",
++            "Caption Placement",
++            &[],
++            None,
++            r#"{"caption":id?,"line":0..100 (top of the block, % of height)|null?,"position":0..100 (block anchor, % of width)|null?,"align":"start|center|end"|null?}"#,
++            has_captions,
++            |s, p| {
++                // Per-caption placement, kept as WebVTT cue settings (`line:N% position:N% align:…`) so it
++                // round-trips through .vtt files. `null` removes a setting (back to the track style).
++                let id = one_caption(s, p, "captions.setPlacement")?;
++                let mut set: Vec<(&str, Option<String>)> = Vec::new();
++                for key in ["line", "position"] {
++                    match p.get(key) {
++                        None => {}
++                        Some(Value::Null) => set.push((key, None)),
++                        Some(v) => {
++                            let f = v.as_f64().ok_or_else(|| bad("captions.setPlacement", format!("`{key}` must be a percentage or null")))?;
++                            set.push((key, Some(format!("{:.2}%", f.clamp(0.0, 100.0)))));
++                        }
++                    }
++                }
++                match p.get("align") {
++                    None => {}
++                    Some(Value::Null) => set.push(("align", None)),
++                    Some(Value::String(a)) if matches!(a.as_str(), "start" | "center" | "end" | "left" | "right" | "middle") => set.push(("align", Some(a.clone()))),
++                    Some(_) => return Err(bad("captions.setPlacement", "`align` must be start, center or end")),
++                }
++                if set.is_empty() {
++                    return Err(bad("captions.setPlacement", "need `line`, `position` or `align`"));
++                }
++                let settings = s.edit_sequence("Caption Placement", |q, _, _| {
++                    let c = q
++                        .caption_tracks
++                        .iter_mut()
++                        .flat_map(|t| t.captions.iter_mut())
++                        .find(|c| c.id == id)
++                        .ok_or(EngineError::Edit(edit::EditError::NoItem(id)))?;
++                    let mut kv: Vec<(String, String)> =
++                        c.settings.split_whitespace().filter_map(|t| t.split_once(':')).map(|(k, v)| (k.to_string(), v.to_string())).collect();
++                    for (key, val) in &set {
++                        kv.retain(|(k, _)| k != key);
++                        if let Some(v) = val {
++                            kv.push(((*key).to_string(), v.clone()));
++                        }
++                    }
++                    c.settings = kv.iter().map(|(k, v)| format!("{k}:{v}")).collect::<Vec<_>>().join(" ");
++                    Ok(c.settings.clone())
++                })?;
++                Ok(json!({"settings": settings}))
++            },
++        ),
+         spec(
+             "captions.setTimes",
+             "Set Caption In/Out",
+diff --git a/propio/colocar_subs.py b/propio/colocar_subs.py
+new file mode 100644
+index 0000000..617c8bb
+--- /dev/null
++++ b/propio/colocar_subs.py
+@@ -0,0 +1,96 @@
++#!/usr/bin/env python3
++"""Coloca cada subtítulo según la persona (prototipo; pasará a comando del motor).
++
++Uso: colocar_subs.py <proyecto.fcproj> <salida.jsonl> [--estilo estilo.json] [--hoja hoja.png]
++Para cada subtítulo: fotograma central del PROGRAMA (ya cortado) → Vision (`sujeto`: cara, cuerpo) →
++bloque alineado a la izquierda sobre el pecho, nunca encima de la cara, dentro de la zona segura.
++Escribe órdenes `captions.setPlacement` (line/position en %), aplicables con `filmcraft-cli run`.
++Reglas (FICHA Amin): zona segura x 70–1010, y 250–1620 en 1080×1920; texto «sobre el pecho».
++Estabilidad: si el sitio nuevo está a < 4 % del anterior, se mantiene el anterior (que no baile).
++"""
++import argparse, json, os, subprocess, sys, tempfile
++
++CLI = os.path.expanduser("~/Videos-Remotion/editor-propio/target/release/filmcraft-cli")
++SUJETO = os.path.expanduser("~/Videos-Remotion/herramientas/composicion/sujeto")
++TPS = 254_016_000_000
++SEG = dict(x0=70 / 1080, x1=1010 / 1080, y0=250 / 1920, y1=1620 / 1920)
++
++a = argparse.ArgumentParser()
++a.add_argument("proyecto"); a.add_argument("salida")
++a.add_argument("--estilo", default=os.path.expanduser("~/Videos-Remotion/editor-propio/propio/estilos/amin-v12.json"))
++a.add_argument("--escala", type=float, default=0.4)
++a.add_argument("--hoja", default="")
++o = a.parse_args()
++est = json.load(open(o.estilo))
++
++
++def cli(*args):
++    r = subprocess.run([CLI, "--project", o.proyecto, "--compact", *args], capture_output=True, text=True)
++    if r.returncode != 0:
++        sys.exit(f"filmcraft-cli {' '.join(args[:2])}: {r.stderr.strip()[:300]}")
++    return r.stdout
++
++
++caps = [c for t in json.loads(cli("exec", "captions.list", "{}"))["tracks"] for c in t["captions"]]
++tmp = tempfile.mkdtemp(prefix="colocar-")
++imgs = []
++for c in caps:
++    t = (c["start"] + c["end"]) / 2 / TPS
++    ruta = os.path.join(tmp, f"{c['id']}.png")
++    cli("render", "--seconds", f"{t:.3f}", "--out", ruta, "--scale", str(o.escala))
++    imgs.append(ruta)
++det = {}
++r = subprocess.run([SUJETO, *imgs], capture_output=True, text=True)
++for line in r.stdout.splitlines():
++    if line.strip():
++        d = json.loads(line)
++        det[os.path.basename(d["img"]).split(".")[0]] = d
++
++# Alto aproximado del bloque (fracción de la altura): línea normal + línea clave si la hay.
++size_frac = est.get("size", 54) / 1080  # el tamaño va referido a 1080 líneas
++def alto_bloque(texto):
++    h = size_frac * est.get("lineSpacing", 1.25) * (1080 / 1920)
++    if "<b>" in texto:
++        h += size_frac * est.get("emphasis", {}).get("scale", 2.4) * (1080 / 1920)
++    return h
++
++def sitio(d, texto):
++    """(left_x, top_y) en fracción, y el motivo. None si no hay persona fiable."""
++    W, H = d["w"], d["h"]
++    b = d.get("cuerpo") or {}
++    j = lambda k: b.get(k) if b.get(k) and b[k][2] >= 0.3 else None
++    cuello, hd, hi, raiz = j("neck_1_joint"), j("right_shoulder_1_joint"), j("left_shoulder_1_joint"), j("root")
++    cara = max(d.get("caras", []), key=lambda c: (c["caja"][2] - c["caja"][0]) * (c["caja"][3] - c["caja"][1]), default=None)
++    if not cuello or not (hd or hi):
++        return None, "sin cuerpo fiable"
++    hombros = [p[0] for p in (hd, hi) if p]
++    torso = ((raiz[1] if raiz else cuello[1] + 0.25 * H) - cuello[1]) / H
++    top = cuello[1] / H + 0.12 * torso  # algo por debajo del cuello: el pecho
++    if cara:
++        top = max(top, cara["caja"][3] / H + 0.02)  # nunca sobre la cara
++    left = min(hombros) / W  # el bloque arranca en el hombro (lado izquierdo de la imagen)
++    hb = alto_bloque(texto)
++    top = min(max(top, SEG["y0"]), SEG["y1"] - hb)
++    left = min(max(left, SEG["x0"]), 0.5)
++    return (left, top), "pecho"
++
++out, hoja = [], []
++prev = None
++for c in caps:
++    d = det.get(str(c["id"]))
++    s, motivo = sitio(d, c["text"]) if d else (None, "sin detección")
++    if s is None:
++        s = prev or (est.get("x", 0.26), est.get("y", 0.4375))
++        motivo += " → se mantiene el anterior" if prev else " → estilo por defecto"
++    elif prev and abs(s[0] - prev[0]) < 0.04 and abs(s[1] - prev[1]) < 0.04:
++        s, motivo = prev, "pecho (se mantiene: < 4 %)"
++    prev = s
++    out.append({"id": "captions.setPlacement", "params": {"caption": c["id"], "position": round(s[0] * 100, 2), "line": round(s[1] * 100, 2), "align": "start"}})
++    hoja.append((c["id"], c["text"].replace("\n", " / "), s, motivo))
++
++with open(o.salida, "w") as f:
++    for x in out:
++        f.write(json.dumps(x, ensure_ascii=False) + "\n")
++for cid, txt, s, m in hoja:
++    print(f"{cid:>4}  x {s[0]*100:5.1f}%  y {s[1]*100:5.1f}%  {m:<32} {txt[:40]}")
++print(f"{len(out)} subtítulos → {o.salida}")
+-- 
+2.50.1 (Apple Git-155)
+

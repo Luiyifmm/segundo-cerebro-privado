@@ -1,0 +1,19 @@
+{
+ "mogrt": "Metallic Rise",
+ "convertido": [
+  "«Rise»: entrada/salida → opacidad con retención",
+  "selector de expresión «Expression Selector 1» → rebote inercial por words",
+  "animador «Animator 1» (position, scale)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Rise» (Sequel Sans Bold Disp)",
+  "capa de texto «Metallic» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«Rise»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Rise»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«Metallic»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

@@ -1,0 +1,30 @@
+{
+  "_origen": "FICHA Amin v12 (Premiere 1080x1920). Tamaños en px a 1080 líneas: px_premiere / (1920/1080). x provisional: lo decidirá la colocación según la persona. Fuente: SF Pro Display Bold ESTÁTICA (la variable SF-Pro.ttf sale con muescas por la negrita sintética del motor, ver FASES).",
+  "font": "SF Pro Display",
+  "fontStyle": "Bold",
+  "size": 38.2,
+  "color": "#ffffff",
+  "background": false,
+  "outline": 0,
+  "align": "left",
+  "x": 0.26,
+  "y": 0.4375,
+  "lineSpacing": 1.05,
+  "emphasis": {
+    "scale": 2.4,
+    "color": "#1e8aff",
+    "fontStyle": "Bold"
+  },
+  "shadow": {
+    "opacity": 1.0,
+    "blur": 21.4,
+    "distance": 9.0,
+    "angle": 90,
+    "color": "#000000"
+  },
+  "animation": {
+    "kind": "fadeUp",
+    "seconds": 0.12,
+    "rise": 10
+  }
+}

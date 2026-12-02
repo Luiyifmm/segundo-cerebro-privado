@@ -1,0 +1,15 @@
+{
+ "mogrt": "Letras Doradas",
+ "convertido": [
+  "animador «Animación 1» (position, opacity, blur)",
+  "animador «Animación 2» (position)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Letras doradas» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "selector «Selector de rango 1»: orden aleatorio no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado"
+ ],
+ "completo": false
+}

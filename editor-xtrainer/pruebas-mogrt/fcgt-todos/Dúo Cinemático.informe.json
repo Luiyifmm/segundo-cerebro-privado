@@ -1,0 +1,21 @@
+{
+ "mogrt": "Dúo Cinemático",
+ "convertido": [
+  "«Cinematic»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 3» (tracking)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «Cinematic» (Ocean Delight Regular)",
+  "«Crea tu texto»: entrada/salida → opacidad con retención",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "capa de texto «Crea tu texto» (Inter 18pt Medium)"
+ ],
+ "no_convertido": [
+  "«Cinematic»: desenfoque de movimiento no soportado",
+  "efecto Light Sweep 1 (CC Light Sweep) no soportado",
+  "efecto Light Sweep 2 (CC Light Sweep) no soportado",
+  "fuente Inter18pt-SemiBold no instalada exacta → Inter 18pt Medium",
+  "«Crea tu texto»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

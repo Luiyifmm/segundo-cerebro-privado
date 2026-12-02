@@ -1,0 +1,20 @@
+{
+ "mogrt": "Texto Cinemático",
+ "convertido": [
+  "«Texto 2»: entrada/salida → opacidad con retención",
+  "animador «Blur & Fade» (position, scale, rotation, opacity, blur)",
+  "animador «Animator 1» (tracking)",
+  "Relleno → color de la capa",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «Texto 2» (Ocean Delight Regular)",
+  "animador «Animator 2» (tracking)",
+  "capa de texto «Cinemático» (Inter 18pt Bold)"
+ ],
+ "no_convertido": [
+  "«Texto 2»: desenfoque de movimiento no soportado",
+  "«Texto 2»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)",
+  "«Cinemático»: desenfoque de movimiento no soportado",
+  "«Cinemático»: alineación de la agrupación de anclaje no soportada (giro/escala por letra desde la base)"
+ ],
+ "completo": false
+}

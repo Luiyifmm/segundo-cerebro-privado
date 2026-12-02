@@ -1,0 +1,19 @@
+{
+ "mogrt": "Drug Text",
+ "convertido": [
+  "animador «Animator 1» (position)",
+  "animador «Animator 2» (opacity)",
+  "Resplandor → efecto de clip alpha_glow",
+  "Desplazamiento turbulento → efecto de clip turbulent_displace",
+  "capa de texto «Drug Text» (Poppins Black)"
+ ],
+ "no_convertido": [
+  "«Drug Text»: desenfoque de movimiento no soportado",
+  "efecto Degradado de 4 colores (ADBE 4ColorGradient) no soportado",
+  "efecto Tono/Saturación (ADBE HUE SATURATION) no soportado",
+  "efecto Compensación óptica (ADBE Optics Compensation) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado"
+ ],
+ "completo": false
+}

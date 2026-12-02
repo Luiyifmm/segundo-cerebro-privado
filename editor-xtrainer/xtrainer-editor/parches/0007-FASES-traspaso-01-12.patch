@@ -1,0 +1,39 @@
+From a7e9dfbb71e424099f9d614667fc2ec01df29dab Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 13:22:16 -0500
+Subject: [PATCH 07/14] FASES: traspaso 01-12
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md                      | 1 +
+ crates/engine/src/captions.rs | 4 +++-
+ 2 files changed, 4 insertions(+), 1 deletion(-)
+
+diff --git a/FASES.md b/FASES.md
+index 04a4924..a668c27 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -61,4 +61,5 @@ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+ ## Traspaso (≤ 10 líneas, lo rellena cada sesión al cerrar)
+ - 30-11 (2): un clic funciona de bruto a MP4: corte, subtítulos 1 línea + clave automática, estilo Amin, colocación sobre el pecho, export 2,3× tiempo real.
+ - Siguiente: fuentes variables en el motor (muescas), animación sin 1.er fotograma vacío, pasar `propio/*.py` a un comando Rust `propio.reel`, opciones nuevas en los paneles de la UI.
++- 01-12: presets de Premiere instalados en la app (34, en `~/Library/Application Support/FilmCraft/Effect Presets/Premiere (Luis)`) y plantilla `Subtitulo Amin v12.fcgt` en `Graphics Templates/`. Siguiente: convertidor .prgraphic (60 MOGRT de Premiere) → .fcgt; luego animadores de texto + .ffx + MOGRT de AE.
+ - Prueba: `cd ~/Videos-Remotion/editor-propio-pruebas && ../editor-propio/propio/reel.sh IMG_6131.MOV --exportar`
+diff --git a/crates/engine/src/captions.rs b/crates/engine/src/captions.rs
+index d34ca59..ab1917c 100644
+--- a/crates/engine/src/captions.rs
++++ b/crates/engine/src/captions.rs
+@@ -590,7 +590,9 @@ pub fn commands() -> Vec<CommandSpec> {
+                 match p.get("align") {
+                     None => {}
+                     Some(Value::Null) => set.push(("align", None)),
+-                    Some(Value::String(a)) if matches!(a.as_str(), "start" | "center" | "end" | "left" | "right" | "middle") => set.push(("align", Some(a.clone()))),
++                    Some(Value::String(a)) if matches!(a.as_str(), "start" | "center" | "end" | "left" | "right" | "middle") => {
++                        set.push(("align", Some(a.clone())))
++                    }
+                     Some(_) => return Err(bad("captions.setPlacement", "`align` must be start, center or end")),
+                 }
+                 if set.is_empty() {
+-- 
+2.50.1 (Apple Git-155)
+

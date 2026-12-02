@@ -1,0 +1,84 @@
+From 453f01121d0a980d2d8cbfc8b4e53697de7aaabc Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 22:47:34 -0500
+Subject: [PATCH 12/14] =?UTF-8?q?Plantillas=20.fcgt:=20efectos=20de=20clip?=
+ =?UTF-8?q?=20(campo=20effects)=20que=20se=20a=C3=B1aden=20al=20aplicarlas?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/engine/src/graphic_templates.rs |  3 ++-
+ crates/project/src/gtemplate.rs        | 22 ++++++++++++++++++++++
+ 2 files changed, 24 insertions(+), 1 deletion(-)
+
+diff --git a/crates/engine/src/graphic_templates.rs b/crates/engine/src/graphic_templates.rs
+index 7d1b48b..99bbfa6 100644
+--- a/crates/engine/src/graphic_templates.rs
++++ b/crates/engine/src/graphic_templates.rs
+@@ -327,7 +327,8 @@ fn apply_template(s: &mut Session, p: &Value) -> Result<Value> {
+     let t = entry.template;
+     register_fonts(&t);
+     let (w, h) = s.active_sequence().map(|q| (q.settings.width, q.settings.height)).ok_or(EngineError::NoSequence)?;
+-    let (layers, meta) = t.instantiate((w, h));
++    let (mut layers, meta) = t.instantiate((w, h));
++    layers.extend(t.effects.iter().cloned());
+     let before = s.history.undo.len();
+     let dur = t.duration;
+     let clip = place_video_clip(s, "graphics.template.apply", &t.name, p, "Apply Graphics Template", layers, move |pr, (w, h, rate)| {
+diff --git a/crates/project/src/gtemplate.rs b/crates/project/src/gtemplate.rs
+index db68388..a45588e 100644
+--- a/crates/project/src/gtemplate.rs
++++ b/crates/project/src/gtemplate.rs
+@@ -182,6 +182,9 @@ pub struct GraphicsTemplate {
+     /// Roll / responsive time settings (`template` is not stored here).
+     pub graphic: GraphicMeta,
+     pub controls: Vec<TemplateControl>,
++    /// Clip effects (glow, blur, …) added to the graphic clip after its layers.
++    #[serde(skip_serializing_if = "Vec::is_empty")]
++    pub effects: Vec<EffectInstance>,
+     #[serde(skip_serializing_if = "Resources::is_empty")]
+     pub resources: Resources,
+ }
+@@ -203,6 +206,7 @@ impl Default for GraphicsTemplate {
+             layers: Vec::new(),
+             graphic: GraphicMeta::default(),
+             controls: Vec::new(),
++            effects: Vec::new(),
+             resources: Resources::default(),
+         }
+     }
+@@ -290,6 +294,11 @@ impl GraphicsTemplate {
+                 return bad(format!("layer {i} has no unique uid"));
+             }
+         }
++        for (i, e) in self.effects.iter().enumerate() {
++            if graphic::is_layer(e) || e.def().is_none() {
++                return bad(format!("effect {i} `{}` is not a known clip effect", e.effect));
++            }
++        }
+         let mut ids = HashSet::with_capacity(self.controls.len());
+         for c in &self.controls {
+             if c.id.is_empty() || !ids.insert(c.id.as_str()) {
+@@ -889,4 +898,17 @@ mod tests {
+             assert_eq!(t.layers[0].params["scale_width"], width);
+         }
+     }
++
++    #[test]
++    fn clip_effects_travel_with_the_template() {
++        let mut t = GraphicsTemplate { name: "Fx".into(), layers: vec![new_text_layer("Hi", Vec2::new(10.0, 10.0), 50.0)], ..Default::default() };
++        ensure_uids(&mut t.layers);
++        t.effects.push(crate::find_effect("gaussian_blur").unwrap().instance());
++        t.validate().unwrap();
++        let back = GraphicsTemplate::from_bytes(t.to_json().as_bytes()).unwrap();
++        assert_eq!(back.effects, t.effects);
++        // a graphic layer is not a clip effect
++        t.effects.push(t.layers[0].clone());
++        assert!(t.validate().is_err());
++    }
+ }
+-- 
+2.50.1 (Apple Git-155)
+

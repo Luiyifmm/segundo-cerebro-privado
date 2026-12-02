@@ -1,0 +1,25 @@
+{
+ "mogrt": "Estilo Viral Pro",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 2» (tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «Viral Pro» (Inter 18pt ExtraBold)",
+  "capa de texto «estilo» (Inter 18pt Bold)",
+  "animador «Animator 1» (opacity, blur)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «$$$» (Akira Expanded Super Bold)"
+ ],
+ "no_convertido": [
+  "«Viral Pro»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Viral Pro»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«estilo»: desenfoque de movimiento no soportado",
+  "efecto Resplandor en «estilo»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«$$$»: desenfoque de movimiento no soportado",
+  "efecto Transformar (ADBE Geometry2) no soportado"
+ ],
+ "completo": false
+}

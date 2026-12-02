@@ -1,0 +1,14 @@
+{
+ "mogrt": "Apple Texto Deslizante",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 5» (tracking)",
+  "Tinción → efecto de clip tint",
+  "capa de texto «Apple Texto Deslizante» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "expresión en animador «Animator 4» › Espaciado interlinear: sin hornear",
+  "animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada"
+ ],
+ "completo": false
+}

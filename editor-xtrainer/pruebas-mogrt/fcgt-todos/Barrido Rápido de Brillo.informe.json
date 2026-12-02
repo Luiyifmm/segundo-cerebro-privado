@@ -1,0 +1,22 @@
+{
+ "mogrt": "Barrido Rápido de Brillo",
+ "convertido": [
+  "animador «Animator 2» (position, opacity, tracking)",
+  "animador «Animator 3» (tracking)",
+  "Relleno → color de la capa",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «Barrido Fast» (Inter Black)"
+ ],
+ "no_convertido": [
+  "«Barrido Fast»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 1» › Espaciado interlinear: sin hornear",
+  "animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto #1 Shine (CC Light Sweep) no soportado",
+  "efecto #2 Shine (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Exposición (ADBE Exposure2) no soportado",
+  "efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado",
+  "efecto Intensidad (ADBE Vibrance) no soportado"
+ ],
+ "completo": false
+}

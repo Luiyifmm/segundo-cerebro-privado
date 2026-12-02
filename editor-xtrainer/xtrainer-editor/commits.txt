@@ -1,0 +1,14 @@
+8d80598 2026-12-01 FASES: traspaso 01-12 (5), animadores de texto y convertidor MOGRT
+4eb0716 2026-12-01 Convertidor MOGRT de AE → .fcgt y probador; rebote inercial con opacidad de 2 componentes; test de «convertido»
+453f011 2026-12-01 Plantillas .fcgt: efectos de clip (campo effects) que se añaden al aplicarlas
+0499bc9 2026-12-01 Animadores de texto por carácter: selectores de rango e inercial, render por glifo
+92b7d44 2026-12-01 propio/ae/volcar_mogrt.jsx: volcado de MOGRT de AE a JSON (69 favoritos) + traspaso
+8b7070c 2026-12-01 Mis MOGRT: lista los MOGRT instalados para Premiere (favoritos primero)
+970fb3d 2026-12-01 XTrainer Editor: nombre, logo X morada con glow y acento morado
+a7e9dfb 2026-12-01 FASES: traspaso 01-12
+4bca837 2026-12-01 prfpset: efectos GPU de Premiere 27, ids internos y controles neutros sin aviso
+3fc5371 2026-11-30 Un clic v1: subtitulador con clave automática, colocación, palabras mal alineadas, export por hardware
+9ccac8f 2026-11-30 Colocación por subtítulo (captions.setPlacement, position:%) y colocar_subs.py con Vision
+3acc480 2026-11-30 FASES: fase 0 hecha
+76ace07 2026-11-30 Subtítulos con estilo propio: x/y, línea clave, sombra, animación; preset Amin v12
+28955b1 2026-11-30 Fase 0: base propia (mapa, fases, compilar.sh) y receta reel v0

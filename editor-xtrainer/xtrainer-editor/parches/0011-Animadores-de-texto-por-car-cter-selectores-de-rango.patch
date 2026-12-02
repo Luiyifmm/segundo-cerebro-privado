@@ -1,0 +1,836 @@
+From 0499bc9b38cb2bfb488ece34ddf06efe43e78176 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 22:42:57 -0500
+Subject: [PATCH 11/14] =?UTF-8?q?Animadores=20de=20texto=20por=20car=C3=A1?=
+ =?UTF-8?q?cter:=20selectores=20de=20rango=20e=20inercial,=20render=20por?=
+ =?UTF-8?q?=20glifo?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/project/src/graphic.rs           |   3 +
+ crates/project/src/graphic_design.rs    |   5 +-
+ crates/project/src/lib.rs               |   1 +
+ crates/project/src/text_animator.rs     | 549 ++++++++++++++++++++++++
+ crates/render/src/graphic_clip.rs       | 114 ++++-
+ crates/render/src/graphic_clip/tests.rs |  30 ++
+ crates/ui-egui/src/panels/graphics.rs   |   1 +
+ 7 files changed, 697 insertions(+), 6 deletions(-)
+ create mode 100644 crates/project/src/text_animator.rs
+
+diff --git a/crates/project/src/graphic.rs b/crates/project/src/graphic.rs
+index 4ad399d..6cd0c6b 100644
+--- a/crates/project/src/graphic.rs
++++ b/crates/project/src/graphic.rs
+@@ -295,6 +295,8 @@ pub struct TextProps {
+     pub vertical: bool,
+     /// Per-character style overrides as *byte* ranges of `text` (sorted, non-overlapping).
+     pub runs: Vec<(std::ops::Range<usize>, crate::graphic_design::CharStyle)>,
++    /// Text animators evaluated at this time (empty = static text).
++    pub animators: Vec<crate::text_animator::AnimatorAt>,
+ }
+ 
+ #[derive(Clone, Debug, PartialEq)]
+@@ -389,6 +391,7 @@ pub fn eval_layer(e: &EffectInstance, t: Tick, frame: (u32, u32)) -> Option<Laye
+                 box_width: ff(e, "box_width", t).max(0.0),
+                 box_height: ff(e, "box_height", t).max(0.0),
+                 vertical: bb(e, "vertical", t),
++                animators: e.layer.as_ref().map(|x| x.animators.iter().filter_map(|a| a.at(t)).collect()).unwrap_or_default(),
+             }
+         }),
+         SHAPE_LAYER => {
+diff --git a/crates/project/src/graphic_design.rs b/crates/project/src/graphic_design.rs
+index ebd4352..de23563 100644
+--- a/crates/project/src/graphic_design.rs
++++ b/crates/project/src/graphic_design.rs
+@@ -41,11 +41,14 @@ pub struct LayerExtra {
+     /// Responsive Design – Position.
+     #[serde(skip_serializing_if = "Option::is_none")]
+     pub pin: Option<Pin>,
++    /// Text animators (per-character transforms), applied in order.
++    #[serde(skip_serializing_if = "Vec::is_empty")]
++    pub animators: Vec<crate::text_animator::TextAnimator>,
+ }
+ 
+ impl LayerExtra {
+     pub fn is_empty(&self) -> bool {
+-        self.uid == 0 && self.runs.is_empty() && self.pin.is_none()
++        self.uid == 0 && self.runs.is_empty() && self.pin.is_none() && self.animators.is_empty()
+     }
+ }
+ 
+diff --git a/crates/project/src/lib.rs b/crates/project/src/lib.rs
+index 8b01084..680a672 100644
+--- a/crates/project/src/lib.rs
++++ b/crates/project/src/lib.rs
+@@ -26,6 +26,7 @@ pub mod mixer;
+ pub mod multicam;
+ pub mod narration;
+ pub mod script;
++pub mod text_animator;
+ pub mod transcript;
+ pub mod vtransition;
+ 
+diff --git a/crates/project/src/text_animator.rs b/crates/project/src/text_animator.rs
+new file mode 100644
+index 0000000..c7d4424
+--- /dev/null
++++ b/crates/project/src/text_animator.rs
+@@ -0,0 +1,549 @@
++//! Text animators: per-character (or per-word / per-line) offsets of position, scale, rotation,
++//! opacity, blur and tracking, weighted by selectors. Behaviour follows the usual motion-graphics
++//! model (written from the observable behaviour, not from any other product's code):
++//!
++//! * every animator has a set of property *targets* and one or more *selectors*;
++//! * a selector gives each text unit an amount (1 = the full target), and the selectors of an
++//!   animator combine in order with their mode (add, subtract, intersect, min, max, difference);
++//! * a range selector selects `start..end` (+ `offset`) in percent of the units (or in unit
++//!   indices) with a shape (square, ramp up / down, triangle, round, smooth) and ease high / low;
++//! * an inertial selector gives a decaying oscillation per unit, delayed by `delay × index`
++//!   (index from 1), and 1 before the unit starts — the common "bounce in" setup;
++//! * an animator without selectors applies to every unit with amount 1.
++//!
++//! Units: characters, characters excluding spaces, words or lines. Amounts are not clamped, so an
++//! inertial selector can overshoot.
++
++use serde::{Deserialize, Serialize};
++
++use crate::keyframe::Param;
++use crate::{ParamValue, Tick};
++
++/// What a selector counts.
++#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
++#[serde(rename_all = "camelCase")]
++pub enum TextUnits {
++    #[default]
++    Characters,
++    CharactersExcludingSpaces,
++    Words,
++    Lines,
++}
++
++/// Shape of a range selector's selection.
++#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
++#[serde(rename_all = "camelCase")]
++pub enum RangeShape {
++    #[default]
++    Square,
++    RampUp,
++    RampDown,
++    Triangle,
++    Round,
++    Smooth,
++}
++
++/// How a selector combines with the selectors above it.
++#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
++#[serde(rename_all = "camelCase")]
++pub enum SelectorMode {
++    #[default]
++    Add,
++    Subtract,
++    Intersect,
++    Min,
++    Max,
++    Difference,
++}
++
++fn p(v: f64) -> Param {
++    Param::new(ParamValue::Float(v))
++}
++
++/// A range selector (values in percent unless `index_units`).
++#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
++#[serde(default, rename_all = "camelCase")]
++pub struct RangeSelector {
++    pub mode: SelectorMode,
++    pub units: TextUnits,
++    pub shape: RangeShape,
++    /// Start / end / offset count units instead of percent.
++    pub index_units: bool,
++    pub start: Param,
++    pub end: Param,
++    pub offset: Param,
++    /// Percent (100 = full).
++    pub amount: Param,
++    /// -100..100.
++    pub ease_high: Param,
++    pub ease_low: Param,
++}
++
++impl Default for RangeSelector {
++    fn default() -> Self {
++        RangeSelector {
++            mode: SelectorMode::Add,
++            units: TextUnits::Characters,
++            shape: RangeShape::Square,
++            index_units: false,
++            start: p(0.0),
++            end: p(100.0),
++            offset: p(0.0),
++            amount: p(100.0),
++            ease_high: p(0.0),
++            ease_low: p(0.0),
++        }
++    }
++}
++
++/// Decaying oscillation per unit: `amp/100 · cos(2π·freq·u) / e^(decay·u)` with
++/// `u = t − start − delay·index`; 1 before the unit starts.
++#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
++#[serde(default, rename_all = "camelCase")]
++pub struct InertialSelector {
++    pub mode: SelectorMode,
++    pub units: TextUnits,
++    /// Seconds between units.
++    pub delay: Param,
++    pub freq: f64,
++    /// Percent.
++    pub amplitude: f64,
++    pub decay: f64,
++    /// Clip time (seconds) the oscillation of unit 0 would start (the layer's in point).
++    pub start: f64,
++}
++
++impl Default for InertialSelector {
++    fn default() -> Self {
++        InertialSelector { mode: SelectorMode::Intersect, units: TextUnits::Characters, delay: p(0.05), freq: 2.5, amplitude: 100.0, decay: 7.0, start: 0.0 }
++    }
++}
++
++#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
++#[serde(rename_all = "camelCase", tag = "kind")]
++#[allow(clippy::large_enum_variant)]
++pub enum TextSelector {
++    Range(RangeSelector),
++    Inertial(InertialSelector),
++}
++
++/// One animator. Targets that are `None` are not animated.
++#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
++#[serde(default, rename_all = "camelCase")]
++pub struct TextAnimator {
++    pub name: String,
++    #[serde(skip_serializing_if = "std::ops::Not::not")]
++    pub disabled: bool,
++    pub selectors: Vec<TextSelector>,
++    /// Offset in layer pixels (Vec2).
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub position: Option<Param>,
++    /// Percent (Vec2 or Float); 100 = unchanged.
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub scale: Option<Param>,
++    /// Degrees.
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub rotation: Option<Param>,
++    /// Percent; 100 = unchanged.
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub opacity: Option<Param>,
++    /// Blur radius in layer pixels.
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub blur: Option<Param>,
++    /// Extra tracking (1/1000 em) after each selected unit.
++    #[serde(skip_serializing_if = "Option::is_none")]
++    pub tracking: Option<Param>,
++}
++
++// ------------------------------------------------------------------------------------------------
++// Evaluated at one time
++
++/// A selector with its parameters evaluated.
++#[derive(Clone, Debug, PartialEq)]
++pub enum SelectorAt {
++    Range {
++        mode: SelectorMode,
++        units: TextUnits,
++        shape: RangeShape,
++        index_units: bool,
++        start: f64,
++        end: f64,
++        offset: f64,
++        amount: f64,
++        ease_high: f64,
++        ease_low: f64,
++    },
++    Inertial {
++        mode: SelectorMode,
++        units: TextUnits,
++        delay: f64,
++        freq: f64,
++        amplitude: f64,
++        decay: f64,
++        local: f64,
++    },
++}
++
++/// An animator evaluated at one time.
++#[derive(Clone, Debug, PartialEq)]
++pub struct AnimatorAt {
++    pub selectors: Vec<SelectorAt>,
++    pub position: Option<(f64, f64)>,
++    pub scale: Option<(f64, f64)>,
++    pub rotation: Option<f64>,
++    pub opacity: Option<f64>,
++    pub blur: Option<f64>,
++    pub tracking: Option<f64>,
++}
++
++fn f(p: &Param, t: Tick) -> f64 {
++    p.value_at(t).as_f64().unwrap_or(0.0)
++}
++
++fn pair(p: &Param, t: Tick) -> (f64, f64) {
++    match p.value_at(t) {
++        ParamValue::Vec2(v) => (v.x, v.y),
++        v => {
++            let x = v.as_f64().unwrap_or(0.0);
++            (x, x)
++        }
++    }
++}
++
++impl TextAnimator {
++    /// Evaluate at clip time `t` (None when disabled or without targets).
++    pub fn at(&self, t: Tick) -> Option<AnimatorAt> {
++        if self.disabled {
++            return None;
++        }
++        let secs = t.0 as f64 / filmcraft_time::TICKS_PER_SECOND as f64;
++        let a = AnimatorAt {
++            selectors: self
++                .selectors
++                .iter()
++                .map(|s| match s {
++                    TextSelector::Range(r) => SelectorAt::Range {
++                        mode: r.mode,
++                        units: r.units,
++                        shape: r.shape,
++                        index_units: r.index_units,
++                        start: f(&r.start, t),
++                        end: f(&r.end, t),
++                        offset: f(&r.offset, t),
++                        amount: f(&r.amount, t),
++                        ease_high: f(&r.ease_high, t),
++                        ease_low: f(&r.ease_low, t),
++                    },
++                    TextSelector::Inertial(i) => SelectorAt::Inertial {
++                        mode: i.mode,
++                        units: i.units,
++                        delay: f(&i.delay, t),
++                        freq: i.freq,
++                        amplitude: i.amplitude,
++                        decay: i.decay,
++                        local: secs - i.start,
++                    },
++                })
++                .collect(),
++            position: self.position.as_ref().map(|p| pair(p, t)),
++            scale: self.scale.as_ref().map(|p| pair(p, t)),
++            rotation: self.rotation.as_ref().map(|p| f(p, t)),
++            opacity: self.opacity.as_ref().map(|p| f(p, t)),
++            blur: self.blur.as_ref().map(|p| pair(p, t).0.max(pair(p, t).1)),
++            tracking: self.tracking.as_ref().map(|p| f(p, t)),
++        };
++        let any = a.position.is_some() || a.scale.is_some() || a.rotation.is_some() || a.opacity.is_some() || a.blur.is_some() || a.tracking.is_some();
++        any.then_some(a)
++    }
++}
++
++/// Per-unit indices of one character under each unit kind.
++#[derive(Clone, Copy, Debug, Default, PartialEq)]
++pub struct UnitIndex {
++    /// Index within the kind, or None (a space under `CharactersExcludingSpaces`, or whitespace
++    /// between words).
++    pub chars: Option<usize>,
++    pub chars_no_space: Option<usize>,
++    pub words: Option<usize>,
++    pub lines: Option<usize>,
++}
++
++/// Unit indices of every character of `text` (`line_of(char index)` gives its line) and the unit
++/// counts per kind.
++pub fn unit_indices(text: &str, line_of: impl Fn(usize) -> usize) -> (Vec<UnitIndex>, [usize; 4]) {
++    let mut out = Vec::new();
++    let (mut c, mut cns, mut w) = (0usize, 0usize, 0usize);
++    let mut in_word = false;
++    let mut lines = 0usize;
++    for (i, ch) in text.chars().enumerate() {
++        let space = ch.is_whitespace();
++        let mut u = UnitIndex { chars: Some(c), ..Default::default() };
++        c += 1;
++        if !space {
++            u.chars_no_space = Some(cns);
++            cns += 1;
++            if !in_word {
++                w += 1;
++                in_word = true;
++            }
++            u.words = Some(w - 1);
++        } else {
++            in_word = false;
++        }
++        let l = line_of(i);
++        lines = lines.max(l + 1);
++        u.lines = Some(l);
++        out.push(u);
++    }
++    (out, [c, cns, w, lines])
++}
++
++fn unit_of(u: &UnitIndex, k: TextUnits) -> Option<usize> {
++    match k {
++        TextUnits::Characters => u.chars,
++        TextUnits::CharactersExcludingSpaces => u.chars_no_space,
++        TextUnits::Words => u.words,
++        TextUnits::Lines => u.lines,
++    }
++}
++
++fn count_of(n: &[usize; 4], k: TextUnits) -> usize {
++    match k {
++        TextUnits::Characters => n[0],
++        TextUnits::CharactersExcludingSpaces => n[1],
++        TextUnits::Words => n[2],
++        TextUnits::Lines => n[3],
++    }
++}
++
++/// Ease of a ramp value `v` (0..1) with ease high / low in -100..100 (0 = linear).
++fn ease_ramp(v: f64, high: f64, low: f64) -> f64 {
++    if high.abs() < 1e-9 && low.abs() < 1e-9 {
++        return v;
++    }
++    let l = (low / 100.0).clamp(-1.0, 1.0);
++    let h = (high / 100.0).clamp(-1.0, 1.0);
++    let third = 1.0 / 3.0;
++    let (x1, y1) = (third + l * third, third - l * third);
++    let (x2, y2) = (2.0 * third - h * third, 2.0 * third + h * third);
++    crate::keyframe::cubic_bezier_y_for_x(x1.clamp(0.0, 1.0), y1, x2.clamp(0.0, 1.0), y2, v.clamp(0.0, 1.0))
++}
++
++/// Amount (1 = full) of a range selection `[s, e)` (in units) for unit `i`.
++fn range_amount(shape: RangeShape, s: f64, e: f64, i: f64, ease_high: f64, ease_low: f64) -> f64 {
++    let (s, e) = if e < s { (e, s) } else { (s, e) };
++    let len = e - s;
++    match shape {
++        RangeShape::Square => {
++            // coverage of [i, i+1] by [s, e]
++            (e.min(i + 1.0) - s.max(i)).clamp(0.0, 1.0)
++        }
++        RangeShape::RampUp | RangeShape::RampDown => {
++            let c = i + 0.5;
++            let v = if len <= 1e-9 { if c >= e { 1.0 } else { 0.0 } } else { ((c - s) / len).clamp(0.0, 1.0) };
++            let v = ease_ramp(v, ease_high, ease_low);
++            if shape == RangeShape::RampUp { v } else { 1.0 - v }
++        }
++        RangeShape::Triangle | RangeShape::Round | RangeShape::Smooth => {
++            let c = i + 0.5;
++            if len <= 1e-9 || c < s || c > e {
++                return 0.0;
++            }
++            let u = (c - s) / len; // 0..1
++            let x = 1.0 - (2.0 * u - 1.0).abs(); // 0 at the edges, 1 in the middle
++            match shape {
++                RangeShape::Triangle => ease_ramp(x, ease_high, ease_low),
++                RangeShape::Round => (1.0 - (1.0 - x) * (1.0 - x)).max(0.0).sqrt(),
++                _ => x * x * (3.0 - 2.0 * x),
++            }
++        }
++    }
++}
++
++fn combine(acc: f64, v: f64, mode: SelectorMode) -> f64 {
++    match mode {
++        SelectorMode::Add => acc + v,
++        SelectorMode::Subtract => acc - v,
++        SelectorMode::Intersect => acc * v,
++        SelectorMode::Min => acc.min(v),
++        SelectorMode::Max => acc.max(v),
++        SelectorMode::Difference => (acc - v).abs(),
++    }
++}
++
++impl AnimatorAt {
++    /// Amount for a character with unit indices `u` (counts `n` per kind).
++    pub fn amount(&self, u: &UnitIndex, n: &[usize; 4]) -> f64 {
++        if self.selectors.is_empty() {
++            return 1.0;
++        }
++        let mut acc = 0.0;
++        for (k, s) in self.selectors.iter().enumerate() {
++            let (mode, v) = match *s {
++                SelectorAt::Range { mode, units, shape, index_units, start, end, offset, amount, ease_high, ease_low } => {
++                    let v = match unit_of(u, units) {
++                        None => 0.0,
++                        Some(i) => {
++                            let cnt = count_of(n, units).max(1) as f64;
++                            let k = if index_units { 1.0 } else { cnt / 100.0 };
++                            range_amount(shape, (start + offset) * k, (end + offset) * k, i as f64, ease_high, ease_low) * amount / 100.0
++                        }
++                    };
++                    (mode, v)
++                }
++                SelectorAt::Inertial { mode, units, delay, freq, amplitude, decay, local } => {
++                    let v = match unit_of(u, units) {
++                        None => 0.0,
++                        Some(i) => {
++                            let t = local - delay * (i as f64 + 1.0);
++                            if t >= 0.0 { amplitude / 100.0 * (freq * t * std::f64::consts::TAU).cos() / (decay * t).exp() } else { 1.0 }
++                        }
++                    };
++                    (mode, v)
++                }
++            };
++            // the first selector starts from nothing whatever its mode (as if added)
++            acc = if k == 0 { v } else { combine(acc, v, mode) };
++        }
++        acc
++    }
++}
++
++/// The combined per-character transform of all animators.
++#[derive(Clone, Copy, Debug, PartialEq)]
++pub struct CharXform {
++    pub dx: f64,
++    pub dy: f64,
++    pub sx: f64,
++    pub sy: f64,
++    pub rotation: f64,
++    /// 0..1 multiplier.
++    pub opacity: f64,
++    pub blur: f64,
++    /// Extra advance after this character (layer px).
++    pub tracking_px: f64,
++}
++
++impl Default for CharXform {
++    fn default() -> Self {
++        CharXform { dx: 0.0, dy: 0.0, sx: 1.0, sy: 1.0, rotation: 0.0, opacity: 1.0, blur: 0.0, tracking_px: 0.0 }
++    }
++}
++
++/// Per-character transforms of `text` (by char index) under `animators`; `size` is the font size.
++pub fn char_xforms(animators: &[AnimatorAt], text: &str, size: f64, line_of: impl Fn(usize) -> usize) -> Vec<CharXform> {
++    let (units, n) = unit_indices(text, line_of);
++    units
++        .iter()
++        .map(|u| {
++            let mut x = CharXform::default();
++            for a in animators {
++                let k = a.amount(u, &n);
++                if k == 0.0 {
++                    continue;
++                }
++                if let Some((px, py)) = a.position {
++                    x.dx += px * k;
++                    x.dy += py * k;
++                }
++                if let Some((sx, sy)) = a.scale {
++                    x.sx *= 1.0 + k * (sx / 100.0 - 1.0);
++                    x.sy *= 1.0 + k * (sy / 100.0 - 1.0);
++                }
++                if let Some(r) = a.rotation {
++                    x.rotation += r * k;
++                }
++                if let Some(o) = a.opacity {
++                    x.opacity *= (1.0 + k * (o / 100.0 - 1.0)).clamp(0.0, 1.0);
++                }
++                if let Some(b) = a.blur {
++                    x.blur += (b * k).max(0.0);
++                }
++                if let Some(tr) = a.tracking {
++                    x.tracking_px += tr * k / 1000.0 * size;
++                }
++            }
++            x
++        })
++        .collect()
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    fn range(shape: RangeShape, start: f64, end: f64, offset: f64) -> AnimatorAt {
++        AnimatorAt {
++            selectors: vec![SelectorAt::Range {
++                mode: SelectorMode::Add,
++                units: TextUnits::Characters,
++                shape,
++                index_units: false,
++                start,
++                end,
++                offset,
++                amount: 100.0,
++                ease_high: 0.0,
++                ease_low: 0.0,
++            }],
++            position: None,
++            scale: None,
++            rotation: None,
++            opacity: Some(0.0),
++            blur: None,
++            tracking: None,
++        }
++    }
++
++    fn opacities(a: AnimatorAt, text: &str) -> Vec<f64> {
++        char_xforms(&[a], text, 100.0, |_| 0).iter().map(|x| (x.opacity * 1000.0).round() / 1000.0).collect()
++    }
++
++    #[test]
++    fn square_start_reveals_left_to_right() {
++        // start 50% of 4 chars: first two visible, last two hidden
++        assert_eq!(opacities(range(RangeShape::Square, 50.0, 100.0, 0.0), "abcd"), vec![1.0, 1.0, 0.0, 0.0]);
++        // a fractional boundary gives a partial character
++        assert_eq!(opacities(range(RangeShape::Square, 62.5, 100.0, 0.0), "abcd"), vec![1.0, 1.0, 0.5, 0.0]);
++    }
++
++    #[test]
++    fn ramp_up_offset_sweeps_a_reveal() {
++        // offset −100: every character after the ramp → full amount → hidden
++        assert_eq!(opacities(range(RangeShape::RampUp, 0.0, 100.0, -100.0), "abcd"), vec![0.0; 4]);
++        // offset +100: every character before the ramp → visible
++        assert_eq!(opacities(range(RangeShape::RampUp, 0.0, 100.0, 100.0), "abcd"), vec![1.0; 4]);
++        // midway: increasing amount along the text
++        let mid = opacities(range(RangeShape::RampUp, 0.0, 100.0, 0.0), "abcd");
++        assert!(mid.windows(2).all(|w| w[0] > w[1]), "{mid:?}");
++    }
++
++    #[test]
++    fn words_skip_spaces_and_inertial_overshoots() {
++        let (u, n) = unit_indices("ab cd", |_| 0);
++        assert_eq!(n, [5, 4, 2, 1]);
++        assert_eq!(u[2].words, None);
++        assert_eq!(u[3].words, Some(1));
++        let a = AnimatorAt {
++            selectors: vec![SelectorAt::Inertial {
++                mode: SelectorMode::Add,
++                units: TextUnits::Words,
++                delay: 0.1,
++                freq: 2.5,
++                amplitude: 150.0,
++                decay: 7.0,
++                local: 0.1,
++            }],
++            position: Some((0.0, -50.0)),
++            scale: None,
++            rotation: None,
++            opacity: None,
++            blur: None,
++            tracking: None,
++        };
++        let x = char_xforms(&[a], "ab cd", 100.0, |_| 0);
++        // word 0 starts now (the 150 % peak); word 1 not yet (amount 1)
++        assert!((x[0].dy + 75.0).abs() < 1e-9, "{:?}", x[0]);
++        assert!((x[3].dy + 50.0).abs() < 1e-9);
++    }
++}
+diff --git a/crates/render/src/graphic_clip.rs b/crates/render/src/graphic_clip.rs
+index b9d8a8b..2129aa8 100644
+--- a/crates/render/src/graphic_clip.rs
++++ b/crates/render/src/graphic_clip.rs
+@@ -15,7 +15,7 @@ use filmcraft_geom::{Affine, Vec2};
+ use filmcraft_project::graphic::{LayerContent, LayerSpec, LinearGradient, ShapeProps, Stroke, StrokeStyle, TextProps, eval_layer};
+ use filmcraft_project::graphic_design::{GraphicMeta, PinNode, remap_time, resolve_pins, roll_offset};
+ use filmcraft_project::{EffectInstance, TrackItem};
+-use filmcraft_text::raster::{Xform, apply, fill_into, xform_scale};
++use filmcraft_text::raster::{Xform, apply, compose, fill_into, xform_scale};
+ use filmcraft_text::{Align, Caps, Layout, Mask, ParagraphStyle, StrokeKind, StyleRun, TextStyle, layout_rich, mask, render};
+ use filmcraft_time::Tick;
+ use rayon::prelude::*;
+@@ -410,6 +410,94 @@ fn paint_mixed_gradient(input: MixedGradient<'_>) {
+     }
+ }
+ 
++/// One glyph of an animated text layer: its layer-space transform, opacity and blur (layer px).
++struct GlyphAnim {
++    index: usize,
++    xf: Xform,
++    opacity: f32,
++    blur: f32,
++}
++
++/// Per-glyph transforms of a text layer with animators (None when it has none). Each glyph turns
++/// and scales about the centre of its advance on the baseline.
++fn glyph_anims(t: &TextProps, l: &Layout) -> Option<Vec<GlyphAnim>> {
++    if t.animators.is_empty() || l.glyphs.is_empty() {
++        return None;
++    }
++    let char_of = |byte: usize| t.text.get(..byte).map_or(0, |s| s.chars().count());
++    let line_of_char: Vec<usize> = t.text.char_indices().map(|(b, _)| l.line_of(b)).collect();
++    let xs = filmcraft_project::text_animator::char_xforms(&t.animators, &t.text, f64::from(t.size), |i| line_of_char.get(i).copied().unwrap_or(0));
++    let mut out = Vec::with_capacity(l.glyphs.len());
++    let mut shift = 0.0f32;
++    let mut line = usize::MAX;
++    for (i, g) in l.glyphs.iter().enumerate() {
++        let gl = l.line_of(g.cluster);
++        if gl != line {
++            line = gl;
++            shift = 0.0;
++        }
++        let next = l.glyphs.get(i + 1).filter(|n| l.line_of(n.cluster) == gl);
++        let adv = match next {
++            Some(n) => n.x - g.x,
++            None => l.lines.get(gl).map_or(g.size * 0.5, |ln| ln.x + ln.width - g.x),
++        }
++        .max(0.0);
++        let c = xs.get(char_of(g.cluster)).copied().unwrap_or_default();
++        let (px, py) = (g.x + adv / 2.0 + shift, g.y);
++        let (sn, cs) = (c.rotation as f32).to_radians().sin_cos();
++        let (sx, sy) = (c.sx as f32, c.sy as f32);
++        // translate(pivot + d) · rotate · scale · translate(−pivot), then the tracking shift
++        let rs: Xform = [cs * sx, sn * sx, -sn * sy, cs * sy, 0.0, 0.0];
++        let to = compose(&[1.0, 0.0, 0.0, 1.0, px + c.dx as f32, py + c.dy as f32], &rs);
++        let xf = compose(&to, &[1.0, 0.0, 0.0, 1.0, -(g.x + adv / 2.0), -g.y]);
++        shift += c.tracking_px as f32;
++        out.push(GlyphAnim { index: i, xf, opacity: c.opacity as f32, blur: c.blur as f32 });
++    }
++    Some(out)
++}
++
++/// Device bounds of animated glyphs (padded for overhangs and blur).
++fn anim_bounds(l: &Layout, anims: &[GlyphAnim], m: &Xform) -> Option<[f32; 4]> {
++    let s = xform_scale(m);
++    anims
++        .iter()
++        .filter(|a| a.opacity > 0.0)
++        .map(|a| {
++            let g = &l.glyphs[a.index];
++            let pad = g.size * 0.6;
++            let b = [g.x - pad, g.y - g.size - pad, g.x + g.size + pad, g.y + pad];
++            bbox_of(&compose(m, &a.xf), b, a.blur * s * 1.5 + 2.0)
++        })
++        .reduce(union)
++}
++
++/// Coverage of animated glyphs (each with its own transform, opacity and blur).
++fn draw_animated(l: &Layout, anims: &[GlyphAnim], m: &Xform, out: &mut Mask, origin: (i32, i32)) {
++    let s = xform_scale(m);
++    for a in anims.iter().filter(|a| a.opacity > 0.0) {
++        let g = &l.glyphs[a.index];
++        let gm = compose(&compose(m, &a.xf), &[1.0, 0.0, 0.0, 1.0, g.x, g.y]);
++        let p = render::glyph_path(g, &gm);
++        let pad = g.size * 0.6;
++        let blur = a.blur * s / 2.0;
++        let bb = bbox_of(&compose(m, &a.xf), [g.x - pad, g.y - g.size - pad, g.x + g.size + pad, g.y + pad], blur * 3.0 + 2.0);
++        let (x0, y0) = (bb[0].floor() as i32, bb[1].floor() as i32);
++        let (w, h) = ((bb[2].ceil() as i32 - x0).max(1) as usize, (bb[3].ceil() as i32 - y0).max(1) as usize);
++        if w * h > 32 << 20 {
++            continue;
++        }
++        let mut gmask = Mask::new(w, h);
++        fill_into(&p, &mut gmask, -x0 as f32, -y0 as f32);
++        if blur >= 0.3 {
++            gmask = mask::blur(&gmask, blur);
++        }
++        if a.opacity < 1.0 {
++            gmask.a.iter_mut().for_each(|v| *v *= a.opacity);
++        }
++        out.add(&gmask, x0 - origin.0, y0 - origin.1);
++    }
++}
++
+ /// Rasterise one layer with layer→device transform `m`, clipped to a `cw`×`ch` canvas.
+ pub fn raster_layer(spec: &LayerSpec, m: &Xform, cw: usize, ch: usize) -> Option<LayerRaster> {
+     if !spec.enabled || spec.transform.opacity <= 0.0 {
+@@ -431,6 +519,10 @@ pub fn raster_layer(spec: &LayerSpec, m: &Xform, cw: usize, ch: usize) -> Option
+         Some(l) => l.bounds,
+         None => layer_local_bounds(spec),
+     };
++    let anims = match (&spec.content, &text) {
++        (LayerContent::Text(t), Some(l)) => glyph_anims(t, l),
++        _ => None,
++    };
+     let shape = match &spec.content {
+         LayerContent::Shape(sh) => Some(shape_path(sh).transformed(m)),
+         _ => None,
+@@ -451,7 +543,14 @@ pub fn raster_layer(spec: &LayerSpec, m: &Xform, cw: usize, ch: usize) -> Option
+         })
+         .fold(0.0f32, f32::max);
+     let overhang = text.as_ref().map_or(0.0, |l| l.glyphs.iter().map(|g| g.size).fold(0.0f32, f32::max) * 0.35);
+-    let mut bb = bbox_of(m, lb, overhang + stroke_out + 2.0 / s);
++    let mut bb = match (&anims, &text) {
++        (Some(a), Some(l)) => match anim_bounds(l, a, m) {
++            Some(b) => [b[0] - stroke_out * s, b[1] - stroke_out * s, b[2] + stroke_out * s, b[3] + stroke_out * s],
++            None if ap.background.is_none() => return None,
++            None => bbox_of(m, lb, 0.0),
++        },
++        _ => bbox_of(m, lb, overhang + stroke_out + 2.0 / s),
++    };
+     if let Some((_, pad, _)) = ap.background {
+         bb = union(bb, bbox_of(m, lb, pad + 1.0 / s));
+     }
+@@ -476,9 +575,14 @@ pub fn raster_layer(spec: &LayerSpec, m: &Xform, cw: usize, ch: usize) -> Option
+         return None;
+     }
+     let mut cover = Mask::new(w, h);
+-    if let Some(l) = &text {
+-        render::draw(l, m, &mut cover, (x0, y0));
+-    }
++    match (&text, &anims) {
++        (Some(l), Some(a)) => draw_animated(l, a, m, &mut cover, (x0, y0)),
++        (Some(l), None) => render::draw(l, m, &mut cover, (x0, y0)),
++        _ => {}
++    }
++    // animated glyphs move away from the static layout: per-run colours and strokes follow the
++    // coverage, not the layout
++    let text = if anims.is_some() { None } else { text };
+     if let Some(p) = &shape {
+         fill_into(p, &mut cover, -x0 as f32, -y0 as f32);
+     }
+diff --git a/crates/render/src/graphic_clip/tests.rs b/crates/render/src/graphic_clip/tests.rs
+index c1ba865..1862dbf 100644
+--- a/crates/render/src/graphic_clip/tests.rs
++++ b/crates/render/src/graphic_clip/tests.rs
+@@ -505,3 +505,33 @@ fn style_runs_that_own_no_glyph_cost_no_colour_group() {
+     assert!(t.elapsed() < std::time::Duration::from_secs(15), "{:?}", t.elapsed());
+     assert!(ink_box(&img).is_some(), "the letter is still drawn");
+ }
++
++#[test]
++fn text_animator_moves_and_hides_characters() {
++    use filmcraft_project::Param;
++    use filmcraft_project::graphic_design::LayerExtra;
++    use filmcraft_project::text_animator::{RangeSelector, TextAnimator, TextSelector};
++    let base = new_text_layer("HHHH", Vec2::new(40.0, 120.0), 60.0);
++    let render = |e: EffectInstance| {
++        let mut image = Image::new(400, 200);
++        render_graphic_layers(&[e], Tick::ZERO, (400, 200), &Affine::IDENTITY, &mut image);
++        image
++    };
++    let still = ink_box(&render(base.clone())).unwrap();
++    // every character 30 px lower
++    let mut moved = base.clone();
++    let down = TextAnimator { position: Some(Param::new(ParamValue::Vec2(Vec2::new(0.0, 30.0)))), ..Default::default() };
++    moved.layer = Some(Box::new(LayerExtra { animators: vec![down], ..Default::default() }));
++    let b = ink_box(&render(moved)).unwrap();
++    assert_eq!((b[0], b[2]), (still[0], still[2]), "same columns");
++    assert!((b[1] as i32 - still[1] as i32 - 30).abs() <= 1, "{b:?} vs {still:?}");
++    // range start 50 %: the last two characters fully transparent → ink only on the left half
++    let mut half = base.clone();
++    let sel = RangeSelector { start: Param::new(ParamValue::Float(50.0)), ..Default::default() };
++    let hide = TextAnimator { selectors: vec![TextSelector::Range(sel)], opacity: Some(Param::new(ParamValue::Float(0.0))), ..Default::default() };
++    half.layer = Some(Box::new(LayerExtra { animators: vec![hide], ..Default::default() }));
++    let h = ink_box(&render(half)).unwrap();
++    assert_eq!(h[0], still[0]);
++    let mid = (still[0] + still[2]) / 2;
++    assert!(h[2] <= mid + 2, "{h:?} vs {still:?}");
++}
+diff --git a/crates/ui-egui/src/panels/graphics.rs b/crates/ui-egui/src/panels/graphics.rs
+index 7482279..63e34a3 100644
+--- a/crates/ui-egui/src/panels/graphics.rs
++++ b/crates/ui-egui/src/panels/graphics.rs
+@@ -232,6 +232,7 @@ mod ime_byte_delete_tests {
+             box_height: 0.0,
+             vertical: false,
+             runs: Vec::new(),
++            animators: Vec::new(),
+         };
+         let view = super::LayerView {
+             clip: ClipId(1),
+-- 
+2.50.1 (Apple Git-155)
+

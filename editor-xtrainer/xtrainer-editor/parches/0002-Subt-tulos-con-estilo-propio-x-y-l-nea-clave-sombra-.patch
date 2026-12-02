@@ -1,0 +1,677 @@
+From 76ace07fc182fc2ba64a7832572308995d0e1ae5 Mon Sep 17 00:00:00 2001
+From: Luis <luis@local>
+Date: Mon, 30 Nov 2026 21:31:55 -0500
+Subject: [PATCH 02/14] =?UTF-8?q?Subt=C3=ADtulos=20con=20estilo=20propio:?=
+ =?UTF-8?q?=20x/y,=20l=C3=ADnea=20clave,=20sombra,=20animaci=C3=B3n;=20pre?=
+ =?UTF-8?q?set=20Amin=20v12?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md                      |  14 +-
+ crates/captions/src/burn.rs   | 298 +++++++++++++++++++++++++++++-----
+ crates/engine/src/captions.rs |  71 +++++++-
+ crates/project/src/caption.rs |  78 +++++++++
+ crates/project/src/lib.rs     |   4 +-
+ propio/estilos/amin-v12.json  |   8 +
+ 6 files changed, 424 insertions(+), 49 deletions(-)
+ create mode 100644 propio/estilos/amin-v12.json
+
+diff --git a/FASES.md b/FASES.md
+index 23ae4dc..c0009ed 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -1,13 +1,14 @@
+ # FASES del editor propio
+ 
+ Luis (30-11): «todo propio, invertir tiempo, avanzar todo lo posible, empezar por lo grande y complejo».
++**Objetivo (Luis, 30-11): preparar el PROGRAMA para que edite bien solo. Claude no edita vídeos aquí; los brutos son solo material de prueba.**
+ Cada fase termina en una prueba medida. Si una prueba falla, se arregla antes de pasar a la siguiente.
+ 
+ ## Fase 0 · Base propia — EN CURSO (30-11)
+ - [x] Fork en `~/Videos-Remotion/editor-propio`, rama `propio`; `upstream` = storytold/filmcraft
+ - [x] `compilar.sh` con el SDK 26.5 fijado
+ - [x] `CLAUDE.md`, `MAPA.md`, `FASES.md`, `docs-propio/comandos.txt`
+-- [ ] Recompilación en la nueva ruta
++- [x] Recompilación en la nueva ruta (OK 30-11)
+ - [ ] Nombre y logo propios (cuando Luis elija; provisional hasta entonces)
+ 
+ ## Fase 1 · Prueba real (decide si la base sirve)
+@@ -23,6 +24,15 @@ Un comando del motor `propio.reel` y su botón: bruto → transcripción verific
+ cortar silencios → subtítulos animados (estilo Amin) → zoom en el gancho (cara con MediaPipe/Vision) → MP4 9:16.
+ Prueba: comparar con la versión de Premiere fotograma a fotograma y con el reloj (tiempo de Luis).
+ 
++### Hecho en Fase 2
++- [x] Subtítulos con estilo propio en el motor (`captions.setStyle`): x/y libres, línea clave `<b>…</b>` (escala+color+peso), sombra difuminada, animación fadeUp/pop. 4 tests; los antiguos siguen idénticos al píxel.
++- [x] Preset `propio/estilos/amin-v12.json`
++### Siguiente (por orden)
++1. Colocación según la persona: detectar cara/pecho (Vision de macOS) → x/y del bloque por subtítulo (hoy y fija tapa la cara)
++2. Elegir la palabra clave automáticamente (sustantivo/contraste por frase) y partir subtítulos 1 línea + clave
++3. Comando Rust `propio.reel` que sustituya a `receta_reel.py`; exportación con codificador por hardware
++4. Primer fotograma de la animación ya visible (hoy el 1.º sale vacío)
++
+ ## Fase 3 · Mejorar sus puntos débiles
+ - IA (25 %): quitar fondo, encuadre que sigue la cara, cortes de escena, SFX de la biblioteca real
+ - Estabilidad (45 %): pruebas con material real, autoguardado/recuperación
+@@ -34,4 +44,4 @@ Composiciones con capas, keyframes con curvas, textos y trazos animados, importa
+ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+ 
+ ## Traspaso (≤ 10 líneas, lo rellena cada sesión al cerrar)
+-- 30-11: Fase 0 casi cerrada. Falta confirmar la recompilación y luego empezar la Fase 1.
++- 30-11: Fase 0 cerrada. Fase 1: decodifica 4K HEVC a 31,5 fps, exporta bien de color; velocidad de export NO medida limpia (8 fps con CPU ocupada). Fase 2 empezada: receta v0 + subtítulos con estilo. Siguiente: colocación según la persona.
+diff --git a/crates/captions/src/burn.rs b/crates/captions/src/burn.rs
+index 374926d..154e8c0 100644
+--- a/crates/captions/src/burn.rs
++++ b/crates/captions/src/burn.rs
+@@ -7,7 +7,7 @@
+ //! frame. Renderers composite overlays over the finished picture.
+ 
+ use filmcraft_color::srgb_to_linear;
+-use filmcraft_project::{Caption, CaptionAlign, CaptionAnchor, CaptionStyle, CaptionTrack, Sequence};
++use filmcraft_project::{Caption, CaptionAlign, CaptionAnchor, CaptionAnimation, CaptionStyle, CaptionTrack, Sequence};
+ use filmcraft_time::Tick;
+ 
+ use filmcraft_text::{ParagraphStyle, TextStyle, layout, render};
+@@ -112,75 +112,209 @@ fn vtt_overrides(settings: &str) -> (Option<f32>, Option<CaptionAlign>) {
+     (line, align)
+ }
+ 
+-/// Lay out and rasterise one caption for a `w`×`h` frame.
++/// Lay out and rasterise one caption for a `w`×`h` frame, fully shown (no entrance animation).
+ pub fn render_caption(c: &Caption, style: &CaptionStyle, w: usize, h: usize) -> Option<Overlay> {
++    render_caption_at(c, style, w, h, f32::INFINITY)
++}
++
++/// One laid-out line: its text, face and paint.
++struct Line {
++    text: String,
++    ts: TextStyle,
++    lh: f32,
++    asc: f32,
++    desc: f32,
++    width: f32,
++    emphasis: bool,
++}
++
++/// Is a raw caption line entirely `<b>…</b>` (an emphasis line)?
++fn emphasis_line(raw: &str) -> bool {
++    let t = raw.trim();
++    t.len() > 7 && t.starts_with("<b>") && t.ends_with("</b>") && !t[3..t.len() - 4].contains("<b>")
++}
++
++/// Smooth 0→1 ease (cubic out).
++fn ease(k: f32) -> f32 {
++    let k = k.clamp(0.0, 1.0);
++    1.0 - (1.0 - k).powi(3)
++}
++
++/// Three box-blur passes (≈ Gaussian with sigma ≈ `r`·0.6) of a coverage mask, separable, O(w·h).
++fn blur(m: &[f32], w: usize, h: usize, r: usize) -> Vec<f32> {
++    if r == 0 || w == 0 || h == 0 {
++        return m.to_vec();
++    }
++    let mut a = m.to_vec();
++    let mut b = vec![0.0f32; w * h];
++    let norm = 1.0 / (2 * r + 1) as f32;
++    for _ in 0..3 {
++        for y in 0..h {
++            let row = &a[y * w..y * w + w];
++            let mut acc = 0.0f32;
++            for x in 0..=r.min(w - 1) {
++                acc += row[x];
++            }
++            for x in 0..w {
++                b[y * w + x] = acc * norm;
++                if x + r + 1 < w {
++                    acc += row[x + r + 1];
++                }
++                if x >= r {
++                    acc -= row[x - r];
++                }
++            }
++        }
++        for x in 0..w {
++            let mut acc = 0.0f32;
++            for y in 0..=r.min(h - 1) {
++                acc += b[y * w + x];
++            }
++            for y in 0..h {
++                a[y * w + x] = acc * norm;
++                if y + r + 1 < h {
++                    acc += b[(y + r + 1) * w + x];
++                }
++                if y >= r {
++                    acc -= b[(y - r) * w + x];
++                }
++            }
++        }
++    }
++    a
++}
++
++/// Lay out and rasterise one caption `elapsed` seconds after it starts (drives the entrance
++/// animation; `f32::INFINITY` = fully shown).
++pub fn render_caption_at(c: &Caption, style: &CaptionStyle, w: usize, h: usize, elapsed: f32) -> Option<Overlay> {
+     if w == 0 || h == 0 {
+         return None;
+     }
+     let scale = h as f32 / 1080.0;
+-    let px = (style.size.clamp(4.0, MAX_CAPTION_SIZE_1080) * scale).clamp(4.0, h as f32);
++    // Entrance animation: opacity, size multiplier and vertical offset.
++    let (fade, grow_k, rise) = match style.animation {
++        CaptionAnimation::None => (1.0, 1.0, 0.0),
++        CaptionAnimation::FadeUp { seconds, rise } => {
++            let k = if seconds > 0.0 { ease(elapsed / seconds) } else { 1.0 };
++            (k, 1.0, rise.clamp(0.0, 400.0) * scale * (1.0 - k))
++        }
++        CaptionAnimation::Pop { seconds, from } => {
++            let k = if seconds > 0.0 { ease(elapsed / seconds) } else { 1.0 };
++            let from = from.clamp(0.1, 1.0);
++            (k, from + (1.0 - from) * k, 0.0)
++        }
++    };
++    if fade <= 0.0 {
++        return None;
++    }
++    let px = (style.size.clamp(4.0, MAX_CAPTION_SIZE_1080) * scale * grow_k).clamp(4.0, h as f32);
+     let max_w = w as f32 * 0.9;
+-    let ts = caption_style(&style.font, &style.font_style, px);
+-    let mut lines: Vec<String> = Vec::new();
++    let ls = style.line_spacing.clamp(0.8, 4.0);
++    let mut lines: Vec<Line> = Vec::new();
+     // (speaker names are metadata; like Premiere, they are not burned in)
+-    for l in c.plain_lines() {
+-        lines.extend(wrap(l.trim(), &ts, max_w));
++    for raw in c.text.lines() {
++        let emphasis = style.emphasis.is_some() && emphasis_line(raw);
++        let (lpx, fstyle) = match (&style.emphasis, emphasis) {
++            (Some(e), true) => {
++                let fs = if e.font_style.trim().is_empty() { style.font_style.as_str() } else { e.font_style.as_str() };
++                ((px * e.scale.clamp(0.2, 6.0)).clamp(4.0, h as f32), fs)
++            }
++            _ => (px, style.font_style.as_str()),
++        };
++        let ts = caption_style(&style.font, fstyle, lpx);
++        let vm = filmcraft_text::fonts::face(filmcraft_text::resolve(&ts.family, &ts.style).face).metrics(lpx);
++        let plain = filmcraft_project::plain_text(raw);
++        for text in wrap(plain.trim(), &ts, max_w) {
++            if text.is_empty() {
++                continue;
++            }
++            let width = filmcraft_text::measure(&text, &ts);
++            // Emphasis lines sit tight (their own size already separates them).
++            let lh = if emphasis { lpx * 1.0 } else { lpx * ls };
++            lines.push(Line { text, ts: ts.clone(), lh, asc: vm.ascent, desc: vm.descent, width, emphasis });
++        }
+     }
+-    lines.retain(|l| !l.is_empty());
+     if lines.is_empty() {
+         return None;
+     }
+-    let vm = filmcraft_text::fonts::face(filmcraft_text::resolve(&ts.family, &ts.style).face).metrics(px);
+-    let (asc, desc) = (vm.ascent, vm.descent);
+-    let lh = px * style.line_spacing.clamp(0.8, 4.0);
+     let pad_x = (px * 0.3).round();
+-    let block_h = lh * lines.len() as f32;
++    let block_h: f32 = lines.iter().map(|l| l.lh).sum();
+     let (line_override, align_override) = vtt_overrides(&c.settings);
+     let align = align_override.unwrap_or(style.align);
+     let margin = style.margin.clamp(0.0, 0.45) * h as f32;
+-    let top = match (line_override, style.anchor) {
+-        (Some(f), _) => (f * h as f32).min(h as f32 - block_h),
+-        (None, CaptionAnchor::Top) => margin,
+-        (None, CaptionAnchor::Middle) => (h as f32 - block_h) / 2.0,
+-        (None, CaptionAnchor::Bottom) => h as f32 - margin - block_h,
++    let top = match (line_override, style.y, style.anchor) {
++        (Some(f), _, _) => (f * h as f32).min(h as f32 - block_h),
++        (None, Some(y), _) => y.clamp(0.0, 1.0) * h as f32,
++        (None, None, CaptionAnchor::Top) => margin,
++        (None, None, CaptionAnchor::Middle) => (h as f32 - block_h) / 2.0,
++        (None, None, CaptionAnchor::Bottom) => h as f32 - margin - block_h,
+     }
+     .max(0.0)
+-    .round();
++        + rise;
++    let top = top.round();
+     let side = w as f32 * 0.05;
+-    let widths: Vec<f32> = lines.iter().map(|l| filmcraft_text::measure(l, &ts)).collect();
+-    let xs: Vec<f32> = widths
++    let anchor_x = style.x.map(|x| x.clamp(0.0, 1.0) * w as f32);
++    let xs: Vec<f32> = lines
+         .iter()
+-        .map(|&lw| match align {
+-            CaptionAlign::Left => side + pad_x,
+-            CaptionAlign::Right => w as f32 - side - pad_x - lw,
+-            CaptionAlign::Center => (w as f32 - lw) / 2.0,
++        .map(|l| match (align, anchor_x) {
++            (CaptionAlign::Left, Some(ax)) => ax,
++            (CaptionAlign::Right, Some(ax)) => ax - l.width,
++            (CaptionAlign::Center, Some(ax)) => ax - l.width / 2.0,
++            (CaptionAlign::Left, None) => side + pad_x,
++            (CaptionAlign::Right, None) => w as f32 - side - pad_x - l.width,
++            (CaptionAlign::Center, None) => (w as f32 - l.width) / 2.0,
+         })
+         .collect();
+     let outline = (style.outline * scale).clamp(0.0, MAX_OUTLINE_RADIUS);
+-    let grow = outline.ceil() + 1.0;
+-    let bx0 = xs.iter().zip(&widths).map(|(x, _)| x - pad_x - grow).fold(f32::MAX, f32::min).floor();
+-    let bx1 = xs.iter().zip(&widths).map(|(x, lw)| x + lw + pad_x + grow).fold(f32::MIN, f32::max).ceil();
+-    let by0 = (top - grow).floor();
+-    let by1 = (top + block_h + grow).ceil();
++    let shadow = style.shadow.as_ref().filter(|s| s.opacity > 0.0 && s.color[3] > 0);
++    let (sh_r, sh_dx, sh_dy) = match shadow {
++        Some(s) => {
++            let r = (s.blur.clamp(0.0, 200.0) * scale * 0.5).round();
++            let d = s.distance.clamp(0.0, 400.0) * scale;
++            let a = s.angle.to_radians();
++            (r, (d * a.cos()).round(), (d * a.sin()).round())
++        }
++        None => (0.0, 0.0, 0.0),
++    };
++    let grow = outline.ceil() + 1.0 + sh_r * 3.0;
++    let bx0 = xs.iter().map(|x| x - pad_x - grow).fold(f32::MAX, f32::min).floor().min(xs.iter().map(|x| x - pad_x - grow + sh_dx).fold(f32::MAX, f32::min));
++    let bx1 = xs
++        .iter()
++        .zip(&lines)
++        .map(|(x, l)| x + l.width + pad_x + grow)
++        .fold(f32::MIN, f32::max)
++        .ceil()
++        .max(xs.iter().zip(&lines).map(|(x, l)| x + l.width + pad_x + grow + sh_dx).fold(f32::MIN, f32::max));
++    let by0 = (top - grow).floor().min(top - grow + sh_dy);
++    let by1 = (top + block_h + grow).ceil().max(top + block_h + grow + sh_dy);
+     // Text can be wider than the frame (an unbroken imported WebVTT word, for example). Raster
+     // only the visible intersection; `draw` receives the original coordinates and clips into it.
+-    let (left, top) = (bx0.clamp(0.0, w as f32), by0.clamp(0.0, h as f32));
++    let (left, otop) = (bx0.clamp(0.0, w as f32), by0.clamp(0.0, h as f32));
+     let (right, bottom) = (bx1.clamp(0.0, w as f32), by1.clamp(0.0, h as f32));
+-    if right <= left || bottom <= top {
++    if right <= left || bottom <= otop {
+         return None;
+     }
+-    let (ox, oy) = (left as i32, top as i32);
+-    let (ow, oh) = ((right - left) as usize, (bottom - top) as usize);
++    let (ox, oy) = (left as i32, otop as i32);
++    let (ow, oh) = ((right - left) as usize, (bottom - otop) as usize);
+     if ow.checked_mul(oh).is_none_or(|pixels| pixels > MAX_OVERLAY_PIXELS) {
+         return None;
+     }
+     let mut cover = vec![0.0f32; ow * oh];
++    let mut cover_em = vec![0.0f32; ow * oh];
+     let mut bg = vec![0.0f32; ow * oh];
++    // Lines start at the overlay's top edge, as the original renderer did (keeps old projects
++    // pixel-identical; the shadow/outline margin above the text comes from `grow`).
++    let mut lt = (top - (outline.ceil() + 1.0)).floor().clamp(0.0, h as f32);
++    let base = lt;
++    let uniform = lines.iter().all(|l| l.lh == lines[0].lh);
+     for (i, line) in lines.iter().enumerate() {
+-        let lt = top + lh * i as f32;
++        if uniform {
++            // same arithmetic as the original renderer (pixel-identical for plain captions)
++            lt = base + line.lh * i as f32;
++        }
+         if style.background && style.background_color[3] > 0 {
+-            let (x0, x1) = (xs[i] - pad_x, xs[i] + widths[i] + pad_x);
+-            let (y0, y1) = (lt, lt + lh);
++            let (x0, x1) = (xs[i] - pad_x, xs[i] + line.width + pad_x);
++            let (y0, y1) = (lt, lt + line.lh);
+             for y in (y0.floor() as i32).max(oy)..(y1.ceil() as i32).min(oy + oh as i32) {
+                 let fy = ((y as f32 + 1.0).min(y1) - (y as f32).max(y0)).clamp(0.0, 1.0);
+                 for x in (x0.floor() as i32).max(ox)..(x1.ceil() as i32).min(ox + ow as i32) {
+@@ -190,14 +324,25 @@ pub fn render_caption(c: &Caption, style: &CaptionStyle, w: usize, h: usize) ->
+                 }
+             }
+         }
+-        let baseline = lt + (lh - (asc + desc)) / 2.0 + asc;
+-        let l = layout(line, &ts, &ParagraphStyle::default());
+-        let mut m = filmcraft_text::Mask { w: ow, h: oh, a: std::mem::take(&mut cover) };
++        let baseline = lt + (line.lh - (line.asc + line.desc)) / 2.0 + line.asc;
++        let l = layout(&line.text, &line.ts, &ParagraphStyle::default());
++        let target = if line.emphasis { &mut cover_em } else { &mut cover };
++        let mut m = filmcraft_text::Mask { w: ow, h: oh, a: std::mem::take(target) };
+         render::draw(&l, &render::at(xs[i], baseline.round()), &mut m, (ox, oy));
+-        cover = m.a;
+-    }
+-    let stroke = if outline > 0.0 { dilate(&cover, ow, oh, outline) } else { Vec::new() };
+-    let (tc, bc, oc) = (lin(style.color), lin(style.background_color), lin(style.outline_color));
++        *target = m.a;
++        lt += line.lh;
++    }
++    let all: Vec<f32> = cover.iter().zip(&cover_em).map(|(a, b)| a.max(*b)).collect();
++    let stroke = if outline > 0.0 { dilate(&all, ow, oh, outline) } else { Vec::new() };
++    let shadow_mask = if shadow.is_some() { blur(&all, ow, oh, sh_r as usize) } else { Vec::new() };
++    let em_color = style.emphasis.as_ref().map_or(style.color, |e| e.color);
++    let (tc, ec, bc, oc) = (lin(style.color), lin(em_color), lin(style.background_color), lin(style.outline_color));
++    let sc = shadow.map(|s| {
++        let mut c = s.color;
++        c[3] = (c[3] as f32 * s.opacity.clamp(0.0, 1.0)).round() as u8;
++        lin(c)
++    });
++    let (dx, dy) = (sh_dx as i64, sh_dy as i64);
+     let mut out = vec![0.0f32; ow * oh * 4];
+     for j in 0..ow * oh {
+         let mut p = [0.0f32; 4];
+@@ -209,10 +354,22 @@ pub fn render_caption(c: &Caption, style: &CaptionStyle, w: usize, h: usize) ->
+             }
+         };
+         over(&mut p, bc, bg[j]);
++        if let Some(sc) = sc {
++            let (x, y) = ((j % ow) as i64 - dx, (j / ow) as i64 - dy);
++            if x >= 0 && y >= 0 && (x as usize) < ow && (y as usize) < oh {
++                over(&mut p, sc, shadow_mask[y as usize * ow + x as usize]);
++            }
++        }
+         if !stroke.is_empty() {
+             over(&mut p, oc, stroke[j]);
+         }
+         over(&mut p, tc, cover[j]);
++        over(&mut p, ec, cover_em[j]);
++        if fade < 1.0 {
++            for v in &mut p {
++                *v *= fade;
++            }
++        }
+         out[j * 4..j * 4 + 4].copy_from_slice(&p);
+     }
+     Some(Overlay { x: ox, y: oy, w: ow, h: oh, px: out })
+@@ -276,7 +433,8 @@ pub fn track_overlay(track: &CaptionTrack, t: Tick, w: usize, h: usize) -> Optio
+         return None;
+     }
+     let c = track.caption_at(t)?;
+-    render_caption(c, &track.style, w, h)
++    let elapsed = (t.0 - c.start.0) as f64 / filmcraft_time::TICKS_PER_SECOND as f64;
++    render_caption_at(c, &track.style, w, h, elapsed.max(0.0) as f32)
+ }
+ 
+ /// Overlays of every visible caption track of a sequence at `t`, bottom track first.
+@@ -293,6 +451,58 @@ mod tests {
+         Caption { id: ClipId(1), start: Tick(0), duration: Tick(100), text: text.into(), speaker: None, cue_id: None, settings: String::new() }
+     }
+ 
++    /// Sum of the blue-dominant alpha (emphasis colour) and of all alpha in an overlay.
++    fn blue_and_total(o: &Overlay) -> (f32, f32) {
++        let (mut blue, mut total) = (0.0, 0.0);
++        for p in o.px.chunks(4) {
++            total += p[3];
++            if p[2] > p[0] * 2.0 && p[3] > 0.5 {
++                blue += p[3];
++            }
++        }
++        (blue, total)
++    }
++
++    #[test]
++    fn emphasis_line_is_larger_and_in_its_colour() {
++        let plain = CaptionStyle { background: false, ..Default::default() };
++        let em = CaptionStyle { emphasis: Some(filmcraft_project::CaptionEmphasis::default()), ..plain.clone() };
++        let a = render_caption(&cap("la mujer del\n<b>rico</b>"), &plain, 1080, 1920).unwrap();
++        let b = render_caption(&cap("la mujer del\n<b>rico</b>"), &em, 1080, 1920).unwrap();
++        assert!(b.h > a.h, "the emphasis line makes the block taller");
++        assert!(blue_and_total(&b).0 > 0.0 && blue_and_total(&a).0 == 0.0, "only the emphasis style paints blue");
++    }
++
++    #[test]
++    fn shadow_adds_coverage_below_the_text() {
++        let plain = CaptionStyle { background: false, ..Default::default() };
++        let sh = CaptionStyle { shadow: Some(filmcraft_project::CaptionShadow::default()), ..plain.clone() };
++        let a = render_caption(&cap("hola"), &plain, 1080, 1920).unwrap();
++        let b = render_caption(&cap("hola"), &sh, 1080, 1920).unwrap();
++        assert!(b.y + b.h as i32 > a.y + a.h as i32, "the shadow reaches below the text");
++        assert!(blue_and_total(&b).1 > blue_and_total(&a).1);
++    }
++
++    #[test]
++    fn fade_up_starts_hidden_and_ends_like_the_still_caption() {
++        let st = CaptionStyle { animation: filmcraft_project::CaptionAnimation::FadeUp { seconds: 0.2, rise: 30.0 }, ..Default::default() };
++        assert!(render_caption_at(&cap("hola"), &st, 1080, 1920, 0.0).is_none(), "nothing shows on the first instant");
++        let mid = render_caption_at(&cap("hola"), &st, 1080, 1920, 0.05).unwrap();
++        let end = render_caption_at(&cap("hola"), &st, 1080, 1920, 1.0).unwrap();
++        assert!(mid.y > end.y, "it rises into place");
++        assert!(blue_and_total(&mid).1 < blue_and_total(&end).1, "it fades in");
++        let still = render_caption(&cap("hola"), &CaptionStyle::default(), 1080, 1920).unwrap();
++        assert_eq!(end, still);
++    }
++
++    #[test]
++    fn x_and_y_place_the_block() {
++        let st = CaptionStyle { align: CaptionAlign::Left, x: Some(0.5), y: Some(0.25), background: false, ..Default::default() };
++        let o = render_caption(&cap("hola"), &st, 1080, 1920).unwrap();
++        assert!(o.x >= 500 && o.x < 540, "left edge near the middle");
++        assert!(o.y >= 470 && o.y < 490, "top near a quarter of the height");
++    }
++
+     #[test]
+     fn bottom_centre_with_box() {
+         let st = CaptionStyle::default();
+diff --git a/crates/engine/src/captions.rs b/crates/engine/src/captions.rs
+index 1d0e630..8b4cd8a 100644
+--- a/crates/engine/src/captions.rs
++++ b/crates/engine/src/captions.rs
+@@ -10,7 +10,7 @@ use serde_json::{Value, json};
+ use filmcraft_captions::{Document, Format};
+ use filmcraft_edit as edit;
+ use filmcraft_edit::Edge;
+-use filmcraft_project::{CaptionAlign, CaptionAnchor, CaptionFormat, CaptionStyle, CaptionTrack, ClipId, SequenceSettings, TrackId};
++use filmcraft_project::{CaptionAlign, CaptionAnchor, CaptionAnimation, CaptionFormat, CaptionStyle, CaptionTrack, ClipId, SequenceSettings, TrackId};
+ use filmcraft_time::{Tick, TimeDisplay, format_time};
+ 
+ use crate::commands::{CommandSpec, always, bad, bool_p, f64_p, has_seq, str_p, time_p, u64_p};
+@@ -255,6 +255,10 @@ fn track_json(s: &Session, t: &CaptionTrack, index: usize) -> Value {
+             "align": format!("{:?}", t.style.align).to_lowercase(), "anchor": format!("{:?}", t.style.anchor).to_lowercase(),
+             "margin": t.style.margin, "lineSpacing": t.style.line_spacing, "outline": t.style.outline, "outlineColor": hex(t.style.outline_color),
+             "fontStyle": t.style.font_style,
++            "x": t.style.x, "y": t.style.y,
++            "emphasis": t.style.emphasis.as_ref().map(|e| json!({"scale": e.scale, "color": hex(e.color), "fontStyle": e.font_style})),
++            "shadow": t.style.shadow.as_ref().map(|sh| json!({"opacity": sh.opacity, "blur": sh.blur, "distance": sh.distance, "angle": sh.angle, "color": hex(sh.color)})),
++            "animation": t.style.animation,
+         },
+         "captions": t.captions.iter().map(|c| caption_json(s, c)).collect::<Vec<_>>(),
+     })
+@@ -362,7 +366,7 @@ pub fn commands() -> Vec<CommandSpec> {
+             "Caption Track Style",
+             &[],
+             None,
+-            r##"{"track":id|"C1","font":str?,"fontStyle":str="SemiBold" (Regular, Medium, Bold…)?,"size":f32?,"color":"#rrggbb[aa]"?,"background":bool?,"backgroundColor":"#rrggbbaa"?,"align":"left|center|right"?,"anchor":"top|middle|bottom"?,"margin":0..0.45 (fraction of frame height)?,"lineSpacing":f32?,"outline":f32?,"outlineColor":str?,"reset":bool?}"##,
++            r##"{"track":id|"C1","font":str?,"fontStyle":str="SemiBold" (Regular, Medium, Bold…)?,"size":f32?,"color":"#rrggbb[aa]"?,"background":bool?,"backgroundColor":"#rrggbbaa"?,"align":"left|center|right"?,"anchor":"top|middle|bottom"?,"margin":0..0.45 (fraction of frame height)?,"lineSpacing":f32?,"outline":f32?,"outlineColor":str?,"x":0..1|null (block anchor, fraction of width)?,"y":0..1|null (block top, fraction of height)?,"emphasis":{"scale":f32=2.4,"color":"#rrggbb[aa]","fontStyle":str?}|false (lines written <b>…</b>)?,"shadow":{"opacity":0..1,"blur":f32,"distance":f32,"angle":deg=90,"color":str}|false?,"animation":{"kind":"none|fadeUp|pop","seconds":f32,"rise":f32,"from":0..1}?,"reset":bool?}"##,
+             has_caption_track,
+             |s, p| {
+                 let tid = track_param(s, p).ok_or_else(|| {
+@@ -419,6 +423,69 @@ pub fn commands() -> Vec<CommandSpec> {
+                         Some(o) => return Err(bad("captions.setStyle", format!("unknown align `{o}`"))),
+                         None => {}
+                     }
++                    for (key, slot) in [("x", &mut y.x), ("y", &mut y.y)] {
++                        match p.get(key) {
++                            Some(Value::Null) => *slot = None,
++                            Some(v) => {
++                                let f = v.as_f64().ok_or_else(|| bad("captions.setStyle", format!("`{key}` must be a number 0..1 or null")))?;
++                                *slot = Some((f as f32).clamp(0.0, 1.0));
++                            }
++                            None => {}
++                        }
++                    }
++                    match p.get("emphasis") {
++                        Some(Value::Bool(false)) | Some(Value::Null) => y.emphasis = None,
++                        Some(v @ Value::Object(_)) => {
++                            let mut e = y.emphasis.clone().unwrap_or_default();
++                            if let Some(f) = f64_p(v, "scale") {
++                                e.scale = (f as f32).clamp(0.2, 6.0);
++                            }
++                            if let Some(c) = v.get("color").and_then(parse_color) {
++                                e.color = c;
++                            }
++                            if let Some(fs) = str_p(v, "fontStyle") {
++                                e.font_style = fs.trim().to_string();
++                            }
++                            y.emphasis = Some(e);
++                        }
++                        Some(Value::Bool(true)) => y.emphasis = Some(y.emphasis.clone().unwrap_or_default()),
++                        Some(_) => return Err(bad("captions.setStyle", "`emphasis` must be an object or false")),
++                        None => {}
++                    }
++                    match p.get("shadow") {
++                        Some(Value::Bool(false)) | Some(Value::Null) => y.shadow = None,
++                        Some(v @ Value::Object(_)) => {
++                            let mut sh = y.shadow.clone().unwrap_or_default();
++                            if let Some(f) = f64_p(v, "opacity") {
++                                sh.opacity = (f as f32).clamp(0.0, 1.0);
++                            }
++                            if let Some(f) = f64_p(v, "blur") {
++                                sh.blur = (f as f32).clamp(0.0, 200.0);
++                            }
++                            if let Some(f) = f64_p(v, "distance") {
++                                sh.distance = (f as f32).clamp(0.0, 400.0);
++                            }
++                            if let Some(f) = f64_p(v, "angle") {
++                                sh.angle = f as f32;
++                            }
++                            if let Some(c) = v.get("color").and_then(parse_color) {
++                                sh.color = c;
++                            }
++                            y.shadow = Some(sh);
++                        }
++                        Some(Value::Bool(true)) => y.shadow = Some(y.shadow.clone().unwrap_or_default()),
++                        Some(_) => return Err(bad("captions.setStyle", "`shadow` must be an object or false")),
++                        None => {}
++                    }
++                    if let Some(v) = p.get("animation") {
++                        let secs = (f64_p(v, "seconds").unwrap_or(0.15) as f32).clamp(0.0, 5.0);
++                        y.animation = match str_p(v, "kind") {
++                            Some("none") | None => CaptionAnimation::None,
++                            Some("fadeUp") => CaptionAnimation::FadeUp { seconds: secs, rise: (f64_p(v, "rise").unwrap_or(24.0) as f32).clamp(0.0, 400.0) },
++                            Some("pop") => CaptionAnimation::Pop { seconds: secs, from: (f64_p(v, "from").unwrap_or(0.85) as f32).clamp(0.1, 1.0) },
++                            Some(o) => return Err(bad("captions.setStyle", format!("unknown animation `{o}`"))),
++                        };
++                    }
+                     match str_p(&p, "anchor") {
+                         Some("top") => y.anchor = CaptionAnchor::Top,
+                         Some("middle") => y.anchor = CaptionAnchor::Middle,
+diff --git a/crates/project/src/caption.rs b/crates/project/src/caption.rs
+index 1ad79a9..d676b05 100644
+--- a/crates/project/src/caption.rs
++++ b/crates/project/src/caption.rs
+@@ -96,6 +96,79 @@ pub struct CaptionStyle {
+     /// Font style within the family (`Regular`, `Medium`, `SemiBold`, `Bold Italic`…), resolved
+     /// like graphic text: the nearest weight when the family has no face of that name.
+     pub font_style: String,
++    /// Left edge of the caption block as a fraction of the frame width (overrides the side margin
++    /// for left alignment and the centre for centre alignment). `None` = from `align`.
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub x: Option<f32>,
++    /// Top of the caption block as a fraction of the frame height (overrides `anchor`/`margin`).
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub y: Option<f32>,
++    /// Style of emphasis lines: a line written entirely as `<b>…</b>` is drawn larger in its own
++    /// colour (a keyword line under the spoken line). `None` = emphasis lines look like the rest.
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub emphasis: Option<CaptionEmphasis>,
++    /// Soft drop shadow under the text. `None` = no shadow.
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub shadow: Option<CaptionShadow>,
++    /// How each caption appears.
++    #[serde(default, skip_serializing_if = "CaptionAnimation::is_none")]
++    pub animation: CaptionAnimation,
++}
++
++/// Emphasis-line style (see [`CaptionStyle::emphasis`]).
++#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
++#[serde(default)]
++pub struct CaptionEmphasis {
++    /// Size as a multiple of the caption size.
++    pub scale: f32,
++    pub color: [u8; 4],
++    /// Font style for the emphasis line (empty = the track's).
++    pub font_style: String,
++}
++
++impl Default for CaptionEmphasis {
++    fn default() -> Self {
++        Self { scale: 2.4, color: [30, 138, 255, 255], font_style: String::new() }
++    }
++}
++
++/// Drop shadow (sizes in pixels at 1080 lines, like `size`).
++#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
++#[serde(default)]
++pub struct CaptionShadow {
++    /// 0..1.
++    pub opacity: f32,
++    /// Blur radius.
++    pub blur: f32,
++    /// Offset distance along `angle`.
++    pub distance: f32,
++    /// Direction in degrees, 0 = right, 90 = down.
++    pub angle: f32,
++    pub color: [u8; 4],
++}
++
++impl Default for CaptionShadow {
++    fn default() -> Self {
++        Self { opacity: 1.0, blur: 38.0, distance: 16.0, angle: 90.0, color: [0, 0, 0, 255] }
++    }
++}
++
++/// Entrance animation of a caption.
++#[derive(Clone, Copy, Debug, Default, PartialEq, Serialize, Deserialize)]
++#[serde(tag = "kind", rename_all = "camelCase")]
++pub enum CaptionAnimation {
++    #[default]
++    None,
++    /// Fade in while rising `rise` pixels (at 1080 lines) over `seconds`.
++    FadeUp { seconds: f32, rise: f32 },
++    /// Fade in while growing from `from` × size to full size over `seconds`.
++    Pop { seconds: f32, from: f32 },
++}
++
++impl CaptionAnimation {
++    pub fn is_none(&self) -> bool {
++        matches!(self, CaptionAnimation::None)
++    }
+ }
+ 
+ impl Default for CaptionStyle {
+@@ -113,6 +186,11 @@ impl Default for CaptionStyle {
+             outline: 0.0,
+             outline_color: [0, 0, 0, 255],
+             font_style: "SemiBold".into(),
++            x: None,
++            y: None,
++            emphasis: None,
++            shadow: None,
++            animation: CaptionAnimation::None,
+         }
+     }
+ }
+diff --git a/crates/project/src/lib.rs b/crates/project/src/lib.rs
+index eef62a6..8b01084 100644
+--- a/crates/project/src/lib.rs
++++ b/crates/project/src/lib.rs
+@@ -36,7 +36,9 @@ use filmcraft_media::{Generator, MediaInfo};
+ use filmcraft_time::{FrameRate, TICKS_PER_SECOND, Tick, TimeRange};
+ use serde::{Deserialize, Serialize};
+ 
+-pub use caption::{Caption, CaptionAlign, CaptionAnchor, CaptionFormat, CaptionStyle, CaptionTrack, plain_text};
++pub use caption::{
++    Caption, CaptionAlign, CaptionAnchor, CaptionAnimation, CaptionEmphasis, CaptionFormat, CaptionShadow, CaptionStyle, CaptionTrack, plain_text,
++};
+ pub use effect::{EffectDef, EffectInstance, EffectKind, ParamDef, ParamKind, effect_defs, find_effect, interchange_name, search_aliases};
+ pub use essential::{AudioType, EssentialSound};
+ pub use find::{FindOp, FindQuery, FindRow, SearchBin};
+diff --git a/propio/estilos/amin-v12.json b/propio/estilos/amin-v12.json
+new file mode 100644
+index 0000000..8140c24
+--- /dev/null
++++ b/propio/estilos/amin-v12.json
+@@ -0,0 +1,8 @@
++{
++  "_origen": "FICHA Amin v12 (Premiere 1080x1920). Tamaños en px a 1080 líneas: px_premiere / (1920/1080). x provisional: lo decidirá la colocación según la persona.",
++  "font": "SF Pro", "fontStyle": "Bold", "size": 38.2, "color": "#ffffff",
++  "background": false, "outline": 0, "align": "left", "x": 0.26, "y": 0.4375, "lineSpacing": 1.05,
++  "emphasis": {"scale": 2.4, "color": "#1e8aff", "fontStyle": "Heavy"},
++  "shadow": {"opacity": 1.0, "blur": 21.4, "distance": 9.0, "angle": 90, "color": "#000000"},
++  "animation": {"kind": "fadeUp", "seconds": 0.12, "rise": 10}
++}
+-- 
+2.50.1 (Apple Git-155)
+

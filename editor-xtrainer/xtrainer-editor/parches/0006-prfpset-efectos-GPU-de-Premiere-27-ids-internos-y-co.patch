@@ -1,0 +1,226 @@
+From 4bca83758a76b5a3185a440397403779f2a115e4 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 13:22:06 -0500
+Subject: [PATCH 06/14] prfpset: efectos GPU de Premiere 27, ids internos y
+ controles neutros sin aviso
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md                           |  8 ++++
+ crates/engine/src/presets_tests.rs | 50 ++++++++++++++++++++++
+ crates/engine/src/prfpset.rs       | 67 ++++++++++++++++++++++++++++--
+ propio/control.py                  | 16 +++++++
+ 4 files changed, 137 insertions(+), 4 deletions(-)
+ create mode 100755 propio/control.py
+
+diff --git a/FASES.md b/FASES.md
+index d8e1599..04a4924 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -46,6 +46,14 @@ Prueba: comparar con la versión de Premiere fotograma a fotograma y con el relo
+ - Presets: estilos de la bóveda (podcast minimal, Amin) como archivos aplicables
+ - Color: HDR/HLG del iPhone a SDR correcto por defecto
+ 
++### Importar lo de Adobe (01-12, Luis: «transfiérelos»)
++- [x] `.prfpset`: 13 archivos copiados a `editor-propio-pruebas/presets-premiere/` → 103 presets importados, 1 saltado. Informe por archivo en `*.informe.json`.
++- [x] Lector: efectos GPU de Premiere 27 (`AE.Impact_Blur_FX`, `Impact_Directional_Blur_FX`, `ADBE_Noise_FX`) → efectos propios; ids ≥ 8000 y «Muestreo» ignorados; controles extra solo avisan si no son neutros. Test `premiere_27_gpu_gaussian_blur…`
++- [ ] Compresor de banda única de Premiere (uuid 2da3e2bc…): valores normalizados 0–1, falta saber los rangos → hoy se salta
++- [x] `Subtitulo Amin v12.fcgt` (en `editor-propio-pruebas/mogrt/`), rehecho desde `ae/mogrt-amin-v12.jsx`: 2 capas, sombra, entrada, 11 controles. Sin glow (falta efecto por capa) ni recentrado automático (faltan expresiones)
++- [ ] Inventario MOGRT: 1090 únicos = 1030 de AE (.aegraphic) + 60 de Premiere (.prgraphic = zip con .prproj XML gzip → traducibles a texto/formas). 209 son de la biblioteca de Adobe (no convertir: licencia)
++- [ ] `.ffx` y MOGRT de AE → necesitan animadores de texto (Fase 4) + convertidor vía AE por script
++
+ ## Fase 4 · Modo motion (tipo AE)
+ Composiciones con capas, keyframes con curvas, textos y trazos animados, importar Lottie.
+ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+diff --git a/crates/engine/src/presets_tests.rs b/crates/engine/src/presets_tests.rs
+index 1fd6fd5..fdc9aee 100644
+--- a/crates/engine/src/presets_tests.rs
++++ b/crates/engine/src/presets_tests.rs
+@@ -466,3 +466,53 @@ fn import_collision_picks_suffixed_filename() {
+     let _ = std::fs::remove_dir_all(&src_named);
+     let _ = std::fs::remove_dir_all(&dir);
+ }
++
++/// A Premiere 27 GPU Gaussian Blur preset with the given chromatic-aberration value.
++fn gpu_blur_xml(aberration: &str) -> String {
++    let param = |oid: u32, pid: i32, name: &str, v: &str| {
++        format!(
++            "\t<VideoComponentParam ObjectID=\"{oid}\">\n\t\t<ParameterID>{pid}</ParameterID>\n\t\t<Name>{name}</Name>\n\t\t<CurrentValue>{v}</CurrentValue>\n\t</VideoComponentParam>\n"
++        )
++    };
++    let params = [
++        (10, 8140, "_ Applied Version", "270002."),
++        (11, 2, "Ángulo", "0."),
++        (12, 3, "Cantidad", "20."),
++        (13, 4, "Grosor", "10."),
++        (14, 5, "Desenfoque uniforme", "true"),
++        (15, 6, "Aberración cromática", aberration),
++        (16, 8, "Comportamiento de borde", "1"),
++    ];
++    let refs: String = params.iter().enumerate().map(|(i, p)| format!("\t\t\t\t<Param Index=\"{i}\" ObjectRef=\"{}\"/>\n", p.0)).collect();
++    let objs: String = params.iter().map(|p| param(p.0, p.1, p.2, p.3)).collect();
++    format!(
++        r#"<?xml version="1.0" encoding="UTF-8"?>
++<PremiereData Version="3">
++	<Tree ObjectID="1"><RootBin ObjectRef="2"/></Tree>
++	<BinTreeItem ObjectID="2"><Items Version="1"><Item Index="0" ObjectRef="3"/></Items><TreeItemBase Version="4"><Name>Root</Name></TreeItemBase></BinTreeItem>
++	<TreeItem ObjectID="3"><TreeItemBase Version="4"><Name>gausian text</Name><Data ObjectRef="4"/></TreeItemBase></TreeItem>
++	<FilterPresetItem ObjectID="4"><FilterPresets Version="1"><FilterPreset ObjectRef="5"/></FilterPresets></FilterPresetItem>
++	<FilterPreset ObjectID="5"><FilterMatchName>AE.Impact_Blur_FX</FilterMatchName><Component ObjectRef="6"/></FilterPreset>
++	<VideoFilterComponent ObjectID="6">
++		<Component Version="7">
++			<DisplayName>Desenfoque gaussiano</DisplayName>
++			<Params Version="1">
++{refs}			</Params>
++		</Component>
++	</VideoFilterComponent>
++{objs}</PremiereData>"#
++    )
++}
++
++#[test]
++fn premiere_27_gpu_gaussian_blur_maps_amount_and_ignores_neutral_controls() {
++    let parsed = crate::presets::parse_file_detailed(gpu_blur_xml("0.").as_bytes()).expect("parse");
++    assert_eq!(parsed.presets.len(), 1);
++    let fx = &parsed.presets[0].effects[0];
++    assert_eq!(fx.effect, "gaussian_blur");
++    assert_eq!(fx.params["blurriness"].value, ParamValue::Float(20.0), "Cantidad (id 3) is the amount, not Repeat Edge");
++    assert!(parsed.warnings.is_empty(), "neutral and internal controls are not losses: {:?}", parsed.warnings);
++
++    let parsed = crate::presets::parse_file_detailed(gpu_blur_xml("50.").as_bytes()).expect("parse");
++    assert!(parsed.warnings.iter().any(|w| w.contains("Aberración cromática")), "a non-neutral lost control is reported: {:?}", parsed.warnings);
++}
+diff --git a/crates/engine/src/prfpset.rs b/crates/engine/src/prfpset.rs
+index 4b2563b..dfc66e3 100644
+--- a/crates/engine/src/prfpset.rs
++++ b/crates/engine/src/prfpset.rs
+@@ -470,14 +470,35 @@ fn parse_component<'a, 'input>(
+     let Some(params) = component.descendants().find(|n| n.tag_name().name() == "Params") else {
+         return Ok((instance, dropped));
+     };
+-    let is_adbe = match_name.starts_with("AE.ADBE") || match_name.starts_with("ADBE");
++    let is_adbe = is_adobe_native(match_name);
+     for param in params.children().filter(|n| n.tag_name().name() == "Param") {
+         let index = param.attribute("Index").and_then(parse_usize).unwrap_or(0);
+         let Some(node) = param.attribute("ObjectRef").and_then(|r| objects.get(r)).copied() else { continue };
+         let Some(raw) = RawParam::read(node) else { continue };
+         // Known ids that map to nothing on purpose (a duplicate blend-mode control, sampling
+         // options Premiere stores but the built-in effect does not expose): ignore silently.
+-        if is_adbe && matches!(param_by_premiere_id(effect_id, raw.id), Some("")) {
++        if is_adbe && matches!(gpu_param(match_name, raw.id).or_else(|| param_by_premiere_id(effect_id, raw.id)), Some("")) {
++            continue;
++        }
++        // Ids from 8000 up are Premiere's GPU-framework bookkeeping (overlay state, applied
++        // version, sequence size), never a visible control.
++        if is_adbe && raw.id >= 8000 {
++            continue;
++        }
++        // Extra controls of the GPU rewrites that the built-in effect lacks: harmless while they
++        // hold their neutral value, so only a non-neutral value is reported as lost.
++        if is_adbe
++            && neutral_value(match_name, raw.id).is_some_and(|n| {
++                raw.static_value()
++                    .and_then(|t| match t.trim() {
++                        "true" => Some(1.0),
++                        "false" => Some(0.0),
++                        t => parse_f64(t),
++                    })
++                    .is_some_and(|v| (v - n).abs() < 1e-6)
++            })
++            && raw.keyframes.as_deref().is_none_or(|k| k.trim().is_empty())
++        {
+             continue;
+         }
+         let label = || if raw.name.trim().is_empty() { format!("parameter {}", raw.id) } else { raw.name.trim().to_string() };
+@@ -567,6 +588,10 @@ fn explicit_effect(match_name: &str) -> Option<&'static str> {
+         "ae.adbe aecrop" => "crop",
+         "ae.adbe fast blur" | "ae.adbe fastblur" => "gaussian_blur",
+         "ae.adbe motion blur" => "directional_blur",
++        // Premiere 26/27 GPU rewrites ("Impact" family) of the classic effects.
++        "ae.impact_blur_fx" => "gaussian_blur",
++        "ae.impact_directional_blur_fx" => "directional_blur",
++        "ae.adbe_noise_fx" => "noise",
+         "ae.adbe lightingeffect" => "lighting_effects",
+         "ae.adbe linear wipe" => "linear_wipe_legacy",
+         "ae.adbe 4-color gradient" => "four_color_gradient",
+@@ -676,8 +701,8 @@ fn resolve_param(
+     name: &str,
+     used: &HashSet<String>,
+ ) -> Option<&'static str> {
+-    if (match_name.starts_with("AE.ADBE") || match_name.starts_with("ADBE"))
+-        && let Some(target) = param_by_premiere_id(effect_id, id)
++    if is_adobe_native(match_name)
++        && let Some(target) = gpu_param(match_name, id).or_else(|| param_by_premiere_id(effect_id, id))
+     {
+         if target.is_empty() {
+             return None;
+@@ -710,10 +735,44 @@ fn resolve_param(
+     None
+ }
+ 
++/// Adobe's own effects, whose parameter ids are stable across versions and languages.
++fn is_adobe_native(match_name: &str) -> bool {
++    match_name.starts_with("AE.ADBE") || match_name.starts_with("ADBE") || match_name.starts_with("AE.Impact_")
++}
++
++/// Parameter ids of Premiere's GPU rewrites. They reuse low ids with other meanings than the
++/// classic effects they replace, so they are looked up by match name first. `""` = ignore.
++fn gpu_param(match_name: &str, id: i32) -> Option<&'static str> {
++    Some(match (match_name, id) {
++        ("AE.Impact_Blur_FX", 3) => "blurriness",
++        ("AE.Impact_Blur_FX", 4 | 8) => "", // thickness (non-uniform only), edge behaviour
++        ("AE.Impact_Directional_Blur_FX", 2) => "direction",
++        ("AE.Impact_Directional_Blur_FX", 3) => "length",
++        ("AE.Impact_Directional_Blur_FX", 8) => "",
++        ("AE.ADBE_Noise_FX", 3) => "amount",
++        _ => return None,
++    })
++}
++
++/// Neutral value of a control the built-in counterpart does not have (see `parse_component`).
++fn neutral_value(match_name: &str, id: i32) -> Option<f64> {
++    match (match_name, id) {
++        // Gaussian Blur (GPU): angle and thickness only matter when "uniform blur" is off.
++        ("AE.Impact_Blur_FX", 2) => Some(0.0),
++        ("AE.Impact_Blur_FX", 5) => Some(1.0),
++        ("AE.Impact_Blur_FX" | "AE.Impact_Directional_Blur_FX", 6) => Some(0.0), // chromatic aberration
++        // Noise (GPU): tonal ranges and master at 100 %, uniform intensity and preserve alpha on.
++        ("AE.ADBE_Noise_FX", 4..=6 | 10) => Some(100.0),
++        ("AE.ADBE_Noise_FX", 7 | 11) => Some(1.0),
++        _ => None,
++    }
++}
++
+ /// Stable Premiere parameter ids, for effects whose ids are known. `""` means "known, ignore".
+ fn param_by_premiere_id(effect_id: &str, id: i32) -> Option<&'static str> {
+     let target = match effect_id {
+         "transform" => match id {
++            12 => "", // sampling (bilinear/bicubic): render quality, not a look
+             1 => "anchor",
+             2 => "position",
+             11 => "uniform_scale",
+diff --git a/propio/control.py b/propio/control.py
+new file mode 100755
+index 0000000..a900a97
+--- /dev/null
++++ b/propio/control.py
+@@ -0,0 +1,16 @@
++#!/usr/bin/env python3
++"""Cliente del canal de control de la app (no imprime el token).
++Uso: control.py <método> ['<params json>']   p. ej.  control.py engine.execute '{"command":"playhead.set","params":{"seconds":2}}'
++Token: ~/.config/editor-propio/token (600). La app se lanza con propio/abrir.sh."""
++import json, os, socket, sys
++tok = open(os.path.expanduser("~/.config/editor-propio/token")).read().strip()
++msg = {"id": 1, "token": tok, "method": sys.argv[1], "params": json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}}
++s = socket.create_connection(("127.0.0.1", int(os.environ.get("PUERTO", "9886"))), timeout=30)
++s.sendall((json.dumps(msg) + "\n").encode())
++buf = b""
++while not buf.endswith(b"\n"):
++    c = s.recv(65536)
++    if not c:
++        break
++    buf += c
++print(buf.decode().strip() if "--todo" in sys.argv else buf.decode().strip()[:2000])
+-- 
+2.50.1 (Apple Git-155)
+

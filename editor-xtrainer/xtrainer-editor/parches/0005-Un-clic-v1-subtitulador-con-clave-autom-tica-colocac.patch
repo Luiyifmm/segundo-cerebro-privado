@@ -1,0 +1,311 @@
+From 3fc53713370c84eb365757df127f1fb32dc8c947 Mon Sep 17 00:00:00 2001
+From: Luis <luis@local>
+Date: Mon, 30 Nov 2026 21:46:51 -0500
+Subject: [PATCH 05/14] =?UTF-8?q?Un=20clic=20v1:=20subtitulador=20con=20cl?=
+ =?UTF-8?q?ave=20autom=C3=A1tica,=20colocaci=C3=B3n,=20palabras=20mal=20al?=
+ =?UTF-8?q?ineadas,=20export=20por=20hardware?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md                     |  17 +++-
+ propio/estilos/amin-v12.json |  36 +++++++--
+ propio/receta_reel.py        |  13 +++-
+ propio/reel.sh               |  19 +++++
+ propio/subtitular.py         | 147 +++++++++++++++++++++++++++++++++++
+ 5 files changed, 220 insertions(+), 12 deletions(-)
+ create mode 100755 propio/reel.sh
+ create mode 100644 propio/subtitular.py
+
+diff --git a/FASES.md b/FASES.md
+index 45286b2..d8e1599 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -28,10 +28,17 @@ Prueba: comparar con la versión de Premiere fotograma a fotograma y con el relo
+ - [x] Subtítulos con estilo propio en el motor (`captions.setStyle`): x/y libres, línea clave `<b>…</b>` (escala+color+peso), sombra difuminada, animación fadeUp/pop. 4 tests; los antiguos siguen idénticos al píxel.
+ - [x] Preset `propio/estilos/amin-v12.json`
+ ### Siguiente (por orden)
+-1. Colocación según la persona: detectar cara/pecho (Vision de macOS) → x/y del bloque por subtítulo (hoy y fija tapa la cara)
+-2. Elegir la palabra clave automáticamente (sustantivo/contraste por frase) y partir subtítulos 1 línea + clave
+-3. Comando Rust `propio.reel` que sustituya a `receta_reel.py`; exportación con codificador por hardware
++3. Comando Rust `propio.reel` que sustituya a los scripts de `propio/`
+ 4. Primer fotograma de la animación ya visible (hoy el 1.º sale vacío)
++5. **Fallo del motor:** fuentes variables (SF-Pro.ttf) no aplican el eje de peso → negrita sintética → muescas en la base de los trazos. Arreglo: leer ejes `wght` (fvar) al resolver el estilo. Mientras, usar caras estáticas.
++
++### Hecho (continuación 30-11)
++- [x] `captions.setPlacement` (line/position % por subtítulo, como ajustes WebVTT) + test
++- [x] `colocar_subs.py`: bloque sobre el pecho con Vision (`sujeto`), fuera de la cara, zona segura, sin bailes (< 4 %)
++- [x] `subtitular.py`: frases de 1 línea + clave automática (tema repetido, cierre de frase, ≤ 2 por frase, ≥ 1,5 s)
++- [x] Palabras de duración imposible (mal alineadas) recortadas antes del corte
++- [x] `propio/reel.sh`: un clic de bruto a proyecto (11,7 s con transcripción hecha)
++- [x] Exportación con GPU + VideoToolbox: reel de 39 s en 16,9 s (70 fps; antes 8 fps). Por defecto en `reel.sh --exportar`
+ 
+ ## Fase 3 · Mejorar sus puntos débiles
+ - IA (25 %): quitar fondo, encuadre que sigue la cara, cortes de escena, SFX de la biblioteca real
+@@ -44,4 +51,6 @@ Composiciones con capas, keyframes con curvas, textos y trazos animados, importa
+ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+ 
+ ## Traspaso (≤ 10 líneas, lo rellena cada sesión al cerrar)
+-- 30-11: Fase 0 cerrada. Fase 1: decodifica 4K HEVC a 31,5 fps, exporta bien de color; velocidad de export NO medida limpia (8 fps con CPU ocupada). Fase 2 empezada: receta v0 + subtítulos con estilo. Siguiente: colocación según la persona.
++- 30-11 (2): un clic funciona de bruto a MP4: corte, subtítulos 1 línea + clave automática, estilo Amin, colocación sobre el pecho, export 2,3× tiempo real.
++- Siguiente: fuentes variables en el motor (muescas), animación sin 1.er fotograma vacío, pasar `propio/*.py` a un comando Rust `propio.reel`, opciones nuevas en los paneles de la UI.
++- Prueba: `cd ~/Videos-Remotion/editor-propio-pruebas && ../editor-propio/propio/reel.sh IMG_6131.MOV --exportar`
+diff --git a/propio/estilos/amin-v12.json b/propio/estilos/amin-v12.json
+index 8140c24..fd50219 100644
+--- a/propio/estilos/amin-v12.json
++++ b/propio/estilos/amin-v12.json
+@@ -1,8 +1,30 @@
+ {
+-  "_origen": "FICHA Amin v12 (Premiere 1080x1920). Tamaños en px a 1080 líneas: px_premiere / (1920/1080). x provisional: lo decidirá la colocación según la persona.",
+-  "font": "SF Pro", "fontStyle": "Bold", "size": 38.2, "color": "#ffffff",
+-  "background": false, "outline": 0, "align": "left", "x": 0.26, "y": 0.4375, "lineSpacing": 1.05,
+-  "emphasis": {"scale": 2.4, "color": "#1e8aff", "fontStyle": "Heavy"},
+-  "shadow": {"opacity": 1.0, "blur": 21.4, "distance": 9.0, "angle": 90, "color": "#000000"},
+-  "animation": {"kind": "fadeUp", "seconds": 0.12, "rise": 10}
+-}
++  "_origen": "FICHA Amin v12 (Premiere 1080x1920). Tamaños en px a 1080 líneas: px_premiere / (1920/1080). x provisional: lo decidirá la colocación según la persona. Fuente: SF Pro Display Bold ESTÁTICA (la variable SF-Pro.ttf sale con muescas por la negrita sintética del motor, ver FASES).",
++  "font": "SF Pro Display",
++  "fontStyle": "Bold",
++  "size": 38.2,
++  "color": "#ffffff",
++  "background": false,
++  "outline": 0,
++  "align": "left",
++  "x": 0.26,
++  "y": 0.4375,
++  "lineSpacing": 1.05,
++  "emphasis": {
++    "scale": 2.4,
++    "color": "#1e8aff",
++    "fontStyle": "Bold"
++  },
++  "shadow": {
++    "opacity": 1.0,
++    "blur": 21.4,
++    "distance": 9.0,
++    "angle": 90,
++    "color": "#000000"
++  },
++  "animation": {
++    "kind": "fadeUp",
++    "seconds": 0.12,
++    "rise": 10
++  }
++}
+\ No newline at end of file
+diff --git a/propio/receta_reel.py b/propio/receta_reel.py
+index ac1b4d0..e430913 100644
+--- a/propio/receta_reel.py
++++ b/propio/receta_reel.py
+@@ -11,6 +11,16 @@ a.add_argument("--pausa", type=float, default=0.35); a.add_argument("--margen",
+ a.add_argument("--max-car", type=int, default=18)
+ o = a.parse_args()
+ pal = json.load(open(o.verificada))
++# Palabras de duración imposible (mal alineadas: tapan silencios y evitan que se corten):
++# se recortan a una duración plausible pegada a su FINAL, que es donde el alineado suele acertar.
++recortadas = 0
++for p in pal:
++    if p.get("inicio") is None or p.get("fin") is None:
++        continue
++    plaus = min(1.0, max(0.25, 0.09 * len(p["texto"])))
++    if p["fin"] - p["inicio"] > plaus * 2:
++        p["inicio"] = p["fin"] - plaus
++        recortadas += 1
+ words = [{"text": p["texto"], "start": round(p["inicio"] * TICKS), "end": round(p["fin"] * TICKS),
+           "confidence": round(min(1.0, max(0.0, p.get("score", 1.0))) * (1 if p.get("fiable") else 0.5), 3)}
+          for p in pal if p.get("inicio") is not None and p.get("fin") is not None]
+@@ -34,9 +44,10 @@ L = [
+   ("sequence.extract", {}),
+   ("markers.clearInOut", {"target": "program"}),
+   ("transcript.removePauses", {"minSeconds": o.pausa, "keepSeconds": o.margen}),
+-  ("transcript.createCaptions", {"maxChars": o.max_car, "lines": 1, "name": "Subtítulos"}),
++  ("captions.newTrack", {"format": "Subtitle", "name": "Subtítulos"}),
+   ("file.save", {"path": proy}),
+ ]
+ with open(o.salida, "w") as f:
+     for i, p in L: f.write(json.dumps({"id": i, "params": p}, ensure_ascii=False) + "\n")
++print(f"{recortadas} palabras de duración imposible recortadas")
+ print(f"{len(words)} palabras con tiempo de {len(pal)} → {o.salida} (proyecto: {proy})")
+diff --git a/propio/reel.sh b/propio/reel.sh
+new file mode 100755
+index 0000000..725a4e0
+--- /dev/null
++++ b/propio/reel.sh
+@@ -0,0 +1,19 @@
++#!/bin/zsh
++# «Un clic» v1 (prototipo): bruto → proyecto editable con corte, subtítulos con clave, estilo y colocación.
++# Uso: propio/reel.sh <bruto> [estilo.json] [--exportar]
++# Necesita la transcripción verificada (voz/transcribir.sh); si no existe, la crea.
++set -e
++AQUI=${0:A:h}; B=$AQUI/../target/release/filmcraft-cli
++BRUTO=${1:A}; ESTILO=${2:-$AQUI/estilos/amin-v12.json}; [[ "$2" == --exportar ]] && ESTILO=$AQUI/estilos/amin-v12.json
++BASE=${BRUTO:r}; NOMBRE=${BRUTO:t:r}
++VER=$HOME/Videos-Remotion/voz/salida-whisperx/$NOMBRE.verificada.json
++[[ -f $VER ]] || $HOME/Videos-Remotion/voz/transcribir.sh $BRUTO
++echo "1/5 corte";      python3 $AQUI/receta_reel.py $BRUTO $VER $BASE.receta.jsonl && $B --compact run $BASE.receta.jsonl >/dev/null
++P=$BASE.receta.fcproj
++echo "2/5 subtítulos"; python3 $AQUI/subtitular.py $P $BASE.subs.jsonl && $B --project $P --save --compact run $BASE.subs.jsonl >/dev/null
++echo "3/5 estilo";     python3 -c "import json,sys;e=json.load(open('$ESTILO'));e.pop('_origen',None);e['track']='C1';print(json.dumps({'id':'captions.setStyle','params':e},ensure_ascii=False))" > $BASE.estilo.jsonl && $B --project $P --save --compact run $BASE.estilo.jsonl >/dev/null
++echo "4/5 colocación"; python3 $AQUI/colocar_subs.py $P $BASE.colocar.jsonl | tail -1 && $B --project $P --save --compact run $BASE.colocar.jsonl >/dev/null
++if [[ " $* " == *" --exportar "* ]]; then
++  echo "5/5 exportar";  $B --project $P export $BASE.reel.mp4 --preset "Social Vertical 1080×1920" --gpu-rendering auto --settings '{"burnCaptions":true,"hardwareEncoding":"auto"}' | tail -3
++else echo "5/5 (sin exportar; añade --exportar)"; fi
++echo "Proyecto: $P"
+diff --git a/propio/subtitular.py b/propio/subtitular.py
+new file mode 100644
+index 0000000..c7c6eda
+--- /dev/null
++++ b/propio/subtitular.py
+@@ -0,0 +1,147 @@
++#!/usr/bin/env python3
++"""Subtitulador propio: frases cortas + palabra clave elegida sola (prototipo; pasará al motor).
++
++Uso: subtitular.py <proyecto.fcproj> <salida.jsonl> [--max-car 18] [--gap-clave 2.5]
++Lee las palabras de la secuencia YA CORTADA (`transcript.inspect`), las agrupa en subtítulos de una
++línea y elige como mucho UNA palabra clave por frase. La clave va en su propia línea (`<b>…</b>`), que
++el estilo pinta grande y en color. Escribe órdenes para `filmcraft-cli run`: borrar los subtítulos de
++C1 y crear los nuevos.
++
++Puntuación de la clave (heurística, sin IA externa):
++  palabra de contenido (no vacía, ≥ 4 letras)                      base 1
++  se repite en el vídeo (el tema: «pobre», «rico»)                 +0,5 por vez (máx. +3)
++  cierra la frase o la cláusula (antes de , . ? !)                 +0,8
++  número o cifra                                                    +1
++  confianza baja de la transcripción                               ×0,6
++Se elige si puntúa ≥ 2 y han pasado ≥ --gap-clave s desde la anterior.
++"""
++import argparse, json, os, re, subprocess, sys, unicodedata
++from collections import Counter
++
++CLI = os.path.expanduser("~/Videos-Remotion/editor-propio/target/release/filmcraft-cli")
++TPS = 254_016_000_000
++VACIAS = set("""a al algo algún alguna alguno algunos ante antes aquí así aun aún bajo bien cada casi como con contra cual cuales
++cuando de del desde donde dos e el él ella ellas ellos en entre era eran es esa esas ese eso esos esta está estaba estado están
++estar este esto estos estás fue fueron ha había han has hasta hay he la las le les lo los más me mi mis mismo mucho muy nada ni
++no nos nosotros o os otra otro para pero poco por porque puede pueden puedes que qué quien se sea ser si sí sido sin sino sobre
++son su sus también tan tanto te tener tengo tenía ti tiene tienen tienes todo todos tu tú tus un una uno unos usted va vamos
++van vas y ya yo hacer hace hacen eres soy estoy quieres quiere quiero""".split())
++
++a = argparse.ArgumentParser()
++a.add_argument("proyecto"); a.add_argument("salida")
++a.add_argument("--max-car", type=int, default=18)
++a.add_argument("--gap-clave", type=float, default=1.5)
++a.add_argument("--pista", default="C1")
++a.add_argument("--fps", type=float, default=30.0)
++o = a.parse_args()
++
++
++def cli(*args):
++    r = subprocess.run([CLI, "--project", o.proyecto, "--compact", *args], capture_output=True, text=True)
++    if r.returncode != 0:
++        sys.exit(f"filmcraft-cli: {r.stderr.strip()[:300]}")
++    return json.loads(r.stdout)
++
++
++def norm(t):
++    t = unicodedata.normalize("NFC", t.lower())
++    return re.sub(r"^[^\w]+|[^\w]+$", "", t)
++
++
++words = cli("exec", "transcript.inspect", "{}")["words"]
++if not words:
++    sys.exit("la secuencia no tiene transcripción")
++for w in words:
++    w["s"], w["e"], w["n"] = w["start"] / TPS, w["end"] / TPS, norm(w["text"])
++cuenta = Counter(w["n"] for w in words if w["n"] not in VACIAS)
++
++# 1) Frases (cortan . ? !) y puntuación de cada palabra.
++frases, cur = [], []
++for w in words:
++    cur.append(w)
++    if re.search(r"[.?!]$", w["text"]):
++        frases.append(cur); cur = []
++if cur:
++    frases.append(cur)
++
++claves_t = []
++for fr in frases:
++    cands = []
++    for i, w in enumerate(fr):
++        n = w["n"]
++        if n in VACIAS or (len(n) < 4 and not n.isdigit()):
++            continue
++        sc = 1.0
++        if cuenta[n] >= 2:
++            sc += min(3.0, 0.5 * cuenta[n])  # cuanto más se repite, más es el tema
++        if re.search(r"[,.?!]$", w["text"]) or i == len(fr) - 1:
++            sc += 0.8
++        if n.isdigit():
++            sc += 1.0
++        if w.get("confidence", 1) < 0.5:
++            sc *= 0.6
++        if sc >= 2:
++            cands.append((sc, w))
++    # hasta 2 por frase (contrastes «del pobre … del rico»), separadas ≥ gap y nunca la misma palabra
++    elegidas = []
++    for sc, w in sorted(cands, key=lambda x: -x[0]):
++        if len(elegidas) == 2:
++            break
++        if any(abs(w["s"] - t) < o.gap_clave for t in claves_t) or any(w["n"] == e["n"] for e in elegidas):
++            continue
++        elegidas.append(w); claves_t.append(w["s"])
++    for w in elegidas:
++        w["clave"] = True
++
++# 2) Subtítulos: una línea ≤ max-car; la clave cierra su subtítulo en su propia línea.
++subs, linea = [], []
++def cerrar(clave=None):
++    global linea
++    if not linea and not clave:
++        return
++    blanco = " ".join(w["text"] for w in linea)
++    partes = ([blanco] if blanco else []) + ([f"<b>{re.sub(r'[,.;:]+$', '', clave['text'])}</b>"] if clave else [])
++    todos = linea + ([clave] if clave else [])
++    subs.append({"text": "\n".join(partes), "s": todos[0]["s"], "e": todos[-1]["e"], "clave": bool(clave)})
++    linea = []
++
++for w in words:
++    if w.get("clave"):
++        cerrar(w)
++        continue
++    cand = " ".join(x["text"] for x in linea + [w])
++    hueco = linea and w["s"] - linea[-1]["e"] > 0.4
++    if linea and (len(cand) > o.max_car or hueco):
++        cerrar()
++    linea.append(w)
++    if re.search(r"[,.?!]$", w["text"]):
++        cerrar()
++cerrar()
++
++# 3) Rejilla de fotogramas y continuidad: cada subtítulo dura hasta el siguiente si el hueco es corto
++#    (sin parpadeos), sin solaparse nunca.
++import math
++fps = o.fps
++for s in subs:
++    s["f0"] = math.floor(s["s"] * fps + 1e-6)
++for i, s in enumerate(subs):
++    f_fin = math.ceil(s["e"] * fps - 1e-6)
++    sig = subs[i + 1]["f0"] if i + 1 < len(subs) else None
++    if sig is not None:
++        f_fin = sig if sig - f_fin < round(0.5 * fps) else f_fin + round(0.15 * fps)
++        f_fin = min(f_fin, sig)
++    s["f1"] = max(f_fin, s["f0"] + 1)
++for s in subs:
++    s["s"], s["e"] = s["f0"] / fps, s["f1"] / fps
++
++existentes = [c["id"] for t in cli("exec", "captions.list", "{}")["tracks"] for c in t["captions"]]
++L = []
++if existentes:
++    L.append({"id": "captions.delete", "params": {"captions": existentes, "ripple": False}})
++for s in subs:
++    L.append({"id": "captions.add", "params": {"track": o.pista, "text": s["text"], "seconds": s["s"], "durationSeconds": s["e"] - s["s"]}})
++with open(o.salida, "w") as f:
++    for x in L:
++        f.write(json.dumps(x, ensure_ascii=False) + "\n")
++claves = [s["text"].split("<b>")[1][:-4] for s in subs if s["clave"]]
++print(f"{len(subs)} subtítulos, {len(claves)} con clave: {', '.join(claves)}")
+-- 
+2.50.1 (Apple Git-155)
+

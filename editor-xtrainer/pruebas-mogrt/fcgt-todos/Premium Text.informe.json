@@ -1,0 +1,20 @@
+{
+ "mogrt": "Premium Text",
+ "convertido": [
+  "animador «Animación 1» (opacity)",
+  "Relleno → color de la capa",
+  "capa de texto «Premium Text» (Apotek Extended Black)",
+  "capa de texto «$$$» (Apotek Extended Black)"
+ ],
+ "no_convertido": [
+  "«Premium Text»: desenfoque de movimiento no soportado",
+  "selector «Selector de rango 1»: orden aleatorio no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Premium Text»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "«$$$»: desenfoque de movimiento no soportado",
+  "efecto Resplandor en «$$$»: hay varias capas y el efecto de clip las afectaría a todas (omitido)"
+ ],
+ "completo": false
+}

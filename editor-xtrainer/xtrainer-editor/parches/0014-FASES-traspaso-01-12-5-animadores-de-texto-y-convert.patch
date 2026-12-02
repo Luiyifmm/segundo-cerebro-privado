@@ -1,0 +1,40 @@
+From 8d80598fa0db86987ebcde6c39afc4496f084d40 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Tue, 1 Dec 2026 22:59:59 -0500
+Subject: [PATCH 14/14] FASES: traspaso 01-12 (5), animadores de texto y
+ convertidor MOGRT
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+diff --git a/FASES.md b/FASES.md
+index f3812fc..912a73c 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -53,7 +53,11 @@ Prueba: comparar con la versión de Premiere fotograma a fotograma y con el relo
+ - [x] `Subtitulo Amin v12.fcgt` (en `editor-propio-pruebas/mogrt/`), rehecho desde `ae/mogrt-amin-v12.jsx`: 2 capas, sombra, entrada, 11 controles. Sin glow (falta efecto por capa) ni recentrado automático (faltan expresiones)
+ - [x] Pestaña «Mis MOGRT» en Gráficos esenciales (01-12): lee los 404 MOGRT instalados para Premiere (solo `definition.json` + `thumb.png`, sin abrir el .aegraphic), favoritos de Premiere primero (69), miniatura, controles y fuentes. Comandos `graphics.mogrt.list` / `graphics.mogrt.thumbnail`. «Aplicar» solo si existe un .fcgt con el mismo nombre (convertido)
+ - [ ] Inventario MOGRT: 1090 únicos = 1030 de AE (.aegraphic) + 60 de Premiere (.prgraphic = zip con .prproj XML gzip → traducibles a texto/formas). 209 son de la biblioteca de Adobe (no convertir: licencia)
+-- [ ] `.ffx` y MOGRT de AE → necesitan animadores de texto (Fase 4) + convertidor vía AE por script
++- [~] `.ffx` y MOGRT de AE → necesitan animadores de texto (Fase 4) + convertidor vía AE por script
++  - [x] Motor: animadores de texto por carácter (`project::text_animator`: selector de rango con forma/ease/unidades y selector «rebote inercial»; render por glifo con posición, escala, giro, opacidad, desenfoque, tracking). Tests en project y render
++  - [x] `.fcgt` admite `effects` (efectos de clip que se añaden al aplicar la plantilla)
++  - [x] `propio/ae/mogrt_a_fcgt.py` (volcado → .fcgt + `.informe.json`) y `propio/ae/probar_fcgt.py` (fotogramas del motor + hoja de la miniatura)
++  - [ ] Hornear en AE las expresiones sin textIndex (no hecho: de momento el convertidor solo reconoce rebote inercial y `time*N`)
+ 
+ ## Fase 4 · Modo motion (tipo AE)
+ Composiciones con capas, keyframes con curvas, textos y trazos animados, importar Lottie.
+@@ -69,3 +73,8 @@ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+ - 01-12 (4): volcado AE de los 69 MOGRT favoritos hecho (`propio/ae/volcar_mogrt.jsx` → `editor-propio-pruebas/mogrt-ae/fav/*.json`, rasgos en `_rasgos.json`). Uso: 68 una capa de texto, 55 animador de texto con selector de rango, 55 keyframes, 43 CC Light Sweep, 40 expresiones, 39 motion blur, 37 Glow, 35 Fill, 26 Ramp.
+   Expresiones = pocos patrones: rebote inercial (amp/freq/decay, ~30), enlaces a sliders/pseudo-efectos (~45), centrado con sourceRectAtTime (6), wiggle/time*N. Plan: hornear en el volcado (valueAtTime por fotograma) las que no dependen de textIndex; las de textIndex → animador por carácter con retardo.
+   Siguiente: convertidor volcado→.fcgt (texto + transform + keys con ease + animador por rango + efectos de clip glow/ramp/drop shadow/blur); en el motor faltan Light Sweep como efecto, Fill, Exposure, Vibrance, Box Blur y motion blur. Cuidado AE: los .aep salen «(convertido)» → cerrar SIN guardar antes de abrir otro; nunca ae_status mientras corre un lote (aviso de «segundo script»).
++- 01-12 (5): animadores de texto en el motor + convertidor MOGRT→.fcgt (3 commits). Medido contra thumb.mp4: «Texto Rebote Dinámico» y «Texto Cinemático» fieles (≈1 f de desfase, sin motion blur) → instalados en `Graphics Templates/`; «Texto Escrito» (falta Light Sweep y el modo del resplandor alfa) y «Texto Elegante» (falta el subrayado: forma con trazado recortado) solo en `editor-propio-pruebas/mogrt-ae/fcgt/`.
++  Los 69 pasados por el convertidor (`mogrt-ae/fcgt-todos/`, sin instalar): 1 completo; huecos por frecuencia: motion blur 38, resplandor alfa 33, CC Light Sweep 26(+12), animador «Espaciado interlineal» 20, glow en plantillas de varias capas 15, Exposición/Brillo-contraste/«Intensidad»/«Shine» 12-13, formas 8.
++  Siguiente: motion blur + Light Sweep + glow por capa (efectos de capa, no de clip) + interlineado del animador; luego hornear expresiones en AE. AE no se tocó esta sesión.
++  Ojo: 4 MOGRT comparten nombre interno con otro (Metal Slide Subrayado=«Metal Slide», Text Highlight=«Drawn Revelation», Texto 3D vertical=«Texto 3D (avanzado)», Bounce Left=«Boince Left»): «Mis MOGRT» empareja por ese nombre → mejor emparejar por nombre de archivo.
++  Sin comprobar en la app con interfaz: el estado «Lista» (sí cubierto por test del motor) ni el aspecto en el monitor.
+-- 
+2.50.1 (Apple Git-155)
+

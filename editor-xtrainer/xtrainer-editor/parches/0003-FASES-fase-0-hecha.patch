@@ -1,0 +1,25 @@
+From 3acc48084d61225eb677e0edf11838ad67daab6e Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Mon, 30 Nov 2026 21:32:02 -0500
+Subject: [PATCH 03/14] FASES: fase 0 hecha
+
+---
+ FASES.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/FASES.md b/FASES.md
+index c0009ed..45286b2 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -4,7 +4,7 @@ Luis (30-11): «todo propio, invertir tiempo, avanzar todo lo posible, empezar p
+ **Objetivo (Luis, 30-11): preparar el PROGRAMA para que edite bien solo. Claude no edita vídeos aquí; los brutos son solo material de prueba.**
+ Cada fase termina en una prueba medida. Si una prueba falla, se arregla antes de pasar a la siguiente.
+ 
+-## Fase 0 · Base propia — EN CURSO (30-11)
++## Fase 0 · Base propia — HECHA (30-11)
+ - [x] Fork en `~/Videos-Remotion/editor-propio`, rama `propio`; `upstream` = storytold/filmcraft
+ - [x] `compilar.sh` con el SDK 26.5 fijado
+ - [x] `CLAUDE.md`, `MAPA.md`, `FASES.md`, `docs-propio/comandos.txt`
+-- 
+2.50.1 (Apple Git-155)
+

@@ -1,0 +1,19 @@
+{
+ "mogrt": "Focus Rising Draw",
+ "convertido": [
+  "«rising»: entrada/salida → opacidad con retención",
+  "animador «Animación 1» (position, opacity, blur)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «rising» (Sequel Sans Light Disp)",
+  "capa de texto «focus» (Alex Brush Regular)"
+ ],
+ "no_convertido": [
+  "fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «rising»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Resplandor en «focus»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "capa shape «Shape Layer 1» no soportada"
+ ],
+ "completo": false
+}

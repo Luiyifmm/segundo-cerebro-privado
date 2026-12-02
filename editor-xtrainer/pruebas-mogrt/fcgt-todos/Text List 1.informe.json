@@ -1,0 +1,18 @@
+{
+ "mogrt": "Text List 1",
+ "convertido": [],
+ "no_convertido": [
+  "capa av «Controls» no soportada",
+  "capa shape «Stroke» no soportada",
+  "capa av «Text 1» no soportada (precomp)",
+  "capa av «Text 2» no soportada (precomp)",
+  "capa av «Text 3» no soportada (precomp)",
+  "capa av «Text 4» no soportada (precomp)",
+  "capa av «Text 5» no soportada (precomp)",
+  "capa av «Text 6» no soportada (precomp)",
+  "capa shape «Glass» no soportada",
+  "capa av «Castom BG» no soportada (precomp)",
+  "sin capas de texto convertibles"
+ ],
+ "completo": false
+}

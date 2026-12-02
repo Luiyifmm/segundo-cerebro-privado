@@ -1,0 +1,16 @@
+{
+ "mogrt": "Línea Circular",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 2» (tracking)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «Línea Circular» (SF Pro Regular)"
+ ],
+ "no_convertido": [
+  "capa shape «Shape Layer 3» no soportada",
+  "fuente SFPro-Semibold no instalada exacta → SF Pro Regular",
+  "«Línea Circular»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

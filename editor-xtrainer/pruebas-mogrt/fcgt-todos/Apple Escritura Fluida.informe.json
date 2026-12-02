@@ -1,0 +1,14 @@
+{
+ "mogrt": "Apple Escritura Fluida",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "Tinción → efecto de clip tint",
+  "capa de texto «Text» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "«Text»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 2» › Espaciado interlinear: sin hornear",
+  "animador «Animator 2»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada"
+ ],
+ "completo": false
+}

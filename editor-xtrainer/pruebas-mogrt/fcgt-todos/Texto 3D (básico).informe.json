@@ -1,0 +1,12 @@
+{
+ "mogrt": "Texto 3D (básico)",
+ "convertido": [
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Texto 3D» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«Texto 3D»: desenfoque de movimiento no soportado",
+  "capas 3D: se tratan como 2D"
+ ],
+ "completo": false
+}
