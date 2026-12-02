@@ -1,0 +1,296 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 3.402,
+   "fin": 4.443,
+   "texto": "es fresa de proteína",
+   "especial": "proteína",
+   "dur": 1.601
+  },
+  {
+   "n": 2,
+   "ini": 5.003,
+   "fin": 5.723,
+   "texto": "ese de fresa",
+   "especial": "fresa",
+   "dur": 1.1600000000000001
+  },
+  {
+   "n": 3,
+   "ini": 6.163,
+   "fin": 7.904,
+   "texto": "de mercadona celastosa.",
+   "especial": "celastosa",
+   "dur": 2.3209999999999997
+  },
+  {
+   "n": 4,
+   "ini": 8.484,
+   "fin": 9.825,
+   "texto": "Aparentemente parece los dos iguales.",
+   "especial": "iguales",
+   "dur": 1.9610000000000003
+  },
+  {
+   "n": 5,
+   "ini": 10.445,
+   "fin": 11.846,
+   "texto": "si te fijas en la parte de atrás",
+   "especial": "atrás",
+   "dur": 3.0009999999999994
+  },
+  {
+   "n": 6,
+   "ini": 13.446,
+   "fin": 14.167,
+   "texto": "de proteínas",
+   "especial": "proteínas",
+   "dur": 1.221
+  },
+  {
+   "n": 7,
+   "ini": 14.667,
+   "fin": 14.887,
+   "texto": "tiene",
+   "especial": "tiene",
+   "dur": 1.1400000000000006
+  },
+  {
+   "n": 8,
+   "ini": 15.807,
+   "fin": 16.308,
+   "texto": "5,5 gramos",
+   "especial": "gramos",
+   "dur": 0.9210000000000012
+  },
+  {
+   "n": 9,
+   "ini": 16.728,
+   "fin": 19.409,
+   "texto": "azucares añadidos 10 gramos de proteína.",
+   "especial": "proteína",
+   "dur": 3.4609999999999985
+  },
+  {
+   "n": 10,
+   "ini": 20.189,
+   "fin": 20.669,
+   "texto": "En cambio",
+   "especial": "cambio",
+   "dur": 2.0809999999999995
+  },
+  {
+   "n": 11,
+   "ini": 22.27,
+   "fin": 23.891,
+   "texto": "el otro tiene 4 gramos",
+   "especial": "gramos",
+   "dur": 3.2620000000000005
+  },
+  {
+   "n": 12,
+   "ini": 25.532,
+   "fin": 27.172,
+   "texto": "de proteínas 14 de",
+   "especial": "proteínas",
+   "dur": 2.0799999999999983
+  },
+  {
+   "n": 13,
+   "ini": 27.612,
+   "fin": 28.553,
+   "texto": "azucares añadidos.",
+   "especial": "añadidos",
+   "dur": 1.5410000000000004
+  },
+  {
+   "n": 14,
+   "ini": 29.153,
+   "fin": 31.114,
+   "texto": "El que tenga más azucares añadidos.",
+   "especial": "añadidos",
+   "dur": 2.429000000000002
+  },
+  {
+   "n": 15,
+   "ini": 31.582,
+   "fin": 33.303,
+   "texto": "Y menos proteína el que deshacia menos.",
+   "especial": "deshacia menos",
+   "dur": 1.7809999999999988
+  },
+  {
+   "n": 16,
+   "ini": 33.363,
+   "fin": 34.744,
+   "texto": "Por eso, está explicando entre horas.",
+   "especial": "entre horas",
+   "dur": 3.3019999999999996
+  },
+  {
+   "n": 17,
+   "ini": 36.665,
+   "fin": 37.405,
+   "texto": "Yo lo tengo claro.",
+   "especial": "tengo claro",
+   "dur": 0.9600000000000009
+  },
+  {
+   "n": 18,
+   "ini": 37.625,
+   "fin": 38.406,
+   "texto": "Yo me llevo este.",
+   "especial": "llevo este",
+   "dur": 1.4010000000000034
+  },
+  {
+   "n": 19,
+   "ini": 39.026,
+   "fin": 39.386,
+   "texto": "Se sale",
+   "especial": "sale",
+   "dur": 1.2409999999999997
+  },
+  {
+   "n": 20,
+   "ini": 40.267,
+   "fin": 40.707,
+   "texto": "1,50.",
+   "especial": "1,50",
+   "dur": 0.6799999999999997
+  },
+  {
+   "n": 21,
+   "ini": 40.947,
+   "fin": 42.388,
+   "texto": "¿Qué te cuesta?",
+   "especial": "cuesta",
+   "dur": 1.4609999999999985
+  },
+  {
+   "n": 22,
+   "ini": 42.408,
+   "fin": 43.829,
+   "texto": "Casi lo",
+   "especial": "Casi",
+   "dur": 4.561999999999998
+  },
+  {
+   "n": 23,
+   "ini": 46.97,
+   "fin": 47.211,
+   "texto": "Antes de",
+   "especial": "Antes",
+   "dur": 0.6810000000000045
+  },
+  {
+   "n": 24,
+   "ini": 47.651,
+   "fin": 48.111,
+   "texto": "de palabra",
+   "especial": "palabra",
+   "dur": 0.9799999999999969
+  },
+  {
+   "n": 25,
+   "ini": 48.631,
+   "fin": 50.612,
+   "texto": "base, mírate los ingredientes proteína.",
+   "especial": "proteína",
+   "dur": 2.661999999999999
+  },
+  {
+   "n": 26,
+   "ini": 51.293,
+   "fin": 53.034,
+   "texto": "ponen delante del en base publicidad,",
+   "especial": "publicidad",
+   "dur": 1.7809999999999988
+  },
+  {
+   "n": 27,
+   "ini": 53.074,
+   "fin": 54.475,
+   "texto": "lo que ponen detrás información.",
+   "especial": "información",
+   "dur": 2.061
+  },
+  {
+   "n": 28,
+   "ini": 55.135,
+   "fin": 56.155,
+   "texto": "30 segundos mirándolo,",
+   "especial": "mirándolo",
+   "dur": 1.4410000000000025
+  },
+  {
+   "n": 29,
+   "ini": 56.576,
+   "fin": 58.057,
+   "texto": "te ahorran media tarde picoteando.",
+   "especial": "picoteando",
+   "dur": 1.860999999999997
+  },
+  {
+   "n": 30,
+   "ini": 58.437,
+   "fin": 59.877,
+   "texto": "quieres mi lista de la compra de semanas",
+   "especial": "semanas",
+   "dur": 2.760000000000005
+  },
+  {
+   "n": 31,
+   "ini": 61.197,
+   "fin": 62.031,
+   "texto": "te la mando con el melo.",
+   "especial": "melo",
+   "dur": 0.8339999999999961
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17484",
+    "#862733",
+    "#F4E6E8",
+    "#160D0F"
+   ]
+  },
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1BF74",
+    "#866027",
+    "#F4EFE6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#74A6F1",
+    "#274D86",
+    "#E6ECF4",
+    "#0D1116"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

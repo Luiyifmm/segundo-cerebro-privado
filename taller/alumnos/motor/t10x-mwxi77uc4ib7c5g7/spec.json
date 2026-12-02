@@ -1,0 +1,483 @@
+{
+ "alumno": "Carlos López Segura",
+ "video_id": "mwxi77uc4ib7c5g7",
+ "titulo_salida": "t10x-mwxi77uc4ib7c5g7",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor v2",
+ "tramos": [
+  [
+   0.62,
+   4.95
+  ],
+  [
+   5.86,
+   17.3
+  ],
+  [
+   17.82,
+   24.95
+  ],
+  [
+   25.7,
+   28.95
+  ],
+  [
+   29.78,
+   32.92
+  ],
+  [
+   33.82,
+   35.9
+  ],
+  [
+   36.76,
+   41.05
+  ],
+  [
+   41.43,
+   43.75
+  ],
+  [
+   44.62,
+   53.62
+  ],
+  [
+   54.2,
+   59.12
+  ],
+  [
+   59.7,
+   61.95
+  ],
+  [
+   62.6,
+   69.75
+  ]
+ ],
+ "marca": {
+  "nombre": "Carlos López",
+  "inicial": "C",
+  "usuario": "@carloslopseg",
+  "rol": "Entrenador · nutrición sin excusas",
+  "bueno": "#FFC233",
+  "malo": "#FF453A",
+  "clave_font": "montserrat",
+  "foto": "../_perfiles/carloslopseg.jpg"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1150,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   3.64,
+   4.95,
+   1.1
+  ],
+  [
+   10.8,
+   11.8,
+   1.1
+  ],
+  [
+   16.6,
+   17.3,
+   1.12
+  ],
+  [
+   28.3,
+   28.95,
+   1.12
+  ],
+  [
+   44.62,
+   46.4,
+   1.06
+  ],
+  [
+   52.46,
+   53.2,
+   1.12
+  ],
+  [
+   57.9,
+   59.12,
+   1.12
+  ],
+  [
+   59.7,
+   61.95,
+   1.12
+  ]
+ ],
+ "transiciones": [
+  5.86,
+  12.3,
+  17.82,
+  25.7,
+  29.78,
+  44.62,
+  54.2,
+  62.6
+ ],
+ "frases": [
+  "@0.70|Hay una fase en el gimnasio",
+  "que te tienes que *!saltar*",
+  "y casi seguro",
+  "que *estás en ella.*",
+  "@5.94|*!Cuatro series de diez.*",
+  "Mismos ejercicios,",
+  "mismas series durante semanas",
+  "y luego te preguntas",
+  "por qué sigues *!igual.*",
+  "@14.11|Esto es lo que más veo.",
+  "@14.81|Los chicos que vienen *!estancados*",
+  "se arreglan con *dos cosas.*",
+  "@17.89|*Uno,*",
+  "las series te tienen que *costar.*",
+  "@20.29|Si haces 10 repeticiones",
+  "y podrías haber hecho 15 más,",
+  "@23.43|esa serie *!no te cambia el cuerpo.*",
+  "@25.79|Tienes que acabar",
+  "con *una o dos repeticiones*",
+  "de *no poder más.*",
+  "@29.86|Tienes que *apuntar y subir.*",
+  "Te pongo un ejemplo.",
+  "@32.18|Si trabajamos",
+  "@34.50|de 8 a 12 repeticiones y",
+  "@36.82|llegamos a las 12 repeticiones,",
+  "lo que tenemos que hacer",
+  "es volver a empezar.",
+  "Subimos un poquito el peso",
+  "@41.49|y entonces empezamos a trabajar",
+  "a 8 repeticiones.",
+  "@44.71|Así cada semana",
+  "tienes una *meta clara*",
+  "y te pongo una *!trampa.*",
+  "@48.09|Si estás subiendo el peso,",
+  "pero la técnica no está mejorando,",
+  "se está manteniendo,",
+  "se está perdiendo,",
+  "@52.46|ahí *!no estaría progresando.*",
+  "@54.26|Y si el peso y las repeticiones",
+  "no suben *semanalmente,*",
+  "@57.26|tu cuerpo *!no tiene ningún motivo*",
+  "para cambiar.",
+  "@59.78|*Ir a entrenar*",
+  "no es ir, *es progresar.*",
+  "@62.78|Y si llevas meses *!estancado*",
+  "en el gimnasio,",
+  "@64.44|escríbeme *CAMBIO* por mensaje,",
+  "@66.78|me dices cómo entrenas",
+  "y te digo *los tres errores*",
+  "que estás *cometiendo.*"
+ ],
+ "sin_subs": [
+  [
+   5.86,
+   9.45
+  ],
+  [
+   17.82,
+   19.95
+  ],
+  [
+   29.78,
+   30.6
+  ],
+  [
+   34.5,
+   43.75
+  ],
+  [
+   48.09,
+   52.42
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 5.94,
+   "t1": 7.0,
+   "y": 250,
+   "linea1": "La fase del",
+   "linea2": "4×10",
+   "col": "malo"
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 9.45,
+   "y": 1220,
+   "tam": 46,
+   "items": [
+    {
+     "t": 7.04,
+     "texto": "Mismos ejercicios",
+     "marca": "no"
+    },
+    {
+     "t": 8.03,
+     "texto": "Mismas series",
+     "marca": "no"
+    },
+    {
+     "t": 9.13,
+     "texto": "Durante semanas",
+     "marca": "no"
+    }
+   ]
+  },
+  {
+   "tipo": "titulo",
+   "t0": 17.89,
+   "t1": 19.95,
+   "y": 250,
+   "linea1": "1 · Las series",
+   "linea2": "TE TIENEN QUE COSTAR",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 20.65,
+   "t1": 24.9,
+   "x": 205,
+   "y": 412,
+   "lado": 340,
+   "emoji": "🏋️",
+   "texto": "10 repeticiones",
+   "detras": true
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 21.69,
+   "t1": 24.9,
+   "x": 805,
+   "y": 412,
+   "lado": 340,
+   "emoji": "🔋",
+   "texto": "Te sobraban reps",
+   "marca": "no",
+   "t_marca": 23.91,
+   "detras": true
+  },
+  {
+   "tipo": "titulo",
+   "t0": 29.86,
+   "t1": 31.9,
+   "y": 250,
+   "linea1": "2 · Apunta",
+   "linea2": "Y SUBE",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 34.5,
+   "t1": 43.75,
+   "x": 540,
+   "y": 720,
+   "lado": 380,
+   "emoji": "📈",
+   "texto_arriba": "Cómo progresar",
+   "texto": "De 8 a 12 reps",
+   "tam": 58,
+   "orbita": [
+    {
+     "emoji": "🟡",
+     "texto": "Empiezas a 8",
+     "x": 300,
+     "y": 1150,
+     "lado": 210,
+     "t": 34.68
+    },
+    {
+     "emoji": "🎯",
+     "texto": "Llegas a 12",
+     "x": 780,
+     "y": 1150,
+     "lado": 210,
+     "t": 37.34
+    },
+    {
+     "emoji": "⬆️",
+     "texto": "Sube el peso",
+     "x": 300,
+     "y": 1400,
+     "lado": 210,
+     "t": 40.37
+    },
+    {
+     "emoji": "🔁",
+     "texto": "Vuelta a 8",
+     "x": 780,
+     "y": 1400,
+     "lado": 210,
+     "t": 42.63
+    }
+   ]
+  },
+  {
+   "tipo": "titulo",
+   "t0": 47.23,
+   "t1": 48.9,
+   "y": 250,
+   "linea1": "Ojo con",
+   "linea2": "LA TRAMPA",
+   "col": "malo"
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 52.42,
+   "y": 1220,
+   "tam": 46,
+   "items": [
+    {
+     "t": 48.51,
+     "texto": "Subes el peso",
+     "marca": "si"
+    },
+    {
+     "t": 49.49,
+     "texto": "Técnica estancada",
+     "marca": "no"
+    },
+    {
+     "t": 51.42,
+     "texto": "Técnica que se pierde",
+     "marca": "no"
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 54.64,
+   "t1": 57.2,
+   "x": 205,
+   "y": 412,
+   "lado": 340,
+   "emoji": "🏋️",
+   "texto": "Peso",
+   "marca": "no",
+   "t_marca": 55.72,
+   "detras": true
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 55.12,
+   "t1": 57.2,
+   "x": 805,
+   "y": 412,
+   "lado": 340,
+   "emoji": "🔁",
+   "texto": "Repeticiones",
+   "marca": "no",
+   "t_marca": 55.72,
+   "detras": true
+  },
+  {
+   "tipo": "cta",
+   "t0": 64.44,
+   "t_clic": 65.4,
+   "y": 330,
+   "boton": "Mensaje",
+   "boton_hecho": "CAMBIO ✓"
+  }
+ ],
+ "mg_esquinas": [
+  {
+   "img": "../_flow/v3/kettlebell.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/v3/mancuerna.cut.png",
+   "pos": "id"
+  }
+ ],
+ "mg_deco": "objetos",
+ "musica": "metro-boomin-too-many-nights-instrumental-128-ytsh.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  53.62,
+  59.7
+ ],
+ "eventos_extra": [
+  {
+   "t": 0.65,
+   "type": "riser",
+   "len": 1.0
+  },
+  {
+   "t": 5.0,
+   "type": "riser",
+   "len": 0.8
+  },
+  {
+   "t": 5.94,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 17.2,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 23.91,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 28.31,
+   "type": "hit"
+  },
+  {
+   "t": 29.2,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 34.5,
+   "type": "magic"
+  },
+  {
+   "t": 46.75,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 52.62,
+   "type": "hit"
+  },
+  {
+   "t": 57.96,
+   "type": "sub_drop"
+  },
+  {
+   "t": 62.0,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 69.5,
+   "type": "hit",
+   "g": 0.7
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mwxi77uc4ib7c5g7"
+}

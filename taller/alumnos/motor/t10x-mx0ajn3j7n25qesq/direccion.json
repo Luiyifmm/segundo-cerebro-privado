@@ -1,0 +1,98 @@
+{
+ "direccion": {
+  "formato": "Cabeza parlante educativa: lista de 4 componentes, sostenida por una analogía (ir bien vestido al gimnasio) que abre y cierra el vídeo",
+  "mensaje": "El preentreno es un plus de motivación, como ir bien vestido a entrenar, pero no es la base para ganar músculo.",
+  "emocion": "Sorpresa al principio («no lo necesitas»), curiosidad en la lista y alivio al final: lo que importa es otra cosa",
+  "gancho": "Arranca en la primera palabra con zoom out y whoosh. Una tarjeta 🥤 «Pre-entreno» se marca en negativo en «no necesitas». La contradicción (un fitness que lo toma y dice que no hace falta) ya funciona como gancho, así que no pongo título arriba (18-11-L10)",
+  "quitar": "Pausas de más de 0,3 s entre bloques (19.5, 26.0, 33.3, 39.3, 42.4, 44.6, 46.2, 50.6, 57.4) y el aire final. La lista de 4 se mantiene entera porque es el tema del vídeo, pero sin pausas internas",
+  "reforzar": "La analogía de la ropa (gráfico animado con 👕, motivación y ganas), cada componente con su tarjeta en el lado libre de la cara, el remate «no es lo esencial» como segundo gráfico animado con la base real (entreno, dieta, descanso) y el CTA de seguir",
+  "respirar": "En la pregunta «¿Y de qué se compone?» (14.45, riser antes de la lista) y en el silencio antes de «pero no es lo más esencial» (51.08)"
+ },
+ "decisiones": [
+  {
+   "t": 0.05,
+   "recurso": "gancho zoom out + whoosh + sub_drop",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 0.76,
+   "recurso": "tarjeta 🥤 «Pre-entreno» que pasa a negativo en «no necesitas» (2.38), con impacto",
+   "funcion": "contrastar: el objeto que sostiene frente a la frase que lo niega",
+   "regla": "18-11-L10 / 15-11-L3"
+  },
+  {
+   "t": 5.76,
+   "recurso": "tarjeta 💪 «Masa muscular» en negativo a la izquierda (la cara está a la derecha) + zoom de golpe en «por sí solo»",
+   "funcion": "reforzar la tesis",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 7.5,
+   "recurso": "riser corto bajo la pregunta",
+   "funcion": "cambio de bloque",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 9.21,
+   "recurso": "gráfico animado con tarjeta suelta, fondo claro y cuadrícula: 👕 «Ir bien vestido», en órbita 🔥 Motivación y ⚡ Ganas; esquinas mancuerna y kettlebell (mg_deco objetos); sin subtítulos",
+   "funcion": "explicar la analogía que pidió el alumno; es el centro del mensaje",
+   "regla": "18-11-M3 / 18-11-M5 / nota del alumno"
+  },
+  {
+   "t": 14.45,
+   "recurso": "transición + riser bajo «¿Y de qué se compone?»",
+   "funcion": "anunciar la lista y respirar",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 17.74,
+   "recurso": "tarjetas por componente, alternando el lado libre de la cara (☕ Cafeína, 🧪 Taurina en negativo en «no lo veo tan útil», 🩸 Citrulina en positivo en «mi favorito», ⚡ Beta-alanina)",
+   "funcion": "explicar: que cada nombre técnico tenga cara",
+   "regla": "6124-P6 / 18-11-L8"
+  },
+  {
+   "t": 24.29,
+   "recurso": "zoom de golpe en «tan útil como la cafeína»",
+   "funcion": "contrastar la taurina con la cafeína",
+   "regla": "15-11-L8 (remate)"
+  },
+  {
+   "t": 43.9,
+   "recurso": "riser + transición en «Entonces, ¿tienes que tomar pre-entreno?» y zoom",
+   "funcion": "cambio de bloque hacia la conclusión",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 46.9,
+   "recurso": "tarjeta 👕 «¿Te ayuda?» (vuelve la analogía)",
+   "funcion": "conectar el cierre con la analogía",
+   "regla": "18-11-L8"
+  },
+  {
+   "t": 51.08,
+   "recurso": "silencio antes + impacto + gráfico animado «Una ayuda más / No es lo esencial» con órbita Entreno (mancuerna), Dieta (plato), 😴 Descanso",
+   "funcion": "reforzar el mensaje final y mostrar cuál es la base de verdad",
+   "regla": "18-11-M16 / 18-11-M5 / 18-11-M3"
+  },
+  {
+   "t": 55.8,
+   "recurso": "CTA @josefitcasadevall con botón Seguir → Siguiendo ✓ (sin foto: no la hay)",
+   "funcion": "conversión",
+   "regla": "18-11-L4 (sin foto disponible)"
+  },
+  {
+   "t": 0,
+   "recurso": "música de tendencia con energía (Trendsetter), −21 LUFS con bajada bajo la voz",
+   "funcion": "ritmo de vídeo fitness rápido",
+   "regla": "18-11-M14 / 18-11-M16"
+  }
+ ],
+ "faltan_imagenes": [
+  "Bote de preentreno genérico (foto real en Flow, croma) para la tarjeta del gancho: va con emoji 🥤",
+  "Taza o grano de café para Cafeína: emoji ☕",
+  "Taurina, citrulina malato y beta-alanina (polvo o cápsula, foto real de producto genérico): emojis 🧪 🩸 ⚡",
+  "Camiseta o ropa de gimnasio doblada (para la analogía): emoji 👕",
+  "Foto de perfil de Instagram para el CTA (@josefitcasadevall)"
+ ]
+}

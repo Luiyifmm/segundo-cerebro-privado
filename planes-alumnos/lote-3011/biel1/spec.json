@@ -1,0 +1,127 @@
+{
+ "alumno": "Biel Medina Hernandez",
+ "video_id": "mwtpfvw2cvxuydjd",
+ "titulo_salida": "Biel - Juanma record en banca (biel1)",
+ "bruto": "bruto.mp4",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "tramos": [
+  [
+   0.0,
+   19.55
+  ]
+ ],
+ "marca": {
+  "nombre": "Biel Medina",
+  "inicial": "B",
+  "usuario": "@bielmedina.fit",
+  "rol": "Entrenador",
+  "bueno": "#FFC233",
+  "malo": "#FF453A",
+  "clave_font": "montserrat"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1250,
+ "frases": [
+  "@4.9|No te preocupes,",
+  "@5.6|*tu brazo.*"
+ ],
+ "elementos": [
+  {
+   "tipo": "rotulo",
+   "t0": 0.0,
+   "t1": 3.2,
+   "piezas": [
+    {
+     "texto": "Vas a por tu récord en banca",
+     "x": 540,
+     "y": 280,
+     "fuente": "sf_bold",
+     "tam": 58,
+     "ancho": 920,
+     "col": "blanco"
+    },
+    {
+     "texto": "y el que te ayuda es",
+     "x": 540,
+     "y": 360,
+     "fuente": "sf_bold",
+     "tam": 58,
+     "ancho": 920,
+     "col": "blanco",
+     "t": 0.5
+    },
+    {
+     "texto": "JUANMA",
+     "x": 540,
+     "y": 470,
+     "fuente": "marca",
+     "tam": 110,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 15.0,
+   "t1": 19.55,
+   "piezas": [
+    {
+     "texto": "Todos tenemos un",
+     "x": 540,
+     "y": 1380,
+     "fuente": "sf_bold",
+     "tam": 62,
+     "ancho": 900,
+     "col": "blanco"
+    },
+    {
+     "texto": "JUANMA",
+     "x": 540,
+     "y": 1490,
+     "fuente": "marca",
+     "tam": 130,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 15.3
+    },
+    {
+     "texto": "Etiqueta al que te ayuda así",
+     "x": 540,
+     "y": 1600,
+     "fuente": "sf_med",
+     "tam": 46,
+     "ancho": 900,
+     "col": "blanco",
+     "t": 16.3,
+     "caja": "malo"
+    }
+   ]
+  }
+ ],
+ "musica": "life-in-rio-brazilian-phonk.mp3",
+ "musica_desde": 0,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "version": "v2",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "sin_subs": [
+  [
+   6.4,
+   15.0
+  ],
+  [
+   15.0,
+   19.55
+  ]
+ ]
+}

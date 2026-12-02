@@ -1,0 +1,6 @@
+2026-11-30 14:16:56 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+2026-11-30 14:16:57 - whisperx.vads.silero - WARNING - No active speech found in audio
+{"salida": "/Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/lote-3011/paula4/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 0, "sin_tiempo": 0, "texto": "", "s_carga": 0.9, "s_transcripcion": 7.3, "s_alineado": 0.7, "s_total": 8.9}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/lote-3011/paula4/prep/_trans/bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

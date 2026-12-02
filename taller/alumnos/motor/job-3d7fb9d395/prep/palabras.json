@@ -1,0 +1,38 @@
+[
+{
+"texto": "para",
+"inicio": 2.242,
+"fin": 2.425,
+"score": 0.129
+},
+{
+"texto": "el",
+"inicio": 2.445,
+"fin": 2.486,
+"score": 0.096
+},
+{
+"texto": "armono",
+"inicio": 2.506,
+"fin": 2.953,
+"score": 0.304
+},
+{
+"texto": "o",
+"inicio": 3.014,
+"fin": 3.054,
+"score": 0.567
+},
+{
+"texto": "ru",
+"inicio": 3.075,
+"fin": 3.176,
+"score": 0.517
+},
+{
+"texto": "pelo",
+"inicio": 3.197,
+"fin": 3.359,
+"score": 0.724
+}
+]

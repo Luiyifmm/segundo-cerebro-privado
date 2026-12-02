@@ -1,0 +1,806 @@
+[
+{
+"texto": "Si",
+"inicio": 0.55,
+"fin": 0.65,
+"score": 0.849
+},
+{
+"texto": "comes",
+"inicio": 0.71,
+"fin": 0.971,
+"score": 0.682
+},
+{
+"texto": "mucho",
+"inicio": 1.031,
+"fin": 1.211,
+"score": 0.772
+},
+{
+"texto": "frutos",
+"inicio": 1.251,
+"fin": 1.471,
+"score": 0.883
+},
+{
+"texto": "secos,",
+"inicio": 1.511,
+"fin": 2.052,
+"score": 0.673
+},
+{
+"texto": "igual",
+"inicio": 2.072,
+"fin": 2.292,
+"score": 0.78
+},
+{
+"texto": "tienes",
+"inicio": 2.312,
+"fin": 2.532,
+"score": 0.671
+},
+{
+"texto": "un",
+"inicio": 2.572,
+"fin": 2.632,
+"score": 0.793
+},
+{
+"texto": "problema",
+"inicio": 2.672,
+"fin": 2.953,
+"score": 0.839
+},
+{
+"texto": "y",
+"inicio": 2.973,
+"fin": 2.993,
+"score": 0.002
+},
+{
+"texto": "todavía",
+"inicio": 3.373,
+"fin": 3.713,
+"score": 0.848
+},
+{
+"texto": "no",
+"inicio": 3.753,
+"fin": 3.913,
+"score": 0.265
+},
+{
+"texto": "lo",
+"inicio": 3.934,
+"fin": 4.014,
+"score": 0.663
+},
+{
+"texto": "sabes.",
+"inicio": 4.034,
+"fin": 4.294,
+"score": 0.847
+},
+{
+"texto": "El",
+"inicio": 4.514,
+"fin": 4.594,
+"score": 0.684
+},
+{
+"texto": "gasto",
+"inicio": 4.634,
+"fin": 4.854,
+"score": 0.866
+},
+{
+"texto": "total",
+"inicio": 4.914,
+"fin": 5.195,
+"score": 0.856
+},
+{
+"texto": "energético",
+"inicio": 5.255,
+"fin": 5.835,
+"score": 0.833
+},
+{
+"texto": "promedio",
+"inicio": 5.936,
+"fin": 6.416,
+"score": 0.902
+},
+{
+"texto": "de",
+"inicio": 6.476,
+"fin": 6.576,
+"score": 0.712
+},
+{
+"texto": "hombres",
+"inicio": 6.636,
+"fin": 6.916,
+"score": 0.789
+},
+{
+"texto": "en",
+"inicio": 6.977,
+"fin": 7.057,
+"score": 0.897
+},
+{
+"texto": "España",
+"inicio": 7.097,
+"fin": 7.357,
+"score": 0.878
+},
+{
+"texto": "es",
+"inicio": 7.457,
+"fin": 7.517,
+"score": 0.882
+},
+{
+"texto": "de",
+"inicio": 7.537,
+"fin": 7.617,
+"score": 0.801
+},
+{
+"texto": "unas",
+"inicio": 7.637,
+"fin": 7.777,
+"score": 0.805
+},
+{
+"texto": "2.500",
+"inicio": 8.238,
+"fin": 8.498,
+"score": 0.612
+},
+{
+"texto": "calorías",
+"inicio": 8.578,
+"fin": 8.979,
+"score": 0.85
+},
+{
+"texto": "y",
+"inicio": 8.999,
+"fin": 9.019,
+"score": 0.012
+},
+{
+"texto": "en",
+"inicio": 9.099,
+"fin": 9.219,
+"score": 0.342
+},
+{
+"texto": "mujeres",
+"inicio": 9.279,
+"fin": 9.579,
+"score": 0.882
+},
+{
+"texto": "de",
+"inicio": 9.599,
+"fin": 9.639,
+"score": 0.0
+},
+{
+"texto": "unas",
+"inicio": 9.899,
+"fin": 10.06,
+"score": 0.88
+},
+{
+"texto": "2.000",
+"inicio": 10.3,
+"fin": 10.68,
+"score": 0.837
+},
+{
+"texto": "y",
+"inicio": 10.84,
+"fin": 10.88,
+"score": 0.984
+},
+{
+"texto": "esto",
+"inicio": 10.941,
+"fin": 11.141,
+"score": 0.828
+},
+{
+"texto": "en",
+"inicio": 11.161,
+"fin": 11.201,
+"score": 0.004
+},
+{
+"texto": "personas",
+"inicio": 11.241,
+"fin": 11.501,
+"score": 0.806
+},
+{
+"texto": "ligeramente",
+"inicio": 11.641,
+"fin": 12.142,
+"score": 0.913
+},
+{
+"texto": "activas.",
+"inicio": 12.182,
+"fin": 12.522,
+"score": 0.908
+},
+{
+"texto": "Para",
+"inicio": 12.842,
+"fin": 12.963,
+"score": 0.888
+},
+{
+"texto": "que",
+"inicio": 13.003,
+"fin": 13.063,
+"score": 0.978
+},
+{
+"texto": "te",
+"inicio": 13.103,
+"fin": 13.143,
+"score": 0.471
+},
+{
+"texto": "hagas",
+"inicio": 13.163,
+"fin": 13.263,
+"score": 0.34
+},
+{
+"texto": "una",
+"inicio": 13.283,
+"fin": 13.363,
+"score": 0.735
+},
+{
+"texto": "idea,",
+"inicio": 13.403,
+"fin": 13.563,
+"score": 0.656
+},
+{
+"texto": "esto",
+"inicio": 13.583,
+"fin": 13.743,
+"score": 0.607
+},
+{
+"texto": "son",
+"inicio": 13.783,
+"fin": 13.884,
+"score": 0.964
+},
+{
+"texto": "unas",
+"inicio": 13.944,
+"fin": 14.064,
+"score": 0.751
+},
+{
+"texto": "700",
+"inicio": 14.204,
+"fin": 14.544,
+"score": 0.51
+},
+{
+"texto": "calorías",
+"inicio": 14.604,
+"fin": 14.985,
+"score": 0.816
+},
+{
+"texto": "en",
+"inicio": 15.725,
+"fin": 15.785,
+"score": 0.837
+},
+{
+"texto": "frutos",
+"inicio": 15.825,
+"fin": 16.066,
+"score": 0.827
+},
+{
+"texto": "secos",
+"inicio": 16.086,
+"fin": 16.446,
+"score": 0.644
+},
+{
+"texto": "y",
+"inicio": 17.507,
+"fin": 17.547,
+"score": 0.834
+},
+{
+"texto": "es",
+"inicio": 17.587,
+"fin": 17.647,
+"score": 0.551
+},
+{
+"texto": "que",
+"inicio": 17.687,
+"fin": 17.747,
+"score": 0.418
+},
+{
+"texto": "te",
+"inicio": 17.847,
+"fin": 17.928,
+"score": 0.718
+},
+{
+"texto": "las",
+"inicio": 17.968,
+"fin": 18.048,
+"score": 0.926
+},
+{
+"texto": "comes",
+"inicio": 18.108,
+"fin": 18.368,
+"score": 0.896
+},
+{
+"texto": "como",
+"inicio": 19.589,
+"fin": 19.749,
+"score": 0.83
+},
+{
+"texto": "pipar.",
+"inicio": 19.809,
+"fin": 20.11,
+"score": 0.523
+},
+{
+"texto": "Y",
+"inicio": 20.51,
+"fin": 20.57,
+"score": 0.864
+},
+{
+"texto": "no",
+"inicio": 20.61,
+"fin": 20.69,
+"score": 0.84
+},
+{
+"texto": "deja",
+"inicio": 20.75,
+"fin": 20.89,
+"score": 0.762
+},
+{
+"texto": "de",
+"inicio": 20.93,
+"fin": 20.99,
+"score": 0.842
+},
+{
+"texto": "ser",
+"inicio": 21.03,
+"fin": 21.13,
+"score": 0.815
+},
+{
+"texto": "un",
+"inicio": 21.171,
+"fin": 21.231,
+"score": 0.604
+},
+{
+"texto": "alimento",
+"inicio": 21.251,
+"fin": 21.551,
+"score": 0.798
+},
+{
+"texto": "sano,",
+"inicio": 21.571,
+"fin": 21.791,
+"score": 0.671
+},
+{
+"texto": "el",
+"inicio": 21.851,
+"fin": 21.931,
+"score": 0.702
+},
+{
+"texto": "problema",
+"inicio": 21.971,
+"fin": 22.231,
+"score": 0.75
+},
+{
+"texto": "está",
+"inicio": 22.271,
+"fin": 22.431,
+"score": 0.749
+},
+{
+"texto": "es",
+"inicio": 22.491,
+"fin": 22.531,
+"score": 0.953
+},
+{
+"texto": "que",
+"inicio": 22.572,
+"fin": 22.652,
+"score": 0.849
+},
+{
+"texto": "ya",
+"inicio": 22.692,
+"fin": 22.752,
+"score": 0.658
+},
+{
+"texto": "viene",
+"inicio": 22.832,
+"fin": 22.992,
+"score": 0.632
+},
+{
+"texto": "preparado,",
+"inicio": 23.012,
+"fin": 23.372,
+"score": 0.891
+},
+{
+"texto": "es",
+"inicio": 23.412,
+"fin": 23.472,
+"score": 0.707
+},
+{
+"texto": "muy",
+"inicio": 23.552,
+"fin": 23.652,
+"score": 0.797
+},
+{
+"texto": "fácil,",
+"inicio": 23.692,
+"fin": 23.932,
+"score": 0.87
+},
+{
+"texto": "es",
+"inicio": 23.952,
+"fin": 24.033,
+"score": 0.507
+},
+{
+"texto": "muy",
+"inicio": 24.113,
+"fin": 24.213,
+"score": 0.684
+},
+{
+"texto": "cómodo,",
+"inicio": 24.233,
+"fin": 24.513,
+"score": 0.85
+},
+{
+"texto": "es",
+"inicio": 24.533,
+"fin": 24.573,
+"score": 0.786
+},
+{
+"texto": "muy",
+"inicio": 24.633,
+"fin": 24.753,
+"score": 0.632
+},
+{
+"texto": "rápido",
+"inicio": 24.813,
+"fin": 25.013,
+"score": 0.856
+},
+{
+"texto": "de",
+"inicio": 25.033,
+"fin": 25.093,
+"score": 0.574
+},
+{
+"texto": "consumir",
+"inicio": 25.133,
+"fin": 25.514,
+"score": 0.748
+},
+{
+"texto": "y",
+"inicio": 25.534,
+"fin": 25.574,
+"score": 0.445
+},
+{
+"texto": "además",
+"inicio": 25.614,
+"fin": 25.854,
+"score": 0.78
+},
+{
+"texto": "nos",
+"inicio": 25.894,
+"fin": 25.994,
+"score": 0.848
+},
+{
+"texto": "hacía.",
+"inicio": 26.034,
+"fin": 26.254,
+"score": 0.649
+},
+{
+"texto": "Y",
+"inicio": 26.654,
+"fin": 26.694,
+"score": 0.79
+},
+{
+"texto": "te",
+"inicio": 26.714,
+"fin": 26.775,
+"score": 0.634
+},
+{
+"texto": "comes",
+"inicio": 26.815,
+"fin": 27.035,
+"score": 0.379
+},
+{
+"texto": "un",
+"inicio": 27.055,
+"fin": 27.095,
+"score": 0.992
+},
+{
+"texto": "paquetito",
+"inicio": 27.135,
+"fin": 27.435,
+"score": 0.923
+},
+{
+"texto": "de",
+"inicio": 27.455,
+"fin": 27.495,
+"score": 0.123
+},
+{
+"texto": "200",
+"inicio": 27.655,
+"fin": 27.835,
+"score": 0.536
+},
+{
+"texto": "gramos",
+"inicio": 27.875,
+"fin": 28.115,
+"score": 0.825
+},
+{
+"texto": "en",
+"inicio": 28.135,
+"fin": 28.176,
+"score": 0.012
+},
+{
+"texto": "5",
+"inicio": 28.576,
+"fin": 28.636,
+"score": 0.651
+},
+{
+"texto": "minutos",
+"inicio": 28.676,
+"fin": 28.936,
+"score": 0.811
+},
+{
+"texto": "y",
+"inicio": 28.956,
+"fin": 28.976,
+"score": 0.013
+},
+{
+"texto": "te",
+"inicio": 28.996,
+"fin": 29.136,
+"score": 0.551
+},
+{
+"texto": "has",
+"inicio": 29.156,
+"fin": 29.296,
+"score": 0.517
+},
+{
+"texto": "metido",
+"inicio": 29.336,
+"fin": 29.577,
+"score": 0.815
+},
+{
+"texto": "1400",
+"inicio": 29.597,
+"fin": 30.457,
+"score": 0.714
+},
+{
+"texto": "calorías.",
+"inicio": 30.537,
+"fin": 30.978,
+"score": 0.93
+},
+{
+"texto": "Este",
+"inicio": 31.538,
+"fin": 31.658,
+"score": 0.796
+},
+{
+"texto": "es",
+"inicio": 31.678,
+"fin": 31.758,
+"score": 0.56
+},
+{
+"texto": "el",
+"inicio": 31.778,
+"fin": 31.838,
+"score": 0.956
+},
+{
+"texto": "problema.",
+"inicio": 31.878,
+"fin": 32.198,
+"score": 0.839
+},
+{
+"texto": "Comparte",
+"inicio": 32.599,
+"fin": 32.919,
+"score": 0.898
+},
+{
+"texto": "este",
+"inicio": 32.939,
+"fin": 33.079,
+"score": 0.534
+},
+{
+"texto": "vídeo",
+"inicio": 33.139,
+"fin": 33.299,
+"score": 0.418
+},
+{
+"texto": "con",
+"inicio": 33.319,
+"fin": 33.439,
+"score": 0.756
+},
+{
+"texto": "esa",
+"inicio": 33.459,
+"fin": 33.599,
+"score": 0.689
+},
+{
+"texto": "persona",
+"inicio": 33.659,
+"fin": 33.94,
+"score": 0.834
+},
+{
+"texto": "que",
+"inicio": 33.96,
+"fin": 34.02,
+"score": 0.001
+},
+{
+"texto": "come",
+"inicio": 34.24,
+"fin": 34.48,
+"score": 0.541
+},
+{
+"texto": "muchos",
+"inicio": 34.58,
+"fin": 34.8,
+"score": 0.767
+},
+{
+"texto": "frutos",
+"inicio": 34.9,
+"fin": 35.16,
+"score": 0.827
+},
+{
+"texto": "secos",
+"inicio": 35.201,
+"fin": 35.421,
+"score": 0.792
+},
+{
+"texto": "y",
+"inicio": 35.481,
+"fin": 35.521,
+"score": 0.562
+},
+{
+"texto": "realmente",
+"inicio": 35.561,
+"fin": 35.961,
+"score": 0.925
+},
+{
+"texto": "no",
+"inicio": 36.582,
+"fin": 36.702,
+"score": 0.902
+},
+{
+"texto": "sabe",
+"inicio": 36.782,
+"fin": 37.082,
+"score": 0.877
+},
+{
+"texto": "bien",
+"inicio": 37.142,
+"fin": 37.282,
+"score": 0.95
+},
+{
+"texto": "qué",
+"inicio": 37.322,
+"fin": 37.402,
+"score": 0.695
+},
+{
+"texto": "está",
+"inicio": 37.422,
+"fin": 37.562,
+"score": 0.758
+},
+{
+"texto": "haciendo.",
+"inicio": 37.602,
+"fin": 37.962,
+"score": 0.914
+},
+{
+"texto": "Mira.",
+"inicio": 38.243,
+"fin": 38.463,
+"score": 0.511
+}
+]

@@ -1,0 +1,27 @@
+{
+ "imported": [
+  "Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)",
+  "Creator Club - Presets Minimalistas ▸ Blur In (text)",
+  "Creator Club - Presets Minimalistas ▸ Blur Out (text)",
+  "Creator Club - Presets Minimalistas ▸ Camera Pull (Intro)",
+  "Creator Club - Presets Minimalistas ▸ Camera Zoom In",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de derecha",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de derecha (slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de izquierda",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de izquierda (slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia abajo",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia abajo (Slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia arriba",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia arriba (Slow)",
+  "Creator Club - Presets Minimalistas ▸ Differencia (Modo de fusión)",
+  "Creator Club - Presets Minimalistas ▸ Efecto desenfoque",
+  "Creator Club - Presets Minimalistas ▸ Efecto transformar",
+  "Creator Club - Presets Minimalistas ▸ Parpadeo In",
+  "Creator Club - Presets Minimalistas ▸ Parpadeo Out"
+ ],
+ "skipped": [],
+ "warning_count": 1,
+ "warnings": [
+  "Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos): parameters not supported by FilmCraft: Propiedades de RV automática, Diseño de fotogramas, Campo de visión horizontal, Campo de visión vertical, Umbral de luminancia, Radio del resplandor and 4 more"
+ ]
+}

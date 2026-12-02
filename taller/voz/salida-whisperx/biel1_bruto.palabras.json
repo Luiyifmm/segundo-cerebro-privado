@@ -1,0 +1,68 @@
+[
+{
+"texto": "tu",
+"inicio": 4.866,
+"fin": 4.906,
+"score": 0.032
+},
+{
+"texto": "puedes",
+"inicio": 4.926,
+"fin": 5.046,
+"score": 0.053
+},
+{
+"texto": "bro",
+"inicio": 5.066,
+"fin": 5.568,
+"score": 0.351
+},
+{
+"texto": "no",
+"inicio": 5.588,
+"fin": 5.648,
+"score": 0.379
+},
+{
+"texto": "te",
+"inicio": 5.688,
+"fin": 5.828,
+"score": 0.282
+},
+{
+"texto": "preocupes",
+"inicio": 5.888,
+"fin": 6.229,
+"score": 0.284
+},
+{
+"texto": "son",
+"inicio": 6.269,
+"fin": 6.37,
+"score": 0.242
+},
+{
+"texto": "tus",
+"inicio": 6.39,
+"fin": 6.49,
+"score": 0.392
+},
+{
+"texto": "brazos",
+"inicio": 6.53,
+"fin": 6.851,
+"score": 0.528
+},
+{
+"texto": "tu",
+"inicio": 6.911,
+"fin": 6.991,
+"score": 0.306
+},
+{
+"texto": "puedes",
+"inicio": 7.011,
+"fin": 7.191,
+"score": 0.239
+}
+]

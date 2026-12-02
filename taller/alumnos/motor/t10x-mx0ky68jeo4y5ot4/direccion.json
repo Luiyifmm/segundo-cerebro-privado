@@ -1,0 +1,95 @@
+{
+ "direccion": {
+  "formato": "Comparativa en el súper (producto A vs B, leer la etiqueta) + cierre a cámara con consejo y CTA",
+  "mensaje": "Dos yogures que parecen iguales no lo son: mira la etiqueta de atrás, no el envase de delante.",
+  "emocion": "Curiosidad al principio («¿cuál me llevo?»), sorpresa con los números, y al final sensación de control: 30 segundos de mirar te ahorran picar.",
+  "gancho": "El plano de Alba con un yogur en cada mano y el texto «¿Cuál te llevas?», como pide su nota. Lleva zoom out con sonido. Plantea un reto que el espectador quiere resolver antes que ella. Su nota manda sobre la regla de arrancar en la primera palabra.",
+  "quitar": "Las pausas largas entre cifras (11.95–13.40, 14.95–15.70, 20.75–22.20, 23.95–25.47, 30.98–31.52), el tramo final de solo estanterías (44.4–46.9) y los huecos entre bloques.",
+  "reforzar": "Las cuatro cifras en píldoras: verde para la proteína del bueno y rojo para el azúcar y la poca proteína del otro. Círculo rojo sobre cada tabla nutricional, como pide la alumna. Una comparativa final en tarjetas y un motion graphic «delante = publicidad / detrás = información».",
+  "respirar": "Silencio antes de «Yo lo tengo claro» (36.6), después del golpe de «picando entre horas». Y el corte al selfie (46.9) con transición."
+ },
+ "decisiones": [
+  {
+   "t": 0.4,
+   "recurso": "titulo «¿Cuál te llevas?» abajo (y 1250, la cara está arriba) + zoom out con sonido",
+   "funcion": "gancho, plantea el reto",
+   "regla": "nota del alumno > 15-11-L4"
+  },
+  {
+   "t": 3.64,
+   "recurso": "píldoras UI con el nombre de cada yogur",
+   "funcion": "explicar: que se sepa cuál es cuál",
+   "regla": "18-11-L6 / 6124-P6"
+  },
+  {
+   "t": 15.7,
+   "recurso": "foco: círculo rojo sobre la tabla del de proteínas (sin B/N)",
+   "funcion": "señalar la prueba; lo pide la alumna",
+   "regla": "nota del alumno > 18-11-M10"
+  },
+  {
+   "t": 15.77,
+   "recurso": "píldoras: 5,5 g azúcares añadidos / 10 g proteína (verde)",
+   "funcion": "reforzar las cifras",
+   "regla": "6124-P3 color con sentido"
+  },
+  {
+   "t": 23.17,
+   "recurso": "píldoras rojas: 4 g proteína / 14 g azúcares + círculo rojo en la segunda tabla",
+   "funcion": "contrastar",
+   "regla": "6124-P3 + nota del alumno"
+  },
+  {
+   "t": 29.16,
+   "recurso": "dos tarjetas A/B (💪 +Proteínas verde, 🍬 Sin lactosa rojo)",
+   "funcion": "resumir la comparativa",
+   "regla": "6118-P2 / 6118-P3"
+  },
+  {
+   "t": 33.36,
+   "recurso": "hit + píldora «Picas entre horas»",
+   "funcion": "frase fuerte, impacto",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 36.6,
+   "recurso": "stopdown (silencio antes del momento fuerte)",
+   "funcion": "respirar y dar peso a la decisión",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 37.62,
+   "recurso": "zoom de golpe en «Yo me llevo este» + píldora ✅",
+   "funcion": "remate",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 40.23,
+   "recurso": "píldoras de precio; sin subtítulos en 40.85–44.4",
+   "funcion": "explicar sin mostrar palabras poco fiables («Date la vuelta», «mismo» con tiempos raros)",
+   "regla": "13-P1"
+  },
+  {
+   "t": 50.61,
+   "recurso": "2 motion graphics sueltos: Delante → Publicidad (rojo) / Detrás → Información (verde), mg_deco formas",
+   "funcion": "contraste A/B, idea central del vídeo",
+   "regla": "18-11-M5 + 18-11-M3"
+  },
+  {
+   "t": 56.58,
+   "recurso": "zoom de golpe en «te ahorran media tarde»",
+   "funcion": "recuperar la atención antes del CTA",
+   "regla": "direccion-viral"
+  },
+  {
+   "t": 58.5,
+   "recurso": "CTA sin foto (no hay perfil), botón Mensaje → PLAN ✓",
+   "funcion": "conectar",
+   "regla": "18-11-L4 (sin foto disponible)"
+  }
+ ],
+ "faltan_imagenes": [
+  "Fotos de los dos yogures de Mercadona (fresa +Proteínas y fresa Sin lactosa) para las tarjetas A/B: sin navegador no se pueden bajar, van con emoji",
+  "Foto de perfil de @albii_23 para el CTA"
+ ]
+}

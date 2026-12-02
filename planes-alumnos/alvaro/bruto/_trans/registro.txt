@@ -1,0 +1,10 @@
+2026-11-15 19:40:43 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/alvaro/bruto/_trans/Álvaro - bruto.palabras.json", "idioma": "es", "palabras": 108, "sin_tiempo": 0, "texto": "Mierda. Vale. Vale. Vale Vale Vale ¿Lunes? martes, nada de chavalante martes, nada de chavalante ¡Mierda! ¡Mierda no! ¿Cómo me ya pones? ¿Cómo me ya pones? ¿Cómo me ya pones? ¿Cómo me ya pones? ¿Cómo me ya pones? ¿Cómo me ya pones? ¿Cómo me ya pones? Vale. Boa. Martes nada de chocolate. Boa. Boa. Martes nada de chocolate. no no no no no no no no no no no no no no Les digo que no. Muy bien. Muy bien. Muy bien. Muy bien. Muy bien. Eso es. Eso es. Jueves manzana para cenar. Eso es. Jueves manzana para cenar. Eso tope. ¿Pero qué haces? ¿Pero qué haces?", "s_carga": 3.7, "s_transcripcion": 40.0, "s_alineado": 11.1, "s_total": 54.8}
+Álvaro - bruto.palabras.json contra Álvaro - bruto.mp4: 108 palabras
+  voz principal ≈ -28 dB (umbral -49 dB) · ruido ≈ -64 dB
+  principal 105 · voz baja 2 · sin voz 1 · sin tiempo 0 · FIABLES 51 (47 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/alvaro/bruto/_trans/Álvaro - bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)
+fin rc=0
+fin rc=0

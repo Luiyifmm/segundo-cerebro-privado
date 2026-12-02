@@ -1,0 +1,5 @@
+2026-12-02 09:39:47 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/job-79ccdc67fc/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 26, "sin_tiempo": 0, "texto": "Vamos a llegar al 140 en Bangkok. ¡Vamos! ¡Also! ¡Also! ¡Ayuda! Tú puedes, pero no te preocupes. Son tus brazos, tú puedes. ¡Oh no! ¡Oh! ¡Qué!", "s_carga": 2.0, "s_transcripcion": 22.3, "s_alineado": 11.2, "s_total": 35.5}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/job-79ccdc67fc/prep/_trans/bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

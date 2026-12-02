@@ -1,0 +1,26 @@
+[
+ {
+  "video": "biel1",
+  "alumno": "Biel Medina Hernandez",
+  "info": "19.5 s · -13.9 LUFS · TP -2.1 · 11 MB",
+  "fallos": []
+ },
+ {
+  "video": "biel2",
+  "alumno": "Biel Medina Hernandez",
+  "info": "23.3 s · -13.9 LUFS · TP -2.0 · 16 MB",
+  "fallos": []
+ },
+ {
+  "video": "paula",
+  "alumno": "Paula Font Arrayas",
+  "info": "16.1 s · -14.0 LUFS · TP -2.0 · 12 MB",
+  "fallos": []
+ },
+ {
+  "video": "veronica",
+  "alumno": "Verónica Masedo Lameiras",
+  "info": "57.4 s · -14.0 LUFS · TP -1.9 · 41 MB",
+  "fallos": []
+ }
+]

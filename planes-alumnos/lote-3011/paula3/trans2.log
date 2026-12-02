@@ -1,0 +1,9 @@
+2026-11-30 14:16:22 - whisperx.asr - INFO - No language specified, language will be detected for each audio file (increases inference time)
+2026-11-30 14:16:22 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+2026-11-30 14:16:24 - whisperx.vads.silero - WARNING - No active speech found in audio
+2026-11-30 14:16:24 - whisperx.asr - WARNING - Audio is shorter than 30s, language detection may be inaccurate
+2026-11-30 14:16:38 - whisperx.asr - INFO - Detected language: en (0.24) in first 30s of audio
+{"salida": "/Users/luiyi/Videos-Remotion/voz/salida-whisperx/paula3_bruto.palabras.json", "idioma": "en", "palabras": 0, "sin_tiempo": 0, "texto": "", "s_carga": 1.3, "s_transcripcion": 28.9, "s_alineado": 0.7, "s_total": 31.0}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/voz/salida-whisperx/paula3_bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

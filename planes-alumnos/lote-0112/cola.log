@@ -1,0 +1,39 @@
+01-12 18:39 preparar t10x-mwuuhno9vl776lu4 Jorge Robledo | No crecen tus piernas? Puede que te este pasando esto
+01-12 18:44 LISTO t10x-mwuuhno9vl776lu4 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jorge Robledo/t10x-mwuuhno9vl776lu4 - motor lote (música).mp4 1.15 USD | avisos: 0
+01-12 18:44 preparar t10x-mwv4g4aul0xuekv5 Alba Galisteo del Pino | Sketch de humor sobre la tripa hinchada de la tarde: por la 
+01-12 18:50 LISTO t10x-mwv4g4aul0xuekv5 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mwv4g4aul0xuekv5 - motor lote (música).mp4 1.28 USD | avisos: 0
+01-12 18:50 preparar t10x-mwwfy0rrww6u1as8 Álvaro Cabrera | #5 · La dieta estricta prohíbe todo de lunes a jueves y el v
+01-12 18:55 LISTO t10x-mwwfy0rrww6u1as8 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mwwfy0rrww6u1as8 - motor lote (música).mp4 0.75 USD | avisos: 0
+01-12 18:55 preparar t10x-mwwhfasfii3kzq6a Alba Galisteo del Pino | #2 · No lo dejas el miércoles por falta de fuerza de volunta
+01-12 19:08 LISTO t10x-mwwhfasfii3kzq6a /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mwwhfasfii3kzq6a - motor lote (música).mp4 1.38 USD | avisos: 0
+01-12 19:08 preparar t10x-mwwm6b26mz8nq6dx Jorge Robledo | Los frutos secos tienen un problema: las calorias que traen 
+01-12 19:15 LISTO t10x-mwwm6b26mz8nq6dx /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jorge Robledo/t10x-mwwm6b26mz8nq6dx - motor lote (música).mp4 1.13 USD | avisos: 0
+01-12 19:15 preparar t10x-mwwvn1sii8383a3k José Fernández Casadevall | Empiezo haciendo una broma imitando a la torre de pisa para 
+01-12 19:20 LISTO t10x-mwwvn1sii8383a3k /Users/luiyi/Videos-Remotion/alumnos/motor/salida/José Fernández Casadevall/t10x-mwwvn1sii8383a3k - motor lote (música).mp4 1.09 USD | avisos: 0
+01-12 19:20 preparar t10x-mwxi77uc4ib7c5g7 Carlos López Segura | #6 · La fase del gimnasio que te tienes que saltar: meses ha
+01-12 19:31 LISTO t10x-mwxi77uc4ib7c5g7 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Carlos López Segura/t10x-mwxi77uc4ib7c5g7 - motor lote (música).mp4 1.49 USD | avisos: 0
+01-12 19:31 preparar t10x-mwxm6ekvip1311rx Laura Gimeno Barnes | Reel para Instagram de una coach de fuerza para mujeres en p
+01-12 19:40 LISTO t10x-mwxm6ekvip1311rx /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Laura Gimeno Barnes/t10x-mwxm6ekvip1311rx - motor lote (música).mp4 1.0 USD | avisos: 0
+01-12 19:40 preparar t10x-mx04ovbl197bi7ss Álvaro Cabrera | #6 · Puedes salir a cenar y perder grasa, pero con un plan: 
+01-12 20:17 LISTO t10x-mx04ovbl197bi7ss /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mx04ovbl197bi7ss - motor lote (música).mp4 3.43 USD | avisos: 0
+01-12 20:17 preparar t10x-mx06frnxro8338z6 Álvaro Cabrera | #8 · Si ya has bajado y lo has recuperado, no te falta saber
+01-12 20:36 LISTO t10x-mx06frnxro8338z6 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mx06frnxro8338z6 - motor lote (música).mp4 1.94 USD | avisos: 0
+01-12 20:36 preparar t10x-mx0ajn3j7n25qesq José Fernández Casadevall | Trata sobre los componentes del preentreno. Explico que es u
+01-12 20:44 LISTO t10x-mx0ajn3j7n25qesq /Users/luiyi/Videos-Remotion/alumnos/motor/salida/José Fernández Casadevall/t10x-mx0ajn3j7n25qesq - motor lote (música).mp4 0.76 USD | avisos: 0
+01-12 20:44 preparar t10x-mx0auaj35j1hcwby Lorena Castaño (Lore) | Me han escrito esto: «Los abogados no deberían hacer publici
+01-12 20:52 LISTO t10x-mx0auaj35j1hcwby /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Lorena Castaño (Lore)/t10x-mx0auaj35j1hcwby - motor lote (música).mp4 1.41 USD | avisos: 0
+01-12 20:52 preparar t10x-mx0ky68jeo4y5ot4 Alba Galisteo del Pino | #4 · Dos productos que parecen iguales en el súper, pero uno
+01-12 20:58 ERROR motor t10x-mx0ky68jeo4y5ot4 >     if __name__ == '__main__': main()   File "/Users/luiyi/Videos-Remotion/alumnos/motor/motor_estilo.py", line 175, in main     if not os.path.exists(final): final = sorted(glob.glob(os.path.join(AQUI, 'salida', S['alumno'], nombre + ' - motor lote*.mp4')))[0] IndexError: list index out of range 
+01-12 20:58 preparar t10x-mx0l2eau66qask4r Alba Galisteo del Pino | #3 · Serie «Tuppers para el trabajo que no dan pena», parte 
+01-12 21:04 LISTO t10x-mx0l2eau66qask4r /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx0l2eau66qask4r - motor lote (música).mp4 0.78 USD | avisos: 0
+01-12 21:04 preparar t10x-mx24ehh4jg1it12x Pedro Marín | Ranking del 1 al 10 de las mejores actividades físicas para 
+01-12 21:09 ERROR motor t10x-mx24ehh4jg1it12x >     if __name__ == '__main__': main()   File "/Users/luiyi/Videos-Remotion/alumnos/motor/motor_estilo.py", line 175, in main     if not os.path.exists(final): final = sorted(glob.glob(os.path.join(AQUI, 'salida', S['alumno'], nombre + ' - motor lote*.mp4')))[0] IndexError: list index out of range 
+01-12 21:09 preparar t10x-mx2ard1e7505ax51 Alba Galisteo del Pino | #9 · La Alba del lunes, motivadísima, y la Alba del miércole
+01-12 21:14 LISTO t10x-mx2ard1e7505ax51 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx2ard1e7505ax51 - motor lote (música).mp4 0.8 USD | avisos: 0
+01-12 21:14 preparar t10x-mx2au63s54f5nnmk Alba Galisteo del Pino | #8 · Alba recién llegada del trabajo, con el bolso colgado, 
+01-12 21:19 LISTO t10x-mx2au63s54f5nnmk /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx2au63s54f5nnmk - motor lote (música).mp4 0.94 USD | avisos: 0
+01-12 21:19 preparar t10x-mx3c5rg5tj654dpy Jonatan Leonato (Leo Fitness) | Caminando por la calle hablando a camara
+01-12 21:25 ERROR motor t10x-mx3c5rg5tj654dpy >     if __name__ == '__main__': main()   File "/Users/luiyi/Videos-Remotion/alumnos/motor/motor_estilo.py", line 175, in main     if not os.path.exists(final): final = sorted(glob.glob(os.path.join(AQUI, 'salida', S['alumno'], nombre + ' - motor lote*.mp4')))[0] IndexError: list index out of range 
+01-12 21:25 preparar t10x-mx3cghao0oqzpxd0 Jonatan Leonato (Leo Fitness) | Hablando en cámara caminando
+01-12 21:32 LISTO t10x-mx3cghao0oqzpxd0 /Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jonatan Leonato (Leo Fitness)/t10x-mx3cghao0oqzpxd0 - motor lote (música).mp4 1.46 USD | avisos: 0
+01-12 21:32 FIN de la cola

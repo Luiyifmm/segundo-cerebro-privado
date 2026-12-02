@@ -1,0 +1,34 @@
+{
+ "imported": [
+  "gausian text",
+  "pop up numeros",
+  "Vocal enhancer",
+  "Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)",
+  "Creator Club - Presets Minimalistas ▸ Blur In (text)",
+  "Creator Club - Presets Minimalistas ▸ Blur Out (text)",
+  "Creator Club - Presets Minimalistas ▸ Camera Pull (Intro)",
+  "Creator Club - Presets Minimalistas ▸ Camera Zoom In",
+  "Creator Club - Presets Minimalistas ▸ deslizamiento hacia arriba rapido",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de derecha",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de derecha (slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de izquierda",
+  "Creator Club - Presets Minimalistas ▸ Deslizar de izquierda (slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia abajo",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia abajo (Slow)",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia arriba",
+  "Creator Club - Presets Minimalistas ▸ Deslizar hacia arriba (Slow)",
+  "Creator Club - Presets Minimalistas ▸ Differencia (Modo de fusión)",
+  "Creator Club - Presets Minimalistas ▸ Efecto desenfoque",
+  "Creator Club - Presets Minimalistas ▸ Efecto transformar",
+  "Creator Club - Presets Minimalistas ▸ Parpadeo In",
+  "Creator Club - Presets Minimalistas ▸ Parpadeo Out"
+ ],
+ "skipped": [],
+ "warning_count": 4,
+ "warnings": [
+  "gausian text: parameters not supported by FilmCraft: Cantidad, Controles",
+  "Vocal enhancer: effects not supported by FilmCraft: Amplificación (f14fee7d-fe5f-4202-b790-f53209e56411), Amplificación (f14fee7d-fe5f-4202-b790-f53209e56411), Amplificación (f14fee7d-fe5f-4202-b790-f53209e56411), Compresor de banda única (2da3e2bc-5005-481c-bbeb-7689d3169edf), Compresor de banda única (2da3e2bc-5005-481c-bbeb-7689d3169edf), Compresor de banda única (2da3e2bc-5005-481c-bbeb-7689d3169edf) and 2 more",
+  "Vocal enhancer: parameters not supported by FilmCraft: Derivar, Amplitud máxima, Amplificación de entrada, Periodo Look-Ahead, Tiempo de liberación, Vincular canales and 330 more",
+  "Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos): parameters not supported by FilmCraft: Propiedades de RV automática, Diseño de fotogramas, Campo de visión horizontal, Campo de visión vertical, Umbral de luminancia, Radio del resplandor and 4 more"
+ ]
+}

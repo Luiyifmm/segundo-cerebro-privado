@@ -1,0 +1,384 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 1.314,
+   "fin": 1.474,
+   "texto": "1.",
+   "especial": "1",
+   "dur": 1.101
+  },
+  {
+   "n": 2,
+   "ini": 2.415,
+   "fin": 3.215,
+   "texto": "Empezaba a tope.",
+   "especial": "tope",
+   "dur": 1.561
+  },
+  {
+   "n": 3,
+   "ini": 3.976,
+   "fin": 5.857,
+   "texto": "5 o días entrenando la semana.",
+   "especial": "semana",
+   "dur": 2.2220000000000004
+  },
+  {
+   "n": 4,
+   "ini": 6.198,
+   "fin": 7.478,
+   "texto": "Casi horas de entrenamiento.",
+   "especial": "entrenamiento",
+   "dur": 2.020999999999999
+  },
+  {
+   "n": 5,
+   "ini": 8.219,
+   "fin": 10.08,
+   "texto": "Y luego la comida medio controlada.",
+   "especial": "controlada",
+   "dur": 2.942
+  },
+  {
+   "n": 6,
+   "ini": 11.161,
+   "fin": 12.002,
+   "texto": "a las 3 semanas",
+   "especial": "semanas",
+   "dur": 1.7010000000000005
+  },
+  {
+   "n": 7,
+   "ini": 12.862,
+   "fin": 13.122,
+   "texto": "fuera.",
+   "especial": "fuera",
+   "dur": 0.8409999999999993
+  },
+  {
+   "n": 8,
+   "ini": 13.703,
+   "fin": 15.144,
+   "texto": "Reventado sin ganas.",
+   "especial": "sin ganas",
+   "dur": 2.8019999999999996
+  },
+  {
+   "n": 9,
+   "ini": 16.505,
+   "fin": 16.645,
+   "texto": "2.",
+   "especial": "2",
+   "dur": 0.4400000000000013
+  },
+  {
+   "n": 10,
+   "ini": 16.945,
+   "fin": 18.286,
+   "texto": "Entrenaba cuando me sobraba tiempo.",
+   "especial": "tiempo",
+   "dur": 2.0010000000000012
+  },
+  {
+   "n": 11,
+   "ini": 18.946,
+   "fin": 21.108,
+   "texto": "con mi trabajo nunca me sobraba nada de tiempo.",
+   "especial": "tiempo",
+   "dur": 3.503
+  },
+  {
+   "n": 12,
+   "ini": 22.449,
+   "fin": 22.709,
+   "texto": "3.",
+   "especial": "3",
+   "dur": 1.1409999999999982
+  },
+  {
+   "n": 13,
+   "ini": 23.59,
+   "fin": 24.59,
+   "texto": "Esperaba tener ganas.",
+   "especial": "tener ganas",
+   "dur": 1.2010000000000005
+  },
+  {
+   "n": 14,
+   "ini": 24.791,
+   "fin": 26.772,
+   "texto": "Y la verdad es que las ganas nunca vienen",
+   "especial": "vienen",
+   "dur": 2.021000000000001
+  },
+  {
+   "n": 15,
+   "ini": 26.812,
+   "fin": 27.112,
+   "texto": "solas.",
+   "especial": "solas",
+   "dur": 2.541999999999998
+  },
+  {
+   "n": 16,
+   "ini": 29.354,
+   "fin": 29.434,
+   "texto": "1.",
+   "especial": "1",
+   "dur": 1.1640000000000015
+  },
+  {
+   "n": 17,
+   "ini": 30.518,
+   "fin": 31.299,
+   "texto": "Empezaba tope.",
+   "especial": "Empezaba tope",
+   "dur": 1.5409999999999968
+  },
+  {
+   "n": 18,
+   "ini": 32.059,
+   "fin": 33.941,
+   "texto": "Cinco, seis días entrenando a la semana.",
+   "especial": "semana",
+   "dur": 2.2220000000000013
+  },
+  {
+   "n": 19,
+   "ini": 34.281,
+   "fin": 35.542,
+   "texto": "Casi dos horas de entrenamiento.",
+   "especial": "entrenamiento",
+   "dur": 2.0219999999999985
+  },
+  {
+   "n": 20,
+   "ini": 36.303,
+   "fin": 38.144,
+   "texto": "Y luego la comida medio controlada.",
+   "especial": "controlada",
+   "dur": 2.942
+  },
+  {
+   "n": 21,
+   "ini": 39.245,
+   "fin": 40.086,
+   "texto": "a las tres semanas",
+   "especial": "semanas",
+   "dur": 1.7020000000000053
+  },
+  {
+   "n": 22,
+   "ini": 40.947,
+   "fin": 41.187,
+   "texto": "fuera.",
+   "especial": "fuera",
+   "dur": 0.8200000000000003
+  },
+  {
+   "n": 23,
+   "ini": 41.767,
+   "fin": 43.228,
+   "texto": "Reventado sin ganas.",
+   "especial": "sin ganas",
+   "dur": 2.7419999999999973
+  },
+  {
+   "n": 24,
+   "ini": 44.509,
+   "fin": 46.391,
+   "texto": "Dos, entrenaba cuando me sobraba tiempo.",
+   "especial": "tiempo",
+   "dur": 2.421999999999997
+  },
+  {
+   "n": 25,
+   "ini": 46.931,
+   "fin": 48.833,
+   "texto": "Y con mi trabajo nunca me sobraba nada de",
+   "especial": "sobraba nada",
+   "dur": 1.9620000000000033
+  },
+  {
+   "n": 26,
+   "ini": 48.893,
+   "fin": 49.193,
+   "texto": "tiempo.",
+   "especial": "tiempo",
+   "dur": 1.6210000000000022
+  },
+  {
+   "n": 27,
+   "ini": 50.514,
+   "fin": 52.676,
+   "texto": "Tres, esperaba tener ganas.",
+   "especial": "tener ganas",
+   "dur": 2.3419999999999987
+  },
+  {
+   "n": 28,
+   "ini": 52.856,
+   "fin": 54.838,
+   "texto": "Y la verdad es que las ganas nunca vienen",
+   "especial": "vienen",
+   "dur": 2.0420000000000016
+  },
+  {
+   "n": 29,
+   "ini": 54.898,
+   "fin": 55.178,
+   "texto": "solas.",
+   "especial": "solas",
+   "dur": 2.0819999999999936
+  },
+  {
+   "n": 30,
+   "ini": 56.98,
+   "fin": 57.76,
+   "texto": "cambié esta vez?",
+   "especial": "esta vez",
+   "dur": 1.8610000000000042
+  },
+  {
+   "n": 31,
+   "ini": 58.841,
+   "fin": 59.922,
+   "texto": "Le puse hora fija.",
+   "especial": "hora fija",
+   "dur": 1.7729999999999961
+  },
+  {
+   "n": 32,
+   "ini": 60.614,
+   "fin": 61.395,
+   "texto": "como en el trabajo.",
+   "especial": "trabajo",
+   "dur": 1.8019999999999996
+  },
+  {
+   "n": 33,
+   "ini": 62.416,
+   "fin": 63.878,
+   "texto": "¿tenga ganas o no tenga ganas?",
+   "especial": "tenga ganas",
+   "dur": 1.6420000000000101
+  },
+  {
+   "n": 34,
+   "ini": 64.058,
+   "fin": 65.2,
+   "texto": "Lo tengo como obligación.",
+   "especial": "obligación",
+   "dur": 2.6629999999999967
+  },
+  {
+   "n": 35,
+   "ini": 66.721,
+   "fin": 68.083,
+   "texto": "Y fuera del gimnasio me muevo.",
+   "especial": "muevo",
+   "dur": 1.8829999999999956
+  },
+  {
+   "n": 36,
+   "ini": 68.604,
+   "fin": 70.706,
+   "texto": "Ahora mismo estoy saliendo para llegar a mis pasos",
+   "especial": "mis pasos",
+   "dur": 2.162000000000006
+  },
+  {
+   "n": 37,
+   "ini": 70.766,
+   "fin": 71.147,
+   "texto": "diarios.",
+   "especial": "diarios",
+   "dur": 2.0829999999999984
+  },
+  {
+   "n": 38,
+   "ini": 72.849,
+   "fin": 73.389,
+   "texto": "llevo así",
+   "especial": "llevo así",
+   "dur": 1.2009999999999934
+  },
+  {
+   "n": 39,
+   "ini": 74.05,
+   "fin": 75.092,
+   "texto": "año y medio sin fallar.",
+   "especial": "fallar",
+   "dur": 2.3629999999999995
+  },
+  {
+   "n": 40,
+   "ini": 76.413,
+   "fin": 77.815,
+   "texto": "No lo dejas porque seas flojo.",
+   "especial": "seas flojo",
+   "dur": 1.8220000000000027
+  },
+  {
+   "n": 41,
+   "ini": 78.235,
+   "fin": 80.017,
+   "texto": "Lo dejas porque no cabe el plan en tu",
+   "especial": "plan",
+   "dur": 1.8220000000000027
+  },
+  {
+   "n": 42,
+   "ini": 80.057,
+   "fin": 80.278,
+   "texto": "vida.",
+   "especial": "vida",
+   "dur": 0.22100000000000364
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#74A4F1",
+    "#274C86",
+    "#E6ECF4",
+    "#0D1116"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F18374",
+    "#863227",
+    "#F4E8E6",
+    "#160E0D"
+   ]
+  },
+  {
+   "nombre": "Turquesa · del plano",
+   "c": [
+    "#74F1E6",
+    "#27867E",
+    "#E6F4F3",
+    "#0D1616"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

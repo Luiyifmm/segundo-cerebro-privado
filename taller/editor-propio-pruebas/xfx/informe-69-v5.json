@@ -1,0 +1,4010 @@
+{
+ "3D Basic": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 4: '3D Basic' has the effect '3D básico' (ADBE Basic 3D), kept without rendering"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "3D Metal": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 4,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 5: '3D Metal' has the effect '3D básico' (ADBE Basic 3D), kept without rendering"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Animación Limpia Rápida": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Comp 2: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Animación Rápida Con Brillo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Fast Wip Shine Animation: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Animación Regular": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Comp 1: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Degradado Premium": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Apple Text Gradient: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Escritura Fluida": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Apple Texting Animation: 'Text' has the effect 'Lock Anchor Point To...' (Pseudo/@@/TFyY0wHRuOmFCPFeBtaUw), kept without rendering"
+      ],
+      "unlisted": 0
+     },
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Apple Texting Animation: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Giro Dinámico": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 2,
+     "effects": 3,
+     "expressions": 1,
+     "folders": 3,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 1,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 1,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Línea Elegante": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 0,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 0,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Apple Under Line : marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Selección Dinámica": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 9,
+     "expressions": 8,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 14,
+     "layerStyles": 0,
+     "layers": 6,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 20,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 4,
+     "textLayers": 4,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Apple Text Selection: 'Dinámica' has the effect 'Cursor Shape' (Pseudo/@@OMludPqsS0ifGA70qIaLCA), kept without rendering"
+      ],
+      "unlisted": 0
+     },
+     {
+      "category": "shape_layers",
+      "count": 2,
+      "details": [
+       "Apple Text Selection: 'Selection Shape': the colour stops of a gradient are not decoded, white to black used",
+       "Apple Text Selection: 'Selection Shape': the colour stops of a gradient are not decoded, white to black used"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Texto Deslizante 2": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Apple Text Slide 2: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Texto Deslizante": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 4,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Apple Text Slide: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Apple Texto Rebote Pro": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 2,
+     "effects": 1,
+     "expressions": 2,
+     "folders": 3,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 1,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 1,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Barrido Rápido de Brillo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Blur Text": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 1,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 0,
+     "folders": 1,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 1,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 1,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Bounce Left": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Comentario Destacado": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 12,
+     "expressions": 2,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 1,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 6,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Degradado Premium": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 4,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Desenfoque Cinemático": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Comp 3: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Desenfoque Con Brillo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Blur Fade In with Shine: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Drawn Revelation": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 9,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 3,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Drug Text": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 2,
+      "details": [
+       "Comp 1: 'Drug Text' has the effect 'Optics Compensation' (ADBE Optics Compensation), kept without rendering",
+       "Comp 1: 'Drug Text' effect 'Hue/Saturation' (ADBE HUE SATURATION): keyframes or an expression on Channel Range are not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Dúo Cinemático": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 4,
+     "expressions": 4,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 6,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "Inter18pt-SemiBold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Efecto Brillo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Comp 4: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Efecto Flicker Con Brillo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.5.0x4",
+     "savedBy": "25.5.0x4",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Flicker Shine Effect : marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Entrada Blur Suave con Destello": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Entrada Magnética": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 14,
+     "expressions": 3,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 13,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "text_layers",
+      "count": 4,
+      "details": [
+       "Attractive Animation: 'نقلة': character style fields not imported (they differ from the default): /78",
+       "Attractive Animation: 'نقلة': paragraph fields not imported (they differ from the default): /31",
+       "Attractive Animation: 'de fuentes': character style fields not imported (they differ from the default): /78",
+       "Attractive Animation: 'de fuentes': paragraph fields not imported (they differ from the default): /31"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Error Highlight": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 14,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 14,
+     "layerStyles": 3,
+     "layers": 4,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 4,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "text_layers",
+      "count": 1,
+      "details": [
+       "Comp 1: 'highlight': Source Text keyframes are not imported (the first text document is)"
+      ],
+      "unlisted": 0
+     },
+     {
+      "category": "layer_styles",
+      "count": 1,
+      "details": [
+       "Comp 1: 'I': style dropShadow in state 3 (not sampled), not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Estilo Instagram Pro": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 0,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 11,
+     "layerStyles": 0,
+     "layers": 4,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 5,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "Balboa-ExtraCondensed"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Estilo Viral Pro": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 12,
+     "expressions": 3,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 18,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 5,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Viral Davin Style: '$$$' effect 'Drop Shadow 2' (ADBE Drop Shadow): the expression on parameter Opacidad (ADBE Drop Shadow-0002) is not imported (the value is converted here)"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [
+     "Inter18pt-ExtraBold",
+     "Inter18pt-Bold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Focus Revelation": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 3,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Focus Rising Draw": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 7,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 3,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Focus Rising": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 3,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Impacto Brutal": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 0,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 2,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 3,
+      "details": [
+       "Rough: 'escribe aquí' has the effect 'Bordes rugosos' (ADBE Roughen Edges), kept without rendering, and 1 more like it",
+       "Rough: 'MODERN' effect 'Bordes rugosos' (ADBE Roughen Edges): parameter Tipo de borde (ADBE Roughen Edges-0001): the default item is not known (shared definition), the first item used"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Letras Doradas": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 10,
+     "layerStyles": 2,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Línea Circular": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 0,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 1,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Circle Marker: 'Shape Layer 3' has the effect 'Trazos de pincel' (ADBE Brush Strokes), kept without rendering"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Mask Text": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 1,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Metal Slide Subrayado": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 9,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 14,
+     "layerStyles": 2,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Metal Slide": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.6.4x3",
+     "savedBy": "25.6.4x3",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 12,
+     "layerStyles": 2,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Metallic Rise": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 4,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 1,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Neón Intenso": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 7,
+     "expressions": 0,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 10,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 5,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Pop Up Animation": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Premium Text": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 8,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "ApotekExtended-Black"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Rebote con Destello": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 2,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 4,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Bouncy Shine Text Effect: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Subtítulos Fáciles": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 3,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 8,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 6,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Easy Captions: 'Faciles' effect 'Sombra paralela' (ADBE Drop Shadow): the expression on parameter Opacidad (ADBE Drop Shadow-0002) is not imported (the value is converted here)"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Tachar Texto Doble": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 10,
+     "layerStyles": 5,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "approximated_keyframes",
+      "count": 2,
+      "details": [
+       "tachar: ADBE Fill-0002: bezier key read as linear (the ease of this effect parameter is not decoded)",
+       "tachar: ADBE Fill-0002: bezier key read as linear (the ease of this effect parameter is not decoded)"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Tachar Texto": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 9,
+     "layerStyles": 3,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "approximated_keyframes",
+      "count": 2,
+      "details": [
+       "tachar: ADBE Fill-0002: bezier key read as linear (the ease of this effect parameter is not decoded)",
+       "tachar: ADBE Fill-0002: bezier key read as linear (the ease of this effect parameter is not decoded)"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Text Highlight": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 7,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 3,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp",
+     "AlexBrush-Regular"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Text List 1": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "24.6.2x2",
+     "savedBy": "24.6.2x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 1,
+     "cameras": 0,
+     "compositions": 8,
+     "effects": 31,
+     "expressions": 48,
+     "folders": 7,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 66,
+     "layerStyles": 0,
+     "layers": 22,
+     "lights": 0,
+     "markers": 6,
+     "masks": 1,
+     "nullLayers": 3,
+     "placeholderEffects": 3,
+     "precompLayers": 7,
+     "shapeItems": 12,
+     "shapeLayers": 5,
+     "solidLayers": 0,
+     "solids": 1,
+     "textAnimators": 6,
+     "textLayers": 6,
+     "timeRemaps": 0,
+     "trackMattes": 7
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 3,
+      "details": [
+       "Text List 1: 'Controls' has the effect 'Box' (Pseudo/717052), kept without rendering",
+       "Text List 1: 'Controls' has the effect 'Text' (Pseudo/7254), kept without rendering",
+       "Text List 1: 'Controls' has the effect 'Global Transform' (Pseudo/905380), kept without rendering"
+      ],
+      "unlisted": 0
+     },
+     {
+      "category": "layer_styles",
+      "count": 1,
+      "details": [
+       "Text List 1: 'Dis List': style innerShadow in state 3 (not sampled), not imported"
+      ],
+      "unlisted": 0
+     },
+     {
+      "category": "transform_properties",
+      "count": 16,
+      "details": [
+       "Text 1: ADBE Position_0",
+       "Text 1: ADBE Position_1",
+       "Text 2: ADBE Position_0",
+       "Text 2: ADBE Position_1",
+       "Text 3: ADBE Position_0",
+       "Text 3: ADBE Position_1",
+       "Text 4: ADBE Position_0",
+       "Text 4: ADBE Position_1",
+       "Text 5: ADBE Position_0",
+       "Text 5: ADBE Position_1",
+       "Text 6: ADBE Position_0",
+       "Text 6: ADBE Position_1",
+       "Rig 1: ADBE Position_0",
+       "Rig 1: ADBE Position_1",
+       "List: ADBE Position_0",
+       "List: ADBE Position_1"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [
+     "Manrope-SemiBold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto 3D (avanzado)": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.6.4x3",
+     "savedBy": "25.6.4x3",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 0,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 8,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto 3D (básico)": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.6.4x3",
+     "savedBy": "25.6.4x3",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 8,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto 3D vertical (avanzado)": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 0,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 5,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Cinemático": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 0,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 12,
+     "layerStyles": 0,
+     "layers": 2,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 4,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "Inter18pt-Bold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Círculo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 6,
+     "expressions": 2,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 1,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "SequelSans-BlackDisp"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Destello Premium": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Shine Text Effect: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Elegante Animado": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 9,
+     "expressions": 0,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 19,
+     "layerStyles": 0,
+     "layers": 4,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 8,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Elegante": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 1,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 4,
+     "layerStyles": 0,
+     "layers": 4,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 5,
+     "shapeLayers": 1,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Escrito": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 1: 'Texto escrito' effect 'Posterize Time' (ADBE Posterize Time): parameter Frame Rate (ADBE Posterize Time-0001) has the valid maximum Some(999.0), expected 99; not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Impacto Supremo": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 14,
+     "expressions": 3,
+     "folders": 3,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 13,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "text_layers",
+      "count": 4,
+      "details": [
+       "King text Animations: 'Alta': character style fields not imported (they differ from the default): /78",
+       "King text Animations: 'Alta': paragraph fields not imported (they differ from the default): /31",
+       "King text Animations: 'بالمونتاج': character style fields not imported (they differ from the default): /78",
+       "King text Animations: 'بالمونتاج': paragraph fields not imported (they differ from the default): /31"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Onda Fluida": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 2,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Wave Text animation: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Premium Animado": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 9,
+     "expressions": 0,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 12,
+     "layerStyles": 0,
+     "layers": 4,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 5,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Pulso Dinámico": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 3,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Flicker Shine Effect : marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Rebote Dinámico": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Bounce Text animation: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Rebote Dinámico (convertido)": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "27.0.0x78",
+     "savedBy": "27.0.0x78",
+     "tested": false
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 1,
+     "expressions": 1,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 0,
+     "layers": 1,
+     "lights": 0,
+     "markers": 1,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 2,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found).",
+     "The file is written for After Effects 27.0.0x78 (saved by 27.0.0x78); the importer is tested with files written for After Effects 24 to 26 only. What it reads is imported, but this version is not tested."
+    ],
+    "losses": [
+     {
+      "category": "markers",
+      "count": 1,
+      "details": [
+       "Bounce Text animation: marker at 0.000 s has the cue type 6, read as an event cue"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Ruptura Explosiva": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 1,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 13,
+     "expressions": 5,
+     "folders": 4,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 19,
+     "layerStyles": 0,
+     "layers": 6,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 1,
+     "placeholderEffects": 3,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 1,
+     "textAnimators": 2,
+     "textLayers": 4,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 11,
+      "details": [
+       "Text Shatter Effect: 'Text Effect (Shatter Effects)' has the effect 'Dispersión' (APC Shatter), kept without rendering, and 1 more like it",
+       "Text Shatter Effect: 'Shake Effect' has the effect 'Ondulación - posición' (ADBE CM WigglePosition), kept without rendering",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Procesar (APC Shatter-0004): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Eje de caÃ­da (APC Shatter-0042): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Modo frontal (APC Shatter-0060): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Modo lateral (APC Shatter-0064): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Modo trasero (APC Shatter-0068): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Sistema de cÃ¡maras (APC Shatter-0072): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Orden de transformaciÃ³n (APC Shatter-0086): the default item is not known (shared definition), the first item used",
+       "Text Shatter Effect: 'Shatter (Shatter Effects)' effect 'Dispersión' (APC Shatter): parameter Tipo de luz (APC Shatter-0108): the default item is not known (shared definition), the first item used"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [
+     "Inter18pt-Bold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto Turbulento": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 0,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 1: 'Texto Turbulento ' effect 'Posterize Time' (ADBE Posterize Time): parameter Frame Rate (ADBE Posterize Time-0001) has the valid maximum Some(999.0), expected 99; not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto ardiente": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.2.1x2",
+     "savedBy": "26.2.1x2",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 7,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 6,
+     "layerStyles": 2,
+     "layers": 2,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 2,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 1: 'ardiente' effect 'Posterize Time' (ADBE Posterize Time): parameter Frame Rate (ADBE Posterize Time-0001) has the valid maximum Some(999.0), expected 99; not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto con Número": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.5.0x89",
+     "savedBy": "26.5.0x89",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 3,
+     "expressions": 0,
+     "folders": 2,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 12,
+     "layerStyles": 0,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 5,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [
+     "Inter18pt-Bold"
+    ],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto líquido": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "26.0.0x67",
+     "savedBy": "26.0.0x67",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 1: 'Texto líquido' effect 'Posterize Time' (ADBE Posterize Time): parameter Frame Rate (ADBE Posterize Time-0001) has the valid maximum Some(999.0), expected 99; not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Texto líquido (convertido)": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "27.0.0x78",
+     "savedBy": "27.0.0x78",
+     "tested": false
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 5,
+     "expressions": 1,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 2,
+     "layerStyles": 1,
+     "layers": 1,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 1,
+     "textLayers": 1,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found).",
+     "The file is written for After Effects 27.0.0x78 (saved by 27.0.0x78); the importer is tested with files written for After Effects 24 to 26 only. What it reads is imported, but this version is not tested."
+    ],
+    "losses": [
+     {
+      "category": "effects",
+      "count": 1,
+      "details": [
+       "Comp 1: 'Texto líquido' effect 'Tiempo de posterización' (ADBE Posterize Time): parameter Velocidad de fotogramas (ADBE Posterize Time-0001) has the valid maximum Some(999.0), expected 99; not imported"
+      ],
+      "unlisted": 0
+     }
+    ],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ },
+ "Three Aesthetic Words": {
+  "ok": true,
+  "resultado": {
+   "dryRun": true,
+   "report": {
+    "aeVersion": {
+     "fileVersion": "25.6.4x3",
+     "savedBy": "25.6.4x3",
+     "tested": true
+    },
+    "imported": {
+     "adjustmentLayers": 0,
+     "cameras": 0,
+     "compositions": 1,
+     "effects": 8,
+     "expressions": 0,
+     "folders": 0,
+     "footage": 0,
+     "footageLayers": 0,
+     "keyframes": 21,
+     "layerStyles": 3,
+     "layers": 3,
+     "lights": 0,
+     "markers": 0,
+     "masks": 0,
+     "nullLayers": 0,
+     "placeholderEffects": 0,
+     "precompLayers": 0,
+     "shapeItems": 0,
+     "shapeLayers": 0,
+     "solidLayers": 0,
+     "solids": 0,
+     "textAnimators": 0,
+     "textLayers": 3,
+     "timeRemaps": 0,
+     "trackMattes": 0
+    },
+    "limitations": [
+     "Frame blending, 3D material options, audio levels, guides are not decoded and not imported.",
+     "Mask colour, lock, feather falloff, motion blur and RotoBezier are not decoded: imported masks get the default colour, unlocked, Smooth falloff, motion blur Same As Layer and no RotoBezier.",
+     "Text: per-character 3D, text on a path and several style slots of unknown meaning are not decoded (stored values that differ from the default are reported as text layer features).",
+     "Footage that is not a solid is linked by its stored path with its stored frame rate and duration; the importer never opens the files (use Reload Footage after the files are found)."
+    ],
+    "losses": [],
+    "missingFonts": [],
+    "missingFootage": []
+   }
+  },
+  "error": ""
+ }
+}

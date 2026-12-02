@@ -1,0 +1,224 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.55,
+   "fin": 2.052,
+   "texto": "Si comes mucho frutos secos,",
+   "especial": "frutos secos",
+   "dur": 1.522
+  },
+  {
+   "n": 2,
+   "ini": 2.072,
+   "fin": 2.953,
+   "texto": "igual tienes un problema",
+   "especial": "problema",
+   "dur": 1.3010000000000002
+  },
+  {
+   "n": 3,
+   "ini": 3.373,
+   "fin": 4.294,
+   "texto": "todavía lo sabes.",
+   "especial": "sabes",
+   "dur": 1.141
+  },
+  {
+   "n": 4,
+   "ini": 4.514,
+   "fin": 7.357,
+   "texto": "El gasto total energético promedio de hombres en España",
+   "especial": "España",
+   "dur": 2.9429999999999996
+  },
+  {
+   "n": 5,
+   "ini": 7.457,
+   "fin": 7.777,
+   "texto": "es de unas",
+   "especial": "unas",
+   "dur": 0.7809999999999997
+  },
+  {
+   "n": 6,
+   "ini": 8.238,
+   "fin": 12.142,
+   "texto": "2.500 calorías mujeres unas 2.000 y esto personas ligeramente",
+   "especial": "ligeramente",
+   "dur": 4.604000000000001
+  },
+  {
+   "n": 7,
+   "ini": 12.842,
+   "fin": 13.563,
+   "texto": "Para que una idea,",
+   "especial": "idea",
+   "dur": 0.7409999999999997
+  },
+  {
+   "n": 8,
+   "ini": 13.583,
+   "fin": 14.985,
+   "texto": "esto son unas 700 calorías",
+   "especial": "calorías",
+   "dur": 2.1419999999999995
+  },
+  {
+   "n": 9,
+   "ini": 15.725,
+   "fin": 16.446,
+   "texto": "en frutos secos",
+   "especial": "frutos secos",
+   "dur": 1.7820000000000018
+  },
+  {
+   "n": 10,
+   "ini": 17.507,
+   "fin": 18.368,
+   "texto": "y es te las comes",
+   "especial": "comes",
+   "dur": 2.081999999999997
+  },
+  {
+   "n": 11,
+   "ini": 19.589,
+   "fin": 20.11,
+   "texto": "como pipar.",
+   "especial": "como pipar",
+   "dur": 0.9210000000000029
+  },
+  {
+   "n": 12,
+   "ini": 20.51,
+   "fin": 21.791,
+   "texto": "Y no deja de ser un alimento sano,",
+   "especial": "alimento sano",
+   "dur": 1.3409999999999975
+  },
+  {
+   "n": 13,
+   "ini": 21.851,
+   "fin": 23.372,
+   "texto": "el problema está es que ya viene preparado,",
+   "especial": "preparado",
+   "dur": 1.561
+  },
+  {
+   "n": 14,
+   "ini": 23.412,
+   "fin": 24.513,
+   "texto": "es muy fácil, es muy cómodo,",
+   "especial": "cómodo",
+   "dur": 1.1210000000000022
+  },
+  {
+   "n": 15,
+   "ini": 24.533,
+   "fin": 26.254,
+   "texto": "es muy rápido de consumir además nos hacía.",
+   "especial": "nos hacía",
+   "dur": 2.1209999999999987
+  },
+  {
+   "n": 16,
+   "ini": 26.654,
+   "fin": 28.115,
+   "texto": "Y te un paquetito 200 gramos",
+   "especial": "gramos",
+   "dur": 1.9220000000000006
+  },
+  {
+   "n": 17,
+   "ini": 28.576,
+   "fin": 30.978,
+   "texto": "5 minutos te has metido 1400 calorías.",
+   "especial": "calorías",
+   "dur": 2.9619999999999997
+  },
+  {
+   "n": 18,
+   "ini": 31.538,
+   "fin": 32.198,
+   "texto": "Este es el problema.",
+   "especial": "problema",
+   "dur": 1.0609999999999964
+  },
+  {
+   "n": 19,
+   "ini": 32.599,
+   "fin": 35.421,
+   "texto": "Comparte este con esa persona come muchos frutos secos",
+   "especial": "frutos secos",
+   "dur": 2.882000000000005
+  },
+  {
+   "n": 20,
+   "ini": 35.481,
+   "fin": 35.961,
+   "texto": "y realmente",
+   "especial": "realmente",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 21,
+   "ini": 36.582,
+   "fin": 37.962,
+   "texto": "no sabe bien qué está haciendo.",
+   "especial": "haciendo",
+   "dur": 1.6610000000000014
+  },
+  {
+   "n": 22,
+   "ini": 38.243,
+   "fin": 38.463,
+   "texto": "Mira.",
+   "especial": "Mira",
+   "dur": 0.21999999999999886
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F18874",
+    "#863627",
+    "#F4E8E6",
+    "#160F0D"
+   ]
+  },
+  {
+   "nombre": "Violeta · del plano",
+   "c": [
+    "#7E74F1",
+    "#2F2786",
+    "#E7E6F4",
+    "#0E0D16"
+   ]
+  },
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1DC74",
+    "#867627",
+    "#F4F2E6",
+    "#16150D"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

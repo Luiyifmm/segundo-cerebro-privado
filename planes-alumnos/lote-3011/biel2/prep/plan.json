@@ -1,0 +1,128 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.602,
+   "fin": 1.903,
+   "texto": "Vamos a llegar al 140 en Bangkok.",
+   "especial": "Bangkok",
+   "dur": 1.3210000000000002
+  },
+  {
+   "n": 2,
+   "ini": 1.923,
+   "fin": 2.783,
+   "texto": "¡Vamos!",
+   "especial": "Vamos",
+   "dur": 1.241
+  },
+  {
+   "n": 3,
+   "ini": 3.164,
+   "fin": 7.867,
+   "texto": "¡Also!",
+   "especial": "Also",
+   "dur": 4.763
+  },
+  {
+   "n": 4,
+   "ini": 7.927,
+   "fin": 8.687,
+   "texto": "¡Also!",
+   "especial": "Also",
+   "dur": 0.9600000000000009
+  },
+  {
+   "n": 5,
+   "ini": 8.887,
+   "fin": 9.788,
+   "texto": "¡Ayuda!",
+   "especial": "Ayuda",
+   "dur": 0.9209999999999994
+  },
+  {
+   "n": 6,
+   "ini": 9.808,
+   "fin": 11.049,
+   "texto": "Tú puedes, pero no te preocupes.",
+   "especial": "preocupes",
+   "dur": 1.3209999999999997
+  },
+  {
+   "n": 7,
+   "ini": 11.129,
+   "fin": 11.989,
+   "texto": "Son tus brazos, tú puedes.",
+   "especial": "puedes",
+   "dur": 0.9000000000000004
+  },
+  {
+   "n": 8,
+   "ini": 12.029,
+   "fin": 12.27,
+   "texto": "¡Oh no!",
+   "especial": "no",
+   "dur": 0.26099999999999923
+  },
+  {
+   "n": 9,
+   "ini": 12.29,
+   "fin": 12.57,
+   "texto": "¡Oh!",
+   "especial": "Oh",
+   "dur": 0.3000000000000007
+  },
+  {
+   "n": 10,
+   "ini": 12.59,
+   "fin": 12.73,
+   "texto": "¡Qué!",
+   "especial": "Qué",
+   "dur": 0.14000000000000057
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19F74",
+    "#864827",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#74AAF1",
+    "#275086",
+    "#E6ECF4",
+    "#0D1116"
+   ]
+  },
+  {
+   "nombre": "Turquesa · del plano",
+   "c": [
+    "#74F1E8",
+    "#27867F",
+    "#E6F4F3",
+    "#0D1616"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

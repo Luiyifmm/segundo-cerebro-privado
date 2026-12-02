@@ -1,0 +1,17 @@
+{
+ "mogrt": "Metal Slide",
+ "convertido": [
+  "«slide»: entrada/salida → opacidad con retención",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «slide» (Sequel Sans Bold Disp)",
+  "capa de texto «Metal» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "efecto Transformar (ADBE Geometry2) no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «slide»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Resplandor en «Metal»: hay varias capas y el efecto de clip las afectaría a todas (omitido)"
+ ],
+ "completo": false
+}

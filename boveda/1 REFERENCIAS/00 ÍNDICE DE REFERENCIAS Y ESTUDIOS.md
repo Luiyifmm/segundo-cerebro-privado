@@ -1,7 +1,7 @@
 # 00 Índice de referencias y estudios
 
-Generado por `~/Videos-Remotion/herramientas/indice_referencias.py` el 17-11-2026. No editar a mano.
-383 referencias · 184 con enlace original · 66 citadas en algún estudio.
+Generado por `~/Videos-Remotion/herramientas/indice_referencias.py` el 02-12-2026. No editar a mano.
+402 referencias · 187 con enlace original · 80 citadas en algún estudio.
 
 Cada fila: vídeo (enlace original si existe) · autor · duración · **ruta en el PC** · archivos de análisis que tiene al lado (transcripción, medidas, hoja) · **notas que lo estudian**.
 
@@ -120,11 +120,11 @@ Analizado solo en la conversación: `chats/inicio/2026-10-30 411942d8.md`
 
 ## Analizadas por Claude/2026-11-07 referencias lote 6887
 
-Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/LEEME|2026-11-07 referencias lote 6887/LEEME]] · [[10 BIBLIOTECA DE FORMATOS/00 Índice|00 Índice]] · [[7 TRABAJOS EN CURSO/6887-03|6887-03]] · [[7 TRABAJOS EN CURSO/6887-08 · BITÁCORA|6887-08 · BITÁCORA]] · [[7 TRABAJOS EN CURSO/6887-08 · BRIEF|6887-08 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-09|6887-09]] · [[7 TRABAJOS EN CURSO/6887-10|6887-10]] · [[7 TRABAJOS EN CURSO/6887-11 · BITÁCORA|6887-11 · BITÁCORA]] · [[7 TRABAJOS EN CURSO/IMG_6887-s03 · LOTE FASE 7|IMG_6887-s03 · LOTE FASE 7]]
+Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/LEEME|2026-11-07 referencias lote 6887/LEEME]] · [[10 BIBLIOTECA DE FORMATOS/00 Índice|00 Índice]] · [[7 TRABAJOS EN CURSO/6887-03|6887-03]] · [[7 TRABAJOS EN CURSO/6887-08 · BITÁCORA|6887-08 · BITÁCORA]] · [[7 TRABAJOS EN CURSO/6887-08 · BRIEF|6887-08 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-09|6887-09]] · [[7 TRABAJOS EN CURSO/6887-10|6887-10]] · [[7 TRABAJOS EN CURSO/6887-11 · BITÁCORA|6887-11 · BITÁCORA]] · [[7 TRABAJOS EN CURSO/7337 · BRIEF CREATIVO|7337 · BRIEF CREATIVO]] · [[7 TRABAJOS EN CURSO/IMG_6887-s03 · LOTE FASE 7|IMG_6887-s03 · LOTE FASE 7]]
 
 - **referencia DdcnSL_tx89**
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/08 tu vida en 6 meses/referencia DdcnSL_tx89.mp4`
-  - Estudiado en: [[7 TRABAJOS EN CURSO/6887-08 · BRIEF|6887-08 · BRIEF]]
+  - Estudiado en: [[7 TRABAJOS EN CURSO/6887-08 · BRIEF|6887-08 · BRIEF]] · [[7 TRABAJOS EN CURSO/7337 · BRIEF CREATIVO|7337 · BRIEF CREATIVO]]
 - **referencia Dan75JAJlmB**
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/09 cada billete/referencia Dan75JAJlmB.mp4`
   - Analizado solo en la conversación: `chats/EDICION/2026-11-07 0d22a94f.md`
@@ -294,6 +294,68 @@ Estudios: `~/.claude/projects/-Users-luiyi-EDICION/memory/gustos-luis-correccion
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/src/r34.mp4`
   - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/LEEME|2026-11-14 estilo minimal podcast/LEEME]] · [[1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/desgloses/r34|r34]] · [[1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/medidas/resumen-fitness|resumen-fitness]] · [[1 REFERENCIAS/LEEME|1 REFERENCIAS/LEEME]] · [[8 BIBLIOTECA DE ESTILOS/11 Fitness con pruebas (minimal adaptado)|11 Fitness con pruebas (minimal adaptado)]]
 
+## Analizadas por Claude/2026-11-24 EarnEdits (previews)
+
+Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/LEEME|2026-11-24 EarnEdits (previews)/LEEME]] · [[1 REFERENCIAS/LEEME|1 REFERENCIAS/LEEME]]
+
+- [Bottled Water — The Marketing Behind Something That Was Free (EarnEdits, VOX Edits)](https://earnedits.com/product/bottled-water-the-marketing-behind-something-that-was-free/) — @EarnEdits · 37 s
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/earnedits-bottled-water`
+  - Análisis al lado: `earnedits-bottled-water · hoja 0-37 s.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/LEEME|2026-11-24 EarnEdits (previews)/LEEME]]
+- [Elon Musk — Days Away From Failure (EarnEdits, Viral Edits)](https://earnedits.com/product/elon-musk-days-away-from-failure/) — @Vik Vision
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/earnedits-elon-musk`
+  - Análisis al lado: `earnedits-elon-musk · capturas cada 3 s.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/LEEME|2026-11-24 EarnEdits (previews)/LEEME]]
+- [Rulvas — The Cost of Looking Like Everyone Else (EarnEdits, Viral Edits)](https://earnedits.com/product/rulvas-the-cost-of-looking-like-everyone-else/) — @sufian · 49 s
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/earnedits-rulvas`
+  - Análisis al lado: `earnedits-rulvas · hoja 0-24 s.jpg`, `earnedits-rulvas · hoja 24-48 s.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/2026-11-24 EarnEdits (previews)/LEEME|2026-11-24 EarnEdits (previews)/LEEME]]
+
+## Analizadas por Claude/Virales IA (2026-11-29)
+
+Estudios: `~/.claude/projects/-Users-luiyi-EDICION/memory/explicativo-linea-virales-ia.md` · [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]] · [[8 BIBLIOTECA DE ESTILOS/12 Explicativo de línea (pictogramas)|12 Explicativo de línea (pictogramas)]]
+
+- **Df5iCd6h3k8**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/Df5iCd6h3k8.mp4`
+  - Análisis al lado: `Df5iCd6h3k8-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]] · [[8 BIBLIOTECA DE ESTILOS/12 Explicativo de línea (pictogramas)|12 Explicativo de línea (pictogramas)]]
+- **DfMv3v4tS96**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DfMv3v4tS96.mp4`
+  - Análisis al lado: `DfMv3v4tS96-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DfqE8hGx7No**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DfqE8hGx7No.mp4`
+  - Análisis al lado: `DfqE8hGx7No-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgBSAthAtqE**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgBSAthAtqE.mp4`
+  - Análisis al lado: `DgBSAthAtqE-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgIeU4QgxEc**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgIeU4QgxEc.mp4`
+  - Análisis al lado: `DgIeU4QgxEc-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgIfamDRfzQ**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgIfamDRfzQ.mp4`
+  - Análisis al lado: `DgIfamDRfzQ-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgJMfNcRlQ2**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgJMfNcRlQ2.mp4`
+  - Análisis al lado: `DgJMfNcRlQ2-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgODvwpP1rf**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgODvwpP1rf.mp4`
+  - Análisis al lado: `DgODvwpP1rf-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgS2ajZRUem**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgS2ajZRUem.mp4`
+  - Análisis al lado: `DgS2ajZRUem-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+- **DgTQdoMg9Us**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/DgTQdoMg9Us.mp4`
+  - Análisis al lado: `DgTQdoMg9Us-sheet.jpg`
+  - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/Virales IA (2026-11-29)/LEEME|Virales IA (2026-11-29)/LEEME]] · [[4 ENTRENAMIENTO/Vídeos virales con IA · INVESTIGACIÓN|Vídeos virales con IA · INVESTIGACIÓN]]
+
 ## Analizadas por Claude/catalogo-formatos
 
 Estudios: `~/.claude/projects/-Users-luiyi/memory/MEMORY.md` · `~/.claude/projects/-Users-luiyi/memory/catalogo-formatos-trials.md` · `~/.claude/projects/-Users-luiyi/memory/clientes-y-carga-de-trabajo.md` · `~/.claude/projects/-Users-luiyi/memory/prioridad-referencias-del-usuario.md` · `~/.claude/skills/direccion-viral/SKILL.md` · [[1 REFERENCIAS/LEEME|1 REFERENCIAS/LEEME]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/MEMORY|MEMORY]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/catalogo-formatos-trials|catalogo-formatos-trials]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/clientes-y-carga-de-trabajo|clientes-y-carga-de-trabajo]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/prioridad-referencias-del-usuario|prioridad-referencias-del-usuario]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/skills/direccion-viral/SKILL|direccion-viral/SKILL]]
@@ -325,7 +387,7 @@ Estudios: [[1 REFERENCIAS/LEEME|1 REFERENCIAS/LEEME]]
 
 ## Analizadas por Claude/lote
 
-Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/LEEME|2026-11-07 referencias lote 6887/LEEME]] · [[1 REFERENCIAS/Analizadas por Claude/2026-11-11 calificando negocios/LEEME|2026-11-11 calificando negocios/LEEME]] · [[10 BIBLIOTECA DE FORMATOS/00 Índice|00 Índice]] · [[7 TRABAJOS EN CURSO/6887-09 · BRIEF|6887-09 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-09|6887-09]] · [[7 TRABAJOS EN CURSO/6887-10 · BRIEF|6887-10 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-10|6887-10]] · [[7 TRABAJOS EN CURSO/6887-11 · BITÁCORA|6887-11 · BITÁCORA]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/como-editar-para-el-usuario|como-editar-para-el-usuario]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/reparto-de-trabajo-por-cliente|reparto-de-trabajo-por-cliente]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/notas/MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)|MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/skills/clientes/SKILL|clientes/SKILL]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/fichas/ERIC YOUTUBE (ericmentorfitness)/FICHA|FICHA]]
+Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887/LEEME|2026-11-07 referencias lote 6887/LEEME]] · [[1 REFERENCIAS/Analizadas por Claude/2026-11-11 calificando negocios/LEEME|2026-11-11 calificando negocios/LEEME]] · [[10 BIBLIOTECA DE FORMATOS/00 Índice|00 Índice]] · [[7 TRABAJOS EN CURSO/6887-09 · BRIEF|6887-09 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-09|6887-09]] · [[7 TRABAJOS EN CURSO/6887-10 · BRIEF|6887-10 · BRIEF]] · [[7 TRABAJOS EN CURSO/6887-10|6887-10]] · [[7 TRABAJOS EN CURSO/6887-11 · BITÁCORA|6887-11 · BITÁCORA]] · [[7 TRABAJOS EN CURSO/Portafolio Luis · INVESTIGACIÓN|Portafolio Luis · INVESTIGACIÓN]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/como-editar-para-el-usuario|como-editar-para-el-usuario]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/reparto-de-trabajo-por-cliente|reparto-de-trabajo-por-cliente]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/notas/MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)|MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/skills/clientes/SKILL|clientes/SKILL]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/fichas/ERIC YOUTUBE (ericmentorfitness)/FICHA|FICHA]]
 
 - [Video by bastian.xu](https://www.instagram.com/reel/C150fi1MewG/?stkn=ZGc3Y29xaHUyejJ6) — @bastian.xu
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/lote/C150fi1MewG.mp4`
@@ -596,7 +658,7 @@ Estudios: [[1 REFERENCIAS/Analizadas por Claude/2026-11-07 referencias lote 6887
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/lote/Dc5ujYxM4wV.mp4`
 - [Video by ericmentorfitness](https://www.instagram.com/reel/DcBsbnMM8Cf/?stkn=MXZxZGxydzJ5enRuMQ==) — @ericmentorfitness
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/lote/DcBsbnMM8Cf.mp4`
-  - Estudiado en: [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/como-editar-para-el-usuario|como-editar-para-el-usuario]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/reparto-de-trabajo-por-cliente|reparto-de-trabajo-por-cliente]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/notas/MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)|MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/skills/clientes/SKILL|clientes/SKILL]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/fichas/ERIC YOUTUBE (ericmentorfitness)/FICHA|FICHA]]
+  - Estudiado en: [[7 TRABAJOS EN CURSO/Portafolio Luis · INVESTIGACIÓN|Portafolio Luis · INVESTIGACIÓN]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/como-editar-para-el-usuario|como-editar-para-el-usuario]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/reparto-de-trabajo-por-cliente|reparto-de-trabajo-por-cliente]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/notas/MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)|MANUAL COMPLETO DE EDICIÓN - Claude (2026-11-06)]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/skills/clientes/SKILL|clientes/SKILL]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/fichas/ERIC YOUTUBE (ericmentorfitness)/FICHA|FICHA]]
 - [Post by eddiecumberbatch](https://www.instagram.com/p/DcJplTVjBcA/?stkn=MXM1MHpqdGtlYjg5Mw==) — @eddiecumberbatch
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/lote/DcJplTVjBcA`
 - [Video by juradonegocios](https://www.instagram.com/reel/DcMDEG6gEJ1/?stkn=d3YyYmZkN3IzcGY4) — @juradonegocios
@@ -828,6 +890,24 @@ Estudios: `~/.claude/projects/-Users-luiyi/memory/MEMORY.md` · `~/.claude/proje
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Analizadas por Claude/sproject/v/r15.mp4`
   - Estudiado en: [[1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/LEEME|2026-11-14 estilo minimal podcast/LEEME]] · [[8 BIBLIOTECA DE ESTILOS/10 Podcast minimal (Dope Motions)|10 Podcast minimal (Dope Motions)]]
 
+## Joseph · proyecto AE (Dope Motions)
+
+Estudios: `~/.claude/projects/-Users-luiyi/memory/catalogo-formatos-trials.md` · `~/.claude/projects/-Users-luiyi/memory/como-editar-para-el-usuario.md` · `~/.claude/projects/-Users-luiyi/memory/espacio-de-trabajo-edicion.md` · `~/.claude/skills/content-engine/SKILL.md` · `~/.claude/skills/council/SKILL.md` · `~/.claude/skills/earshot/SKILL.md` · `~/.claude/skills/figma/SKILL.md` · `~/.claude/skills/graphify/SKILL.md` · `~/.claude/skills/graphify/references/add-watch.md` · `~/.claude/skills/graphify/references/exports.md` · `~/.claude/skills/graphify/references/extraction-spec.md` · `~/.claude/skills/graphify/references/hooks.md` · `~/.claude/skills/graphify/references/query.md` · `~/.claude/skills/graphify/references/transcribe.md` · `~/.claude/skills/graphify/references/update.md`
+
+- **josephfin**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/josephfin.mov`
+- **123**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/(Footage)/123.mp4`
+- **AQPuliOzZR9F_Xl8HhHFqYReuobsIP1Ty_fqpZzCjQS7nL3LxGST41ZMzOFtBa5kTRy_ujmP7rqekfcYPgQemBON**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/(Footage)/AQPuliOzZR9F_Xl8HhHFqYReuobsIP1Ty_fqpZzCjQS7nL3LxGST41ZMzOFtBa5kTRy_ujmP7rqekfcYPgQemBON.mp4`
+- **[4K] Butterflies Green Screen (2160p_30fps_AV1-128kbit_AAC)**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/(Footage)/[4K] Butterflies Green Screen (2160p_30fps_AV1-128kbit_AAC).mp4`
+- **before**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/(Footage)/before.mp4`
+  - Estudiado en: `~/.claude/projects/-Users-luiyi/memory/catalogo-formatos-trials.md` · `~/.claude/projects/-Users-luiyi/memory/como-editar-para-el-usuario.md` · `~/.claude/projects/-Users-luiyi/memory/espacio-de-trabajo-edicion.md` · `~/.claude/skills/content-engine/SKILL.md` · `~/.claude/skills/council/SKILL.md` · `~/.claude/skills/earshot/SKILL.md` · `~/.claude/skills/figma/SKILL.md` · `~/.claude/skills/graphify/SKILL.md` · `~/.claude/skills/graphify/references/add-watch.md` · `~/.claude/skills/graphify/references/exports.md` · `~/.claude/skills/graphify/references/extraction-spec.md` · `~/.claude/skills/graphify/references/hooks.md`
+- **raw short**
+  - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/Joseph · proyecto AE (Dope Motions)/ae folder/(Footage)/raw short.mp4`
+
 ## Tuyas
 
 Estudios: `~/.claude/projects/-Users-luiyi/memory/catalogo-formatos-trials.md` · [[1 REFERENCIAS/Analizadas por Claude/2026-11-08 jordan referencia principal/LEEME|2026-11-08 jordan referencia principal/LEEME]] · [[10 BIBLIOTECA DE FORMATOS/COMPARACIONES RÁPIDAS|COMPARACIONES RÁPIDAS]] · [[8 BIBLIOTECA DE ESTILOS/09 Subtítulos Jordan Belfort|09 Subtítulos Jordan Belfort]] · [[9 ARCHIVO (no se carga)/2026-11-06 Eric y Natalia (clientes antiguos)/copias originales/memoria/catalogo-formatos-trials|catalogo-formatos-trials]]
@@ -919,7 +999,7 @@ Estudios: `~/.claude/projects/-Users-luiyi/memory/espacio-de-trabajo-edicion.md`
 
 ## favoritas
 
-Estudios: `~/.claude/projects/-Users-luiyi-EDICION/memory/gustos-luis-correcciones-alvaro.md` · [[1 REFERENCIAS/Analizadas por Claude/2026-11-16 Miro pieza a pieza/favoritas/LEEME|favoritas/LEEME]] · [[11 BANCO DE CRITERIO/BANCO|BANCO]] · [[7 TRABAJOS EN CURSO/Alumnos Trainer10x · Álvaro Cabrera ESTADO (15-11)|Alumnos Trainer10x · Álvaro Cabrera ESTADO (15-11)]]
+Estudios: `~/.claude/projects/-Users-luiyi-EDICION/memory/MEMORY.md` · `~/.claude/projects/-Users-luiyi-EDICION/memory/gustos-luis-correcciones-alvaro.md` · `~/.claude/projects/-Users-luiyi-EDICION/memory/margenes-instagram-y-subtitulos.md` · `~/.claude/projects/-Users-luiyi-EDICION/memory/repo-segundo-cerebro-github.md` · `~/.claude/skills/lote-alumnos/SKILL.md` · [[1 REFERENCIAS/Analizadas por Claude/2026-11-16 Miro pieza a pieza/favoritas/LEEME|favoritas/LEEME]] · [[11 BANCO DE CRITERIO/BANCO|BANCO]] · [[4 ENTRENAMIENTO/ECC · qué se instaló y cómo usarlo|ECC · qué se instaló y cómo usarlo]] · [[4 ENTRENAMIENTO/Estilo de edición · reglas aprobadas|Estilo de edición · reglas aprobadas]] · [[4 ENTRENAMIENTO/PROPUESTAS DE REGLAS|PROPUESTAS DE REGLAS]] · [[7 TRABAJOS EN CURSO/Alumnos Trainer10x · Álvaro Cabrera ESTADO (15-11)|Alumnos Trainer10x · Álvaro Cabrera ESTADO (15-11)]]
 
 - **If you lost muscle after a training break, here’s exactly what to do to get it back as qui**
   - PC: `~/EDICION/0 CLAUDE EDITOR/1 REFERENCIAS/favoritas/If you lost muscle after a training break, here’s exactly what to do to get it back as quickly a.mp4`

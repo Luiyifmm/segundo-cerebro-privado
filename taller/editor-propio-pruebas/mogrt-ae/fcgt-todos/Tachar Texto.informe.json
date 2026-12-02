@@ -1,0 +1,16 @@
+{
+ "mogrt": "Tachar Texto",
+ "convertido": [
+  "«I»: entrada/salida → opacidad con retención",
+  "capa de texto «I» (Poppins Medium)",
+  "«tachar»: entrada/salida → opacidad con retención",
+  "Relleno → color de la capa",
+  "capa de texto «tachar» (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [
+  "«I»: desenfoque de movimiento no soportado",
+  "«tachar»: desenfoque de movimiento no soportado",
+  "efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado"
+ ],
+ "completo": false
+}

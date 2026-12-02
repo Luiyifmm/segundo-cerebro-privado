@@ -1,0 +1,1208 @@
+[
+{
+"texto": "A",
+"inicio": 0.082,
+"fin": 0.122,
+"score": 0.985
+},
+{
+"texto": "Ferrari",
+"inicio": 0.182,
+"fin": 0.702,
+"score": 0.817
+},
+{
+"texto": "with",
+"inicio": 0.722,
+"fin": 0.842,
+"score": 0.765
+},
+{
+"texto": "one",
+"inicio": 0.982,
+"fin": 1.122,
+"score": 0.873
+},
+{
+"texto": "gear",
+"inicio": 1.182,
+"fin": 1.422,
+"score": 0.899
+},
+{
+"texto": "is",
+"inicio": 1.482,
+"fin": 1.562,
+"score": 0.77
+},
+{
+"texto": "an",
+"inicio": 1.602,
+"fin": 1.642,
+"score": 0.994
+},
+{
+"texto": "extremely",
+"inicio": 1.723,
+"fin": 2.303,
+"score": 0.9
+},
+{
+"texto": "expensive",
+"inicio": 2.423,
+"fin": 2.943,
+"score": 0.897
+},
+{
+"texto": "problem.",
+"inicio": 2.983,
+"fin": 3.383,
+"score": 0.821
+},
+{
+"texto": "So",
+"inicio": 3.543,
+"fin": 3.703,
+"score": 0.896
+},
+{
+"texto": "is",
+"inicio": 3.763,
+"fin": 3.863,
+"score": 0.689
+},
+{
+"texto": "an",
+"inicio": 3.883,
+"fin": 3.943,
+"score": 0.74
+},
+{
+"texto": "athlete",
+"inicio": 4.023,
+"fin": 4.343,
+"score": 0.919
+},
+{
+"texto": "who",
+"inicio": 4.383,
+"fin": 4.503,
+"score": 0.687
+},
+{
+"texto": "can",
+"inicio": 4.523,
+"fin": 4.623,
+"score": 0.924
+},
+{
+"texto": "only",
+"inicio": 4.643,
+"fin": 4.823,
+"score": 0.798
+},
+{
+"texto": "get",
+"inicio": 4.863,
+"fin": 4.963,
+"score": 0.827
+},
+{
+"texto": "more",
+"inicio": 5.003,
+"fin": 5.164,
+"score": 0.869
+},
+{
+"texto": "fired",
+"inicio": 5.224,
+"fin": 5.504,
+"score": 0.913
+},
+{
+"texto": "up.",
+"inicio": 5.584,
+"fin": 5.664,
+"score": 0.703
+},
+{
+"texto": "You",
+"inicio": 5.704,
+"fin": 5.864,
+"score": 0.83
+},
+{
+"texto": "sprint,",
+"inicio": 5.944,
+"fin": 6.304,
+"score": 0.81
+},
+{
+"texto": "you",
+"inicio": 6.484,
+"fin": 6.624,
+"score": 0.994
+},
+{
+"texto": "collide,",
+"inicio": 6.664,
+"fin": 7.164,
+"score": 0.84
+},
+{
+"texto": "you",
+"inicio": 7.204,
+"fin": 7.364,
+"score": 0.877
+},
+{
+"texto": "fight",
+"inicio": 7.404,
+"fin": 7.624,
+"score": 0.809
+},
+{
+"texto": "for",
+"inicio": 7.644,
+"fin": 7.784,
+"score": 0.74
+},
+{
+"texto": "position,",
+"inicio": 7.824,
+"fin": 8.324,
+"score": 0.883
+},
+{
+"texto": "then",
+"inicio": 8.425,
+"fin": 8.545,
+"score": 0.891
+},
+{
+"texto": "the",
+"inicio": 8.585,
+"fin": 8.645,
+"score": 0.992
+},
+{
+"texto": "whistle",
+"inicio": 8.685,
+"fin": 8.965,
+"score": 0.843
+},
+{
+"texto": "blows",
+"inicio": 8.985,
+"fin": 9.305,
+"score": 0.87
+},
+{
+"texto": "and",
+"inicio": 9.485,
+"fin": 9.585,
+"score": 0.749
+},
+{
+"texto": "execute",
+"inicio": 9.685,
+"fin": 10.125,
+"score": 0.826
+},
+{
+"texto": "something",
+"inicio": 10.205,
+"fin": 10.465,
+"score": 0.851
+},
+{
+"texto": "that",
+"inicio": 10.505,
+"fin": 10.605,
+"score": 0.877
+},
+{
+"texto": "requires",
+"inicio": 10.665,
+"fin": 11.065,
+"score": 0.828
+},
+{
+"texto": "precision.",
+"inicio": 11.125,
+"fin": 11.525,
+"score": 0.892
+},
+{
+"texto": "Basketball",
+"inicio": 11.545,
+"fin": 11.926,
+"score": 0.549
+},
+{
+"texto": "gives",
+"inicio": 11.966,
+"fin": 12.106,
+"score": 0.81
+},
+{
+"texto": "you",
+"inicio": 12.126,
+"fin": 12.226,
+"score": 0.671
+},
+{
+"texto": "a",
+"inicio": 12.246,
+"fin": 12.266,
+"score": 0.964
+},
+{
+"texto": "free",
+"inicio": 12.306,
+"fin": 12.466,
+"score": 0.859
+},
+{
+"texto": "throw,",
+"inicio": 12.486,
+"fin": 12.706,
+"score": 0.577
+},
+{
+"texto": "golf",
+"inicio": 12.766,
+"fin": 13.006,
+"score": 0.825
+},
+{
+"texto": "gives",
+"inicio": 13.046,
+"fin": 13.206,
+"score": 0.865
+},
+{
+"texto": "you",
+"inicio": 13.226,
+"fin": 13.346,
+"score": 0.82
+},
+{
+"texto": "a",
+"inicio": 13.386,
+"fin": 13.426,
+"score": 0.504
+},
+{
+"texto": "putt,",
+"inicio": 13.466,
+"fin": 13.826,
+"score": 0.517
+},
+{
+"texto": "business",
+"inicio": 13.846,
+"fin": 14.146,
+"score": 0.914
+},
+{
+"texto": "gives",
+"inicio": 14.186,
+"fin": 14.306,
+"score": 0.999
+},
+{
+"texto": "you",
+"inicio": 14.346,
+"fin": 14.406,
+"score": 0.997
+},
+{
+"texto": "a",
+"inicio": 14.426,
+"fin": 14.446,
+"score": 0.926
+},
+{
+"texto": "question",
+"inicio": 14.486,
+"fin": 14.786,
+"score": 0.892
+},
+{
+"texto": "from",
+"inicio": 14.806,
+"fin": 14.906,
+"score": 0.962
+},
+{
+"texto": "the",
+"inicio": 14.926,
+"fin": 15.006,
+"score": 0.832
+},
+{
+"texto": "person",
+"inicio": 15.046,
+"fin": 15.367,
+"score": 0.928
+},
+{
+"texto": "holding",
+"inicio": 15.407,
+"fin": 15.687,
+"score": 0.669
+},
+{
+"texto": "the",
+"inicio": 15.727,
+"fin": 15.807,
+"score": 0.826
+},
+{
+"texto": "check.",
+"inicio": 15.847,
+"fin": 16.087,
+"score": 0.789
+},
+{
+"texto": "The",
+"inicio": 16.107,
+"fin": 16.207,
+"score": 0.747
+},
+{
+"texto": "demand",
+"inicio": 16.227,
+"fin": 16.567,
+"score": 0.722
+},
+{
+"texto": "changes,",
+"inicio": 16.627,
+"fin": 17.047,
+"score": 0.858
+},
+{
+"texto": "can",
+"inicio": 17.107,
+"fin": 17.367,
+"score": 0.894
+},
+{
+"texto": "you",
+"inicio": 17.407,
+"fin": 17.547,
+"score": 0.813
+},
+{
+"texto": "change",
+"inicio": 17.587,
+"fin": 17.867,
+"score": 0.874
+},
+{
+"texto": "with",
+"inicio": 17.907,
+"fin": 18.087,
+"score": 0.759
+},
+{
+"texto": "it?",
+"inicio": 18.127,
+"fin": 18.187,
+"score": 0.934
+},
+{
+"texto": "This",
+"inicio": 18.227,
+"fin": 18.407,
+"score": 0.875
+},
+{
+"texto": "is",
+"inicio": 18.508,
+"fin": 18.588,
+"score": 0.739
+},
+{
+"texto": "why",
+"inicio": 18.668,
+"fin": 18.928,
+"score": 0.874
+},
+{
+"texto": "it",
+"inicio": 19.028,
+"fin": 19.088,
+"score": 0.905
+},
+{
+"texto": "is",
+"inicio": 19.188,
+"fin": 19.288,
+"score": 0.562
+},
+{
+"texto": "mission",
+"inicio": 19.368,
+"fin": 19.728,
+"score": 0.975
+},
+{
+"texto": "critical",
+"inicio": 19.808,
+"fin": 20.288,
+"score": 0.922
+},
+{
+"texto": "that",
+"inicio": 20.328,
+"fin": 20.468,
+"score": 0.808
+},
+{
+"texto": "you",
+"inicio": 20.508,
+"fin": 20.688,
+"score": 0.75
+},
+{
+"texto": "train",
+"inicio": 20.728,
+"fin": 21.008,
+"score": 0.766
+},
+{
+"texto": "your",
+"inicio": 21.028,
+"fin": 21.188,
+"score": 0.894
+},
+{
+"texto": "psycho",
+"inicio": 21.248,
+"fin": 21.668,
+"score": 0.778
+},
+{
+"texto": "motor",
+"inicio": 21.728,
+"fin": 22.029,
+"score": 0.923
+},
+{
+"texto": "system.",
+"inicio": 22.089,
+"fin": 22.509,
+"score": 0.901
+},
+{
+"texto": "Finish",
+"inicio": 22.649,
+"fin": 22.869,
+"score": 0.865
+},
+{
+"texto": "your",
+"inicio": 22.889,
+"fin": 22.969,
+"score": 0.012
+},
+{
+"texto": "demanding",
+"inicio": 22.989,
+"fin": 23.309,
+"score": 0.747
+},
+{
+"texto": "drill.",
+"inicio": 23.329,
+"fin": 23.589,
+"score": 0.804
+},
+{
+"texto": "Let",
+"inicio": 23.649,
+"fin": 23.809,
+"score": 0.705
+},
+{
+"texto": "the",
+"inicio": 23.829,
+"fin": 23.909,
+"score": 0.84
+},
+{
+"texto": "hard",
+"inicio": 23.949,
+"fin": 24.109,
+"score": 0.813
+},
+{
+"texto": "breathing",
+"inicio": 24.129,
+"fin": 24.429,
+"score": 0.839
+},
+{
+"texto": "settle.",
+"inicio": 24.469,
+"fin": 24.729,
+"score": 0.94
+},
+{
+"texto": "This",
+"inicio": 24.769,
+"fin": 24.909,
+"score": 0.996
+},
+{
+"texto": "is",
+"inicio": 24.969,
+"fin": 25.029,
+"score": 0.867
+},
+{
+"texto": "what",
+"inicio": 25.069,
+"fin": 25.189,
+"score": 0.872
+},
+{
+"texto": "I",
+"inicio": 25.209,
+"fin": 25.25,
+"score": 0.515
+},
+{
+"texto": "want",
+"inicio": 25.31,
+"fin": 25.43,
+"score": 0.784
+},
+{
+"texto": "you",
+"inicio": 25.47,
+"fin": 25.55,
+"score": 0.908
+},
+{
+"texto": "to",
+"inicio": 25.57,
+"fin": 25.63,
+"score": 0.734
+},
+{
+"texto": "do.",
+"inicio": 25.67,
+"fin": 25.79,
+"score": 0.973
+},
+{
+"texto": "I",
+"inicio": 25.87,
+"fin": 25.93,
+"score": 0.984
+},
+{
+"texto": "want",
+"inicio": 25.99,
+"fin": 26.15,
+"score": 0.749
+},
+{
+"texto": "you",
+"inicio": 26.17,
+"fin": 26.27,
+"score": 0.809
+},
+{
+"texto": "to",
+"inicio": 26.31,
+"fin": 26.35,
+"score": 0.992
+},
+{
+"texto": "really",
+"inicio": 26.43,
+"fin": 26.67,
+"score": 0.912
+},
+{
+"texto": "Focus",
+"inicio": 26.998,
+"fin": 27.378,
+"score": 0.797
+},
+{
+"texto": "on",
+"inicio": 27.618,
+"fin": 27.718,
+"score": 0.98
+},
+{
+"texto": "the",
+"inicio": 27.898,
+"fin": 27.978,
+"score": 0.785
+},
+{
+"texto": "exhale.",
+"inicio": 28.078,
+"fin": 28.418,
+"score": 0.848
+},
+{
+"texto": "This",
+"inicio": 28.438,
+"fin": 28.538,
+"score": 0.932
+},
+{
+"texto": "is",
+"inicio": 28.599,
+"fin": 28.659,
+"score": 0.762
+},
+{
+"texto": "something",
+"inicio": 28.679,
+"fin": 28.899,
+"score": 0.965
+},
+{
+"texto": "I",
+"inicio": 28.919,
+"fin": 28.939,
+"score": 0.0
+},
+{
+"texto": "learned",
+"inicio": 28.959,
+"fin": 29.099,
+"score": 0.0
+},
+{
+"texto": "from",
+"inicio": 29.119,
+"fin": 29.219,
+"score": 0.941
+},
+{
+"texto": "Hicks",
+"inicio": 29.239,
+"fin": 29.419,
+"score": 0.73
+},
+{
+"texto": "and",
+"inicio": 29.439,
+"fin": 29.519,
+"score": 0.527
+},
+{
+"texto": "Gracie.",
+"inicio": 29.539,
+"fin": 29.839,
+"score": 0.626
+},
+{
+"texto": "When",
+"inicio": 29.879,
+"fin": 29.999,
+"score": 0.999
+},
+{
+"texto": "we",
+"inicio": 30.039,
+"fin": 30.139,
+"score": 0.878
+},
+{
+"texto": "are",
+"inicio": 30.159,
+"fin": 30.259,
+"score": 0.717
+},
+{
+"texto": "competing",
+"inicio": 30.299,
+"fin": 30.699,
+"score": 0.857
+},
+{
+"texto": "and",
+"inicio": 30.739,
+"fin": 30.819,
+"score": 0.864
+},
+{
+"texto": "performing",
+"inicio": 30.859,
+"fin": 31.279,
+"score": 0.932
+},
+{
+"texto": "at",
+"inicio": 31.319,
+"fin": 31.379,
+"score": 0.749
+},
+{
+"texto": "the",
+"inicio": 31.439,
+"fin": 31.519,
+"score": 0.982
+},
+{
+"texto": "highest",
+"inicio": 31.579,
+"fin": 31.9,
+"score": 0.727
+},
+{
+"texto": "level,",
+"inicio": 31.98,
+"fin": 32.24,
+"score": 0.876
+},
+{
+"texto": "we're",
+"inicio": 32.28,
+"fin": 32.44,
+"score": 0.752
+},
+{
+"texto": "going",
+"inicio": 32.46,
+"fin": 32.56,
+"score": 0.944
+},
+{
+"texto": "to",
+"inicio": 32.58,
+"fin": 32.64,
+"score": 0.746
+},
+{
+"texto": "inhale",
+"inicio": 32.7,
+"fin": 33.04,
+"score": 0.75
+},
+{
+"texto": "naturally.",
+"inicio": 33.1,
+"fin": 33.52,
+"score": 0.816
+},
+{
+"texto": "That's",
+"inicio": 33.54,
+"fin": 33.72,
+"score": 0.826
+},
+{
+"texto": "part",
+"inicio": 33.74,
+"fin": 33.88,
+"score": 0.903
+},
+{
+"texto": "of",
+"inicio": 33.92,
+"fin": 33.96,
+"score": 0.986
+},
+{
+"texto": "the",
+"inicio": 33.98,
+"fin": 34.04,
+"score": 0.988
+},
+{
+"texto": "body's",
+"inicio": 34.08,
+"fin": 34.4,
+"score": 0.902
+},
+{
+"texto": "fight-or-flight",
+"inicio": 34.52,
+"fin": 35.081,
+"score": 0.78
+},
+{
+"texto": "response.",
+"inicio": 35.121,
+"fin": 35.561,
+"score": 0.775
+},
+{
+"texto": "You",
+"inicio": 35.641,
+"fin": 35.801,
+"score": 0.905
+},
+{
+"texto": "need",
+"inicio": 35.841,
+"fin": 36.021,
+"score": 0.826
+},
+{
+"texto": "to",
+"inicio": 36.041,
+"fin": 36.161,
+"score": 0.587
+},
+{
+"texto": "remember",
+"inicio": 36.201,
+"fin": 36.501,
+"score": 0.88
+},
+{
+"texto": "to",
+"inicio": 36.541,
+"fin": 36.601,
+"score": 0.737
+},
+{
+"texto": "exhale.",
+"inicio": 36.781,
+"fin": 37.341,
+"score": 0.865
+},
+{
+"texto": "And",
+"inicio": 37.461,
+"fin": 37.541,
+"score": 0.897
+},
+{
+"texto": "when",
+"inicio": 37.561,
+"fin": 37.721,
+"score": 0.533
+},
+{
+"texto": "doing",
+"inicio": 37.761,
+"fin": 37.981,
+"score": 0.858
+},
+{
+"texto": "this,",
+"inicio": 38.021,
+"fin": 38.201,
+"score": 0.923
+},
+{
+"texto": "it's",
+"inicio": 38.262,
+"fin": 38.362,
+"score": 0.96
+},
+{
+"texto": "going",
+"inicio": 38.402,
+"fin": 38.522,
+"score": 0.871
+},
+{
+"texto": "to",
+"inicio": 38.542,
+"fin": 38.582,
+"score": 0.952
+},
+{
+"texto": "maximize",
+"inicio": 38.622,
+"fin": 39.202,
+"score": 0.819
+},
+{
+"texto": "your",
+"inicio": 39.222,
+"fin": 39.362,
+"score": 0.983
+},
+{
+"texto": "conditioning,",
+"inicio": 39.382,
+"fin": 40.042,
+"score": 0.919
+},
+{
+"texto": "your",
+"inicio": 40.182,
+"fin": 40.342,
+"score": 0.769
+},
+{
+"texto": "brain",
+"inicio": 40.362,
+"fin": 40.642,
+"score": 0.635
+},
+{
+"texto": "processing",
+"inicio": 40.702,
+"fin": 41.322,
+"score": 0.884
+},
+{
+"texto": "speed,",
+"inicio": 41.402,
+"fin": 41.743,
+"score": 0.947
+},
+{
+"texto": "and",
+"inicio": 41.903,
+"fin": 41.983,
+"score": 0.909
+},
+{
+"texto": "your",
+"inicio": 42.003,
+"fin": 42.143,
+"score": 0.846
+},
+{
+"texto": "ability",
+"inicio": 42.183,
+"fin": 42.583,
+"score": 0.954
+},
+{
+"texto": "to",
+"inicio": 42.643,
+"fin": 42.743,
+"score": 0.885
+},
+{
+"texto": "turn",
+"inicio": 42.783,
+"fin": 43.003,
+"score": 0.786
+},
+{
+"texto": "the",
+"inicio": 43.043,
+"fin": 43.143,
+"score": 0.713
+},
+{
+"texto": "switch",
+"inicio": 43.183,
+"fin": 43.463,
+"score": 0.86
+},
+{
+"texto": "back",
+"inicio": 43.503,
+"fin": 43.723,
+"score": 0.947
+},
+{
+"texto": "on",
+"inicio": 43.943,
+"fin": 44.063,
+"score": 0.684
+},
+{
+"texto": "when",
+"inicio": 44.143,
+"fin": 44.383,
+"score": 0.879
+},
+{
+"texto": "the",
+"inicio": 44.503,
+"fin": 44.724,
+"score": 0.978
+},
+{
+"texto": "intensity",
+"inicio": 44.904,
+"fin": 45.464,
+"score": 0.969
+},
+{
+"texto": "reboots.",
+"inicio": 45.544,
+"fin": 46.044,
+"score": 0.919
+},
+{
+"texto": "You",
+"inicio": 46.184,
+"fin": 46.284,
+"score": 0.827
+},
+{
+"texto": "already",
+"inicio": 46.304,
+"fin": 46.504,
+"score": 0.454
+},
+{
+"texto": "know",
+"inicio": 46.524,
+"fin": 46.644,
+"score": 0.837
+},
+{
+"texto": "how",
+"inicio": 46.684,
+"fin": 46.764,
+"score": 0.848
+},
+{
+"texto": "to",
+"inicio": 46.784,
+"fin": 46.844,
+"score": 0.743
+},
+{
+"texto": "turn",
+"inicio": 46.884,
+"fin": 47.044,
+"score": 0.734
+},
+{
+"texto": "the",
+"inicio": 47.064,
+"fin": 47.124,
+"score": 0.971
+},
+{
+"texto": "intensity",
+"inicio": 47.164,
+"fin": 47.684,
+"score": 0.884
+},
+{
+"texto": "up.",
+"inicio": 47.804,
+"fin": 47.884,
+"score": 0.983
+},
+{
+"texto": "Now",
+"inicio": 48.305,
+"fin": 48.485,
+"score": 0.834
+},
+{
+"texto": "it's",
+"inicio": 48.585,
+"fin": 48.705,
+"score": 0.816
+},
+{
+"texto": "trained",
+"inicio": 48.745,
+"fin": 48.965,
+"score": 0.552
+},
+{
+"texto": "to",
+"inicio": 49.005,
+"fin": 49.085,
+"score": 0.884
+},
+{
+"texto": "turn",
+"inicio": 49.125,
+"fin": 49.285,
+"score": 0.795
+},
+{
+"texto": "it",
+"inicio": 49.305,
+"fin": 49.365,
+"score": 0.708
+},
+{
+"texto": "down.",
+"inicio": 49.465,
+"fin": 49.805,
+"score": 0.917
+},
+{
+"texto": "So",
+"inicio": 50.025,
+"fin": 50.145,
+"score": 0.847
+},
+{
+"texto": "when",
+"inicio": 50.165,
+"fin": 50.285,
+"score": 0.893
+},
+{
+"texto": "it",
+"inicio": 50.325,
+"fin": 50.385,
+"score": 0.776
+},
+{
+"texto": "goes",
+"inicio": 50.445,
+"fin": 50.685,
+"score": 0.754
+},
+{
+"texto": "back",
+"inicio": 50.725,
+"fin": 50.945,
+"score": 0.874
+},
+{
+"texto": "up,",
+"inicio": 51.085,
+"fin": 51.146,
+"score": 0.967
+},
+{
+"texto": "it",
+"inicio": 51.366,
+"fin": 51.426,
+"score": 0.944
+},
+{
+"texto": "goes",
+"inicio": 51.466,
+"fin": 51.626,
+"score": 0.845
+},
+{
+"texto": "higher",
+"inicio": 51.666,
+"fin": 51.866,
+"score": 0.782
+},
+{
+"texto": "than",
+"inicio": 51.906,
+"fin": 52.006,
+"score": 0.998
+},
+{
+"texto": "ever",
+"inicio": 52.066,
+"fin": 52.206,
+"score": 0.628
+},
+{
+"texto": "before.",
+"inicio": 52.246,
+"fin": 52.546,
+"score": 0.935
+}
+]

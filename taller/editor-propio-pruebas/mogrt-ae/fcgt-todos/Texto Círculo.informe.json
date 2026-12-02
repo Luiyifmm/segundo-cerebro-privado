@@ -1,0 +1,17 @@
+{
+ "mogrt": "Texto Círculo",
+ "convertido": [
+  "animador «Animación 1» (position, opacity, blur)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «word» (Sequel Sans Light Disp)"
+ ],
+ "no_convertido": [
+  "fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "capa shape «Shape Layer 1» no soportada",
+  "capas 3D: se tratan como 2D"
+ ],
+ "completo": false
+}

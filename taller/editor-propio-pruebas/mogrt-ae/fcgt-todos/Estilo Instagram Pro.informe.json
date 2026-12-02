@@ -1,0 +1,21 @@
+{
+ "mogrt": "Estilo Instagram Pro",
+ "convertido": [
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "animador «Animator 2» (tracking)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «this is how to» (Shadows Into Light Regular)",
+  "«pro style»: entrada/salida → opacidad con retención",
+  "capa de texto «pro style» (Shadows Into Light Regular)",
+  "animador «Animator 1» (tracking)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Crea un» (Balboa ExtraCondensed)"
+ ],
+ "no_convertido": [
+  "«Crea un»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto Transformar (ADBE Geometry2) no soportado"
+ ],
+ "completo": false
+}

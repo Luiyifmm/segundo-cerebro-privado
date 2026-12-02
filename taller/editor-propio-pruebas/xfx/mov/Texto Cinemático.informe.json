@@ -1,0 +1,15 @@
+{
+ "mogrt": "Texto Cinemático",
+ "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Cinemático.aep",
+ "textos": [
+  "Editor",
+  "XTrainer"
+ ],
+ "perdidas": [
+  "Cinematic Text: 'Texto 2': More Options are not imported",
+  "Cinematic Text: 'Cinemático': More Options are not imported"
+ ],
+ "fuentesQueFaltan": [
+  "Inter18pt-Bold"
+ ]
+}

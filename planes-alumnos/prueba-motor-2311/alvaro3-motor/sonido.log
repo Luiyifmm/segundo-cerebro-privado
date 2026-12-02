@@ -1,0 +1,41 @@
+> /Users/luiyi/Videos-Remotion/herramientas/entornos/whisperx/bin/python /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/reel_alumno.py /Users/luiyi/EDICION/3 PROYECTOS/Alum
+33 eventos
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/from_cues.py /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/alvaro3-motor/eventos.json --video /private/tmp/claude-50
+checking the cue list against the picture (frame analysis of the render) ...
+sync: 67% of the declared wipes and hits sit on a picture change (median offset -17 ms): the list belongs to this render
+NOTE: could not hear the synthesized layer in the render's audio (a music or voice bed can hide a quiet one). A project that keeps a typed event list usually synthesizes from it, so assume it is there unless you know the render was made without it: stems, the project's own voice and music files (--base-audio), or a render without the synthesized layer.
+33 cues from 33 events (0 dropped from runs faster than 14/s, 0 fused)
+declared 33 events: 33 voiced, 0 silent (kinds with no mapping or no sound), 0 thinned
+routed: whoosh=8, pop=8, click=7, hit=6, riser=3, magic=1
+routes: click -> library:click, hit -> library:hit, magic -> library:chime, pop -> library:pop, riser -> library:riser, whoosh -> library:whoosh
+picture moments with no sound within 150 ms (1), look at their frames:
+    12.47s  burst   strength 0.76  
+-> /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/cues.json
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/mix.py /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/cues.json --out /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/vide
+level: 10 cue(s) brought to the perceived level of their role (equal peak is not equal loudness; largest +6.0 dB at 0.05s; --no-level-roles keeps the peaks equal)
+SFX under speech (normal): 6.7 dB off the SFX energy on average over the whole film (mean power, not gated)
+cues: 33 (33 library, 0 uisfx), 33 distinct files
+video: /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx.mp4
+sfx track: /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx_sfx_track.wav (before the master gain; for analysis and for stacking under your own mix)
+loudness: sfx -28.5 LUFS, final -15.7 LUFS, true peak -4.1 dBTP
+report: /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx_cue_report.md
+resolved cues: /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx_resolved_cues.json   (use this one with verify.py, review.py and critique.py)
+ian sound is -10 dB under the original, weakest at 25.59s, 30.80s: raise gain_db there (sheet.py gain --db +N --between A B) and render with --no-match-layer: the layer match keeps the whole layer at the loudness of the sound it replaces and takes back a raise that is made on every cue
+
+Listen to these 3 moments, on headphones and then once on a phone speaker. This script cannot hear: they are the places where the numbers above are least certain, and none of them says that it sounds good:
+  1.    0.05s  'hit': brought 6 dB up to the perceived level of its role; also 'whoosh' at 0.00s: the first sound of the film: the hook. Listen for: a thin recording lifted that far can turn harsh: is it clean? / does it land with the picture at once, and is it clearly there under the music or the voice?
+  2.   25.01s  'hit x0.80': the highest peak of the film (-4 dBFS before the master); also '' at 24.90s: the busiest two seconds (6 sounds). Listen for: is it big without hurting on headphones, and does the music under it pump? / is every sound still distinct, or does it turn to mud?
+  3.   30.80s  'riser': its attack was moved 350 ms so that it lands on the moment. Listen for: does the lead-in still read as part of the sound?
+  (--listen-out FILE.wav cuts them into one file of the film's own sound)
+
+Still to judge by eye on review.png: character fit (each sound suits its picture), cleanliness (no mud in the low end under music/voice, nothing masks speech), taste (designed, not sprayed on).
+
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx.mp4 -vn -ar 48000 -ac 2 /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mezcla_sin_musica.w
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx.mp4 -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mezcla_sin_musica.wav -map 0:v -map 
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/salida/Álvaro Cabrera/PRUEBA motor - alvaro3-motor - motor lote (sin música).mp4 -14.0 LUFS
+> ffmpeg -v error -nostdin -y -stream_loop -1 -ss 0 -t 33.064 -i /Users/luiyi/Proyectos/amin/sala-edicion/public/lib/musica/phoenix-1901-instrumental-hq.mp3 -af anull,afade=t=in:d=0.15,afade=t=out:st=32
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mus_0.wav -af volume=-4.50dB,adelay=0|0 /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mus_0.wav.g.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mus_0.wav.g.wav -t 33.064 /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mus_cruda.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mezcla_sin_musica.wav -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mus_cruda.wav -i /private/tmp/cl
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/sfx/video_sfx.mp4 -i /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/mezcla_con_musica.wav -map 0:v -map 
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/salida/Álvaro Cabrera/PRUEBA motor - alvaro3-motor - motor lote (música).mp4 -14.0 LUFS

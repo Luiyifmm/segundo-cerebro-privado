@@ -1,0 +1,25 @@
+{
+ "mogrt": "Error Highlight",
+ "convertido": [
+  "«I»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (scale)",
+  "animador «Animator 2» (opacity)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «I» (Poppins Light)",
+  "«highlight»: entrada/salida → opacidad con retención",
+  "animador «Animación 1» (position, opacity, blur)",
+  "capa de texto «highlight» (Sequel Sans Light Disp)",
+  "capa de texto «error» (Alex Brush Regular)"
+ ],
+ "no_convertido": [
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «I»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp",
+  "efecto Resplandor en «highlight»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Exposición (ADBE Exposure2) no soportado",
+  "efecto Resplandor en «error»: hay varias capas y el efecto de clip las afectaría a todas (omitido)"
+ ],
+ "completo": false
+}

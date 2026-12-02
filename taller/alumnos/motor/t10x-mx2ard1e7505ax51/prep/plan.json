@@ -1,0 +1,224 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.262,
+   "fin": 1.723,
+   "texto": "Esta semana sí, ensalada,",
+   "especial": "ensalada",
+   "dur": 1.541
+  },
+  {
+   "n": 2,
+   "ini": 1.803,
+   "fin": 3.223,
+   "texto": "gimnasio dormir a las 10.",
+   "especial": "dormir",
+   "dur": 3.7009999999999996
+  },
+  {
+   "n": 3,
+   "ini": 5.504,
+   "fin": 6.504,
+   "texto": "Tía, son las 9 y media.",
+   "especial": "media",
+   "dur": 1.1600000000000001
+  },
+  {
+   "n": 4,
+   "ini": 6.664,
+   "fin": 7.064,
+   "texto": "Pizza.",
+   "especial": "Pizza",
+   "dur": 3.0009999999999994
+  },
+  {
+   "n": 5,
+   "ini": 9.665,
+   "fin": 10.065,
+   "texto": "Pizza.",
+   "especial": "Pizza",
+   "dur": 0.6600000000000001
+  },
+  {
+   "n": 6,
+   "ini": 10.325,
+   "fin": 11.726,
+   "texto": "Sí, llevamos dos días perfectos.",
+   "especial": "perfectos",
+   "dur": 3.202
+  },
+  {
+   "n": 7,
+   "ini": 13.527,
+   "fin": 14.927,
+   "texto": "Pues por eso me lo merezco.",
+   "especial": "merezco",
+   "dur": 3.2810000000000006
+  },
+  {
+   "n": 8,
+   "ini": 16.808,
+   "fin": 17.328,
+   "texto": "Ensalada.",
+   "especial": "Ensalada",
+   "dur": 2.219999999999999
+  },
+  {
+   "n": 9,
+   "ini": 19.028,
+   "fin": 19.429,
+   "texto": "Pizza.",
+   "especial": "Pizza",
+   "dur": 2.221
+  },
+  {
+   "n": 10,
+   "ini": 21.249,
+   "fin": 21.869,
+   "texto": "Ensalada.",
+   "especial": "Ensalada",
+   "dur": 2.0410000000000004
+  },
+  {
+   "n": 11,
+   "ini": 23.29,
+   "fin": 23.75,
+   "texto": "Pizza.",
+   "especial": "Pizza",
+   "dur": 6.9559999999999995
+  },
+  {
+   "n": 12,
+   "ini": 30.246,
+   "fin": 31.207,
+   "texto": "ni para ti ni para mi.",
+   "especial": "mi",
+   "dur": 1.3210000000000015
+  },
+  {
+   "n": 13,
+   "ini": 31.567,
+   "fin": 33.309,
+   "texto": "Huevos, verdura del congelador",
+   "especial": "congelador",
+   "dur": 2.1629999999999967
+  },
+  {
+   "n": 14,
+   "ini": 33.73,
+   "fin": 34.31,
+   "texto": "una tostada.",
+   "especial": "tostada",
+   "dur": 0.8200000000000003
+  },
+  {
+   "n": 15,
+   "ini": 34.55,
+   "fin": 35.171,
+   "texto": "10 minutos",
+   "especial": "minutos",
+   "dur": 1.061
+  },
+  {
+   "n": 16,
+   "ini": 35.611,
+   "fin": 35.671,
+   "texto": "y",
+   "especial": "y",
+   "dur": 9.730000000000004
+  },
+  {
+   "n": 17,
+   "ini": 45.341,
+   "fin": 47.503,
+   "texto": "No tienes que elegir entre ser perfecta eras rotodo.",
+   "especial": "rotodo",
+   "dur": 2.3019999999999996
+  },
+  {
+   "n": 18,
+   "ini": 47.643,
+   "fin": 49.145,
+   "texto": "Casi siempre una opción en medio",
+   "especial": "medio",
+   "dur": 2.0219999999999985
+  },
+  {
+   "n": 19,
+   "ini": 49.665,
+   "fin": 50.566,
+   "texto": "te cabe en minutos.",
+   "especial": "minutos",
+   "dur": 0.9209999999999994
+  },
+  {
+   "n": 20,
+   "ini": 50.586,
+   "fin": 51.647,
+   "texto": "¿Cuál eres hoy?",
+   "especial": "eres hoy",
+   "dur": 1.081000000000003
+  },
+  {
+   "n": 21,
+   "ini": 51.667,
+   "fin": 53.109,
+   "texto": "¿La del miércoles del lunes?",
+   "especial": "lunes",
+   "dur": 1.921999999999997
+  },
+  {
+   "n": 22,
+   "ini": 53.589,
+   "fin": 54.09,
+   "texto": "comentarios.",
+   "especial": "comentarios",
+   "dur": 0.5010000000000048
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19F74",
+    "#864827",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Lima · del plano",
+   "c": [
+    "#DFF174",
+    "#788627",
+    "#F2F4E6",
+    "#15160D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17496",
+    "#862741",
+    "#F4E6EA",
+    "#160D10"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

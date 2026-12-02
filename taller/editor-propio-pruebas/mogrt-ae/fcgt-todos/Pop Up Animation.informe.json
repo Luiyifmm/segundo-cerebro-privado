@@ -1,0 +1,15 @@
+{
+ "mogrt": "Pop Up Animation",
+ "convertido": [
+  "selector de expresión «Selector de expresión 1» → rebote inercial por words",
+  "animador «Animación 1» (position, scale, blur)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «pop up animation» (Poppins ExtraBold)"
+ ],
+ "no_convertido": [
+  "expresión en pop up animation › Posición: sin hornear",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)"
+ ],
+ "completo": false
+}

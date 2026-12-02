@@ -1,0 +1,184 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 5.63,
+   "fin": 7.452,
+   "texto": "trabajo los tapas de los demás huelen mejor que",
+   "especial": "huelen mejor",
+   "dur": 1.8420000000000005
+  },
+  {
+   "n": 2,
+   "ini": 7.472,
+   "fin": 8.633,
+   "texto": "el tuyo, quédate.",
+   "especial": "quédate",
+   "dur": 1.8809999999999993
+  },
+  {
+   "n": 3,
+   "ini": 9.353,
+   "fin": 11.115,
+   "texto": "Hoy llevo hazaña de calabacín.",
+   "especial": "calabacín",
+   "dur": 2.362
+  },
+  {
+   "n": 4,
+   "ini": 11.715,
+   "fin": 13.636,
+   "texto": "Los monto siempre igual en tres partes,",
+   "especial": "partes",
+   "dur": 2.5619999999999994
+  },
+  {
+   "n": 5,
+   "ini": 14.277,
+   "fin": 14.917,
+   "texto": "una que llene,",
+   "especial": "llene",
+   "dur": 1.9210000000000012
+  },
+  {
+   "n": 6,
+   "ini": 16.198,
+   "fin": 17.72,
+   "texto": "que sea una base de arroz,",
+   "especial": "arroz",
+   "dur": 3.262999999999998
+  },
+  {
+   "n": 7,
+   "ini": 19.461,
+   "fin": 20.762,
+   "texto": "pasta, patata,",
+   "especial": "patata",
+   "dur": 2.142000000000003
+  },
+  {
+   "n": 8,
+   "ini": 21.603,
+   "fin": 22.363,
+   "texto": "una proteína,",
+   "especial": "proteína",
+   "dur": 1.440999999999999
+  },
+  {
+   "n": 9,
+   "ini": 23.044,
+   "fin": 23.224,
+   "texto": "sea",
+   "especial": "sea",
+   "dur": 1.6609999999999978
+  },
+  {
+   "n": 10,
+   "ini": 24.705,
+   "fin": 26.366,
+   "texto": "pescado, huevo",
+   "especial": "pescado huevo",
+   "dur": 5.024000000000001
+  },
+  {
+   "n": 11,
+   "ini": 29.729,
+   "fin": 30.71,
+   "texto": "la verdura más te",
+   "especial": "verdura más",
+   "dur": 1.9690000000000012
+  },
+  {
+   "n": 12,
+   "ini": 31.698,
+   "fin": 33.32,
+   "texto": "no que te de pena y un taper que",
+   "especial": "taper",
+   "dur": 1.7419999999999973
+  },
+  {
+   "n": 13,
+   "ini": 33.44,
+   "fin": 35.121,
+   "texto": "apetece taper que te comes",
+   "especial": "comes",
+   "dur": 2.3220000000000027
+  },
+  {
+   "n": 14,
+   "ini": 35.762,
+   "fin": 36.863,
+   "texto": "y si te lo comes a gusto",
+   "especial": "gusto",
+   "dur": 1.5219999999999985
+  },
+  {
+   "n": 15,
+   "ini": 37.284,
+   "fin": 38.505,
+   "texto": "luego no picas entre horas",
+   "especial": "entre horas",
+   "dur": 2.8019999999999996
+  },
+  {
+   "n": 16,
+   "ini": 40.086,
+   "fin": 42.148,
+   "texto": "sígueme que la parte 2 todavía mejor",
+   "especial": "todavía mejor",
+   "dur": 2.423000000000002
+  },
+  {
+   "n": 17,
+   "ini": 42.509,
+   "fin": 43.31,
+   "texto": "la subo la semana que",
+   "especial": "semana",
+   "dur": 0.8010000000000019
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19C74",
+    "#864527",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Verde · del plano",
+   "c": [
+    "#C3F174",
+    "#638627",
+    "#EFF4E6",
+    "#13160D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17497",
+    "#862742",
+    "#F4E6EA",
+    "#160D10"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

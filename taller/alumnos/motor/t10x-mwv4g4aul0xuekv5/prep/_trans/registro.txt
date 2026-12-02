@@ -1,0 +1,8 @@
+2026-12-01 18:44:46 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwv4g4aul0xuekv5/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 75, "sin_tiempo": 0, "texto": "podría estar así siempre, tan plana hija. ¿En serio? ¿Pero si esta mañana hacerlas más? ¡Joder! ¡Táctica de la cama! Esto lo hemos hecho todas. Vale, no cierra. Bueno, pues hoy no quiere. Barliga de las seis, tú ganas. Que la tripa de las ocho de la mañana no esté igual que la de las seis de la tarde. Es normal, no eres la única etiqueta de tu amiga de la barliga de las seis.", "s_carga": 0.9, "s_transcripcion": 10.9, "s_alineado": 3.6, "s_total": 15.3}
+bruto.palabras.json contra bruto.mov: 75 palabras
+  voz principal ≈ -35 dB (umbral -58 dB) · ruido ≈ -74 dB
+  principal 74 · voz baja 0 · sin voz 1 · sin tiempo 0 · FIABLES 56 (75 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwv4g4aul0xuekv5/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

@@ -1,0 +1,151 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 22.474,
+   "fin": 22.854,
+   "texto": "siempre,",
+   "especial": "siempre",
+   "dur": 1.440999999999999
+  },
+  {
+   "n": 2,
+   "ini": 23.915,
+   "fin": 24.255,
+   "texto": "plana",
+   "especial": "plana",
+   "dur": 13.185000000000002
+  },
+  {
+   "n": 3,
+   "ini": 37.1,
+   "fin": 37.721,
+   "texto": "¿En serio?",
+   "especial": "serio",
+   "dur": 5.302
+  },
+  {
+   "n": 4,
+   "ini": 42.402,
+   "fin": 43.483,
+   "texto": "esta hacerlas más?",
+   "especial": "hacerlas más",
+   "dur": 5.342999999999996
+  },
+  {
+   "n": 5,
+   "ini": 47.745,
+   "fin": 48.705,
+   "texto": "¡Táctica de la cama!",
+   "especial": "cama",
+   "dur": 2.5010000000000048
+  },
+  {
+   "n": 6,
+   "ini": 50.246,
+   "fin": 51.126,
+   "texto": "Esto lo hemos hecho todas.",
+   "especial": "hecho todas",
+   "dur": 4.036999999999999
+  },
+  {
+   "n": 7,
+   "ini": 54.283,
+   "fin": 54.943,
+   "texto": "pues",
+   "especial": "pues",
+   "dur": 11.548000000000002
+  },
+  {
+   "n": 8,
+   "ini": 65.831,
+   "fin": 66.772,
+   "texto": "Barliga las seis,",
+   "especial": "seis",
+   "dur": 1.9620000000000033
+  },
+  {
+   "n": 9,
+   "ini": 67.793,
+   "fin": 67.913,
+   "texto": "tú",
+   "especial": "tú",
+   "dur": 4.242999999999995
+  },
+  {
+   "n": 10,
+   "ini": 72.036,
+   "fin": 73.317,
+   "texto": "Que la tripa de las ocho de la mañana",
+   "especial": "mañana",
+   "dur": 1.340999999999994
+  },
+  {
+   "n": 11,
+   "ini": 73.377,
+   "fin": 74.538,
+   "texto": "no esté igual que la de las seis de",
+   "especial": "seis",
+   "dur": 1.1810000000000116
+  },
+  {
+   "n": 12,
+   "ini": 74.558,
+   "fin": 74.978,
+   "texto": "la tarde.",
+   "especial": "tarde",
+   "dur": 1.0009999999999906
+  },
+  {
+   "n": 13,
+   "ini": 75.559,
+   "fin": 76.98,
+   "texto": "Es normal, no eres la única",
+   "especial": "única",
+   "dur": 2.3810000000000002
+  },
+  {
+   "n": 14,
+   "ini": 77.94,
+   "fin": 79.882,
+   "texto": "etiqueta tu amiga de la barliga de las seis.",
+   "especial": "seis",
+   "dur": 1.9420000000000073
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1D874",
+    "#867327",
+    "#F4F1E6",
+    "#16140D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F18774",
+    "#863627",
+    "#F4E8E6",
+    "#160F0D"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

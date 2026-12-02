@@ -1,0 +1,16 @@
+{
+ "mogrt": "Animación Limpia Rápida",
+ "convertido": [
+  "animador «Animator 1» (position, opacity, tracking)",
+  "Relleno → color de la capa",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «Sparvol » (Inter Black)"
+ ],
+ "no_convertido": [
+  "«Sparvol »: desenfoque de movimiento no soportado",
+  "expresión en animador «Line Spacing» › Espaciado interlinear: sin hornear",
+  "animador «Line Spacing»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)"
+ ],
+ "completo": false
+}

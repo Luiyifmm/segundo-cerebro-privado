@@ -1,0 +1,680 @@
+[
+{
+"texto": "llegar",
+"inicio": 7.458,
+"fin": 7.818,
+"score": 0.107
+},
+{
+"texto": "de",
+"inicio": 7.838,
+"fin": 7.878,
+"score": 0.652
+},
+{
+"texto": "trabajar",
+"inicio": 7.898,
+"fin": 8.178,
+"score": 0.788
+},
+{
+"texto": "ni",
+"inicio": 8.238,
+"fin": 8.279,
+"score": 0.908
+},
+{
+"texto": "me",
+"inicio": 8.319,
+"fin": 8.359,
+"score": 0.806
+},
+{
+"texto": "he",
+"inicio": 8.399,
+"fin": 8.439,
+"score": 0.64
+},
+{
+"texto": "quitado",
+"inicio": 8.479,
+"fin": 8.719,
+"score": 0.894
+},
+{
+"texto": "el",
+"inicio": 8.759,
+"fin": 8.819,
+"score": 0.644
+},
+{
+"texto": "bolso,",
+"inicio": 8.859,
+"fin": 9.159,
+"score": 0.776
+},
+{
+"texto": "así",
+"inicio": 9.199,
+"fin": 9.339,
+"score": 0.91
+},
+{
+"texto": "que",
+"inicio": 9.399,
+"fin": 9.519,
+"score": 0.953
+},
+{
+"texto": "el",
+"inicio": 9.94,
+"fin": 10.02,
+"score": 0.866
+},
+{
+"texto": "tiempo",
+"inicio": 10.08,
+"fin": 10.3,
+"score": 0.858
+},
+{
+"texto": "empieza",
+"inicio": 10.32,
+"fin": 10.66,
+"score": 0.814
+},
+{
+"texto": "ya,",
+"inicio": 10.7,
+"fin": 10.88,
+"score": 0.922
+},
+{
+"texto": "sartén",
+"inicio": 11.38,
+"fin": 11.661,
+"score": 0.846
+},
+{
+"texto": "al",
+"inicio": 11.701,
+"fin": 11.761,
+"score": 0.216
+},
+{
+"texto": "fuego,",
+"inicio": 11.801,
+"fin": 12.041,
+"score": 0.794
+},
+{
+"texto": "batimos",
+"inicio": 12.841,
+"fin": 13.402,
+"score": 0.724
+},
+{
+"texto": "los",
+"inicio": 13.442,
+"fin": 13.522,
+"score": 0.491
+},
+{
+"texto": "huevos",
+"inicio": 13.622,
+"fin": 14.082,
+"score": 0.787
+},
+{
+"texto": "y",
+"inicio": 23.028,
+"fin": 23.088,
+"score": 0.763
+},
+{
+"texto": "lo",
+"inicio": 23.128,
+"fin": 23.188,
+"score": 0.91
+},
+{
+"texto": "echamos",
+"inicio": 23.228,
+"fin": 23.488,
+"score": 0.882
+},
+{
+"texto": "a",
+"inicio": 23.548,
+"fin": 23.588,
+"score": 0.696
+},
+{
+"texto": "la",
+"inicio": 23.608,
+"fin": 23.688,
+"score": 0.858
+},
+{
+"texto": "sartén.",
+"inicio": 23.728,
+"fin": 24.109,
+"score": 0.855
+},
+{
+"texto": "Emito",
+"inicio": 26.59,
+"fin": 26.89,
+"score": 0.789
+},
+{
+"texto": "que",
+"inicio": 26.93,
+"fin": 27.01,
+"score": 0.828
+},
+{
+"texto": "se",
+"inicio": 27.05,
+"fin": 27.131,
+"score": 0.804
+},
+{
+"texto": "echarle",
+"inicio": 27.151,
+"fin": 27.371,
+"score": 0.811
+},
+{
+"texto": "un",
+"inicio": 27.411,
+"fin": 27.471,
+"score": 0.822
+},
+{
+"texto": "poquito",
+"inicio": 27.511,
+"fin": 27.831,
+"score": 0.865
+},
+{
+"texto": "de",
+"inicio": 28.051,
+"fin": 28.131,
+"score": 0.926
+},
+{
+"texto": "orégano",
+"inicio": 28.211,
+"fin": 28.631,
+"score": 0.952
+},
+{
+"texto": "y",
+"inicio": 28.652,
+"fin": 28.672,
+"score": 0.001
+},
+{
+"texto": "sal.",
+"inicio": 32.094,
+"fin": 32.474,
+"score": 0.235
+},
+{
+"texto": "Cortamos",
+"inicio": 36.786,
+"fin": 37.346,
+"score": 0.888
+},
+{
+"texto": "un",
+"inicio": 37.366,
+"fin": 37.406,
+"score": 0.0
+},
+{
+"texto": "trozo",
+"inicio": 37.887,
+"fin": 38.147,
+"score": 0.919
+},
+{
+"texto": "de",
+"inicio": 38.187,
+"fin": 38.267,
+"score": 0.868
+},
+{
+"texto": "la",
+"inicio": 38.307,
+"fin": 38.347,
+"score": 0.992
+},
+{
+"texto": "tortilla.",
+"inicio": 38.407,
+"fin": 38.947,
+"score": 0.794
+},
+{
+"texto": "Le",
+"inicio": 41.068,
+"fin": 41.128,
+"score": 0.941
+},
+{
+"texto": "ponemos",
+"inicio": 41.248,
+"fin": 41.668,
+"score": 0.913
+},
+{
+"texto": "las",
+"inicio": 41.988,
+"fin": 42.108,
+"score": 0.969
+},
+{
+"texto": "rodajitas",
+"inicio": 42.188,
+"fin": 42.689,
+"score": 0.732
+},
+{
+"texto": "de",
+"inicio": 42.729,
+"fin": 42.829,
+"score": 0.938
+},
+{
+"texto": "tomate.",
+"inicio": 42.929,
+"fin": 43.449,
+"score": 0.971
+},
+{
+"texto": "Le",
+"inicio": 50.552,
+"fin": 50.632,
+"score": 0.932
+},
+{
+"texto": "ponemos",
+"inicio": 50.732,
+"fin": 51.072,
+"score": 0.928
+},
+{
+"texto": "una",
+"inicio": 51.172,
+"fin": 51.272,
+"score": 0.958
+},
+{
+"texto": "lonchita",
+"inicio": 51.352,
+"fin": 51.812,
+"score": 0.883
+},
+{
+"texto": "de",
+"inicio": 51.852,
+"fin": 51.952,
+"score": 0.84
+},
+{
+"texto": "queso",
+"inicio": 52.013,
+"fin": 52.393,
+"score": 0.744
+},
+{
+"texto": "y",
+"inicio": 52.413,
+"fin": 52.433,
+"score": 0.005
+},
+{
+"texto": "enrollamos.",
+"inicio": 52.453,
+"fin": 53.533,
+"score": 0.821
+},
+{
+"texto": "Y",
+"inicio": 58.375,
+"fin": 58.435,
+"score": 0.995
+},
+{
+"texto": "así",
+"inicio": 58.495,
+"fin": 58.675,
+"score": 0.798
+},
+{
+"texto": "queda",
+"inicio": 58.735,
+"fin": 58.895,
+"score": 0.928
+},
+{
+"texto": "inflatado.",
+"inicio": 58.935,
+"fin": 59.476,
+"score": 0.76
+},
+{
+"texto": "Y",
+"inicio": 60.516,
+"fin": 60.556,
+"score": 0.992
+},
+{
+"texto": "nos",
+"inicio": 60.616,
+"fin": 60.736,
+"score": 0.845
+},
+{
+"texto": "han",
+"inicio": 60.776,
+"fin": 60.856,
+"score": 0.977
+},
+{
+"texto": "sobrado",
+"inicio": 60.916,
+"fin": 61.336,
+"score": 0.922
+},
+{
+"texto": "2",
+"inicio": 63.938,
+"fin": 64.038,
+"score": 0.772
+},
+{
+"texto": "minutos",
+"inicio": 64.098,
+"fin": 64.378,
+"score": 0.938
+},
+{
+"texto": "y",
+"inicio": 64.398,
+"fin": 64.418,
+"score": 0.001
+},
+{
+"texto": "medio.",
+"inicio": 64.538,
+"fin": 64.838,
+"score": 0.839
+},
+{
+"texto": "Cuando",
+"inicio": 67.842,
+"fin": 68.042,
+"score": 0.182
+},
+{
+"texto": "llegas",
+"inicio": 68.082,
+"fin": 68.343,
+"score": 0.32
+},
+{
+"texto": "reventada",
+"inicio": 68.383,
+"fin": 68.864,
+"score": 0.748
+},
+{
+"texto": "no",
+"inicio": 69.204,
+"fin": 69.244,
+"score": 0.972
+},
+{
+"texto": "te",
+"inicio": 69.304,
+"fin": 69.404,
+"score": 0.688
+},
+{
+"texto": "falta",
+"inicio": 69.444,
+"fin": 69.665,
+"score": 0.851
+},
+{
+"texto": "voluntad,",
+"inicio": 69.705,
+"fin": 70.065,
+"score": 0.928
+},
+{
+"texto": "te",
+"inicio": 70.226,
+"fin": 70.286,
+"score": 0.487
+},
+{
+"texto": "falta",
+"inicio": 70.326,
+"fin": 70.506,
+"score": 0.719
+},
+{
+"texto": "tener",
+"inicio": 70.566,
+"fin": 70.767,
+"score": 0.704
+},
+{
+"texto": "la",
+"inicio": 70.807,
+"fin": 70.867,
+"score": 0.758
+},
+{
+"texto": "cena",
+"inicio": 70.907,
+"fin": 71.067,
+"score": 0.779
+},
+{
+"texto": "decidida.",
+"inicio": 71.127,
+"fin": 71.568,
+"score": 0.908
+},
+{
+"texto": "Cuando",
+"inicio": 71.928,
+"fin": 72.129,
+"score": 0.822
+},
+{
+"texto": "sabes",
+"inicio": 72.189,
+"fin": 72.389,
+"score": 0.669
+},
+{
+"texto": "que",
+"inicio": 72.409,
+"fin": 72.489,
+"score": 0.904
+},
+{
+"texto": "vas",
+"inicio": 72.529,
+"fin": 72.629,
+"score": 0.632
+},
+{
+"texto": "a",
+"inicio": 72.649,
+"fin": 72.67,
+"score": 0.662
+},
+{
+"texto": "cenar",
+"inicio": 72.75,
+"fin": 72.97,
+"score": 0.93
+},
+{
+"texto": "10",
+"inicio": 72.99,
+"fin": 73.03,
+"score": 0.988
+},
+{
+"texto": "minutos",
+"inicio": 73.491,
+"fin": 73.811,
+"score": 0.926
+},
+{
+"texto": "te",
+"inicio": 73.831,
+"fin": 73.871,
+"score": 0.0
+},
+{
+"texto": "bastan",
+"inicio": 74.092,
+"fin": 74.312,
+"score": 0.964
+},
+{
+"texto": "para",
+"inicio": 74.352,
+"fin": 74.472,
+"score": 0.855
+},
+{
+"texto": "cenar",
+"inicio": 74.572,
+"fin": 74.793,
+"score": 0.833
+},
+{
+"texto": "bien.",
+"inicio": 74.853,
+"fin": 75.013,
+"score": 0.935
+},
+{
+"texto": "Quieres",
+"inicio": 75.534,
+"fin": 75.754,
+"score": 0.71
+},
+{
+"texto": "7",
+"inicio": 75.915,
+"fin": 75.995,
+"score": 0.619
+},
+{
+"texto": "cenas",
+"inicio": 76.095,
+"fin": 76.315,
+"score": 0.742
+},
+{
+"texto": "así",
+"inicio": 76.375,
+"fin": 76.616,
+"score": 0.869
+},
+{
+"texto": "con",
+"inicio": 76.696,
+"fin": 76.816,
+"score": 0.985
+},
+{
+"texto": "su",
+"inicio": 76.876,
+"fin": 76.956,
+"score": 0.926
+},
+{
+"texto": "lista",
+"inicio": 76.976,
+"fin": 77.197,
+"score": 0.842
+},
+{
+"texto": "de",
+"inicio": 77.237,
+"fin": 77.297,
+"score": 0.759
+},
+{
+"texto": "la",
+"inicio": 77.337,
+"fin": 77.417,
+"score": 0.613
+},
+{
+"texto": "compra,",
+"inicio": 77.497,
+"fin": 77.838,
+"score": 0.793
+},
+{
+"texto": "escribe",
+"inicio": 78.258,
+"fin": 78.679,
+"score": 0.867
+},
+{
+"texto": "por",
+"inicio": 78.739,
+"fin": 78.879,
+"score": 0.544
+},
+{
+"texto": "mensaje",
+"inicio": 78.919,
+"fin": 79.32,
+"score": 0.799
+},
+{
+"texto": "plan",
+"inicio": 79.48,
+"fin": 79.72,
+"score": 0.896
+},
+{
+"texto": "y",
+"inicio": 79.741,
+"fin": 79.761,
+"score": 0.041
+},
+{
+"texto": "te",
+"inicio": 80.041,
+"fin": 80.101,
+"score": 0.978
+},
+{
+"texto": "las",
+"inicio": 80.141,
+"fin": 80.241,
+"score": 0.978
+},
+{
+"texto": "mando.",
+"inicio": 80.301,
+"fin": 80.582,
+"score": 0.84
+}
+]

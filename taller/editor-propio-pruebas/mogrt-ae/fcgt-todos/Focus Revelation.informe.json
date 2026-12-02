@@ -1,0 +1,18 @@
+{
+ "mogrt": "Focus Revelation",
+ "convertido": [
+  "animador «Animación 1» (position, opacity, blur)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «revelation» (Sequel Sans Light Disp)",
+  "«focus»: entrada/salida → opacidad con retención",
+  "capa de texto «focus» (Alex Brush Regular)"
+ ],
+ "no_convertido": [
+  "fuente SequelSans-BlackDisp no instalada exacta → Sequel Sans Light Disp",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «revelation»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Resplandor en «focus»: hay varias capas y el efecto de clip las afectaría a todas (omitido)"
+ ],
+ "completo": false
+}

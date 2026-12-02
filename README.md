@@ -22,3 +22,8 @@ La versión pública y anonimizada es `Luiyifmm/segundo-cerebro-edicion`.
 
 Fuera a propósito: credenciales (`~/.config`), vídeos/audios/proyectos (.mp4 .wav .aep .prproj), archivos > 3–10 MB (salvo las 6 referencias favoritas en vídeo),
 entornos de Python, modelos, cachés y renders intermedios. Abre `boveda/` como bóveda en Obsidian.
+
+## Actualizar y abrir
+
+- **Actualizar todo:** `./sincronizar-todo.sh` (copia y hace commit) · `--seco` (solo muestra qué cambiaría) · `--chats` (regenera chats/) · `--subir` (además hace push). Filtra secretos antes del commit. `editor-automatico/` y `ejemplos-premium/` son repos de Amin: no se sincronizan solos.
+- **Obsidian:** la raíz de este repo es una bóveda de Obsidian (`.obsidian/` con la misma configuración que la bóveda de trabajo). Obsidian → «Abrir carpeta como bóveda» → `~/segundo-cerebro-privado`. Se trabaja en `~/EDICION/0 CLAUDE EDITOR`; esta es la copia completa para consultar (bóveda + memorias + skills + chats + taller).

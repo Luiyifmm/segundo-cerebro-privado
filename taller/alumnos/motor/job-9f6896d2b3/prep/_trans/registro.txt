@@ -1,0 +1,5 @@
+2026-12-02 09:03:56 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/job-9f6896d2b3/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 5, "sin_tiempo": 0, "texto": "no te preocupes tu brazo", "s_carga": 1.3, "s_transcripcion": 13.8, "s_alineado": 2.7, "s_total": 17.8}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/job-9f6896d2b3/prep/_trans/bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

@@ -1,0 +1,8 @@
+2026-12-01 21:25:23 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx3cghao0oqzpxd0/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 126, "sin_tiempo": 0, "texto": "1. Empezaba a tope. 5-6 días entrenando a la semana. Casi dos horas de entrenamiento. Y luego la comida medio controlada. Y a las tres semanas fuera. Reventado y sin ganas. 2. Entrenaba cuando me sobraba tiempo. Y con mi trabajo nunca me sobraba nada de tiempo. 3. Esperaba tener ganas. Y la verdad es que las ganas nunca vienen solas. ¿Qué cambia esta vez? le puse una hora fija como en el trabajo y voy, ¿tenga ganas o no tenga ganas? lo tengo como obligación y fuera del gimnasio me muevo ahora mismo estoy saliendo para llegar a mis pasos diarios y llevo así año y medio sin fallar no lo dejas porque seas flojo lo dejas porque no cabe el plan en tu vida", "s_carga": 0.6, "s_transcripcion": 8.8, "s_alineado": 2.4, "s_total": 11.8}
+bruto.palabras.json contra bruto.mov: 126 palabras
+  voz principal ≈ -13 dB (umbral -31 dB) · ruido ≈ -42 dB
+  principal 125 · voz baja 0 · sin voz 1 · sin tiempo 0 · FIABLES 113 (90 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx3cghao0oqzpxd0/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

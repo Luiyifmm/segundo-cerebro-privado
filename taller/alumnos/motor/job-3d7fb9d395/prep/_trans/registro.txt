@@ -1,0 +1,5 @@
+2026-12-02 10:19:48 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/job-3d7fb9d395/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 6, "sin_tiempo": 0, "texto": "para el armono o ru pelo", "s_carga": 15.1, "s_transcripcion": 156.2, "s_alineado": 11.6, "s_total": 182.9}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/job-3d7fb9d395/prep/_trans/bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

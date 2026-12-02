@@ -1,0 +1,23 @@
+{
+ "mogrt": "Subtítulos Fáciles",
+ "convertido": [
+  "«Faciles»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 2» (tracking)",
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «Faciles» (jullian Personal Use Only Regular)",
+  "animador «Animator 4»: color de relleno fijo → color de la capa",
+  "animador «Animator 4» (tracking)",
+  "capa de texto «Easy» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "fuente jullianPersonalUseOnly no instalada exacta → jullian Personal Use Only Regular",
+  "«Faciles»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 3 (CC Light Sweep) no soportado",
+  "«Easy»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

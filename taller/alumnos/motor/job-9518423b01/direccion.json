@@ -1,0 +1,115 @@
+{
+ "direccion": {
+  "formato": "Entrevista en la calle (preguntas en off en caja blanca, respuestas de ella andando hacia la cámara), un solo plano continuo",
+  "mensaje": "No necesitas una vida perfecta para bajar 15 kilos: necesitas un plan que se adapte a la vida que tienes.",
+  "emocion": "Identificación (mamá, sin tiempo, con trabajo, 600 € al mes) que pasa a esperanza y a «yo también puedo».",
+  "gancho": "La primera pregunta en caja blanca con zoom out y su sonido, seguida enseguida del contraste «Dependienta, 600 € al mes y por la noche bailando» en dos tarjetas junto a la cabeza. Funciona porque el cuerpo en forma no encaja con esa vida y deja la duda de «¿cómo lo hizo?», que la segunda pregunta formula enseguida.",
+  "quitar": "Los 2–2,5 s muertos entre preguntas y respuestas; el «¿Y ahora?» repetido y la primera respuesta, que es más floja (34,6–47,4); el «Ahora, ahora» doble; la primera versión de «mamás con niño…» (60,8–65,1, peor orden); el relleno «es que te voy a decir una cosa»; el momento en que sale del encuadre y vuelve (83,1–84,9); y las pausas internas de la lista de hábitos.",
+  "reforzar": "Las dos listas (antes y ahora) como píldoras UI con ✓/✕; alcohol y azúcar con foto real (vino y tarta); el retrato de la clienta (mamá, sin tiempo, con trabajo) con las mismas píldoras, para que se reconozca; la frase central como motion graphic con la vida real orbitando alrededor del plan; zoom en el remate «No, dejando de matarme, que no es lo mismo».",
+  "respirar": "La música se para en 75,0, justo antes de «No necesitas tener una vida perfecta» (el giro del vídeo), y en 81–83 queda un motion graphic limpio sin subtítulo."
+ },
+ "decisiones": [
+  {
+   "t": 1.22,
+   "recurso": "Arranque en la primera palabra, zoom out con sonido y pregunta en caja blanca",
+   "funcion": "recuperar la atención y marcar el formato de entrevista",
+   "regla": "18-11-M13, 15-11-L4, 18-11-L10"
+  },
+  {
+   "t": 3.2,
+   "recurso": "Tarjetas detrás de la persona: 🛍️ Dependienta a la izquierda y 💶 600 € al mes con ✕ a la derecha, encima de los hombros",
+   "funcion": "identificación y contraste con su físico actual (el gancho)",
+   "regla": "18-11-L8, 6124-P6"
+  },
+  {
+   "t": 8.47,
+   "recurso": "El tramo empieza en «cómo»: el «¿Y» tiene un tiempo no fiable (5,84–8,46) y no se puede cortar sin entrar en él",
+   "funcion": "cumplir que ningún corte caiga dentro de una palabra",
+   "regla": "18-11-L5"
+  },
+  {
+   "t": 12.66,
+   "recurso": "Zoom 1,08 en «matarme» y después zoom 1,12 en el remate «No, dejando de matarme, que no es lo mismo»",
+   "funcion": "rematar el chiste y contrastar matarse con entrenar",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 22.72,
+   "recurso": "Lista del antes como 4 píldoras UI con ✓, sin las pausas internas (23,3→23,6 y 25,1→25,38), y sin subtítulo mientras están",
+   "funcion": "explicar el método: es la promesa de «muy simple»",
+   "regla": "6887-P1, 18-11-L6, 15-11-L5"
+  },
+  {
+   "t": 32.97,
+   "recurso": "Zoom 1,1 y golpe en el resultado del primer mes",
+   "funcion": "reforzar el resultado",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 45.95,
+   "recurso": "Se elige la segunda toma de «¿Y ahora?» y de su respuesta; la primera (39–45, «entrenar...» sin cerrar) queda fuera",
+   "funcion": "quedarse con la variante más fuerte",
+   "regla": "6124-P7, 6124-P1"
+  },
+  {
+   "t": 48.66,
+   "recurso": "Píldoras del ahora: 3× glúteo ✓, cardio ✓, cero alcohol ✕, cero azúcar ✕, más tarjetas con foto real de vino y tarta a la izquierda",
+   "funcion": "explicar la rutina actual; el rojo marca lo que quitó",
+   "regla": "18-11-L1, 6124-P3"
+  },
+  {
+   "t": 59.05,
+   "recurso": "Pregunta en caja y, en la respuesta, píldoras 👶 Mamá con niño · ⏰ Sin tiempo · 💼 Con trabajo",
+   "funcion": "que la clienta ideal se reconozca",
+   "regla": "18-11-M11"
+  },
+  {
+   "t": 75.0,
+   "recurso": "La música se para, golpe y zoom 1,12 en «No necesitas tener una vida perfecta» (perfecta en rojo)",
+   "funcion": "emocionar: es el giro del vídeo",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 80.65,
+   "recurso": "Motion graphic «Un plan que se adapte a tu vida» con niños, trabajo y poco tiempo en órbita, fondo claro con cuadrícula y decoración de objetos (kettlebell y plato) en las esquinas, sin subtítulo",
+   "funcion": "explicar el mensaje central reutilizando la identificación de antes",
+   "regla": "18-11-M3, 18-11-L9, 18-11-M4, 18-11-M5"
+  },
+  {
+   "t": 84.88,
+   "recurso": "Transición (zoom y desenfoque) al volver a entrar en el plano, y zoom en «tú también puedes»",
+   "funcion": "tapar el salto de toma y reforzar el «yo también puedo»",
+   "regla": "15-11-L1"
+  },
+  {
+   "t": 87.52,
+   "recurso": "CTA con su foto de perfil; el botón «Mensaje» pasa a «CAMBIO ✓» cuando dice la palabra",
+   "funcion": "llevar a la acción concreta que pide",
+   "regla": "18-11-L4"
+  },
+  {
+   "t": 0,
+   "recurso": "Música hopecore (plage-coquillage instrumental) en todo el vídeo, parada en 75,0",
+   "funcion": "transformación esperanzadora; no hay cambio de emoción que pida un segundo tema, el giro se marca con el silencio",
+   "regla": "18-11-L13, 18-11-M16"
+  },
+  {
+   "t": 15.15,
+   "recurso": "AVISO: cortes que caen dentro de palabras con tiempo no fiable: «¿Dejando» (13,37–15,57), «¿Y» (45,39–46,21) y «tienes» (82,78–84,62)",
+   "funcion": "comprobar con cortes.py y escuchándolo; si el corte muerde, mover a 15,25 / 46,1 / 83,0",
+   "regla": "18-11-L5, 6887-P3"
+  },
+  {
+   "t": 34.03,
+   "recurso": "AVISO: la transcripción dice «seis kilómetros», aunque por contexto podría ser «seis kilos». El subtítulo va literal y sin gráfico de cifra hasta escucharlo",
+   "funcion": "no dar una cifra falsa",
+   "regla": "6887-P3"
+  }
+ ],
+ "faltan_imagenes": [
+  "Mamá con su hijo (foto real, croma) para la píldora o tarjeta «Mamá con niño» y la órbita del motion graphic; ahora va con emoji 👶",
+  "Zapatillas o persona caminando (foto real) para «Caminar 40 min al día»; ahora va con emoji",
+  "Plato de proteína con verdura (se podría usar ../_flow/nuevas/plato-dieta.cut.png en tarjeta si Luis lo prefiere a la píldora con 🥦)",
+  "Móvil apagado de noche para «Móvil fuera a las 21:00»; ahora va con emoji 📵"
+ ]
+}

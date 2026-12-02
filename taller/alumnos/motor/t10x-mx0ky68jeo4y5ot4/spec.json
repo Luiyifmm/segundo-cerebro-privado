@@ -1,0 +1,393 @@
+{
+ "alumno": "Alba Galisteo del Pino",
+ "titulo_salida": "t10x-mx0ky68jeo4y5ot4",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.4,
+   2.85
+  ],
+  [
+   3.15,
+   7.95
+  ],
+  [
+   8.4,
+   11.95
+  ],
+  [
+   13.4,
+   14.95
+  ],
+  [
+   15.7,
+   19.5
+  ],
+  [
+   20.12,
+   20.75
+  ],
+  [
+   22.2,
+   23.95
+  ],
+  [
+   25.47,
+   28.62
+  ],
+  [
+   29.1,
+   30.98
+  ],
+  [
+   31.52,
+   34.8
+  ],
+  [
+   36.6,
+   38.47
+  ],
+  [
+   38.97,
+   44.4
+  ],
+  [
+   46.94,
+   62.1
+  ]
+ ],
+ "marca": {
+  "nombre": "Alba Galisteo",
+  "inicial": "A",
+  "usuario": "@albii_23",
+  "rol": "Nutrición fácil en el súper",
+  "bueno": "#34C759",
+  "malo": "#FF453A",
+  "clave_font": "montserrat"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1450,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "degradado_desde": 0.62,
+ "sombra": 220,
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   37.62,
+   38.42,
+   1.12
+  ],
+  [
+   56.58,
+   57.5,
+   1.1
+  ]
+ ],
+ "transiciones": [
+  3.15,
+  8.4,
+  36.6,
+  46.94
+ ],
+ "frases": [
+  "@3.26|Ese es el de fresa",
+  "de *proteínas* y",
+  "@5.00|ese el de fresa",
+  "de Mercadona *sin lactosa.*",
+  "@8.48|Aparentemente parecen",
+  "los dos *iguales,*",
+  "pero si te fijas",
+  "en la *parte de atrás,*",
+  "@11.86|el de proteínas tiene",
+  "@15.77|5,5 gramos de *!azúcares añadidos*",
+  "y *10 gramos de proteínas.*",
+  "@20.19|En cambio, el otro tiene",
+  "@23.17|*!4 gramos* de proteínas",
+  "y *!14 de azúcares añadidos.*",
+  "@29.16|El que tenga más azúcares añadidos",
+  "y *!menos proteína*",
+  "es el que te *!sacia menos.*",
+  "Por eso estás *!picando entre horas.*",
+  "@36.66|Yo lo tengo *claro.*",
+  "Yo me llevo *este.*",
+  "@39.03|Te sale a *1,50.*",
+  "Date la vuelta.",
+  "@41.77|¿Qué te cuesta?",
+  "@42.37|Casi lo mismo.",
+  "@46.97|Antes de fiarte",
+  "de la palabra *!fit* del envase,",
+  "mírate los *ingredientes*",
+  "y la *proteína.*",
+  "@50.61|Lo que pone delante del envase",
+  "es *!publicidad.*",
+  "Lo que pone detrás",
+  "es *información.*",
+  "@55.16|*30 segundos* mirándolo",
+  "te ahorran *media tarde picoteando.*",
+  "@58.42|¿Quieres mi *lista de la compra*",
+  "de la semana?",
+  "@59.92|*Escríbeme PLAN*",
+  "@60.99|y te la mando *$con el menú.*"
+ ],
+ "sin_subs": [
+  [
+   40.85,
+   44.4
+  ],
+  [
+   50.61,
+   55.15
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 0.4,
+   "t1": 2.85,
+   "y": 1250,
+   "linea1": "Parecen iguales…",
+   "linea2": "¿Cuál te llevas?",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t0": 3.3,
+   "t1": 7.95,
+   "y": 330,
+   "tam": 46,
+   "items": [
+    {
+     "t": 3.64,
+     "texto": "Fresa · +Proteínas",
+     "emoji": "🍓"
+    },
+    {
+     "t": 7.3,
+     "texto": "Fresa · Sin lactosa",
+     "emoji": "🍓"
+    }
+   ]
+  },
+  {
+   "tipo": "foco",
+   "t0": 15.7,
+   "t1": 17.9,
+   "forma": "circulo",
+   "bn": false,
+   "caja": [
+    150,
+    900,
+    520,
+    1340
+   ],
+   "col": "#FF3B30",
+   "grosor": 11
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t0": 15.77,
+   "t1": 19.5,
+   "y": 1150,
+   "tam": 46,
+   "items": [
+    {
+     "t": 15.77,
+     "texto": "5,5 g azúcares añadidos",
+     "emoji": "🍬"
+    },
+    {
+     "t": 17.63,
+     "texto": "10 g de proteína",
+     "marca": "si"
+    }
+   ]
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t0": 23.17,
+   "t1": 28.62,
+   "y": 330,
+   "tam": 46,
+   "items": [
+    {
+     "t": 23.17,
+     "texto": "4 g de proteína",
+     "marca": "no"
+    },
+    {
+     "t": 26.29,
+     "texto": "14 g azúcares añadidos",
+     "marca": "no"
+    }
+   ]
+  },
+  {
+   "tipo": "foco",
+   "t0": 25.47,
+   "t1": 27.3,
+   "forma": "circulo",
+   "bn": false,
+   "caja": [
+    180,
+    620,
+    520,
+    1040
+   ],
+   "col": "#FF3B30",
+   "grosor": 11
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 29.16,
+   "t1": 34.8,
+   "x": 300,
+   "y": 650,
+   "lado": 360,
+   "emoji": "💪",
+   "texto": "+Proteínas",
+   "marca": "si",
+   "t_marca": 31.68
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 29.44,
+   "t1": 34.8,
+   "x": 780,
+   "y": 650,
+   "lado": 360,
+   "emoji": "🍬",
+   "texto": "Sin lactosa",
+   "marca": "no",
+   "t_marca": 32.76
+  },
+  {
+   "tipo": "pill",
+   "t0": 34.06,
+   "t1": 34.8,
+   "y": 1150,
+   "emoji": "🍪",
+   "texto": "Picas entre horas",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 37.83,
+   "t1": 38.47,
+   "y": 330,
+   "emoji": "✅",
+   "texto": "+Proteínas",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pill",
+   "t0": 40.23,
+   "t1": 41.45,
+   "y": 330,
+   "emoji": "💶",
+   "texto": "1,50 €",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pill",
+   "t0": 42.37,
+   "t1": 44.4,
+   "y": 1450,
+   "emoji": "⚖️",
+   "texto": "Casi el mismo precio",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 50.61,
+   "t1": 53.05,
+   "x": 540,
+   "y": 800,
+   "lado": 380,
+   "emoji": "📢",
+   "texto_arriba": "Lo de delante",
+   "texto": "Publicidad",
+   "marca": "no",
+   "tam": 64
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 53.07,
+   "t1": 55.15,
+   "x": 540,
+   "y": 800,
+   "lado": 380,
+   "emoji": "🔎",
+   "texto_arriba": "Lo de detrás",
+   "texto": "Información",
+   "marca": "si",
+   "tam": 64
+  },
+  {
+   "tipo": "cta",
+   "t0": 58.5,
+   "t_clic": 60.38,
+   "y": 260,
+   "boton": "Mensaje",
+   "boton_hecho": "PLAN ✓"
+  }
+ ],
+ "mg_deco": "formas",
+ "musica": "young-folks-instrumentals.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  36.6
+ ],
+ "eventos_extra": [
+  {
+   "t": 9.8,
+   "type": "riser",
+   "len": 1.0
+  },
+  {
+   "t": 15.7,
+   "type": "sub_drop"
+  },
+  {
+   "t": 17.63,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 33.36,
+   "type": "hit"
+  },
+  {
+   "t": 43.9,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 53.07,
+   "type": "magic"
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx0ky68jeo4y5ot4"
+}

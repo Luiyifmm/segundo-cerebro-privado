@@ -1,0 +1,16 @@
+{
+ "mogrt": "3D Metal",
+ "convertido": [
+  "Relleno → color de la capa",
+  "Resplandor → efecto de clip alpha_glow",
+  "capa de texto «3D Metal» (Sequel Sans Heavy Disp)"
+ ],
+ "no_convertido": [
+  "«3D Metal»: desenfoque de movimiento no soportado",
+  "efecto 3D básico (ADBE Basic 3D) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado"
+ ],
+ "completo": false
+}

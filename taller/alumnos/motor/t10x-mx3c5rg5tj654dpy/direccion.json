@@ -1,0 +1,115 @@
+{
+ "direccion": {
+  "formato": "Hablado caminando (vlog selfie) con lista de 3 errores → giro → solución → moraleja → CTA",
+  "mensaje": "No lo dejas por flojo: lo dejas porque tu plan no cabe en tu vida.",
+  "emocion": "Identificación al oír los errores (todos lo hemos dejado así) y alivio o confianza en la solución: no es culpa tuya, es el plan.",
+  "gancho": "El bruto NO trae el gancho hablado («He dejado el gimnasio tres veces…»): las dos tomas empiezan en «Uno». Hago el gancho con lo que pide la nota del alumno: el texto «LO DEJÉ 3 VECES. POR ESTO.» con «13:00 · sumando pasos» más pequeño, sobre su plano caminando, con zoom out de entrada y su sonido. El «Uno. Empezaba a tope» arranca ya dentro de la lista, así que el texto da el contexto que falta.",
+  "quitar": "Toda la toma 1 (0–28,1 s), que repite el mismo guion. Las pausas de 0,7–1 s entre el número y la frase («Uno… Empezaba»), la de antes de «a las tres semanas», la de antes de «como en el trabajo», el «Y» suelto antes de «voy» y casi todo el hueco antes de la moraleja.",
+  "reforzar": "Error 1 con un calendario de 6 días llenos (la exageración se ve). Error 2 con un motion graphic de «tiempo libre: 0». Los 3 cambios como tarjetas UI que se van acumulando arriba (y no tapan la cara). La prueba «año y medio sin fallar» a pantalla completa. Golpes de zoom en «fuera», «nunca vienen solas» y en el remate.",
+  "respirar": "En «Ahora mismo estoy saliendo para llegar a mis pasos diarios» (bruto 68,6–71,2): sin gráfico nuevo, solo él caminando, que es justo lo que dice. Y un silencio de música de ~0,5 s antes de «No lo dejas porque seas flojo»."
+ },
+ "decisiones": [
+  {
+   "t": 29.28,
+   "recurso": "Toma 2 entera (29,3–80,6). Para el punto 3 queda de alternativa la toma 1 (22,37–27,2)",
+   "funcion": "Es la toma más limpia: «Cinco, seis» y «dos horas» salen fiables, mientras que en la toma 1 «6», «a» y «2» salen dudosos. El final (giro, solución, moraleja) solo existe en la toma 2, y así el paseo es continuo, sin saltos de fondo. Riesgo: «Tres,» dura 1,1 s en la transcripción. Si al escucharlo suena arrastrado, cambiar el tramo 50,45–55,18 por el 22,37–27,2 de la toma 1.",
+   "regla": "6124-P7 / 6887-P3"
+  },
+  {
+   "t": 29.28,
+   "recurso": "Título de gancho «13:00 · sumando pasos / LO DEJÉ 3 VECES. POR ESTO.» en rojo, con zoom out y sonido",
+   "funcion": "Gancho y contexto: el gancho hablado no se grabó",
+   "regla": "15-11-L4 / 18-11-L10 (manda la nota del alumno)"
+  },
+  {
+   "t": 32.0,
+   "recurso": "Calendario a pantalla completa (motion graphic claro con esquinas de mancuerna y kettlebell): 6 días de pesas, 1 de descanso, y en órbita «Casi 2 h» y «Comida controlada»",
+   "funcion": "Explicar: que el exceso del plan se vea",
+   "regla": "15-11-L5 / 18-11-M3"
+  },
+  {
+   "t": 39.24,
+   "recurso": "Píldora roja arriba «3 semanas y fuera»",
+   "funcion": "Contrastar: el resultado del error",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 40.85,
+   "recurso": "Zoom de golpe + hit en «fuera»",
+   "funcion": "Reforzar y tapar el salto de la pausa quitada",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 44.43,
+   "recurso": "Título «Error 2 / SI SOBRABA TIEMPO» + transición + riser antes",
+   "funcion": "Orientar dentro de la lista",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 47.25,
+   "recurso": "Motion graphic suelto: «Con mi trabajo… / Tiempo libre: 0» con órbita de emojis de trabajo",
+   "funcion": "Explicar e identificarse (al que trabaja le pasa igual)",
+   "regla": "18-11-M5 / 18-11-M4"
+  },
+  {
+   "t": 50.45,
+   "recurso": "Título «Error 3 / ESPERAR A TENER GANAS» + transición + riser",
+   "funcion": "Orientar",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 54.4,
+   "recurso": "Zoom de golpe + hit en «nunca vienen solas»",
+   "funcion": "Remate del bloque de errores",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 56.3,
+   "recurso": "Riser bajo «¿Qué cambié esta vez?» + transición a la solución",
+   "funcion": "Cambio de bloque, recuperar la atención",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 58.84,
+   "recurso": "Tarjetas UI que se acumulan arriba: Hora fija → Con o sin ganas → Me muevo fuera",
+   "funcion": "Guardar los 3 cambios como lista visible (elemento fijo)",
+   "regla": "15-11-L5 / 16-11-L10"
+  },
+  {
+   "t": 73.98,
+   "recurso": "Motion graphic suelto con círculo: «Llevo así / AÑO Y MEDIO / sin fallar», con mancuerna y kettlebell en órbita, y sub_drop",
+   "funcion": "La prueba del método a pantalla completa",
+   "regla": "16-11-L11 / 18-11-M16 (grave en revelaciones)"
+  },
+  {
+   "t": 75.3,
+   "recurso": "Corte de música (stopdown) antes de la moraleja",
+   "funcion": "Silencio antes del momento fuerte",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 79.6,
+   "recurso": "Zoom de golpe + hit en «el plan en tu vida»",
+   "funcion": "Remate",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 79.4,
+   "recurso": "CTA visual (botón «Comentar») + píldora «¿Cuántas veces lo has dejado tú?»",
+   "funcion": "Conectar: el CTA hablado no se grabó, va solo en texto. Sin foto de perfil (no la hay).",
+   "regla": "18-11-L4 (sin foto disponible)"
+  },
+  {
+   "t": 0,
+   "recurso": "Música única the-racer.mp3 (la propuesta de su marca)",
+   "funcion": "Energía de paseo y fitness. No la cambio en el giro para no arriesgar una ruta de «musicas» no comprobada; el stopdown hace el cambio de emoción.",
+   "regla": "18-11-L13 (recurso, no regla)"
+  }
+ ],
+ "faltan_imagenes": [
+  "Foto de perfil de Instagram de @leofitness85 para el CTA (regla 18-11-L4)",
+  "Reloj o despertador a las 13:00 (foto real de Flow) para la tarjeta «Hora fija»",
+  "Zapatillas o contador de pasos (foto real de Flow) para «Me muevo fuera»",
+  "Persona reventada en el gimnasio (b-roll de Flow) para «Reventado y sin ganas»"
+ ]
+}

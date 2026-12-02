@@ -1,0 +1,962 @@
+[
+{
+"texto": "Esta",
+"inicio": 17.165,
+"fin": 17.425,
+"score": 0.855
+},
+{
+"texto": "de",
+"inicio": 17.445,
+"fin": 17.525,
+"score": 0.558
+},
+{
+"texto": "aquí",
+"inicio": 17.565,
+"fin": 17.745,
+"score": 0.852
+},
+{
+"texto": "es",
+"inicio": 17.805,
+"fin": 17.885,
+"score": 0.956
+},
+{
+"texto": "la",
+"inicio": 17.945,
+"fin": 18.025,
+"score": 0.831
+},
+{
+"texto": "mujer",
+"inicio": 18.125,
+"fin": 18.426,
+"score": 0.897
+},
+{
+"texto": "del",
+"inicio": 18.486,
+"fin": 18.606,
+"score": 0.594
+},
+{
+"texto": "pobre",
+"inicio": 18.686,
+"fin": 18.986,
+"score": 0.832
+},
+{
+"texto": "y",
+"inicio": 19.266,
+"fin": 19.326,
+"score": 0.681
+},
+{
+"texto": "esta",
+"inicio": 19.386,
+"fin": 19.566,
+"score": 0.88
+},
+{
+"texto": "de",
+"inicio": 19.586,
+"fin": 19.626,
+"score": 0.528
+},
+{
+"texto": "aquí",
+"inicio": 19.646,
+"fin": 19.786,
+"score": 0.892
+},
+{
+"texto": "es",
+"inicio": 19.826,
+"fin": 19.906,
+"score": 0.935
+},
+{
+"texto": "la",
+"inicio": 19.966,
+"fin": 20.026,
+"score": 0.756
+},
+{
+"texto": "mujer",
+"inicio": 20.086,
+"fin": 20.346,
+"score": 0.9
+},
+{
+"texto": "del",
+"inicio": 20.406,
+"fin": 20.486,
+"score": 0.651
+},
+{
+"texto": "rico.",
+"inicio": 20.567,
+"fin": 20.847,
+"score": 0.918
+},
+{
+"texto": "Esto",
+"inicio": 26.249,
+"fin": 26.409,
+"score": 0.941
+},
+{
+"texto": "es",
+"inicio": 26.449,
+"fin": 26.509,
+"score": 0.842
+},
+{
+"texto": "lo",
+"inicio": 26.549,
+"fin": 26.609,
+"score": 0.807
+},
+{
+"texto": "que",
+"inicio": 26.649,
+"fin": 26.709,
+"score": 0.996
+},
+{
+"texto": "le",
+"inicio": 26.749,
+"fin": 26.849,
+"score": 0.744
+},
+{
+"texto": "gusta",
+"inicio": 26.929,
+"fin": 27.149,
+"score": 0.872
+},
+{
+"texto": "al",
+"inicio": 27.169,
+"fin": 27.249,
+"score": 0.43
+},
+{
+"texto": "pobre",
+"inicio": 27.289,
+"fin": 27.569,
+"score": 0.919
+},
+{
+"texto": "y",
+"inicio": 27.609,
+"fin": 27.649,
+"score": 0.496
+},
+{
+"texto": "esto",
+"inicio": 27.689,
+"fin": 27.81,
+"score": 0.875
+},
+{
+"texto": "es",
+"inicio": 27.85,
+"fin": 27.89,
+"score": 0.958
+},
+{
+"texto": "lo",
+"inicio": 27.93,
+"fin": 27.99,
+"score": 0.759
+},
+{
+"texto": "que",
+"inicio": 28.01,
+"fin": 28.09,
+"score": 0.832
+},
+{
+"texto": "el",
+"inicio": 28.11,
+"fin": 28.17,
+"score": 0.778
+},
+{
+"texto": "rico",
+"inicio": 28.23,
+"fin": 28.41,
+"score": 0.886
+},
+{
+"texto": "disfruta.",
+"inicio": 28.45,
+"fin": 28.81,
+"score": 0.693
+},
+{
+"texto": "Este",
+"inicio": 30.09,
+"fin": 35.934,
+"score": 0.894
+},
+{
+"texto": "de",
+"inicio": 35.954,
+"fin": 35.994,
+"score": 0.292
+},
+{
+"texto": "aquí",
+"inicio": 36.034,
+"fin": 36.254,
+"score": 0.865
+},
+{
+"texto": "es",
+"inicio": 36.274,
+"fin": 36.554,
+"score": 0.868
+},
+{
+"texto": "el",
+"inicio": 36.594,
+"fin": 36.654,
+"score": 0.886
+},
+{
+"texto": "fin",
+"inicio": 36.694,
+"fin": 36.774,
+"score": 0.88
+},
+{
+"texto": "de",
+"inicio": 36.794,
+"fin": 36.854,
+"score": 0.75
+},
+{
+"texto": "semana",
+"inicio": 36.874,
+"fin": 37.115,
+"score": 0.726
+},
+{
+"texto": "del",
+"inicio": 37.135,
+"fin": 37.235,
+"score": 0.506
+},
+{
+"texto": "pobre",
+"inicio": 37.295,
+"fin": 37.555,
+"score": 0.931
+},
+{
+"texto": "y",
+"inicio": 37.575,
+"fin": 37.595,
+"score": 0.001
+},
+{
+"texto": "este",
+"inicio": 37.875,
+"fin": 37.995,
+"score": 0.934
+},
+{
+"texto": "es",
+"inicio": 38.035,
+"fin": 38.075,
+"score": 0.92
+},
+{
+"texto": "el",
+"inicio": 38.115,
+"fin": 38.155,
+"score": 0.376
+},
+{
+"texto": "fin",
+"inicio": 38.195,
+"fin": 38.295,
+"score": 0.985
+},
+{
+"texto": "de",
+"inicio": 38.315,
+"fin": 38.355,
+"score": 0.964
+},
+{
+"texto": "semana",
+"inicio": 38.395,
+"fin": 38.636,
+"score": 0.942
+},
+{
+"texto": "del",
+"inicio": 38.676,
+"fin": 38.776,
+"score": 0.815
+},
+{
+"texto": "rico.",
+"inicio": 38.836,
+"fin": 39.056,
+"score": 0.919
+},
+{
+"texto": "Esto",
+"inicio": 42.898,
+"fin": 43.078,
+"score": 0.764
+},
+{
+"texto": "es",
+"inicio": 43.098,
+"fin": 43.178,
+"score": 0.779
+},
+{
+"texto": "lo",
+"inicio": 43.238,
+"fin": 43.278,
+"score": 0.998
+},
+{
+"texto": "que",
+"inicio": 43.319,
+"fin": 43.399,
+"score": 0.824
+},
+{
+"texto": "escucha",
+"inicio": 43.439,
+"fin": 43.719,
+"score": 0.806
+},
+{
+"texto": "el",
+"inicio": 43.759,
+"fin": 43.819,
+"score": 0.93
+},
+{
+"texto": "pobre",
+"inicio": 43.879,
+"fin": 44.139,
+"score": 0.861
+},
+{
+"texto": "y",
+"inicio": 44.159,
+"fin": 44.179,
+"score": 0.001
+},
+{
+"texto": "esto",
+"inicio": 44.479,
+"fin": 44.639,
+"score": 0.881
+},
+{
+"texto": "es",
+"inicio": 44.659,
+"fin": 44.719,
+"score": 0.887
+},
+{
+"texto": "lo",
+"inicio": 44.779,
+"fin": 44.819,
+"score": 0.998
+},
+{
+"texto": "que",
+"inicio": 44.859,
+"fin": 44.96,
+"score": 0.662
+},
+{
+"texto": "escucha",
+"inicio": 44.98,
+"fin": 45.34,
+"score": 0.765
+},
+{
+"texto": "el",
+"inicio": 45.38,
+"fin": 45.44,
+"score": 0.967
+},
+{
+"texto": "rico.",
+"inicio": 45.5,
+"fin": 45.72,
+"score": 0.946
+},
+{
+"texto": "Este",
+"inicio": 49.983,
+"fin": 50.103,
+"score": 0.801
+},
+{
+"texto": "es",
+"inicio": 50.123,
+"fin": 50.223,
+"score": 0.477
+},
+{
+"texto": "el",
+"inicio": 50.263,
+"fin": 50.343,
+"score": 0.53
+},
+{
+"texto": "interior",
+"inicio": 50.383,
+"fin": 50.683,
+"score": 0.816
+},
+{
+"texto": "de",
+"inicio": 50.743,
+"fin": 50.803,
+"score": 0.814
+},
+{
+"texto": "la",
+"inicio": 50.823,
+"fin": 50.883,
+"score": 0.748
+},
+{
+"texto": "casa",
+"inicio": 50.923,
+"fin": 51.103,
+"score": 0.918
+},
+{
+"texto": "del",
+"inicio": 51.143,
+"fin": 51.264,
+"score": 0.546
+},
+{
+"texto": "pobre",
+"inicio": 51.324,
+"fin": 51.564,
+"score": 0.944
+},
+{
+"texto": "y",
+"inicio": 51.584,
+"fin": 51.604,
+"score": 0.002
+},
+{
+"texto": "este",
+"inicio": 51.904,
+"fin": 52.044,
+"score": 0.864
+},
+{
+"texto": "es",
+"inicio": 52.084,
+"fin": 52.164,
+"score": 0.781
+},
+{
+"texto": "el",
+"inicio": 52.184,
+"fin": 52.264,
+"score": 0.491
+},
+{
+"texto": "interior",
+"inicio": 52.324,
+"fin": 52.624,
+"score": 0.772
+},
+{
+"texto": "de",
+"inicio": 52.684,
+"fin": 52.744,
+"score": 0.934
+},
+{
+"texto": "la",
+"inicio": 52.784,
+"fin": 52.845,
+"score": 0.78
+},
+{
+"texto": "casa",
+"inicio": 52.905,
+"fin": 53.145,
+"score": 0.894
+},
+{
+"texto": "del",
+"inicio": 53.185,
+"fin": 53.325,
+"score": 0.855
+},
+{
+"texto": "rico.",
+"inicio": 53.385,
+"fin": 53.585,
+"score": 0.89
+},
+{
+"texto": "si",
+"inicio": 63.406,
+"fin": 63.466,
+"score": 0.566
+},
+{
+"texto": "se",
+"inicio": 63.526,
+"fin": 63.566,
+"score": 0.71
+},
+{
+"texto": "ha",
+"inicio": 63.586,
+"fin": 63.626,
+"score": 0.006
+},
+{
+"texto": "visto",
+"inicio": 63.666,
+"fin": 63.827,
+"score": 0.812
+},
+{
+"texto": "un",
+"inicio": 63.867,
+"fin": 63.927,
+"score": 0.759
+},
+{
+"texto": "pobre",
+"inicio": 63.987,
+"fin": 64.187,
+"score": 0.801
+},
+{
+"texto": "y",
+"inicio": 64.207,
+"fin": 64.227,
+"score": 0.0
+},
+{
+"texto": "así",
+"inicio": 64.387,
+"fin": 64.547,
+"score": 0.932
+},
+{
+"texto": "se",
+"inicio": 64.587,
+"fin": 64.647,
+"score": 0.968
+},
+{
+"texto": "ha",
+"inicio": 64.667,
+"fin": 64.728,
+"score": 0.224
+},
+{
+"texto": "visto",
+"inicio": 64.748,
+"fin": 64.908,
+"score": 0.921
+},
+{
+"texto": "un",
+"inicio": 64.968,
+"fin": 65.028,
+"score": 0.966
+},
+{
+"texto": "rico.",
+"inicio": 65.068,
+"fin": 65.248,
+"score": 0.962
+},
+{
+"texto": "La",
+"inicio": 65.608,
+"fin": 65.689,
+"score": 0.794
+},
+{
+"texto": "riqueza",
+"inicio": 65.769,
+"fin": 66.189,
+"score": 0.841
+},
+{
+"texto": "no",
+"inicio": 66.289,
+"fin": 66.369,
+"score": 0.902
+},
+{
+"texto": "se",
+"inicio": 66.429,
+"fin": 66.509,
+"score": 0.978
+},
+{
+"texto": "trata",
+"inicio": 66.59,
+"fin": 66.79,
+"score": 0.796
+},
+{
+"texto": "de",
+"inicio": 66.81,
+"fin": 66.87,
+"score": 0.735
+},
+{
+"texto": "lo",
+"inicio": 66.91,
+"fin": 66.99,
+"score": 0.8
+},
+{
+"texto": "que",
+"inicio": 67.05,
+"fin": 67.11,
+"score": 0.377
+},
+{
+"texto": "tienes,",
+"inicio": 67.17,
+"fin": 67.39,
+"score": 0.608
+},
+{
+"texto": "sino",
+"inicio": 67.45,
+"fin": 67.611,
+"score": 0.696
+},
+{
+"texto": "es",
+"inicio": 67.671,
+"fin": 67.751,
+"score": 0.626
+},
+{
+"texto": "como",
+"inicio": 67.831,
+"fin": 68.011,
+"score": 0.886
+},
+{
+"texto": "piensas.",
+"inicio": 68.171,
+"fin": 68.512,
+"score": 0.817
+},
+{
+"texto": "Es",
+"inicio": 68.872,
+"fin": 68.972,
+"score": 0.902
+},
+{
+"texto": "la",
+"inicio": 69.012,
+"fin": 69.072,
+"score": 0.9
+},
+{
+"texto": "programación",
+"inicio": 69.152,
+"fin": 69.773,
+"score": 0.911
+},
+{
+"texto": "mental",
+"inicio": 69.853,
+"fin": 70.173,
+"score": 0.837
+},
+{
+"texto": "que",
+"inicio": 70.213,
+"fin": 70.313,
+"score": 0.813
+},
+{
+"texto": "inculcaron",
+"inicio": 70.374,
+"fin": 70.894,
+"score": 0.855
+},
+{
+"texto": "de",
+"inicio": 70.934,
+"fin": 71.014,
+"score": 0.716
+},
+{
+"texto": "ti",
+"inicio": 71.074,
+"fin": 71.234,
+"score": 0.807
+},
+{
+"texto": "desde",
+"inicio": 71.254,
+"fin": 71.515,
+"score": 0.817
+},
+{
+"texto": "pequeño.",
+"inicio": 71.575,
+"fin": 71.955,
+"score": 0.877
+},
+{
+"texto": "Si",
+"inicio": 72.316,
+"fin": 72.376,
+"score": 0.91
+},
+{
+"texto": "tú",
+"inicio": 72.436,
+"fin": 72.516,
+"score": 0.518
+},
+{
+"texto": "quieres",
+"inicio": 72.536,
+"fin": 72.756,
+"score": 0.585
+},
+{
+"texto": "ser",
+"inicio": 72.796,
+"fin": 72.916,
+"score": 0.78
+},
+{
+"texto": "una",
+"inicio": 72.976,
+"fin": 73.076,
+"score": 0.799
+},
+{
+"texto": "persona",
+"inicio": 73.116,
+"fin": 73.417,
+"score": 0.781
+},
+{
+"texto": "rica",
+"inicio": 73.657,
+"fin": 73.937,
+"score": 0.965
+},
+{
+"texto": "y",
+"inicio": 73.997,
+"fin": 74.057,
+"score": 0.643
+},
+{
+"texto": "exitosa,",
+"inicio": 74.117,
+"fin": 74.658,
+"score": 0.916
+},
+{
+"texto": "tienes",
+"inicio": 75.119,
+"fin": 75.299,
+"score": 0.739
+},
+{
+"texto": "que",
+"inicio": 75.319,
+"fin": 75.399,
+"score": 0.844
+},
+{
+"texto": "eliminar",
+"inicio": 75.439,
+"fin": 75.839,
+"score": 0.936
+},
+{
+"texto": "esa",
+"inicio": 75.879,
+"fin": 76.019,
+"score": 0.838
+},
+{
+"texto": "programación",
+"inicio": 76.06,
+"fin": 76.56,
+"score": 0.976
+},
+{
+"texto": "mental",
+"inicio": 76.62,
+"fin": 76.981,
+"score": 0.951
+},
+{
+"texto": "de",
+"inicio": 77.101,
+"fin": 77.201,
+"score": 0.932
+},
+{
+"texto": "poca",
+"inicio": 77.481,
+"fin": 77.681,
+"score": 0.993
+},
+{
+"texto": "abundancia",
+"inicio": 77.721,
+"fin": 78.202,
+"score": 0.87
+},
+{
+"texto": "y",
+"inicio": 78.242,
+"fin": 78.282,
+"score": 0.499
+},
+{
+"texto": "de",
+"inicio": 78.322,
+"fin": 78.422,
+"score": 0.758
+},
+{
+"texto": "pobre",
+"inicio": 78.502,
+"fin": 78.802,
+"score": 0.886
+},
+{
+"texto": "para",
+"inicio": 79.183,
+"fin": 79.323,
+"score": 0.854
+},
+{
+"texto": "convertirte",
+"inicio": 79.403,
+"fin": 79.884,
+"score": 0.844
+},
+{
+"texto": "en",
+"inicio": 79.904,
+"fin": 79.964,
+"score": 0.732
+},
+{
+"texto": "una",
+"inicio": 80.024,
+"fin": 80.124,
+"score": 0.72
+},
+{
+"texto": "persona",
+"inicio": 80.224,
+"fin": 80.765,
+"score": 0.86
+},
+{
+"texto": "de",
+"inicio": 81.105,
+"fin": 81.225,
+"score": 0.863
+},
+{
+"texto": "éxito",
+"inicio": 81.305,
+"fin": 81.726,
+"score": 0.94
+},
+{
+"texto": "y",
+"inicio": 81.746,
+"fin": 82.366,
+"score": 0.866
+},
+{
+"texto": "abundancia.",
+"inicio": 82.667,
+"fin": 83.207,
+"score": 0.825
+},
+{
+"texto": "Si",
+"inicio": 83.567,
+"fin": 83.628,
+"score": 0.909
+},
+{
+"texto": "quieres",
+"inicio": 83.668,
+"fin": 83.908,
+"score": 0.737
+},
+{
+"texto": "empezar",
+"inicio": 83.948,
+"fin": 84.248,
+"score": 0.896
+},
+{
+"texto": "con",
+"inicio": 84.308,
+"fin": 84.428,
+"score": 0.898
+},
+{
+"texto": "eso,",
+"inicio": 84.468,
+"fin": 84.689,
+"score": 0.756
+},
+{
+"texto": "puedes",
+"inicio": 85.209,
+"fin": 85.389,
+"score": 0.753
+},
+{
+"texto": "seguir",
+"inicio": 85.469,
+"fin": 85.73,
+"score": 0.933
+},
+{
+"texto": "aquí.",
+"inicio": 85.75,
+"fin": 85.87,
+"score": 0.412
+}
+]

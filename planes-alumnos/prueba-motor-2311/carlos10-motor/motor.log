@@ -1,0 +1,27 @@
+19:25:46 prompt 41239 caracteres → Claude (opus) escribe el spec
+19:29:07 Claude: 0.85 USD, 199 s
+19:29:07 controles antes del render:
+carlos10-motor  OK
+carlos10-motor  1 fuera de margen
+     pildoras : abajo 1594, iconos derecha x=989
+total 1
+carlos10-motor  OK
+19:29:55 Claude: 0.47 USD, 46 s
+19:29:55 controles antes del render:
+carlos10-motor  OK
+carlos10-motor  OK
+total 0
+carlos10-motor  OK
+19:29:55 render (base → sujeto → anim → hoja → sonido → caras)…
+19:32:44 ok /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/video_voz.mp4
+hoja /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/carlos10-motor/hoja.jpg
+caras: 225 fotogramas mirados, 0 con la cara tapada
+LISTO carlos10-motor
+19:32:52 controles tras el render:
+carlos10-motor  OK
+carlos10-motor  OK
+total 0
+carlos10-motor  OK
+caras: 225 fotogramas mirados, 0 con la cara tapada
+19:33:04 OK    alvaro3-motor    33.0 s · -14.0 LUFS · TP -1.8 · 29 MB 
+OK    carlos10-motor   56.2 s · -14.1 LUFS · TP -1.8 · 38 MB

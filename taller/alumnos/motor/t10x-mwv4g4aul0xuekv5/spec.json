@@ -1,0 +1,247 @@
+{
+ "alumno": "Alba Galisteo del Pino",
+ "video_id": "mwv4g4aul0xuekv5",
+ "titulo_salida": "t10x-mwv4g4aul0xuekv5",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor v2",
+ "tramos": [
+  [
+   2.0,
+   6.0
+  ],
+  [
+   8.2,
+   10.4
+  ],
+  [
+   16.5,
+   25.2
+  ],
+  [
+   34.0,
+   37.85
+  ],
+  [
+   41.95,
+   51.4
+  ],
+  [
+   53.3,
+   55.05
+  ],
+  [
+   56.3,
+   56.95
+  ],
+  [
+   65.35,
+   68.6
+  ],
+  [
+   71.85,
+   80.1
+  ]
+ ],
+ "marca": {
+  "nombre": "Alba Galisteo",
+  "inicial": "A",
+  "usuario": "@albii_23",
+  "rol": "Entrenadora",
+  "bueno": "#7ED957",
+  "malo": "#FF5A5F",
+  "clave_font": "poppins"
+ },
+ "cara_y": 0.38,
+ "sub_y": 1250,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "degradado": 235,
+ "degradado_desde": 0.52,
+ "sombra": 255,
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   23.68,
+   24.3,
+   1.12
+  ],
+  [
+   37.1,
+   37.75,
+   1.12
+  ],
+  [
+   67.79,
+   68.3,
+   1.12
+  ],
+  [
+   76.16,
+   77.0,
+   1.08
+  ]
+ ],
+ "transiciones": [
+  16.5,
+  34.0,
+  65.35
+ ],
+ "frases": [
+  "@21.6|Podría estar así *siempre.*",
+  "@23.68|Tan *plana,* hija.",
+  "@37.13|¿En *!serio?*",
+  "@42.1|¿Pero si esta mañana",
+  "no haces nada *!más?*",
+  "@46.17|La *táctica de la cama.*",
+  "@50.24|Esto lo hemos hecho *todas.*",
+  "@53.44|Vale, *!no cierra.*",
+  "Bueno, pues hoy",
+  "@65.47|no quiere.",
+  "*!Barriga de las seis,*",
+  "@67.79|tú *ganas.*",
+  "@71.96|Y que la tripa de las *ocho de la mañana*",
+  "no esté igual que la de las *!seis de la tarde*",
+  "es *normal,*",
+  "no eres la *única.*",
+  "@77.94|*Etiqueta a tu amiga*",
+  "de la barriga de las seis."
+ ],
+ "sin_subs": [
+  [
+   46.0,
+   49.0
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 2.0,
+   "t1": 10.4,
+   "y": 280,
+   "linea1": "POV: 18:00 y tu tripa ha decidido",
+   "linea2": "QUE ESTÁS DE 5 MESES",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 16.5,
+   "t1": 25.2,
+   "y": 420,
+   "emoji": "☀️",
+   "texto": "8:00",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pill",
+   "t0": 34.0,
+   "t1": 46.0,
+   "y": 420,
+   "emoji": "🌇",
+   "texto": "18:00",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 47.74,
+   "t1": 51.4,
+   "y": 420,
+   "emoji": "🛏️",
+   "texto": "Táctica de la cama",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pill",
+   "t0": 72.74,
+   "t1": 77.0,
+   "y": 300,
+   "emoji": "☀️",
+   "texto": "8:00",
+   "col": "bueno"
+  },
+  {
+   "tipo": "pill",
+   "t0": 74.28,
+   "t1": 77.0,
+   "y": 410,
+   "emoji": "🌇",
+   "texto": "18:00",
+   "col": "malo"
+  },
+  {
+   "tipo": "cta",
+   "t0": 77.94,
+   "t_clic": 79.12,
+   "y": 250,
+   "boton": "Etiquetar",
+   "boton_hecho": "Etiquetada ✓"
+  }
+ ],
+ "musicas": [
+  {
+   "archivo": "hal-walker-low-key-gliding-k08beatz-remix.mp3",
+   "desde": 0,
+   "t0": 0,
+   "cruce": 1.0,
+   "db": -6
+  },
+  {
+   "archivo": "golden-hour-piano-version.mp3",
+   "desde": 0,
+   "t0": 71.85,
+   "db": -6
+  }
+ ],
+ "stopdowns": [
+  67.79
+ ],
+ "eventos_extra": [
+  {
+   "t": 16.5,
+   "type": "magic"
+  },
+  {
+   "t": 33.7,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 37.1,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 47.2,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 47.74,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 65.35,
+   "type": "magic"
+  },
+  {
+   "t": 67.79,
+   "type": "hit"
+  },
+  {
+   "t": 71.3,
+   "type": "riser",
+   "len": 0.6
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mwv4g4aul0xuekv5"
+}

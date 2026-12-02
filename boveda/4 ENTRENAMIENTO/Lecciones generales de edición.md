@@ -6,6 +6,8 @@ actualizado: 2026-11-07
 
 Reglas de oficio que valen para cualquier vídeo y cualquier cliente. Salen de correcciones reales: muchas de clientes que ya no están activos (Eric y Natalia, archivados el 06-11-2026). Aquí **no hay preferencias de marca**; las de cada cliente activo viven en su ficha.
 
+**Estilo de edición de Luis (aprobado el 23-11):** está en `Estilo de edición · reglas aprobadas.md`, en esta misma carpeta. Forma parte de estas lecciones y manda sobre cualquier copia en otro sitio (skills, motor).
+
 ## Trabajo con el usuario
 - **Aplicar solo lo pedido.** Si corrige el movimiento, no se toca el tamaño ni el color.
 - **"No lo toques"** = solo la capa pedida, en pista nueva, y la versión anterior desactivada.

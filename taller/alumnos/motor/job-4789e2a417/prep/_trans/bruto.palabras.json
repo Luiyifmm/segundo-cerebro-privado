@@ -1,0 +1,266 @@
+[
+{
+"texto": "Vale.",
+"inicio": 0.994,
+"fin": 1.454,
+"score": 0.299
+},
+{
+"texto": "Lunes,",
+"inicio": 1.755,
+"fin": 2.075,
+"score": 0.958
+},
+{
+"texto": "nada",
+"inicio": 2.515,
+"fin": 2.695,
+"score": 0.8
+},
+{
+"texto": "de",
+"inicio": 2.715,
+"fin": 2.775,
+"score": 0.934
+},
+{
+"texto": "pan.",
+"inicio": 2.835,
+"fin": 3.596,
+"score": 0.886
+},
+{
+"texto": "Vale.",
+"inicio": 3.636,
+"fin": 3.916,
+"score": 0.793
+},
+{
+"texto": "Vua,",
+"inicio": 4.777,
+"fin": 5.037,
+"score": 0.582
+},
+{
+"texto": "como",
+"inicio": 5.057,
+"fin": 5.157,
+"score": 0.436
+},
+{
+"texto": "me",
+"inicio": 5.177,
+"fin": 5.217,
+"score": 0.002
+},
+{
+"texto": "voy",
+"inicio": 5.237,
+"fin": 5.317,
+"score": 0.169
+},
+{
+"texto": "a",
+"inicio": 5.377,
+"fin": 5.417,
+"score": 0.539
+},
+{
+"texto": "poner.",
+"inicio": 5.437,
+"fin": 5.637,
+"score": 0.462
+},
+{
+"texto": "Vua.",
+"inicio": 5.657,
+"fin": 5.817,
+"score": 0.367
+},
+{
+"texto": "Martes,",
+"inicio": 6.458,
+"fin": 6.858,
+"score": 0.935
+},
+{
+"texto": "nada",
+"inicio": 7.258,
+"fin": 7.419,
+"score": 0.752
+},
+{
+"texto": "de",
+"inicio": 7.439,
+"fin": 7.479,
+"score": 0.686
+},
+{
+"texto": "chocolate.",
+"inicio": 7.539,
+"fin": 7.959,
+"score": 0.622
+},
+{
+"texto": "Vale.",
+"inicio": 7.979,
+"fin": 10.04,
+"score": 0.792
+},
+{
+"texto": "No.",
+"inicio": 10.721,
+"fin": 11.461,
+"score": 0.892
+},
+{
+"texto": "Mircoles,",
+"inicio": 11.481,
+"fin": 11.902,
+"score": 0.748
+},
+{
+"texto": "nada",
+"inicio": 12.062,
+"fin": 12.182,
+"score": 0.497
+},
+{
+"texto": "de",
+"inicio": 12.202,
+"fin": 12.282,
+"score": 0.763
+},
+{
+"texto": "salir",
+"inicio": 12.302,
+"fin": 12.502,
+"score": 0.53
+},
+{
+"texto": "a",
+"inicio": 12.522,
+"fin": 12.542,
+"score": 0.337
+},
+{
+"texto": "cenar",
+"inicio": 12.582,
+"fin": 12.782,
+"score": 0.741
+},
+{
+"texto": "fuera",
+"inicio": 12.842,
+"fin": 13.003,
+"score": 0.735
+},
+{
+"texto": "con",
+"inicio": 13.083,
+"fin": 13.183,
+"score": 0.887
+},
+{
+"texto": "amigos.",
+"inicio": 13.203,
+"fin": 13.503,
+"score": 0.841
+},
+{
+"texto": "Les",
+"inicio": 15.344,
+"fin": 15.444,
+"score": 0.985
+},
+{
+"texto": "digo",
+"inicio": 15.484,
+"fin": 15.624,
+"score": 0.961
+},
+{
+"texto": "que",
+"inicio": 15.664,
+"fin": 15.724,
+"score": 0.973
+},
+{
+"texto": "no.",
+"inicio": 15.785,
+"fin": 15.905,
+"score": 0.638
+},
+{
+"texto": "Eso",
+"inicio": 18.326,
+"fin": 18.446,
+"score": 0.879
+},
+{
+"texto": "es.",
+"inicio": 18.506,
+"fin": 18.627,
+"score": 0.935
+},
+{
+"texto": "Jueves,",
+"inicio": 19.227,
+"fin": 19.547,
+"score": 0.875
+},
+{
+"texto": "manzana",
+"inicio": 19.948,
+"fin": 20.328,
+"score": 0.862
+},
+{
+"texto": "para",
+"inicio": 20.368,
+"fin": 20.488,
+"score": 0.839
+},
+{
+"texto": "cenar.",
+"inicio": 20.548,
+"fin": 20.828,
+"score": 0.921
+},
+{
+"texto": "¿Pero",
+"inicio": 33.654,
+"fin": 33.835,
+"score": 0.732
+},
+{
+"texto": "qué",
+"inicio": 33.895,
+"fin": 34.015,
+"score": 0.849
+},
+{
+"texto": "haces?",
+"inicio": 34.075,
+"fin": 34.296,
+"score": 0.629
+},
+{
+"texto": "Es",
+"inicio": 34.316,
+"fin": 34.416,
+"score": 0.795
+},
+{
+"texto": "bien,",
+"inicio": 36.06,
+"fin": 36.181,
+"score": 0.286
+},
+{
+"texto": "es...",
+"inicio": 36.281,
+"fin": 36.542,
+"score": 0.865
+}
+]

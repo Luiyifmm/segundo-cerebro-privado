@@ -1,0 +1,1888 @@
+{
+ "fecha": "01-12",
+ "intro": "Mira cada vídeo, marca «Vale» o «Cambiar» en cada decisión y pulsa «Copiar correcciones» para pegármelas. Nada está subido al panel: falta la DATABASE_URL nueva y tu orden.",
+ "fuera": [
+  "Biel ×2 y Verónica: hechos el 30-11 (pendientes de re-subir a la base nueva).",
+  "Lorena mwv1dnw7 y Jonatan mx3cb5xp: el mismo archivo subido dos veces.",
+  "Alba mwuyltm6: 1.ª subida del sketch, sin nota (se editó la 2.ª).",
+  "Alejandro #2: solo llegó un clip de 7 s a 464×848; su nota habla de varios vídeos + audio. Pedirle que suba todo."
+ ],
+ "videos": [
+  {
+   "clave": "mwuuhno9vl776lu4",
+   "alumno": "Jorge Robledo",
+   "titulo": "No crecen tus piernas? Puede que te este pasando esto",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwuuhno9vl776lu4 33.2 s · -14.0 LUFS · TP -1.9 · 27 MB · vídeo mwuuhno9vl776lu4",
+   "video_local": "videos/mwuuhno9vl776lu4-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jorge Robledo/t10x-mwuuhno9vl776lu4 - motor v2 lote (música).mp4",
+   "hoja": "mwuuhno9vl776lu4/hoja-v2.jpg",
+   "pedido": "Ya esta practicamente recortado, quizas sobren algunos segundos entre tomas",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Si tus piernas no crecen no es por la genética: te falla el sistema, la nutrición o la constancia (sobre todo el finde).",
+     "porque": "Gancho: La queja del cliente como mensaje de Instagram que se escribe sobre el pecho, con zoom out y sonido de entrada. Luego un corte seco a «Falso.» con golpe de zoom e impacto. Funciona porque es la queja del espectador y se la rompe en menos de 3 s."
+    },
+    {
+     "zona": "0.36 s",
+     "que": "dm (mensaje de Instagram con «escribiendo…») + zoom out de entrada con sonido",
+     "porque": "identificación: es la queja del espectador; el zoom out marca el arranque"
+    },
+    {
+     "zona": "2.94 s",
+     "que": "golpe de zoom 1.15 + impacto + clave roja «Falso.»",
+     "porque": "contrastar: romper la creencia"
+    },
+    {
+     "zona": "7.87 s",
+     "que": "zoom 1.10 en «A mí tampoco me crecían»",
+     "porque": "conectar: confesión personal"
+    },
+    {
+     "zona": "9.05 s",
+     "que": "silencio + riser hacia el clip del antes y después, sonido «magic» al aparecer",
+     "porque": "emocionar: silencio antes del momento fuerte, la prueba"
+    },
+    {
+     "zona": "10.1 s",
+     "que": "pill «Mis piernas, antes y ahora» encima del clip (y 400)",
+     "porque": "explicar qué se está viendo"
+    },
+    {
+     "zona": "13.77 s",
+     "que": "píldoras UI de la lista de 3 causas, debajo de los subtítulos (y 1330)",
+     "porque": "explicar y retener la lista; se mantiene entera porque es el núcleo del mensaje"
+    },
+    {
+     "zona": "20.6 s",
+     "que": "calendario motion graphic: lunes–viernes llenos, sábado pizza, domingo vino; deco «objetos»",
+     "porque": "identificación + contraste visual semana/finde"
+    },
+    {
+     "zona": "23.88 s",
+     "que": "corte de vuelta a la persona + zoom 1.15 en el remate «ya sabemos lo que haces»",
+     "porque": "humor: remate del chiste"
+    },
+    {
+     "zona": "25.86 s",
+     "que": "impacto + clave roja «Así no funciona.»",
+     "porque": "reforzar la frase fuerte"
+    },
+    {
+     "zona": "30.41 s",
+     "que": "tarjeta suelta (motion graphic claro) 🧬 «No es un factor limitante»",
+     "porque": "contrastar: el giro del vídeo"
+    },
+    {
+     "zona": "32.48 s",
+     "que": "zoom lento 1.06 + clave «sí o sí» en amarillo",
+     "porque": "cierre con esperanza"
+    },
+    {
+     "zona": "33.3 s",
+     "que": "CTA con foto de perfil, botón Seguir → Siguiendo",
+     "porque": "conversión al final de la promesa"
+    },
+    {
+     "zona": "0.0 s",
+     "que": "música connor-price trendsetter (la de la marca propuesta), sin cambios",
+     "porque": "ritmo de fitness rápido"
+    }
+   ],
+   "no_verificado": [
+    "v2: DM arriba con 😭 · flash rojo + campana en «Falso» · pausa quitada antes de «A mí tampoco» · antes/después sin subtítulos con ANTES/AHORA · píldoras arriba. PENDIENTE: animación 3D del calendario, liquid glass más realista.",
+    "Hoja mirada: en 13 s y 18,7 s el subtítulo grande se monta sobre las píldoras de causas.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: ADN o genética en foto real para el gráfico de 30,4 s (ahora va emoji 🧬)",
+    "Faltan imágenes: Cerveza o copas de finde para el domingo del calendario (va vino.cut.png, que existe)"
+   ]
+  },
+  {
+   "clave": "mwv4g4aul0xuekv5",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "Sketch de humor sobre la tripa hinchada de la tarde: por la mañana el ",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwv4g4aul0xuekv5 42.1 s · -14.1 LUFS · TP -1.8 · 22 MB · vídeo mwv4g4aul0xuekv5",
+   "video_local": "videos/mwv4g4aul0xuekv5-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mwv4g4aul0xuekv5 - motor v2 lote (música).mp4",
+   "hoja": "mwv4g4aul0xuekv5/hoja-v2.jpg",
+   "pedido": "POV: 18:00 y tu tripa ha decidido que estás de 5 meses»., poner esto en pantalla, en la parte donde no me abrocha el pantalón pero no hablo Después en la parte donde me abrocha el pantalón poner en pantalla 8:00 Y en la otra parte donde no me abrocha pero hablo poner en pantalla 18:00",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: La tripa de las 18:00 no es la de las 8:00, es normal y no eres la única.",
+     "porque": "Gancho: Primer plano del forcejeo con el vaquero que no cierra, con el rótulo POV que pide la alumna («18:00 y tu tripa ha decidido que estás de 5 meses»), zoom out de entrada y su sonido. Lo hace ella misma y es la situación que el público reconoce al momento: ver la lucha + leer el POV = se entiende el chiste en 1 s."
+    },
+    {
+     "zona": "2.0 s",
+     "que": "gancho: zoom out + sonido de entrada",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "2.0 s",
+     "que": "titulo POV (texto de la alumna, literal) arriba, en rojo",
+     "porque": "explicar el chiste mientras se ve la lucha sin voz; nota de la alumna (manda sobre 18-11-L10)"
+    },
+    {
+     "zona": "6.0 s",
+     "que": "salto de corte en el forcejeo (6,0 → 8,2)",
+     "porque": "ritmo: quitar la repetición sin perder el gesto de rendirse"
+    },
+    {
+     "zona": "16.5 s",
+     "que": "píldora ☀️ 8:00 (verde/amarillo) + transición",
+     "porque": "situar la escena por la mañana (petición de la alumna)"
+    },
+    {
+     "zona": "23.68 s",
+     "que": "zoom de golpe 1,12 en «Tan plana, hija»",
+     "porque": "remate del chiste"
+    },
+    {
+     "zona": "34.0 s",
+     "que": "píldora 🌇 18:00 (rojo) + transición",
+     "porque": "contrastar con la escena de las 8:00 (petición de la alumna)"
+    },
+    {
+     "zona": "37.1 s",
+     "que": "zoom 1,12 + golpe en «¿En serio?»",
+     "porque": "remate"
+    },
+    {
+     "zona": "47.74 s",
+     "que": "píldora 🛏️ «Táctica de la cama» con riser corto antes (sin subtítulo duplicado)",
+     "porque": "nombrar el truco que todas conocen: identificación"
+    },
+    {
+     "zona": "56.95 s",
+     "que": "salto «pues hoy» → (chándal) «no quiere» con transición y sonido mágico",
+     "porque": "el cambio de ropa es el remate visual: se rinde"
+    },
+    {
+     "zona": "67.79 s",
+     "que": "stopdown + zoom 1,12 + golpe en «tú ganas»",
+     "porque": "silencio antes del momento fuerte y remate"
+    },
+    {
+     "zona": "71.85 s",
+     "que": "cambio de música (funk → piano, cruce 1 s) + riser corto",
+     "porque": "cambia la emoción: del chiste al mensaje de empatía"
+    },
+    {
+     "zona": "72.74 s",
+     "que": "dos píldoras ☀️ 8:00 (verde) / 🌇 18:00 (rojo)",
+     "porque": "contraste A/B literal a lo que dice"
+    },
+    {
+     "zona": "76.16 s",
+     "que": "zoom suave 1,08 en «no eres la única»",
+     "porque": "conectar, cercanía"
+    },
+    {
+     "zona": "77.94 s",
+     "que": "CTA con @ y botón «Etiquetar» (sin foto: no hay)",
+     "porque": "acción: etiquetar a una amiga"
+    },
+    {
+     "zona": "0 s",
+     "que": "subtítulos sobre el vaquero negro (sub_y 1250), no sobre el pecho",
+     "porque": "legibilidad: camiseta blanca y sudadera gris claras; prima 18-11-M15 sobre la altura del pecho"
+    }
+   ],
+   "no_verificado": [
+    "v2: música −6 dB.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Ninguna imprescindible. Si Luis quiere más: foto de un vaquero desabrochado / reloj de pared marcando las 18:00 (Flow) para la píldora del gancho."
+   ]
+  },
+  {
+   "clave": "mwwfy0rrww6u1as8",
+   "alumno": "Álvaro Cabrera",
+   "titulo": "#5 · La dieta estricta prohíbe todo de lunes a jueves y el viernes la ",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwwfy0rrww6u1as8 37.9 s · -13.9 LUFS · TP -1.6 · 29 MB · vídeo mwwfy0rrww6u1as8",
+   "video_local": "videos/mwwfy0rrww6u1as8-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mwwfy0rrww6u1as8 - motor v2 lote (música).mp4",
+   "hoja": "mwwfy0rrww6u1as8/hoja-v2.jpg",
+   "pedido": "A ver los cortes ya están hecho solo falta los subtítulos el título, que sea llamativo y cosas que generen estímulos para mantener la retención, como transiciones o efectos de sonido y por supuesto una música",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Si la dieta te lo prohíbe todo de lunes a jueves, el viernes te comes la nevera.",
+     "porque": "Gancho: Zoom out con su sonido en el primer segundo y título llamativo a media altura («Dieta estricta de lunes a jueves / Y LLEGA EL VIERNES…»), porque el alumno lo pide. Promete el desenlace sin contarlo. No va arriba porque ahí está la cara del entrenador."
+    },
+    {
+     "zona": "0.0 s",
+     "que": "gancho: zoom out + sonido",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "0.1 s",
+     "que": "titulo y=560 (0,1–3,6 s), dos niveles con remate en rojo",
+     "porque": "el gancho que pide el alumno; promete el viernes"
+    },
+    {
+     "zona": "1.75 s",
+     "que": "pill por día (Lunes/Martes/Miércoles/Jueves) arriba, en rojo, con sin_subs en esas frases",
+     "porque": "acumular las prohibiciones como en un calendario; el gráfico ya es el texto"
+    },
+    {
+     "zona": "4.78 s",
+     "que": "zoom 1,10 en «Vua, cómo me voy a poner»",
+     "porque": "subrayar la queja (primera risa)"
+    },
+    {
+     "zona": "9.75 s",
+     "que": "transiciones en los cambios de escena 9,75 / 17,25 / 21,75",
+     "porque": "ritmo entre días; lo pide el alumno"
+    },
+    {
+     "zona": "21.75 s",
+     "que": "cambio de música (funk → épica) con riser",
+     "porque": "cambio de emoción: el atracón como escena de película"
+    },
+    {
+     "zona": "22.2 s",
+     "que": "pill «Jueves · 23:59» en azul de marca",
+     "porque": "preparar el remate «¿Es viernes?»"
+    },
+    {
+     "zona": "31.8 s",
+     "que": "hit cuando entra el entrenador",
+     "porque": "golpe de giro"
+    },
+    {
+     "zona": "33.65 s",
+     "que": "zoom 1,10 en «¿Pero qué haces?»",
+     "porque": "reforzar la pillada"
+    },
+    {
+     "zona": "35.95 s",
+     "que": "stopdown + sub_drop + zoom 1,15 en «¿Es viernes?»",
+     "porque": "silencio antes del remate y zoom a quien lo dice"
+    }
+   ],
+   "no_verificado": [
+    "v2: música «Young Folks» (curiosa/divertida).",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: pan (foto real recortada) para la píldora del lunes",
+    "Faltan imágenes: chocolate (foto real recortada) para la del martes"
+   ]
+  },
+  {
+   "clave": "mwwhfasfii3kzq6a",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "#2 · No lo dejas el miércoles por falta de fuerza de voluntad, sino po",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwwhfasfii3kzq6a 52.5 s · -14.0 LUFS · TP -1.6 · 47 MB · vídeo mwwhfasfii3kzq6a",
+   "video_local": "videos/mwwhfasfii3kzq6a-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mwwhfasfii3kzq6a - motor v2 lote (música).mp4",
+   "hoja": "mwwhfasfii3kzq6a/hoja-v2.jpg",
+   "pedido": "En pantalla: Primer plano de Alba mirando a cámara y levantando la mano en señal de stop. Texto en pantalla: «Deja de intentar ser disciplinada». Solo tienes que añadir, eso y si puedes corregir los cortes y en algunas ocasiones que miro para bajo",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: No dejas el plan por falta de fuerza de voluntad: lo dejas porque no encaja con tu vida, y un plan que encaja tiene 3 cosas.",
+     "porque": "Gancho: Lo pidió la alumna: plano de Alba levantando la mano en señal de stop con «Deja de intentar ser disciplinada» y zoom out con sonido. Rompe la creencia del espectador antes de que hable. Justo después, un calendario donde el lunes va a tope y el miércoles ya lo has dejado: la mayoría se ve ahí."
+    },
+    {
+     "zona": "0.3 s",
+     "que": "Plano de stop con título «Deja de intentar / SER DISCIPLINADA» y zoom out con sonido",
+     "porque": "gancho: rompe la creencia; lo pide la alumna"
+    },
+    {
+     "zona": "2.5 s",
+     "que": "Calendario semanal: lunes 🔥, martes 👍, miércoles ❌",
+     "porque": "identificación: el espectador ve su propia semana"
+    },
+    {
+     "zona": "9.25 s",
+     "que": "Tarjeta 🪫 «Fuerza de voluntad» que se marca ✕ en «no eres tú»",
+     "porque": "contrastar: quita la culpa"
+    },
+    {
+     "zona": "13.55 s",
+     "que": "Tarjeta 🧩 «Tu plan no encaja», golpe de zoom y hit en «encaja»",
+     "porque": "reforzar la tesis"
+    },
+    {
+     "zona": "16.6 s",
+     "que": "Tarjeta 💼 «40 h a la semana», luego 🥱 «Reventada» con zoom",
+     "porque": "identificación"
+    },
+    {
+     "zona": "25.75 s",
+     "que": "Tarjeta ⏳ «3 h libres al día» que se marca ✕ en «no nos sirve»",
+     "porque": "contrastar con las 40 h"
+    },
+    {
+     "zona": "29.9 s",
+     "que": "Motion graphic suelto con 3 objetos en órbita (kettlebell, plato, 🔧)",
+     "porque": "explicar: anuncia las 3 claves"
+    },
+    {
+     "zona": "32.8 s",
+     "que": "Título «Clave 1/2/3» con riser en cada cambio de bloque",
+     "porque": "estructura y recuperar la atención"
+    },
+    {
+     "zona": "35.4 s",
+     "que": "Pares A/B: kettlebell «20-30 min» ✓ frente a 🕐 «Hora y media» ✕; plato «Una comida para todos» ✓ frente a 🍽️ «Dos menús» ✕",
+     "porque": "contrastar"
+    },
+    {
+     "zona": "50.5 s",
+     "que": "Tarjeta 🔧 «Ajuste cuando se tuerza»",
+     "porque": "explicar la clave 3"
+    },
+    {
+     "zona": "54.16 s",
+     "que": "Silencio de música y motion graphic con círculo: «Esto no es disciplina» / «ES ORGANIZACIÓN»",
+     "porque": "reforzar el giro como centro de atención"
+    },
+    {
+     "zona": "58.2 s",
+     "que": "Zoom de golpe y hit en «se diseña» (en serif)",
+     "porque": "emocionar con el remate"
+    },
+    {
+     "zona": "63.5 s",
+     "que": "CTA sin foto con el botón «Mensaje», que pasa a «Guía ✓»",
+     "porque": "conectar"
+    }
+   ],
+   "no_verificado": [
+    "v2: realce de voz (ffmpeg, equivalente a tu preset, no el preset) · MG final solo texto verde → se invierte en «es organización».",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto de perfil de @albii_23 para el CTA",
+    "Faltan imágenes: Llave inglesa o agenda con ajustes (clave 3): uso el emoji 🔧",
+    "Faltan imágenes: Reloj de arena o reloj de pared (3 h / hora y media): uso emojis",
+    "Faltan imágenes: Maletín u oficina (40 h): uso el emoji 💼"
+   ]
+  },
+  {
+   "clave": "mwwm6b26mz8nq6dx",
+   "alumno": "Jorge Robledo",
+   "titulo": "Los frutos secos tienen un problema: las calorias que traen junto a la",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwwm6b26mz8nq6dx 35.1 s · -14.0 LUFS · TP -2.6 · 35 MB · vídeo mwwm6b26mz8nq6dx",
+   "video_local": "videos/mwwm6b26mz8nq6dx.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jorge Robledo/t10x-mwwm6b26mz8nq6dx - motor lote (música).mp4",
+   "hoja": "mwwm6b26mz8nq6dx/hoja.jpg",
+   "pedido": "Esta ya recortado.",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Los frutos secos son sanos, pero son tan fáciles de comer que en 5 minutos te metes 1.400 kcal sin darte cuenta.",
+     "porque": "Gancho: Zoom out con sonido en el primer fotograma, y «un problema» en rojo con un golpe de zoom. No hay título fijo arriba: la frase ya es una amenaza personal («y todavía no lo sabes») y funciona mejor en el subtítulo, con la cara a la vista (18-11-L10)."
+    },
+    {
+     "zona": "0.45 s",
+     "que": "gancho: zoom out + sonido",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "2.57 s",
+     "que": "golpe de zoom 1.1 en «un problema»",
+     "porque": "reforzar la amenaza del gancho"
+    },
+    {
+     "zona": "3.3 s",
+     "que": "zoom 1.08 sobre la unión de tomas",
+     "porque": "esconder el salto al quitar la pausa"
+    },
+    {
+     "zona": "7.4 s",
+     "que": "motion graphic (tarjeta suelta, claro, cuadrícula, esquinas de objetos) con hombres 2.500 y mujeres 2.000 en órbita",
+     "porque": "explicar: dar una referencia del gasto diario para que luego duela el 1.400"
+    },
+    {
+     "zona": "12.7 s",
+     "que": "transición al b-roll del propio alumno (báscula)",
+     "porque": "mostrar la prueba real"
+    },
+    {
+     "zona": "14.2 s",
+     "que": "píldora roja «700 kcal» sobre la báscula",
+     "porque": "reforzar la cifra mientras se ve el puñado"
+    },
+    {
+     "zona": "19.59 s",
+     "que": "tarjeta suelta 🌻 «Como pipas»",
+     "porque": "conectar: una analogía que el espectador reconoce"
+    },
+    {
+     "zona": "21.97 s",
+     "que": "golpe de zoom en «el problema»",
+     "porque": "marcar el giro de «es sano» a «el problema es…»"
+    },
+    {
+     "zona": "22.83 s",
+     "que": "píldoras UI ✕ en el pecho (sin subtítulos)",
+     "porque": "explicar la tesis del título como una lista que se va llenando"
+    },
+    {
+     "zona": "29.55 s",
+     "que": "parada de música + grave + motion graphic «1400 kcal» con círculo y glow",
+     "porque": "emocionar: la revelación del vídeo como centro de atención"
+    },
+    {
+     "zona": "31.54 s",
+     "que": "golpe de zoom 1.15 en «Este es el problema»",
+     "porque": "remate"
+    },
+    {
+     "zona": "32.6 s",
+     "que": "CTA con la foto de perfil real y el botón «Compartir» → «Enviado ✓» en «persona»",
+     "porque": "conectar: el CTA pide compartir y el botón lo enseña"
+    },
+    {
+     "zona": "36.5 s",
+     "que": "zoom lento de reencuadre 1.06",
+     "porque": "esconder el corte de la pausa"
+    }
+   ],
+   "no_verificado": [
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Frutos secos (puñado o bol, recortado sobre croma) para la tarjeta del gancho y las esquinas de los motion graphics: ahora no hay y se usa emoji o nada",
+    "Faltan imágenes: Paquete de frutos secos de 200 g (para el MG de 1.400 kcal)",
+    "Faltan imágenes: Pipas de girasol (para «como pipas»; ahora es el emoji 🌻)"
+   ]
+  },
+  {
+   "clave": "mwwvn1sii8383a3k",
+   "alumno": "José Fernández Casadevall",
+   "titulo": "Empiezo haciendo una broma imitando a la torre de pisa para hacer las ",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwwvn1sii8383a3k 17.7 s · -14.1 LUFS · TP -1.9 · 9 MB · vídeo mwwvn1sii8383a3k",
+   "video_local": "videos/mwwvn1sii8383a3k-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/José Fernández Casadevall/t10x-mwwvn1sii8383a3k - motor v2 lote (música).mp4",
+   "hoja": "mwwvn1sii8383a3k/hoja-v2.jpg",
+   "pedido": "Seguidamente de hacer la broma empiezo a explicar como lo realizo. Pon música que enganche y sea viral en el mundo fitness",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: En las elevaciones laterales en polea, inclínate hacia la polea y no hacia el lado contrario, y no subas la mano por encima del hombro.",
+     "porque": "Gancho: Plano 0–0,95 s: él inclinado haciendo mal el ejercicio. Entra con zoom out y su sonido, y una píldora roja «Así no». Al segundo, corte a la broma «¿qué eres, la torre de Pisa o qué?» con zoom de golpe al remate. Aquí el gancho es la imagen del error y no un título, porque la broma solo se entiende si el espectador ve antes la inclinación (18-11-L10)."
+    },
+    {
+     "zona": "0.0 s",
+     "que": "Zoom out de entrada + whoosh/boom (gancho)",
+     "porque": "Recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "0.05 s",
+     "que": "Píldora roja «Así no» sobre las piernas del plano inclinado",
+     "porque": "Contrastar: marca la postura como error antes de la broma"
+    },
+    {
+     "zona": "2.04 s",
+     "que": "Zoom de golpe 1,15 en «torre de Pisa» + hit",
+     "porque": "Remate del chiste"
+    },
+    {
+     "zona": "2.93 s",
+     "que": "Transición zoom+desenfoque en el cambio de plano a la explicación",
+     "porque": "Pasar de la broma a la instrucción"
+    },
+    {
+     "zona": "4.24 s",
+     "que": "Píldoras UI ✕ «Lado contrario» / ✓ «Hacia la polea», cada una en su palabra",
+     "porque": "Contrastar A/B literal a cada frase"
+    },
+    {
+     "zona": "7.36 s",
+     "que": "Zoom 1,10 en «mucho mayor»",
+     "porque": "Reforzar el beneficio"
+    },
+    {
+     "zona": "7.85 s",
+     "que": "Transición + riser corto a la demo",
+     "porque": "Cambio de bloque: de la teoría a la práctica"
+    },
+    {
+     "zona": "9.53 s",
+     "que": "Píldoras UI de pasos (✓ inclínate, ✓ hasta el hombro, ✕ nunca por encima) sobre las piernas, con sonido UI",
+     "porque": "Explicar la técnica paso a paso sin tapar la cara ni el brazo"
+    },
+    {
+     "zona": "13.43 s",
+     "que": "Stopdown de música + hit en «Nunca»",
+     "porque": "Silencio antes del momento fuerte; la advertencia pesa"
+    },
+    {
+     "zona": "16.92 s",
+     "que": "Clave verde «correctamente» + magic + zoom suave 1,06",
+     "porque": "Remate final positivo"
+    },
+    {
+     "zona": "0.0 s",
+     "que": "Música phonk viral de gym (Gigachad theme, phonk house)",
+     "porque": "Lo pide el alumno: música que enganche y sea viral en fitness"
+    },
+    {
+     "zona": "15.63 s",
+     "que": "SIN CTA",
+     "porque": "El alumno no pide seguir ni escribir y no hay foto de perfil. Un botón encima del final taparía la demo correcta, que es el remate del vídeo."
+    }
+   ],
+   "no_verificado": [
+    "v2: píldoras ✓ inclínate / ✕ nunca por encima del hombro. PENDIENTE: el bruto solo tiene 0,8 s de la repetición inicial.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Torre de Pisa recortada (Flow, croma verde) para una tarjeta inclinada junto a él en la broma (1–2,9 s). No hay emoji de la torre de Pisa (🗼 es la de Tokio), así que de momento va solo con zoom y subtítulo.",
+    "Faltan imágenes: Polea/cable recortada (Flow) para la tarjeta «Hacia la polea». De momento, píldora ✓ sin imagen."
+   ]
+  },
+  {
+   "clave": "mwxi77uc4ib7c5g7",
+   "alumno": "Carlos López Segura",
+   "titulo": "#6 · La fase del gimnasio que te tienes que saltar: meses haciendo 4x1",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwxi77uc4ib7c5g7 62.2 s · -14.0 LUFS · TP -1.8 · 48 MB · vídeo mwxi77uc4ib7c5g7",
+   "video_local": "videos/mwxi77uc4ib7c5g7-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Carlos López Segura/t10x-mwxi77uc4ib7c5g7 - motor v2 lote (música).mp4",
+   "hoja": "mwxi77uc4ib7c5g7/hoja-v2.jpg",
+   "pedido": "#6 · La fase del gimnasio que te tienes que saltar: meses haciendo 4x10 con el mismo peso. Cómo progresar de verdad.",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Si siempre haces el mismo 4x10 con el mismo peso, no progresas: las series tienen que costar y cada semana hay que apuntar y subir (de 8 a 12 repeticiones, más peso y vuelta a 8), sin perder técnica.",
+     "porque": "Gancho: Su primera frase tal cual («Hay una fase en el gimnasio que te tienes que saltar… y casi seguro que estás en ella»), sobre el plano andando con mancuernas. Lleva zoom out de entrada con su sonido, riser y un golpe de zoom en «estás en ella». No hay título fijo arriba: el gancho es su frase, que ya interpela al espectador. En el segundo 6 entra el rótulo «4×10» como golpe de identificación."
+    },
+    {
+     "zona": "0.62 s",
+     "que": "gancho: zoom out con sonido y riser",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "3.64 s",
+     "que": "golpe de zoom en «estás en ella»",
+     "porque": "interpelar: el espectador se siente señalado"
+    },
+    {
+     "zona": "5.94 s",
+     "que": "título «La fase del / 4×10» en rojo",
+     "porque": "identificación: nombra la fase con la cifra que todos conocen"
+    },
+    {
+     "zona": "7.04 s",
+     "que": "píldoras UI ✕ (mismos ejercicios, mismas series, durante semanas)",
+     "porque": "explicar el estancamiento como lista de repeticiones"
+    },
+    {
+     "zona": "10.8 s",
+     "que": "golpe de zoom en «sigues igual» + transición en el cambio de plano (12,3)",
+     "porque": "remate del problema"
+    },
+    {
+     "zona": "16.6 s",
+     "que": "golpe de zoom en «dos cosas» (él enseña dos dedos) + riser al bloque",
+     "porque": "anunciar la estructura"
+    },
+    {
+     "zona": "17.89 s",
+     "que": "título «1 · Las series / TE TIENEN QUE COSTAR»",
+     "porque": "marcar el bloque 1"
+    },
+    {
+     "zona": "20.65 s",
+     "que": "dos tarjetas detrás de la persona: «10 repeticiones» y «Te sobraban reps» (✕)",
+     "porque": "contrastar la serie cómoda con la serie que cambia el cuerpo"
+    },
+    {
+     "zona": "28.3 s",
+     "que": "golpe de zoom en «no poder más» + impacto",
+     "porque": "reforzar la frase fuerte"
+    },
+    {
+     "zona": "29.86 s",
+     "que": "título «2 · Apunta / Y SUBE»",
+     "porque": "marcar el bloque 2"
+    },
+    {
+     "zona": "34.5 s",
+     "que": "motion graphic centrado (tarjeta suelta, claro, cuadrícula, esquinas de objetos con mancuerna y kettlebell) con 4 pasos que entran al decirlos: 8 reps → 12 reps → sube el peso → vuelta a 8",
+     "porque": "explicar el método, la parte que más cuesta seguir de oído; tapa además dos cortes por pausa"
+    },
+    {
+     "zona": "44.62 s",
+     "que": "zoom de reencuadre 1,06 en la vuelta del motion graphic",
+     "porque": "disimular el corte en el mismo plano"
+    },
+    {
+     "zona": "47.23 s",
+     "que": "título «Ojo con / LA TRAMPA» + riser",
+     "porque": "cambio de bloque y curiosidad"
+    },
+    {
+     "zona": "48.51 s",
+     "que": "píldoras UI: «Subes el peso» ✓, «Técnica estancada» ✕, «Técnica que se pierde» ✕",
+     "porque": "contrastar lo que crees que va bien con lo que falla"
+    },
+    {
+     "zona": "52.46 s",
+     "que": "golpe de zoom en «no estaría progresando» + impacto",
+     "porque": "remate del bloque de la trampa"
+    },
+    {
+     "zona": "54.64 s",
+     "que": "tarjetas detrás de la persona: «Peso» y «Repeticiones», que pasan a ✕ en «no suben»",
+     "porque": "explicar las dos variables que tienen que subir"
+    },
+    {
+     "zona": "57.9 s",
+     "que": "golpe de zoom + grave en «ningún motivo para cambiar»",
+     "porque": "revelación: el porqué de todo"
+    },
+    {
+     "zona": "59.7 s",
+     "que": "bajada de música + reencuadre 1,12 en «ir a entrenar no es ir a explorar»",
+     "porque": "silencio antes de la frase fuerte; remate"
+    },
+    {
+     "zona": "64.44 s",
+     "que": "CTA con su foto de perfil; el botón pasa a «CAMBIO ✓» cuando dice la palabra",
+     "porque": "conectar: acción concreta"
+    }
+   ],
+   "no_verificado": [
+    "v2: quitado el murmullo tras «si trabajamos» · subtítulo «no es ir, es progresar».",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Libreta de entrenamiento con apuntes (Flow, croma) para «apunta y sube»: no existe, no la he usado",
+    "Faltan imágenes: Disco o barra con discos (Flow, croma) para el paso «Sube el peso» del motion graphic: va con el emoji ⬆️",
+    "Faltan imágenes: Foto real de una serie llevada al límite (Flow) para un b-roll a pantalla completa en «de no poder más»: va con zoom en su lugar"
+   ]
+  },
+  {
+   "clave": "mwxm6ekvip1311rx",
+   "alumno": "Laura Gimeno Barnes",
+   "titulo": "Reel para Instagram de una coach de fuerza para mujeres en perimenopau",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mwxm6ekvip1311rx 60.7 s · -13.9 LUFS · TP -2.2 · 60 MB · vídeo mwxm6ekvip1311rx",
+   "video_local": "videos/mwxm6ekvip1311rx-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Laura Gimeno Barnes/t10x-mwxm6ekvip1311rx - motor v2 lote (música).mp4",
+   "hoja": "mwxm6ekvip1311rx/hoja-v2.jpg",
+   "pedido": "Frases que hay que destacar en los subtítulos: \"No eres constante porque seas una vaga\" \"sigues improvisando entrenos\" \"la tripa sigue ahí\" \"dejas de hacerlo sola\" \"sígueme\" Cierre: el final es una llamada a seguir la cuenta. Que quede limpio y se vea claro.",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: No te falta fuerza de voluntad: te falta estructura y alguien que te acompañe.",
+     "porque": "Gancho: «No eres constante porque seas una vaga», con zoom out y sonido en el primer fotograma y la frase destacada en rojo en el subtítulo. Ataca directamente la culpa que siente la seguidora. Sin título fijo arriba: el gancho es la frase."
+    },
+    {
+     "zona": "0.95 s",
+     "que": "zoom out de entrada con sonido; subtítulo con la clave en rojo",
+     "porque": "Gancho: recupera la atención y ataca la culpa"
+    },
+    {
+     "zona": "3.5 s",
+     "que": "píldoras UI ✕ (Vaga, Sin ganas, Historias en tu cabeza) arriba, por encima de la cabeza",
+     "porque": "Contrastar: desmonta las excusas una a una"
+    },
+    {
+     "zona": "5.98 s",
+     "que": "reencuadre 1.08 en el salto de toma",
+     "porque": "Disimular el corte"
+    },
+    {
+     "zona": "12.12 s",
+     "que": "motion graphic suelto claro con objetos en órbita y esquinas (mancuerna/kettlebell)",
+     "porque": "Explicar la causa real: falta de estructura"
+    },
+    {
+     "zona": "13.51 s",
+     "que": "zoom lento 1.1 en «sola y perdida»",
+     "porque": "Emocionar e identificarse"
+    },
+    {
+     "zona": "24.74 s",
+     "que": "zoom de golpe 1.15 + golpe sonoro en «la tripa sigue ahí»",
+     "porque": "Reforzar el punto de dolor que pidió la alumna"
+    },
+    {
+     "zona": "31.1 s",
+     "que": "motion graphic: clientas al centro y «Hacían ejercicio / Comían sano» en órbita",
+     "porque": "Identificación: le pasa a mujeres como ella"
+    },
+    {
+     "zona": "35.77 s",
+     "que": "zoom de golpe en «lo dejaban» + golpe sonoro",
+     "porque": "Remate emocional antes del giro"
+    },
+    {
+     "zona": "38.12 s",
+     "que": "parada de música + riser + título «Para eso creé / CHIQUI WORKOUTS»",
+     "porque": "Silencio antes del momento fuerte: presenta la marca"
+    },
+    {
+     "zona": "46.9 s",
+     "que": "zoom de golpe + golpe sonoro en «dejes de hacerlo sola» (clave en caja de marca)",
+     "porque": "Reforzar la tesis que pidió la alumna"
+    },
+    {
+     "zona": "50.38 s",
+     "que": "calendario claro con un entreno por día",
+     "porque": "Explicar visualmente la estructura (frente a improvisar)"
+    },
+    {
+     "zona": "53.9 s",
+     "que": "burbujas de DM con «escribiendo…»",
+     "porque": "Mostrar que alguien te acompaña y te dice qué hacer"
+    },
+    {
+     "zona": "60.34 s",
+     "que": "zoom de golpe en «constante»",
+     "porque": "Cerrar el círculo con la primera frase"
+    },
+    {
+     "zona": "78.1 s",
+     "que": "CTA @chiquiworkouts arriba, el botón Seguir cambia en «sígueme» (ella señala hacia arriba)",
+     "porque": "Conversión clara y limpia, como pidió la alumna"
+    }
+   ],
+   "no_verificado": [
+    "v2: tres mujeres de distinto tono en «Mis clientas».",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto de perfil real de @chiquiworkouts para el CTA (va sin foto)",
+    "Faltan imágenes: Foto real (Flow) de una mujer de 45-50 años entrenando con pesas, para un b-roll en la historia de las clientas",
+    "Faltan imágenes: Foto real (Flow) de una cinta métrica o tripa, para «la tripa sigue ahí» (ahora se resuelve con zoom y subtítulo)"
+   ]
+  },
+  {
+   "clave": "mx04ovbl197bi7ss",
+   "alumno": "Álvaro Cabrera",
+   "titulo": "#6 · Puedes salir a cenar y perder grasa, pero con un plan: cómo organ",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx04ovbl197bi7ss 52.7 s · -14.0 LUFS · TP -1.9 · 51 MB · vídeo mx04ovbl197bi7ss",
+   "video_local": "videos/mx04ovbl197bi7ss-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mx04ovbl197bi7ss - motor v2 lote (música).mp4",
+   "hoja": "mx04ovbl197bi7ss/hoja-v2.jpg",
+   "pedido": "elige los clips que mejor queden, y haciendo los cortes que sean necesarios , metele una música que cuadre, mete transiciones , subtítulos con palabras destacadas en morado y otra fuente de letra y/o tamaño , y efectos de sonido cuando sean necesarios, tmb mete algún zoom cuando sea necesario y edítalo de manera que genere estímulos que genere la mayor retención para que los espectadores se queden hasta el final",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Puedes salir a cenar y perder grasa si organizas el día de la cena, la mesa y el día siguiente: una cena no engorda, engorda el «ya la he liado» de después.",
+     "porque": "Gancho: La toma de 16,47 s («Puedes salir a cenar y perder grasa, pero no cuatro veces por semana sin ningún plan»). Es la toma más limpia y empieza en la primera palabra. Entra con un zoom out y sonido. Sobre la cabeza aparecen dos tarjetas reales (plato / balanza) que plantean el contraste. «No cuatro veces por semana sin ningún plan» va en rojo con un golpe de zoom. Funciona porque rompe la creencia de que salir a cenar arruina la dieta y deja abierta la pregunta del plan."
+    },
+    {
+     "zona": "16.45 s",
+     "que": "Zoom out de entrada con sonido (gancho)",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "16.97 s",
+     "que": "Tarjetas detrás: plato (cenar fuera) y balanza (perder grasa)",
+     "porque": "explicar el contraste del gancho con imágenes reales"
+    },
+    {
+     "zona": "19.13 s",
+     "que": "Golpe de zoom 1.12 + clave roja «no cuatro veces por semana sin ningún plan»",
+     "porque": "contrastar: el problema no es cenar, es no tener plan"
+    },
+    {
+     "zona": "43.74 s",
+     "que": "Motion graphic: tarjeta suelta con órbita (pizza, plato, tarta), deco «objetos» con vino y balanza",
+     "porque": "anunciar la estructura de 3 y abrir la intriga"
+    },
+    {
+     "zona": "74.41 s",
+     "que": "Rótulo «1 · El día de la cena / NO TE SALTES COMIDAS» + transición",
+     "porque": "marcar el bloque y que la lista se siga"
+    },
+    {
+     "zona": "77.59 s",
+     "que": "Golpe de zoom en «muerta de hambre» + tarjetas en rojo «El doble» y «El pan»",
+     "porque": "identificación: la escena que todos conocemos"
+    },
+    {
+     "zona": "83.77 s",
+     "que": "Tarjetas pollo y brócoli con ✓ morado",
+     "porque": "explicar qué comer: es la parte correcta"
+    },
+    {
+     "zona": "91.0 s",
+     "que": "Rótulo «2 · En la mesa / ELIGE» + transición",
+     "porque": "marcar el bloque"
+    },
+    {
+     "zona": "93.24 s",
+     "que": "Tarjetas tarta (compartir) y vino (una copa) con ✓",
+     "porque": "explicar con el objeto literal de cada frase"
+    },
+    {
+     "zona": "104.21 s",
+     "que": "Zoom 1.15 + impacto en «No es todo o nada»",
+     "porque": "reforzar la frase fuerte"
+    },
+    {
+     "zona": "121.64 s",
+     "que": "Riser corto + rótulo «3 · El que más cambia / EL DÍA SIGUIENTE» + transición",
+     "porque": "cambio de bloque y subir la expectativa del último punto"
+    },
+    {
+     "zona": "125.4 s",
+     "que": "Tarjetas en rojo (mancuerna «Machacarte en el gym», plato de dieta «Castigarte sin comer») y después ✓ «Rutina normal»",
+     "porque": "contrastar lo que no hay que hacer con lo correcto"
+    },
+    {
+     "zona": "150.2 s",
+     "que": "Stopdown de música + zoom en «Una cena no te hace engordar»",
+     "porque": "emocionar: silencio antes de la revelación"
+    },
+    {
+     "zona": "151.63 s",
+     "que": "Calendario semanal: lunes-jueves normal, viernes la cena (✓), sábado y domingo el atracón (✕); grave en «total»",
+     "porque": "explicar la idea abstracta «engorda el total» con un objeto visual"
+    },
+    {
+     "zona": "192.71 s",
+     "que": "Tarjetas «Vida social» (vino) y «Tu cuerpo» (mancuerna), las dos con ✓",
+     "porque": "explicar que no hay que elegir: las dos caben"
+    },
+    {
+     "zona": "195.19 s",
+     "que": "Golpe de zoom en «una puta cena» y clave final en manuscrita «una cena»",
+     "porque": "emocionar y cerrar la idea con su propia voz"
+    },
+    {
+     "zona": "241.64 s",
+     "que": "CTA con foto de perfil real y botón «Seguir» → «Siguiendo ✓»",
+     "porque": "conectar / convertir"
+    },
+    {
+     "zona": "246.9 s",
+     "que": "Zoom 1.18 al remate «me voy, que llego tarde…»",
+     "porque": "remate de humor que deja buen sabor y empuja a ver otra vez"
+    },
+    {
+     "zona": "16.45 s",
+     "que": "Música phoenix-1901 (instrumental) en todo el vídeo",
+     "porque": "ritmo ligero y desenfadado, con un solo tono de principio a fin; el alumno pidió una música que cuadre"
+    }
+   ],
+   "no_verificado": [
+    "v2: quitado el «pe-» trabado antes de «pero no». PENDIENTE: imágenes de Flow (mujeres con ropa de gym).",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Pan de mesa / cesta de pan (uso el emoji 🥖)",
+    "Faltan imágenes: Hamburguesa y donut para el atracón del finde en el calendario (uso emoji)",
+    "Faltan imágenes: Copa compartida / grupo cenando (b-roll de cena con amigos para el gancho: no existe; uso tarjetas)"
+   ]
+  },
+  {
+   "clave": "mx06frnxro8338z6",
+   "alumno": "Álvaro Cabrera",
+   "titulo": "#8 · Si ya has bajado y lo has recuperado, no te falta saber perder gr",
+   "estado": "v2 · correcciones 02-12 · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx06frnxro8338z6 51.1 s · -14.0 LUFS · TP -1.9 · 44 MB · vídeo mx06frnxro8338z6",
+   "video_local": "videos/mx06frnxro8338z6-v2.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Álvaro Cabrera/t10x-mx06frnxro8338z6 - motor v2 lote (música).mp4",
+   "hoja": "mx06frnxro8338z6/hoja-v2.jpg",
+   "pedido": "Coge los clips que mejor queden , evidentemente no los cogas repetidos, y coge el que tiene una mueven de un cambio físico de una cliente , también metele subtítulos con palabras destacadas en morado , esas palabras destacadas cámbiale la fuente de letra y/o auméntale de tamaño, también ponle una música que cuadre con el video y metele transiciones , y efectos de sonido cuando sea necesario y zooms , edítalo de manera que genere estímulos y que genere retención que los espectadores se queden hasta el final",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Si ya bajaste y lo recuperaste, no te falta saber perder grasa: te falta saber mantenerla, y estas 3 claves lo cambian.",
+     "porque": "Gancho: La primera frase tal cual, con zoom out y su sonido, más una tarjeta de báscula con ✕ en «recuperado». Toca un dolor concreto (el rebote) en 3 s y da la vuelta con «te falta saber mantenerla», que entra con un zoom de golpe."
+    },
+    {
+     "zona": "0.84 s",
+     "que": "zoom out de entrada + sonido (gancho) + sub_drop",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "1.2 s",
+     "que": "tarjeta con báscula detrás de la persona, ✕ en «recuperado»",
+     "porque": "identificación: el rebote"
+    },
+    {
+     "zona": "4.78 s",
+     "que": "zoom de golpe + clave serif «mantenerla»",
+     "porque": "reforzar el giro del gancho"
+    },
+    {
+     "zona": "10.47 s",
+     "que": "burbujas de DM con «escribiendo…»",
+     "porque": "identificación: las mujeres que le escriben"
+    },
+    {
+     "zona": "22.65 s",
+     "que": "píldoras UI ✓ «Cómo bajar» / ✕ «Lo que viene después», por encima de la cabeza",
+     "porque": "contrastar lo que saben con lo que les falta"
+    },
+    {
+     "zona": "59.01 s",
+     "que": "transición + titular «Clave 1»",
+     "porque": "estructurar la lista y recuperar la atención"
+    },
+    {
+     "zona": "62.49 s",
+     "que": "tarjetas plato de dieta ✕ y «Vuelve todo» ✕ + zoom en «vuelve todo»",
+     "porque": "explicar causa → consecuencia"
+    },
+    {
+     "zona": "72.81 s",
+     "que": "transición + titular «Clave 2» + riser",
+     "porque": "cambio de bloque"
+    },
+    {
+     "zona": "75.42 s",
+     "que": "tarjetas pizza y tarta en rojo + zoom en «el viernes»",
+     "porque": "identificación con el atracón escondido"
+    },
+    {
+     "zona": "161.84 s",
+     "que": "motion graphic «Clave 3 · La más importante» (fondo claro, esquinas con objetos, círculo con glow)",
+     "porque": "subrayar que es la clave que más importa"
+    },
+    {
+     "zona": "163.76 s",
+     "que": "píldoras A/B ✓ dieta a tu vida / ✕ tu vida a la dieta + zoom",
+     "porque": "contrastar"
+    },
+    {
+     "zona": "167.54 s",
+     "que": "píldoras UI con emoji para cenas fuera, trabajo y horarios",
+     "porque": "ilustrar los ejemplos que nombra"
+    },
+    {
+     "zona": "179.1 s",
+     "que": "motion graphic «12 meses» con órbita «Seguimiento diario»",
+     "porque": "presentar su método con la cifra como centro de atención"
+    },
+    {
+     "zona": "215.04 s",
+     "que": "píldoras Bajar: rápido / Mantenerlo: lo que cuesta",
+     "porque": "reforzar la tesis del vídeo"
+    },
+    {
+     "zona": "234.05 s",
+     "que": "toma de la clienta con su antes/después (ya en el bruto) + bajada de música + impacto + píldora «−7 kg · +5 meses», sin subtítulos",
+     "porque": "prueba social (pedido expreso del alumno)"
+    },
+    {
+     "zona": "263.33 s",
+     "que": "transición + riser en «Si lo piensas» + tarjetas Rebote ✕ / Vivir después ✓",
+     "porque": "explicar la causa real del rebote"
+    },
+    {
+     "zona": "280.41 s",
+     "que": "CTA con foto de perfil y botón Seguir → Siguiendo",
+     "porque": "convertir"
+    },
+    {
+     "zona": "0 s",
+     "que": "claves en morado #A259FF, letra sequel a 84 px (relleno sf_med a 44 px), rojo para lo negativo",
+     "porque": "palabras destacadas en morado y más grandes (pedido del alumno)"
+    },
+    {
+     "zona": "0 s",
+     "que": "música phoenix-1901 (una sola pista; se mezcla al nivel por defecto de la regla de sonido)",
+     "porque": "energía constante para retener"
+    }
+   ],
+   "no_verificado": [
+    "v2: quitado el arranque en falso «Y esto…» · píldoras detrás de la cabeza y más arriba · música «Metamorphosis».",
+    "Hoja mirada: en 39 s sale un antes/después de mujeres en bikini que no son el alumno (origen de las fotos sin comprobar); en 5 s un subtítulo cursiva morada que se lee mal.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto del antes/después de la clienta en archivo aparte para sacarla a pantalla completa (ahora solo está metida en el bruto, en la mitad de abajo)",
+    "Faltan imágenes: Foto real de cenas fuera / oficina / reloj para la clave 3 (van con emoji)",
+    "Faltan imágenes: Foto real de una persona en la báscula para el gancho (va con el recorte de la báscula)"
+   ]
+  },
+  {
+   "clave": "mx0ajn3j7n25qesq",
+   "alumno": "José Fernández Casadevall",
+   "titulo": "Trata sobre los componentes del preentreno. Explico que es un plus de ",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx0ajn3j7n25qesq 55.4 s · -14.1 LUFS · TP -1.7 · 47 MB · vídeo mx0ajn3j7n25qesq",
+   "video_local": "videos/mx0ajn3j7n25qesq.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/José Fernández Casadevall/t10x-mx0ajn3j7n25qesq - motor lote (música).mp4",
+   "hoja": "mx0ajn3j7n25qesq/hoja.jpg",
+   "pedido": "Comparo el preentreno con ir bien vestido a entrenar. Que es un plus pero no la base principal de nuestro progreso. Mis colores de marca son el rojo negro y blanco. Lo digo para los subtítulos e imágenes que añadas",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: El preentreno es un plus de motivación, como ir bien vestido a entrenar, pero no es la base para ganar músculo.",
+     "porque": "Gancho: Arranca en la primera palabra con zoom out y whoosh. Una tarjeta 🥤 «Pre-entreno» se marca en negativo en «no necesitas». La contradicción (un fitness que lo toma y dice que no hace falta) ya funciona como gancho, así que no pongo título arriba (18-11-L10)"
+    },
+    {
+     "zona": "0.05 s",
+     "que": "gancho zoom out + whoosh + sub_drop",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "0.76 s",
+     "que": "tarjeta 🥤 «Pre-entreno» que pasa a negativo en «no necesitas» (2.38), con impacto",
+     "porque": "contrastar: el objeto que sostiene frente a la frase que lo niega"
+    },
+    {
+     "zona": "5.76 s",
+     "que": "tarjeta 💪 «Masa muscular» en negativo a la izquierda (la cara está a la derecha) + zoom de golpe en «por sí solo»",
+     "porque": "reforzar la tesis"
+    },
+    {
+     "zona": "7.5 s",
+     "que": "riser corto bajo la pregunta",
+     "porque": "cambio de bloque"
+    },
+    {
+     "zona": "9.21 s",
+     "que": "gráfico animado con tarjeta suelta, fondo claro y cuadrícula: 👕 «Ir bien vestido», en órbita 🔥 Motivación y ⚡ Ganas; esquinas mancuerna y kettlebell (mg_deco objetos); sin subtítulos",
+     "porque": "explicar la analogía que pidió el alumno; es el centro del mensaje"
+    },
+    {
+     "zona": "14.45 s",
+     "que": "transición + riser bajo «¿Y de qué se compone?»",
+     "porque": "anunciar la lista y respirar"
+    },
+    {
+     "zona": "17.74 s",
+     "que": "tarjetas por componente, alternando el lado libre de la cara (☕ Cafeína, 🧪 Taurina en negativo en «no lo veo tan útil», 🩸 Citrulina en positivo en «mi favorito», ⚡ Beta-alanina)",
+     "porque": "explicar: que cada nombre técnico tenga cara"
+    },
+    {
+     "zona": "24.29 s",
+     "que": "zoom de golpe en «tan útil como la cafeína»",
+     "porque": "contrastar la taurina con la cafeína"
+    },
+    {
+     "zona": "43.9 s",
+     "que": "riser + transición en «Entonces, ¿tienes que tomar pre-entreno?» y zoom",
+     "porque": "cambio de bloque hacia la conclusión"
+    },
+    {
+     "zona": "46.9 s",
+     "que": "tarjeta 👕 «¿Te ayuda?» (vuelve la analogía)",
+     "porque": "conectar el cierre con la analogía"
+    },
+    {
+     "zona": "51.08 s",
+     "que": "silencio antes + impacto + gráfico animado «Una ayuda más / No es lo esencial» con órbita Entreno (mancuerna), Dieta (plato), 😴 Descanso",
+     "porque": "reforzar el mensaje final y mostrar cuál es la base de verdad"
+    },
+    {
+     "zona": "55.8 s",
+     "que": "CTA @josefitcasadevall con botón Seguir → Siguiendo ✓ (sin foto: no la hay)",
+     "porque": "conversión"
+    },
+    {
+     "zona": "0 s",
+     "que": "música de tendencia con energía (Trendsetter), −21 LUFS con bajada bajo la voz",
+     "porque": "ritmo de vídeo fitness rápido"
+    }
+   ],
+   "no_verificado": [
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Bote de preentreno genérico (foto real en Flow, croma) para la tarjeta del gancho: va con emoji 🥤",
+    "Faltan imágenes: Taza o grano de café para Cafeína: emoji ☕",
+    "Faltan imágenes: Taurina, citrulina malato y beta-alanina (polvo o cápsula, foto real de producto genérico): emojis 🧪 🩸 ⚡",
+    "Faltan imágenes: Camiseta o ropa de gimnasio doblada (para la analogía): emoji 👕",
+    "Faltan imágenes: Foto de perfil de Instagram para el CTA (@josefitcasadevall)"
+   ]
+  },
+  {
+   "clave": "mx0auaj35j1hcwby",
+   "alumno": "Lorena Castaño (Lore)",
+   "titulo": "Me han escrito esto: «Los abogados no deberían hacer publicidad. Queda",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx0auaj35j1hcwby 50.8 s · -14.0 LUFS · TP -1.9 · 27 MB · vídeo mx0auaj35j1hcwby",
+   "video_local": "videos/mx0auaj35j1hcwby.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Lorena Castaño (Lore)/t10x-mx0auaj35j1hcwby - motor lote (música).mp4",
+   "hoja": "mx0auaj35j1hcwby/hoja.jpg",
+   "pedido": "poco serio?». HISTORIA Te entiendo. Nadie quiere ver a su abogado bailando. Pero hay una diferencia enorme entre venderte… e informar. Venderte es prometer: «Gano todos mis casos». Eso no. Nunca. Informar es explicar. Por ejemplo, tres cosas que sí puedes publicar. Una: las dudas que te hacen siempre en consulta. «¿Qué hago si me despiden?» Explicado fácil. Dos: cómo es una primera consulta contigo. Qué traer, cuánto dura. Y la tres, la que más confianza da: tu cara. Quién eres, por qué haces esto. Lo que nunca: datos de clientes, prometer resultados ni hablar mal de colegas. Y ante la duda, lo que marque tu colegio y tu código. Con Bemon Legal Group hicimos exactamente eso: contenido serio. El reel que grabamos juntos superó las 16.000 visualizaciones. Y sin cruzar ni una línea. MORALEJA Publicar no te quita seriedad. Lo que quita seriedad es prometer. Informar te convierte en la referencia. CTA Si eres abogado y no sabes qué publicar sin cruzar la línea, escríbeme CLIENTES y te paso ideas de contenido ético para tu especialidad.",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Publicar no quita seriedad; lo que la quita es prometer, e informar te convierte en la referencia.",
+     "porque": "Gancho: El comentario del hater en burbuja de DM sobre la cabeza mientras ella dice «Te entiendo, nadie quiere ver a sus abogados bailando», con zoom out de entrada y su sonido. Funciona por identificación: es justo la objeción que tiene el público objetivo. Sustituye a la tarjeta del bruto (0–3 s), que no tiene voz y lleva el texto grabado."
+    },
+    {
+     "zona": "3.89 s",
+     "que": "Zoom out de entrada con sonido + DM con el comentario del hater encima de la cabeza",
+     "porque": "identificación / gancho"
+    },
+    {
+     "zona": "6.0 s",
+     "que": "Zoom de golpe en 'bailando'",
+     "porque": "remate del chiste"
+    },
+    {
+     "zona": "8.4 s",
+     "que": "Píldoras UI Venderte ✕ / Informar ✓",
+     "porque": "contrastar"
+    },
+    {
+     "zona": "13.5 s",
+     "que": "Tarjeta 🏆 'Gano todos mis casos' que se marca en rojo en 'nunca' + impacto + zoom",
+     "porque": "hacer visible la promesa prohibida"
+    },
+    {
+     "zona": "18.78 s",
+     "que": "Transición suave de bloque",
+     "porque": "recuperar la atención"
+    },
+    {
+     "zona": "21.06 s",
+     "que": "Motion graphic suelto claro '3 cosas que sí puedes publicar' con deco 'formas', sin subtítulos, riser antes",
+     "porque": "anunciar la estructura / curiosidad"
+    },
+    {
+     "zona": "24.3 s",
+     "que": "Píldoras UI ✓ que se van acumulando (índice de progreso)",
+     "porque": "explicar y ordenar la lista"
+    },
+    {
+     "zona": "27.52 s",
+     "que": "Pregunta del cliente en caja blanca",
+     "porque": "identificación con la duda real"
+    },
+    {
+     "zona": "39.07 s",
+     "que": "Zoom de golpe en 'tu cara'",
+     "porque": "reforzar el punto que más confianza da"
+    },
+    {
+     "zona": "42.15 s",
+     "que": "Transición + píldoras ✕ en rojo",
+     "porque": "contrastar lo que nunca se hace"
+    },
+    {
+     "zona": "51.72 s",
+     "que": "Impacto en 'prometer resultados'",
+     "porque": "frase fuerte, enlaza con la moraleja"
+    },
+    {
+     "zona": "56.5 s",
+     "que": "Tarjeta ⚖️ 'Tu colegio y tu código'",
+     "porque": "explicar la norma de referencia"
+    },
+    {
+     "zona": "60.14 s",
+     "que": "Título de moraleja en dorado, sin subtítulos",
+     "porque": "centro de atención"
+    },
+    {
+     "zona": "65.85 s",
+     "que": "Stopdown + grave + zoom en 'prometer'",
+     "porque": "emocionar / momento fuerte"
+    },
+    {
+     "zona": "69.0 s",
+     "que": "CTA con foto de perfil, botón 'CLIENTES ✓' (solo en imagen)",
+     "porque": "conectar / pedido de la nota de la alumna"
+    }
+   ],
+   "no_verificado": [
+    "Hoja mirada: claves en rojo serif sobre fondo oscuro; «información de tus clientes» casi no se lee.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto real (Flow) de abogada en consulta con cliente para el punto 2 (b-roll de la primera consulta)",
+    "Faltan imágenes: Objeto recortado del tema (balanza de la justicia, maza de juez, código legal) para mg_esquinas en vez de la deco 'formas'",
+    "Faltan imágenes: Captura del reel con Bemon Legal Group (16.000 visualizaciones): no está grabado en el bruto; habría que pedir a la alumna esa toma y la del CTA"
+   ]
+  },
+  {
+   "clave": "mx0ky68jeo4y5ot4",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "#4 · Dos productos que parecen iguales en el súper, pero uno te deja c",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": " · vídeo mx0ky68jeo4y5ot4",
+   "video_local": "videos/mx0ky68jeo4y5ot4.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx0ky68jeo4y5ot4 - motor lote (música).mp4",
+   "hoja": "mx0ky68jeo4y5ot4/hoja.jpg",
+   "pedido": "En pantalla: Alba en el pasillo del súper con un producto en cada mano, a la altura de la cara, moviéndolos hacia cámara. Texto en pantalla: «¿Cuál te llevas?». Y cuando muestro el valor nutricional de los yogures marcarlo con un círculo rojo",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Dos yogures que parecen iguales no lo son: mira la etiqueta de atrás, no el envase de delante.",
+     "porque": "Gancho: El plano de Alba con un yogur en cada mano y el texto «¿Cuál te llevas?», como pide su nota. Lleva zoom out con sonido. Plantea un reto que el espectador quiere resolver antes que ella. Su nota manda sobre la regla de arrancar en la primera palabra."
+    },
+    {
+     "zona": "0.4 s",
+     "que": "titulo «¿Cuál te llevas?» abajo (y 1250, la cara está arriba) + zoom out con sonido",
+     "porque": "gancho, plantea el reto"
+    },
+    {
+     "zona": "3.64 s",
+     "que": "píldoras UI con el nombre de cada yogur",
+     "porque": "explicar: que se sepa cuál es cuál"
+    },
+    {
+     "zona": "15.7 s",
+     "que": "foco: círculo rojo sobre la tabla del de proteínas (sin B/N)",
+     "porque": "señalar la prueba; lo pide la alumna"
+    },
+    {
+     "zona": "15.77 s",
+     "que": "píldoras: 5,5 g azúcares añadidos / 10 g proteína (verde)",
+     "porque": "reforzar las cifras"
+    },
+    {
+     "zona": "23.17 s",
+     "que": "píldoras rojas: 4 g proteína / 14 g azúcares + círculo rojo en la segunda tabla",
+     "porque": "contrastar"
+    },
+    {
+     "zona": "29.16 s",
+     "que": "dos tarjetas A/B (💪 +Proteínas verde, 🍬 Sin lactosa rojo)",
+     "porque": "resumir la comparativa"
+    },
+    {
+     "zona": "33.36 s",
+     "que": "hit + píldora «Picas entre horas»",
+     "porque": "frase fuerte, impacto"
+    },
+    {
+     "zona": "36.6 s",
+     "que": "stopdown (silencio antes del momento fuerte)",
+     "porque": "respirar y dar peso a la decisión"
+    },
+    {
+     "zona": "37.62 s",
+     "que": "zoom de golpe en «Yo me llevo este» + píldora ✅",
+     "porque": "remate"
+    },
+    {
+     "zona": "40.23 s",
+     "que": "píldoras de precio; sin subtítulos en 40.85–44.4",
+     "porque": "explicar sin mostrar palabras poco fiables («Date la vuelta», «mismo» con tiempos raros)"
+    },
+    {
+     "zona": "50.61 s",
+     "que": "2 motion graphics sueltos: Delante → Publicidad (rojo) / Detrás → Información (verde), mg_deco formas",
+     "porque": "contraste A/B, idea central del vídeo"
+    },
+    {
+     "zona": "56.58 s",
+     "que": "zoom de golpe en «te ahorran media tarde»",
+     "porque": "recuperar la atención antes del CTA"
+    },
+    {
+     "zona": "58.5 s",
+     "que": "CTA sin foto (no hay perfil), botón Mensaje → PLAN ✓",
+     "porque": "conectar"
+    }
+   ],
+   "no_verificado": [
+    "Arreglado a mano por Claude: el motor pidió un foco circular que no existía; añadí la opción «círculo» al foco y lo coloqué sobre la tabla nutricional (13 s y 19,5 s). En el primero la píldora queda un poco encima del círculo.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Fotos de los dos yogures de Mercadona (fresa +Proteínas y fresa Sin lactosa) para las tarjetas A/B: sin navegador no se pueden bajar, van con emoji",
+    "Faltan imágenes: Foto de perfil de @albii_23 para el CTA"
+   ]
+  },
+  {
+   "clave": "mx0l2eau66qask4r",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "#3 · Serie «Tuppers para el trabajo que no dan pena», parte 1: Alba ab",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx0l2eau66qask4r 31.7 s · -14.0 LUFS · TP -1.9 · 22 MB · vídeo mx0l2eau66qask4r",
+   "video_local": "videos/mx0l2eau66qask4r.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx0l2eau66qask4r - motor lote (música).mp4",
+   "hoja": "mx0l2eau66qask4r/hoja.jpg",
+   "pedido": "En pantalla: Alba en su descanso, sentada a una mesa, quita la tapa del tupper hacia cámara y se ve la comida. Texto en pantalla: «Tuppers que NO dan pena · Parte 1».",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Un tupper bueno se monta siempre igual, en tres partes (algo que llene, proteína y la verdura que te guste), y si te apetece te lo comes y no picas.",
+     "porque": "Gancho: Lo pide la alumna: abre la tapa hacia cámara y enseña la comida, con el título «Tuppers que NO dan pena · Parte 1», zoom out y sonido de entrada. Recorto el silencio de 5 s a 2,4 s (tapa y tupper a cámara). Después la frase de dolor, «los tuppers de los demás huelen mejor que el tuyo», cierra el gancho con un zoom en «quédate»."
+    },
+    {
+     "zona": "0.0 s",
+     "que": "Tramos 0–1.5 (tapa) y 2.9–4.0 (tupper a cámara), con título «Tuppers que NO dan pena · PARTE 1», zoom out de entrada y sub_drop",
+     "porque": "Gancho visual pedido por la alumna: la curiosidad de ver qué hay dentro"
+    },
+    {
+     "zona": "2.9 s",
+     "que": "Transición con golpe (hit) al enseñar el tupper",
+     "porque": "Recuperar la atención y marcar el «mira qué llevo»"
+    },
+    {
+     "zona": "8.16 s",
+     "que": "Zoom de golpe en «quédate»",
+     "porque": "Cerrar el gancho con fuerza"
+    },
+    {
+     "zona": "9.36 s",
+     "que": "Tarjeta 🥒 «Lasaña de calabacín» a la izquierda",
+     "porque": "Identificar el plato (el tupper en plano queda pequeño y fuera de la zona segura)"
+    },
+    {
+     "zona": "14.29 s",
+     "que": "Títulos de bloque «1 de 3 / QUE LLENE», «2 de 3 / PROTEÍNA», «3 de 3 / VERDURA», cada uno con riser corto",
+     "porque": "Explicar la estructura y orientar al espectador en la lista"
+    },
+    {
+     "zona": "16.19 s",
+     "que": "Tarjetas con imagen real que se sustituyen en el mismo sitio (arroz, pasta, patata, pollo, pescado, huevos, brócoli), con sonido UI en cada una",
+     "porque": "Ilustrar cada sustantivo; lista rápida y visual"
+    },
+    {
+     "zona": "31.7 s",
+     "que": "Zoom y tarjeta «La que te dé pena» marcada en rojo",
+     "porque": "Contrastar y rematar la frase con gracia"
+    },
+    {
+     "zona": "32.8 s",
+     "que": "Motion graphic suelto (claro, rejilla, deco «objetos») con las 3 partes orbitando y el texto de la frase clave; stopdown antes",
+     "porque": "Reforzar la idea central y juntar los 3 pasos en un tupper"
+    },
+    {
+     "zona": "37.64 s",
+     "que": "Tarjeta 🍪 «Picar entre horas» que pasa a ✕ y golpe",
+     "porque": "Mostrar el beneficio final como contraste"
+    },
+    {
+     "zona": "40.09 s",
+     "que": "CTA «Seguir → Siguiendo ✓», tarjeta 🗓️ «Parte 2 · próxima semana» y zoom lento",
+     "porque": "Conectar con la serie y generar curiosidad por la parte 2. Sin foto de perfil porque no la hay."
+    },
+    {
+     "zona": "0.0 s",
+     "que": "Música young-folks-instrumentals (alegre, de tendencia)",
+     "porque": "Tono ligero de descanso de comida; recetas rápidas"
+    }
+   ],
+   "no_verificado": [
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto real de lasaña de calabacín (Flow); mejor aún, usar su propio bruto de cocina 44–73.7 s como b-roll si el motor lo admite",
+    "Faltan imágenes: Pasta (Flow, croma) — de momento emoji 🍝",
+    "Faltan imágenes: Patata (Flow, croma) — de momento emoji 🥔",
+    "Faltan imágenes: Pescado (Flow, croma) — de momento emoji 🐟",
+    "Faltan imágenes: Verdura triste o mustia para «la que te dé pena» — de momento emoji 🥀",
+    "Faltan imágenes: Galletas o snack para «picar entre horas» — de momento emoji 🍪",
+    "Faltan imágenes: Tupper con las 3 partes para el centro del motion graphic — de momento emoji 🍱"
+   ]
+  },
+  {
+   "clave": "mx24ehh4jg1it12x",
+   "alumno": "Pedro Marín",
+   "titulo": "Ranking del 1 al 10 de las mejores actividades físicas para perder pes",
+   "estado": "SIN VÍDEO",
+   "estado_clase": "mal",
+   "meta": " · vídeo mx24ehh4jg1it12x",
+   "pedido": "Añadir una escala vertical del 1 al 10 en un lateral del vídeo, con números blancos y círculos azul turquesa inicialmente vacíos. Cada vez que mencione una actividad, debe aparecer un icono representativo y, al decir su posición, desplazarse y reducir su tamaño hasta encajar en el círculo correspondiente. Los iconos deben permanecer ahí hasta completar el ranking. Añadir un efecto de sonido en cada colocación. Corregir las diferencias de encuadre entre las tomas, ya que en algunas aparezco más cerca y en otras más lejos. Introducir zooms dinámicos y transiciones naturales, sin que la escala tape mi cara. Añadir subtítulos dinámicos con palabras clave resaltadas y música de fondo que genere expectación, sin tapar mi voz. Eliminar silencios innecesarios y mantener un ritmo ágil. Dejar visible el ranking completo durante dos segundos al finalizar.",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Para perder peso, lo que mejor funciona es el entrenamiento de fuerza; muchas de las actividades típicas (bici estática, clases dirigidas, correr con sobrepeso, abdominales) están abajo del todo.",
+     "porque": "Gancho: En el primer segundo, zoom out con riser, y los 10 círculos turquesa vacíos de la escala entran uno detrás de otro mientras el icono de correr aparece sobre la cabeza con ‘Salir a correr. Mala opción’. La escala vacía promete 10 puestos y engancha hasta el final. No pongo título fijo porque la escala ya explica el formato (regla 18-11-L10)."
+    },
+    {
+     "zona": "0.06 s",
+     "que": "Gancho: zoom out + riser; la escala del 1 al 10 entra escalonada con círculos vacíos",
+     "porque": "recuperar la atención y crear curiosidad (10 huecos por llenar)"
+    },
+    {
+     "zona": "0.1 s",
+     "que": "Escala vertical fija a la derecha (x 915, círculos de 96 px, y de 380 a 1500, el 1 arriba), con números blancos dentro de un aro turquesa y relleno oscuro suave para que se lean sobre la pared clara",
+     "porque": "explicar: es lo que pide el alumno y el hilo de todo el vídeo"
+    },
+    {
+     "zona": "0.54 s",
+     "que": "Cada actividad aparece como icono de 200 px flotando sobre la cabeza (470, 470). Al decir el puesto viaja por encima de la cabeza y baja por el lateral hasta su círculo, encogiéndose a 84 px",
+     "porque": "reforzar cada puesto y mantener el ranking a la vista; el recorrido nunca cruza la cara"
+    },
+    {
+     "zona": "5.84 s",
+     "que": "SFX en cada colocación: whoosh al salir y pop al encajar (10 veces, el mismo efecto a propósito)",
+     "porque": "reforzar y dar identidad al vídeo"
+    },
+    {
+     "zona": "12.31 s",
+     "que": "Reencuadre por toma con zooms largos (sin golpe): toma lejana 12,3–29,1 a 1,05; tomas medias a 1,08–1,10; la toma cercana (50,2–57,7) y la frontal a 1,0",
+     "porque": "igualar el tamaño de la cara entre tomas, como pide el alumno"
+    },
+    {
+     "zona": "12.31 s",
+     "que": "Transiciones (zoom + desenfoque) solo en los cambios de toma: 12,31 · 29,37 · 50,25 · 58,27 · 68,82",
+     "porque": "que los saltos de encuadre se sientan naturales"
+    },
+    {
+     "zona": "20.71 s",
+     "que": "Zoom de golpe en cada ‘pero no…’ (pilates, clases, natación, grupo) y en ‘muy buena opción’ (funcional)",
+     "porque": "contrastar la virtud con el defecto de cada actividad y mantener el ritmo"
+    },
+    {
+     "zona": "55.31 s",
+     "que": "Zoom 1,15 en el remate del perchero + hit",
+     "porque": "emocionar (humor): remate del chiste"
+    },
+    {
+     "zona": "61.2 s",
+     "que": "Stopdown, riser bajo ‘Entrenamiento de fuerza’, zoom 1,22 en ‘Puesto número 1’, hit al encajar y cruce de música a un tema épico",
+     "porque": "revelación: el momento fuerte del vídeo"
+    },
+    {
+     "zona": "0.1 s",
+     "que": "Subtítulos sf_med [44, 84], palabra a palabra, en y 1360 (pecho) y ancho 600, para no pisar la escala. Actividad buena en turquesa, mala en rojo, neutra en crema; ‘número N’ en crema",
+     "porque": "explicar y resaltar palabras clave (lo pide el alumno), con color según el sentido"
+    },
+    {
+     "zona": "69.94 s",
+     "que": "Píldora ‘@marinfitcoach’ abajo a la izquierda (y 1480), sin foto porque no hay",
+     "porque": "conectar: CTA de seguir sin tapar el ranking final"
+    },
+    {
+     "zona": "68.82 s",
+     "que": "Final: ranking completo resaltado (pulso y glow) durante los 2,33 s de la última toma. Además ya está completo desde 61,9",
+     "porque": "cerrar con todo el ranking a la vista ≥ 2 s, como pide el alumno"
+    },
+    {
+     "zona": "0 s",
+     "que": "Música: tensión cinematográfica a −21 LUFS que baja con la voz, con cruce de 1 s a un tema épico de motivación en el número 1",
+     "porque": "expectación sin tapar la voz y cambio de emoción en la revelación"
+    }
+   ],
+   "no_verificado": [
+    "SIN VÍDEO: el ranking (escala 1–10) no existe en el generador; pendiente de que Luis elija construirlo o hacerlo con píldoras.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Abdominales (crunch): foto real de Flow sobre croma. Ahora va el emoji 🤸, que no lo representa bien.",
+    "Faltan imágenes: Correr, caminar, pilates, clases dirigidas, natación, entrenamiento en grupo y bicicleta estática: van con emoji. Lo ideal sería un objeto o foto de Flow recortado para cada uno, con una sola estética junto a la kettlebell y la mancuerna, que sí son recortes reales."
+   ]
+  },
+  {
+   "clave": "mx2ard1e7505ax51",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "#9 · La Alba del lunes, motivadísima, y la Alba del miércoles, reventa",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx2ard1e7505ax51 33.4 s · -14.0 LUFS · TP -1.9 · 26 MB · vídeo mx2ard1e7505ax51",
+   "video_local": "videos/mx2ard1e7505ax51.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx2ard1e7505ax51 - motor lote (música).mp4",
+   "hoja": "mx2ard1e7505ax51/hoja.jpg",
+   "pedido": "En pantalla: Plano partido o corte rápido: a la izquierda, Alba con coleta alta, ropa de deporte y botella de agua, sonriendo; a la derecha, Alba con sudadera, moño deshecho y tirada en el sofá. Texto en pantalla: «LA ALBA DEL LUNES vs. LA ALBA DEL MIÉRCOLES».",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: No tienes que elegir entre ser perfecta o tirarlo todo: casi siempre hay una opción en medio que te cabe en 10 minutos.",
+     "porque": "Gancho: Lo que pide la nota: corte rápido lunes/miércoles (ya está en el bruto) con el texto «LA ALBA DEL LUNES vs. LA ALBA DEL MIÉRCOLES» desde el primer fotograma, zoom out de entrada con riser. El título está justificado porque el conflicto entre dos personajes es el gancho, y la nota del alumno manda sobre la regla 18-11-L10."
+    },
+    {
+     "zona": "0.2 s",
+     "que": "gancho: zoom out + riser + título «LA ALBA DEL LUNES vs. LA ALBA DEL MIÉRCOLES» (0,2–7,6, abarca los dos personajes)",
+     "porque": "presentar el conflicto y los dos personajes en el primer segundo"
+    },
+    {
+     "zona": "6.66 s",
+     "que": "tarjetas en cada «Pizza»/«Ensalada» (6,66 · 16,81 · 19,03 · 21,25 · 23,29), foto recortada, pizza = malo (rojo), ensalada = bueno (verde); sin subtítulo en esos instantes",
+     "porque": "contrastar y marcar el ritmo del ping-pong; el color dice quién «gana» en cada golpe"
+    },
+    {
+     "zona": "14.27 s",
+     "que": "golpe de zoom 1,10 en «me lo merezco»",
+     "porque": "remate del chiste"
+    },
+    {
+     "zona": "23.8 s",
+     "que": "duelo de miradas: se dejan ~2 s sin voz (corte a la Alba del lunes mirando de reojo)",
+     "porque": "respiro cómico y tensión antes de la solución"
+    },
+    {
+     "zona": "29.9 s",
+     "que": "transición + stopdown + riser corto; píldora «LA ALBA DE EN MEDIO» 🍳",
+     "porque": "presentar al tercer personaje (cambio de bloque) y preparar la frase de la lección «opción en medio»"
+    },
+    {
+     "zona": "31.57 s",
+     "que": "motion graphic (tarjeta suelta, clara, círculo de marca, dos niveles de texto) con huevos, brócoli y 🍞 entrando al nombrarlos; esquinas «objetos» pizza + plato de dieta; sin subtítulos",
+     "porque": "explicar: la solución es la protagonista y además va a pantalla completa. La persona está de espaldas en la nevera, así que no se tapa ninguna cara"
+    },
+    {
+     "zona": "34.55 s",
+     "que": "impacto (hit) en «10 minutos»",
+     "porque": "reforzar la cifra clave"
+    },
+    {
+     "zona": "40.1 s",
+     "que": "dos golpes de zoom cortos, uno en cada «Vale» (lunes 40,1; miércoles 43,7)",
+     "porque": "remate: las dos ceden, cierre cómico del sketch"
+    },
+    {
+     "zona": "45.32 s",
+     "que": "transición al bloque de la lección + reencuadre lento 1,06",
+     "porque": "pasar de la comedia al consejo"
+    },
+    {
+     "zona": "46.46 s",
+     "que": "tarjetas A/B: «Perfecta» (plato de dieta, verde) y «Tirarlo todo» (pizza, rojo); después, píldora «Una opción en medio · 10 min» ⏱️",
+     "porque": "contrastar los dos extremos y señalar el punto medio"
+    },
+    {
+     "zona": "50.2 s",
+     "que": "riser corto bajo la pregunta «¿Cuál eres hoy?»",
+     "porque": "recuperar la atención para el CTA"
+    },
+    {
+     "zona": "51.67 s",
+     "que": "CTA @albii_23 con botón «Comentar» → «Comentado ✓» en «Dímelo en comentarios»; sin foto (no hay)",
+     "porque": "conectar: pide comentarios, no mensaje"
+    },
+    {
+     "zona": "0 s",
+     "que": "música young-folks-instrumentals (silbido juguetón, de tendencia) desde el principio; se queda un solo tema",
+     "porque": "tono de comedia ligera. La lección dura solo 9 s: un cruce a otro tema rompería más de lo que aporta"
+    },
+    {
+     "zona": "40.06 s",
+     "que": "AVISO de corte: la transcripción de los «Vale» no es fiable (palabras falsas de 40,08–43,66 y 35,71–40,04). Los cortes 36,45 / 40,0 / 41,75 / 43,65 se han puesto por los cambios de plano de la hoja (lunes 38,5–41,8; miércoles 42,0–45,0). Es probable que cortes.py avise; hay que escuchar esos 4 cortes antes de renderizar",
+     "porque": "control de calidad"
+    }
+   ],
+   "no_verificado": [
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Tostada: foto real recortada (se usa el emoji 🍞)",
+    "Faltan imágenes: Verdura congelada: bolsa de verduras recortada (se usa brocoli.cut.png)",
+    "Faltan imágenes: Ensalada de verdad: plato de ensalada recortado (se usa plato-dieta.cut.png)",
+    "Faltan imágenes: Pizza para comer en el sofá a domicilio (opcional; se usa pizza.cut.png)"
+   ]
+  },
+  {
+   "clave": "mx2au63s54f5nnmk",
+   "alumno": "Alba Galisteo del Pino",
+   "titulo": "#8 · Alba recién llegada del trabajo, con el bolso colgado, hace una c",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx2au63s54f5nnmk 41.3 s · -14.1 LUFS · TP -1.7 · 23 MB · vídeo mx2au63s54f5nnmk",
+   "video_local": "videos/mx2au63s54f5nnmk.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Alba Galisteo del Pino/t10x-mx2au63s54f5nnmk - motor lote (música).mp4",
+   "hoja": "mx2au63s54f5nnmk/hoja.jpg",
+   "pedido": "En pantalla: Alba entra en la cocina con el abrigo y el bolso todavía colgados, deja las llaves en la encimera y pone en el móvil un temporizador de 10:00 hacia cámara. Texto en pantalla: «Cena en 10 minutos (con el bolso puesto)». Intenta que como mucho dure 1min haz los cortes pertinentes",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: Cenar sano después del trabajo no es cuestión de voluntad: con la cena decidida, 10 minutos bastan.",
+     "porque": "Gancho: Lo que pide la nota: Alba entra con el bolso y enseña el temporizador a 10:00, con el texto «Cena en 10 minutos / con el bolso puesto». Le añado un zoom out de entrada con sub-drop. El reloj a la vista plantea el reto en menos de 3 s."
+    },
+    {
+     "zona": "3.4 s",
+     "que": "zoom out de entrada + sub-drop",
+     "porque": "recuperar la atención en el primer segundo"
+    },
+    {
+     "zona": "3.4 s",
+     "que": "título «Cena en 10 minutos / CON EL BOLSO PUESTO»",
+     "porque": "gancho literal pedido por la alumna (la nota manda sobre 18-11-L10)"
+    },
+    {
+     "zona": "5.95 s",
+     "que": "corte directo al temporizador a 10:00 a cámara",
+     "porque": "plantear el reto (el reloj es la promesa)"
+    },
+    {
+     "zona": "9.94 s",
+     "que": "zoom de golpe + hit en «el tiempo empieza ya»",
+     "porque": "salida de la carrera, reforzar"
+    },
+    {
+     "zona": "13.62 s",
+     "que": "tarjeta con foto real de huevos (arriba a la derecha, lejos de la cabeza)",
+     "porque": "explicar el ingrediente"
+    },
+    {
+     "zona": "16.9 s",
+     "que": "inserto de 1,5 s de manos en la sartén",
+     "porque": "ritmo, mostrar el proceso sin voz"
+    },
+    {
+     "zona": "42.19 s",
+     "que": "tarjeta 🍅 Tomate (no hay foto)",
+     "porque": "explicar el ingrediente"
+    },
+    {
+     "zona": "45.3 s",
+     "que": "inserto del jamón + tarjeta 🥓 Jamón york",
+     "porque": "explicar un paso que no se dice en voz"
+    },
+    {
+     "zona": "51.35 s",
+     "que": "tarjeta 🧀 Queso (la foto de queso que hay es una tarrina: no sirve)",
+     "porque": "explicar el ingrediente"
+    },
+    {
+     "zona": "58.38 s",
+     "que": "zoom de golpe al plato + magic",
+     "porque": "deseo, plato terminado como protagonista"
+    },
+    {
+     "zona": "63.94 s",
+     "que": "zoom al móvil con 02:26 + píldora verde «Sobran 2:30» + hit, sin subtítulos",
+     "porque": "la prueba del reto; el verde marca el logro"
+    },
+    {
+     "zona": "67.75 s",
+     "que": "stopdown + transición + riser",
+     "porque": "cambio de bloque: de la carrera a la reflexión"
+    },
+    {
+     "zona": "69.44 s",
+     "que": "claves de color: «reventada» y «voluntad» en rojo, «decidida» en verde; zoom de golpe en el remate",
+     "porque": "contrastar la falsa causa con la real"
+    },
+    {
+     "zona": "72.99 s",
+     "que": "píldora ⏱️ 10 minutos por encima de la cabeza",
+     "porque": "reforzar la cifra de la promesa"
+    },
+    {
+     "zona": "75.53 s",
+     "que": "CTA con botón Mensaje → PLAN ✓ (sin foto: no hay)",
+     "porque": "conversión"
+    }
+   ],
+   "no_verificado": [
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Tomate en rodajas (foto real, croma): ahora va con emoji 🍅",
+    "Faltan imágenes: Lonchas de jamón york (foto real): ahora va con emoji 🥓",
+    "Faltan imágenes: Loncha de queso (la de la biblioteca es una tarrina de queso fresco): ahora va con emoji 🧀",
+    "Faltan imágenes: Foto de perfil de @albii_23 para el CTA"
+   ]
+  },
+  {
+   "clave": "mx3c5rg5tj654dpy",
+   "alumno": "Jonatan Leonato (Leo Fitness)",
+   "titulo": "Caminando por la calle hablando a camara",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": " · vídeo mx3c5rg5tj654dpy",
+   "video_local": "videos/mx3c5rg5tj654dpy.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jonatan Leonato (Leo Fitness)/t10x-mx3c5rg5tj654dpy - motor lote (música).mp4",
+   "hoja": "mx3c5rg5tj654dpy/hoja.jpg",
+   "pedido": "GANCHO (0-3 s): «He dejado el gimnasio tres veces. Estos son los tres errores que me hicieron dejarlo.» En pantalla: tú caminando por la calle a plena luz del día. Texto: «Lo dejé 3 veces. Por esto.» y, más pequeño, «13:00 · sumando pasos». HISTORIA: Uno: empezaba a tope. Seis días, dos horas, dieta perfecta. A las tres semanas, reventado y fuera. Dos: entrenaba cuando me sobraba tiempo. Y con mi trabajo, nunca me sobraba. Tres: esperaba a tener ganas. Y las ganas no vienen solas. ¿Lo que cambié esta vez? Empecé con poco. Le puse hora fija, como el trabajo. Y lo hago tenga ganas o no. Y fuera del gimnasio, me muevo. Ahora mismo estoy saliendo a caminar para llegar a mis pasos del día. Año y medio sin fallar. MORALEJA: No lo dejas porque seas flojo. Lo dejas porque empiezas con un plan que no cabe en tu vida. CTA: «¿Cuántas veces lo has dejado tú? Dímelo en comentarios.»",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: No lo dejas por flojo: lo dejas porque tu plan no cabe en tu vida.",
+     "porque": "Gancho: El bruto NO trae el gancho hablado («He dejado el gimnasio tres veces…»): las dos tomas empiezan en «Uno». Hago el gancho con lo que pide la nota del alumno: el texto «LO DEJÉ 3 VECES. POR ESTO.» con «13:00 · sumando pasos» más pequeño, sobre su plano caminando, con zoom out de entrada y su sonido. El «Uno. Empezaba a tope» arranca ya dentro de la lista, así que el texto da el contexto que falta."
+    },
+    {
+     "zona": "29.28 s",
+     "que": "Toma 2 entera (29,3–80,6). Para el punto 3 queda de alternativa la toma 1 (22,37–27,2)",
+     "porque": "Es la toma más limpia: «Cinco, seis» y «dos horas» salen fiables, mientras que en la toma 1 «6», «a» y «2» salen dudosos. El final (giro, solución, moraleja) solo existe en la toma 2, y así el paseo es continuo, sin saltos de fondo. Riesgo: «Tres,» dura 1,1 s en la transcripción. Si al escucharlo suena arrastrado, cambiar el tramo 50,45–55,18 por el 22,37–27,2 de la toma 1."
+    },
+    {
+     "zona": "29.28 s",
+     "que": "Título de gancho «13:00 · sumando pasos / LO DEJÉ 3 VECES. POR ESTO.» en rojo, con zoom out y sonido",
+     "porque": "Gancho y contexto: el gancho hablado no se grabó"
+    },
+    {
+     "zona": "32.0 s",
+     "que": "Calendario a pantalla completa (motion graphic claro con esquinas de mancuerna y kettlebell): 6 días de pesas, 1 de descanso, y en órbita «Casi 2 h» y «Comida controlada»",
+     "porque": "Explicar: que el exceso del plan se vea"
+    },
+    {
+     "zona": "39.24 s",
+     "que": "Píldora roja arriba «3 semanas y fuera»",
+     "porque": "Contrastar: el resultado del error"
+    },
+    {
+     "zona": "40.85 s",
+     "que": "Zoom de golpe + hit en «fuera»",
+     "porque": "Reforzar y tapar el salto de la pausa quitada"
+    },
+    {
+     "zona": "44.43 s",
+     "que": "Título «Error 2 / SI SOBRABA TIEMPO» + transición + riser antes",
+     "porque": "Orientar dentro de la lista"
+    },
+    {
+     "zona": "47.25 s",
+     "que": "Motion graphic suelto: «Con mi trabajo… / Tiempo libre: 0» con órbita de emojis de trabajo",
+     "porque": "Explicar e identificarse (al que trabaja le pasa igual)"
+    },
+    {
+     "zona": "50.45 s",
+     "que": "Título «Error 3 / ESPERAR A TENER GANAS» + transición + riser",
+     "porque": "Orientar"
+    },
+    {
+     "zona": "54.4 s",
+     "que": "Zoom de golpe + hit en «nunca vienen solas»",
+     "porque": "Remate del bloque de errores"
+    },
+    {
+     "zona": "56.3 s",
+     "que": "Riser bajo «¿Qué cambié esta vez?» + transición a la solución",
+     "porque": "Cambio de bloque, recuperar la atención"
+    },
+    {
+     "zona": "58.84 s",
+     "que": "Tarjetas UI que se acumulan arriba: Hora fija → Con o sin ganas → Me muevo fuera",
+     "porque": "Guardar los 3 cambios como lista visible (elemento fijo)"
+    },
+    {
+     "zona": "73.98 s",
+     "que": "Motion graphic suelto con círculo: «Llevo así / AÑO Y MEDIO / sin fallar», con mancuerna y kettlebell en órbita, y sub_drop",
+     "porque": "La prueba del método a pantalla completa"
+    },
+    {
+     "zona": "75.3 s",
+     "que": "Corte de música (stopdown) antes de la moraleja",
+     "porque": "Silencio antes del momento fuerte"
+    },
+    {
+     "zona": "79.6 s",
+     "que": "Zoom de golpe + hit en «el plan en tu vida»",
+     "porque": "Remate"
+    },
+    {
+     "zona": "79.4 s",
+     "que": "CTA visual (botón «Comentar») + píldora «¿Cuántas veces lo has dejado tú?»",
+     "porque": "Conectar: el CTA hablado no se grabó, va solo en texto. Sin foto de perfil (no la hay)."
+    },
+    {
+     "zona": "0 s",
+     "que": "Música única the-racer.mp3 (la propuesta de su marca)",
+     "porque": "Energía de paseo y fitness. No la cambio en el giro para no arriesgar una ruta de «musicas» no comprobada; el stopdown hace el cambio de emoción."
+    }
+   ],
+   "no_verificado": [
+    "Bruto = 2 tomas juntas (toma 1 = 0–28,1 s; toma 2 = 28,1–80,8 s). Arreglado a mano un fallo del spec. En 14 s el emoji 📧 sale como una caja «E».",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto de perfil de Instagram de @leofitness85 para el CTA (regla 18-11-L4)",
+    "Faltan imágenes: Reloj o despertador a las 13:00 (foto real de Flow) para la tarjeta «Hora fija»",
+    "Faltan imágenes: Zapatillas o contador de pasos (foto real de Flow) para «Me muevo fuera»",
+    "Faltan imágenes: Persona reventada en el gimnasio (b-roll de Flow) para «Reventado y sin ganas»"
+   ]
+  },
+  {
+   "clave": "mx3cghao0oqzpxd0",
+   "alumno": "Jonatan Leonato (Leo Fitness)",
+   "titulo": "Hablando en cámara caminando",
+   "estado": "hecho · sin subir",
+   "estado_clase": "",
+   "meta": "OK    t10x-mx3cghao0oqzpxd0 39.2 s · -13.8 LUFS · TP -2.9 · 58 MB · vídeo mx3cghao0oqzpxd0",
+   "video_local": "videos/mx3cghao0oqzpxd0.mp4",
+   "video": "/Users/luiyi/Videos-Remotion/alumnos/motor/salida/Jonatan Leonato (Leo Fitness)/t10x-mx3cghao0oqzpxd0 - motor lote (música).mp4",
+   "hoja": "mx3cghao0oqzpxd0/hoja.jpg",
+   "pedido": "GANCHO (0-3 s): «He dejado el gimnasio tres veces. Estos son los tres errores que me hicieron dejarlo.» En pantalla: tú caminando por la calle a plena luz del día. Texto: «Lo dejé 3 veces. Por esto.» y, más pequeño, «13:00 · sumando pasos». HISTORIA: Uno: empezaba a tope. Seis días, dos horas, dieta perfecta. A las tres semanas, reventado y fuera. Dos: entrenaba cuando me sobraba tiempo. Y con mi trabajo, nunca me sobraba. Tres: esperaba a tener ganas. Y las ganas no vienen solas. ¿Lo que cambié esta vez? Empecé con poco. Le puse hora fija, como el trabajo. Y lo hago tenga ganas o no. Y fuera del gimnasio, me muevo. Ahora mismo estoy saliendo a caminar para llegar a mis pasos del día. Año y medio sin fallar. MORALEJA: No lo dejas porque seas flojo. Lo dejas porque empiezas con un plan que no cabe en tu vida. CTA: «¿Cuántas veces lo has dejado tú? Dímelo en comentarios.»",
+   "decisiones": [
+    {
+     "zona": "Dirección",
+     "que": "Mensaje: No lo dejas porque seas flojo: lo dejas porque empiezas con un plan que no cabe en tu vida.",
+     "porque": "Gancho: El gancho hablado NO está en el bruto: la primera palabra es «1.» en 1,33 s. Como no hay toma suya y no se puede inventar la voz, el gancho lo lleva el rótulo que pide la nota, «LO DEJÉ 3 VECES. POR ESTO.», con «13:00 · sumando pasos» más pequeño encima. Va sobre el plano caminando a pleno sol, con zoom out y un whoosh en el primer segundo. Funciona porque nombra el fracaso y promete la causa mientras él ya empieza por el error 1."
+    },
+    {
+     "zona": "1.25 s",
+     "que": "Rótulo de gancho (texto literal de la nota) + zoom out + whoosh",
+     "porque": "Engancha y da contexto: el gancho hablado no se grabó"
+    },
+    {
+     "zona": "1.25 s",
+     "que": "AVISO: no hay toma del gancho ni del CTA hablados, ni de «Empecé con poco»",
+     "porque": "No inventar voz: el gancho y el CTA solo van en texto"
+    },
+    {
+     "zona": "4.29 s",
+     "que": "Calendario claro: 6 días con 🏋️ + órbita «2 h al día» y «Comida controlada»",
+     "porque": "Explicar visualmente qué significa «a tope»"
+    },
+    {
+     "zona": "12.86 s",
+     "que": "Zoom de golpe 1,15 + impacto en «fuera»",
+     "porque": "Remate del error 1, consecuencia dura en la cara"
+    },
+    {
+     "zona": "16.36 s",
+     "que": "Motion graphic (tarjeta suelta) ⏳ «Solo si me sobraba tiempo» con ✕",
+     "porque": "Nombrar el error 2 y marcarlo como error"
+    },
+    {
+     "zona": "19.84 s",
+     "que": "Zoom de golpe en «nunca me sobraba nada de tiempo», con la clave en rojo",
+     "porque": "Contraste: el error choca con su vida real"
+    },
+    {
+     "zona": "22.36 s",
+     "que": "Motion graphic 😴 «Esperar a tener ganas» con ✕",
+     "porque": "Nombrar el error 3 con la misma estética"
+    },
+    {
+     "zona": "26.32 s",
+     "que": "Zoom de golpe + impacto en «nunca vienen solas»",
+     "porque": "Remate del error 3"
+    },
+    {
+     "zona": "28.6 s",
+     "que": "Corte de música + riser bajo la pregunta",
+     "porque": "Señalar el giro hacia la solución"
+    },
+    {
+     "zona": "30.59 s",
+     "que": "Motion graphic ⏰ «Hora fija» con ✓, círculo de marca y órbita «Como el trabajo»",
+     "porque": "Fijar la solución principal, en positivo"
+    },
+    {
+     "zona": "38.78 s",
+     "que": "Sin gráfico: él caminando y subtítulo",
+     "porque": "Respirar; lo que se ve ya demuestra «me muevo / mis pasos»"
+    },
+    {
+     "zona": "45.97 s",
+     "que": "Silencio previo + zoom de golpe + sub_drop, clave en verde",
+     "porque": "Revelación: él es la prueba de que funciona"
+    },
+    {
+     "zona": "48.22 s",
+     "que": "Corte de música + transición; impacto en «flojo» y empuje lento hasta el final",
+     "porque": "Que la moraleja sea el momento fuerte"
+    },
+    {
+     "zona": "50.9 s",
+     "que": "Píldora 💬 «¿Cuántas veces lo has dejado tú?» abajo, bajo la barbilla",
+     "porque": "CTA de comentarios que pide la nota (no está grabado y no hay foto de perfil)"
+    },
+    {
+     "zona": "0 s",
+     "que": "Subtítulos arriba, en el cielo (sub_y 400), no a la altura del pecho, y verde #30D158 en vez del cian #00C2FF de la marca propuesta",
+     "porque": "La cara ocupa hasta y≈1570 y el pecho cae fuera de la zona segura. El cian no se lee sobre el cielo azul y el verde es «lo correcto». Comprobar en el fotograma que se leen sobre las nubes (NO VERIFICADO)"
+    },
+    {
+     "zona": "0 s",
+     "que": "Música única the-racer.mp3 (la de la marca propuesta) con cortes de música en el giro y en la moraleja",
+     "porque": "Energía de caminar. No uso un cruce de dos temas porque no sé la ruta base de «musicas[].archivo»"
+    }
+   ],
+   "no_verificado": [
+    "REPUESTO: es solo la toma 2 de Jonatan editada por separado (el motor la editó porque estaba en la cola). Usar la otra de Jonatan salvo que esta guste más.",
+    "Nadie lo ha escuchado ni visto en movimiento; solo la hoja de fotogramas.",
+    "Transcripción y cortes no contrastados a oído.",
+    "Faltan imágenes: Foto de perfil de Instagram de @leofitness85 para el CTA",
+    "Faltan imágenes: Imagen real de alguien agotado o abandonando el gimnasio (error 1, «reventado»): se resolvió con zoom y la cara",
+    "Faltan imágenes: Reloj o agenda fotografiados para «hora fija» (se usó el emoji ⏰)",
+    "Faltan imágenes: Zapatillas o contador de pasos para «mis pasos diarios» (no se puso nada; el propio plano caminando cumple)"
+   ]
+  }
+ ]
+}

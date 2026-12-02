@@ -1,0 +1,898 @@
+{
+ "alumno": "Verónica Masedo Lameiras",
+ "video_id": "mwttxh64avouy19x",
+ "titulo_salida": "Veronica - 20 cosas que te roban la energia +40",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "tramos": [
+  [
+   0.3,
+   57.75
+  ]
+ ],
+ "marca": {
+  "nombre": "Verónica Masedo",
+  "inicial": "V",
+  "usuario": "@veronica_lameiras",
+  "rol": "Energía y hábitos +40",
+  "bueno": "#D9A3BC",
+  "malo": "#FF453A",
+  "clave_font": "montserrat"
+ },
+ "cara_y": 0.36,
+ "sub_y": 1350,
+ "degradado_desde": 0.55,
+ "degradado_fuerza": 200,
+ "sombra": 230,
+ "zooms": [
+  [
+   4.07,
+   5.7,
+   1.06
+  ],
+  [
+   7.97,
+   10.68,
+   1.06
+  ],
+  [
+   13.84,
+   15.61,
+   1.06
+  ],
+  [
+   18.61,
+   20.14,
+   1.06
+  ],
+  [
+   22.03,
+   23.86,
+   1.06
+  ],
+  [
+   26.01,
+   27.72,
+   1.06
+  ],
+  [
+   30.08,
+   32.09,
+   1.06
+  ],
+  [
+   33.94,
+   35.57,
+   1.06
+  ],
+  [
+   37.98,
+   39.43,
+   1.06
+  ],
+  [
+   42.22,
+   44.09,
+   1.06
+  ],
+  [
+   47.51,
+   48.3,
+   1.18
+  ]
+ ],
+ "frases": [
+  "@48.37|Así que déjame decirte",
+  "que la *energía* no solo",
+  "se pierde *!por la edad.*",
+  "@51.17|Se pierden por los *hábitos pequeños*",
+  "que se suman cada día.",
+  "@53.89|Y casi todos *se pueden cambiar.*",
+  "@55.27|¿Cuál me he dejado?",
+  "Te leo *en comentarios.*"
+ ],
+ "frases_desde": 48.3,
+ "sin_subs": [
+  [
+   0,
+   48.3
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "rotulo",
+   "t0": 0.35,
+   "t1": 4.0,
+   "piezas": [
+    {
+     "texto": "20 COSAS QUE TE",
+     "x": 540,
+     "y": 330,
+     "fuente": "sf_bold",
+     "tam": 78,
+     "ancho": 900,
+     "col": "blanco"
+    },
+    {
+     "texto": "ROBAN LA ENERGÍA",
+     "x": 540,
+     "y": 430,
+     "fuente": "sf_bold",
+     "tam": 78,
+     "ancho": 900,
+     "col": "blanco",
+     "t": 0.6
+    },
+    {
+     "texto": "+40",
+     "x": 540,
+     "y": 570,
+     "fuente": "marca",
+     "tam": 160,
+     "ancho": 600,
+     "col": "bueno",
+     "t": 1.71
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 4.07,
+   "t1": 5.7,
+   "piezas": [
+    {
+     "texto": "01/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Móvil en la",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "MESILLA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 4.19
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 5.75,
+   "t1": 7.92,
+   "piezas": [
+    {
+     "texto": "02/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Móvil en la",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "CAMA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 5.87
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 7.97,
+   "t1": 10.68,
+   "piezas": [
+    {
+     "texto": "03/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Dormir",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "MENOS DE 7 H",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 8.09
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 10.73,
+   "t1": 13.79,
+   "piezas": [
+    {
+     "texto": "04/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Saltarte",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "COMIDAS",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 10.85
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 13.84,
+   "t1": 15.61,
+   "piezas": [
+    {
+     "texto": "05/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Beber",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "POCA AGUA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 13.959999999999999
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 15.66,
+   "t1": 18.56,
+   "piezas": [
+    {
+     "texto": "06/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "8 horas",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "SENTADA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 15.78
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 18.61,
+   "t1": 20.14,
+   "piezas": [
+    {
+     "texto": "07/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Café a las",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "5 DE LA TARDE",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 18.73
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 20.19,
+   "t1": 21.98,
+   "piezas": [
+    {
+     "texto": "08/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Comer",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "DE PIE",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 20.310000000000002
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 22.03,
+   "t1": 23.86,
+   "piezas": [
+    {
+     "texto": "09/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Casi nada de",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "PROTEÍNA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 22.150000000000002
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 23.91,
+   "t1": 25.96,
+   "piezas": [
+    {
+     "texto": "10/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Dulce a",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "MEDIA TARDE",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 24.03
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 26.01,
+   "t1": 27.72,
+   "piezas": [
+    {
+     "texto": "11/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Cenar",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "TARDE Y PESADO",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 26.130000000000003
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 27.77,
+   "t1": 30.029999999999998,
+   "piezas": [
+    {
+     "texto": "12/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "La copita",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "ENTRE SEMANA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 27.89
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 30.08,
+   "t1": 32.09,
+   "piezas": [
+    {
+     "texto": "13/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Sin luz",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "POR LA MAÑANA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 30.2
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 32.14,
+   "t1": 33.89,
+   "piezas": [
+    {
+     "texto": "14/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Nunca entrenar",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "FUERZA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 32.26
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 33.94,
+   "t1": 35.57,
+   "piezas": [
+    {
+     "texto": "15/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Vivir con",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "PRISA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 34.059999999999995
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 35.62,
+   "t1": 37.93,
+   "piezas": [
+    {
+     "texto": "16/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Sin pausas para",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "RESPIRAR",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 35.739999999999995
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 37.98,
+   "t1": 39.43,
+   "piezas": [
+    {
+     "texto": "17/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Decir sí",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "A TODO",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 38.099999999999994
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 39.48,
+   "t1": 42.17,
+   "piezas": [
+    {
+     "texto": "18/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Los pendientes",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "DE CASA",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 39.599999999999994
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 42.22,
+   "t1": 44.09,
+   "piezas": [
+    {
+     "texto": "19/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Sin tiempo",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "PARA TI",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 42.339999999999996
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 44.14,
+   "t1": 47.45,
+   "piezas": [
+    {
+     "texto": "20/20",
+     "x": 70,
+     "y": 1000,
+     "align": "izq",
+     "fuente": "sf_bold",
+     "tam": 64,
+     "col": "blanco",
+     "caja": "bueno"
+    },
+    {
+     "texto": "Pendiente de",
+     "x": 540,
+     "y": 1330,
+     "fuente": "sf_bold",
+     "tam": 54,
+     "ancho": 860,
+     "col": "blanco"
+    },
+    {
+     "texto": "TODOS",
+     "x": 540,
+     "y": 1430,
+     "fuente": "marca",
+     "tam": 96,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 44.26
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 47.51,
+   "t1": 48.3,
+   "piezas": [
+    {
+     "texto": "MENOS DE TI",
+     "x": 540,
+     "y": 1350,
+     "fuente": "marca",
+     "tam": 150,
+     "ancho": 960,
+     "col": "bueno"
+    }
+   ]
+  }
+ ],
+ "musica": "divkid-parisian-funk.mp3",
+ "musica_desde": 0,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "version": "v1",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "stopdowns": [
+  47.45
+ ],
+ "eventos_extra": [
+  {
+   "t": 47.51,
+   "type": "hit"
+  }
+ ]
+}

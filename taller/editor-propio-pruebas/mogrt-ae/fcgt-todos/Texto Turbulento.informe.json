@@ -1,0 +1,12 @@
+{
+ "mogrt": "Texto Turbulento",
+ "convertido": [
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "expresión time*900 → keys lineales",
+  "Desplazamiento turbulento → efecto de clip turbulent_displace",
+  "Tiempo de posterización → efecto de clip posterize_time",
+  "capa de texto «Texto Turbulento » (Sequel Sans Bold Disp)"
+ ],
+ "no_convertido": [],
+ "completo": true
+}

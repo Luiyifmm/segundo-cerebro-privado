@@ -1,0 +1,132 @@
+{
+ "direccion": {
+  "formato": "Talking head educativo con lista de 3 claves + prueba social (clienta) + CTA de seguir",
+  "mensaje": "Si ya bajaste y lo recuperaste, no te falta saber perder grasa: te falta saber mantenerla, y estas 3 claves lo cambian.",
+  "emocion": "Identificación al principio («me pasó a mí»), alivio y confianza con las claves, y deseo con la prueba de la clienta.",
+  "gancho": "La primera frase tal cual, con zoom out y su sonido, más una tarjeta de báscula con ✕ en «recuperado». Toca un dolor concreto (el rebote) en 3 s y da la vuelta con «te falta saber mantenerla», que entra con un zoom de golpe.",
+  "quitar": "Todas las tomas repetidas y falsos arranques (unas 40). Fuera la toma «Te escondidas» (89–92 s), «tercera clave, la más impor…», los «Tus cenas fuera…» cortados y las tomas de «rebote» incompletas. Fuera también los huecos sin voz (48–59, 182–199 y 268–274 s), los planos en que mira al suelo o se va (284–288 s) y las pausas de más de 0,35 s.",
+  "reforzar": "Cada clave con su titular de bloque y su transición. La clave 3 («la más importante») y los «12 meses» como motion graphic. Los contrastes en píldoras ✓/✕ y la prueba de la clienta (−7 kg, +5 meses) con su píldora, un impacto y una bajada de música antes.",
+  "respirar": "La bajada de música justo antes de la clienta (234 s) y el cambio de bloque en la clave 3 con la pantalla de motion."
+ },
+ "decisiones": [
+  {
+   "t": 0.84,
+   "recurso": "zoom out de entrada + sonido (gancho) + sub_drop",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 1.2,
+   "recurso": "tarjeta con báscula detrás de la persona, ✕ en «recuperado»",
+   "funcion": "identificación: el rebote",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 4.78,
+   "recurso": "zoom de golpe + clave serif «mantenerla»",
+   "funcion": "reforzar el giro del gancho",
+   "regla": "18-11-M17"
+  },
+  {
+   "t": 10.47,
+   "recurso": "burbujas de DM con «escribiendo…»",
+   "funcion": "identificación: las mujeres que le escriben",
+   "regla": "18-11-M7"
+  },
+  {
+   "t": 22.65,
+   "recurso": "píldoras UI ✓ «Cómo bajar» / ✕ «Lo que viene después», por encima de la cabeza",
+   "funcion": "contrastar lo que saben con lo que les falta",
+   "regla": "18-11-L6"
+  },
+  {
+   "t": 59.01,
+   "recurso": "transición + titular «Clave 1»",
+   "funcion": "estructurar la lista y recuperar la atención",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 62.49,
+   "recurso": "tarjetas plato de dieta ✕ y «Vuelve todo» ✕ + zoom en «vuelve todo»",
+   "funcion": "explicar causa → consecuencia",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 72.81,
+   "recurso": "transición + titular «Clave 2» + riser",
+   "funcion": "cambio de bloque",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 75.42,
+   "recurso": "tarjetas pizza y tarta en rojo + zoom en «el viernes»",
+   "funcion": "identificación con el atracón escondido",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 161.84,
+   "recurso": "motion graphic «Clave 3 · La más importante» (fondo claro, esquinas con objetos, círculo con glow)",
+   "funcion": "subrayar que es la clave que más importa",
+   "regla": "18-11-M3 + 18-11-M5"
+  },
+  {
+   "t": 163.76,
+   "recurso": "píldoras A/B ✓ dieta a tu vida / ✕ tu vida a la dieta + zoom",
+   "funcion": "contrastar",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 167.54,
+   "recurso": "píldoras UI con emoji para cenas fuera, trabajo y horarios",
+   "funcion": "ilustrar los ejemplos que nombra",
+   "regla": "18-11-L8"
+  },
+  {
+   "t": 179.1,
+   "recurso": "motion graphic «12 meses» con órbita «Seguimiento diario»",
+   "funcion": "presentar su método con la cifra como centro de atención",
+   "regla": "18-11-M4"
+  },
+  {
+   "t": 215.04,
+   "recurso": "píldoras Bajar: rápido / Mantenerlo: lo que cuesta",
+   "funcion": "reforzar la tesis del vídeo",
+   "regla": "18-11-L6"
+  },
+  {
+   "t": 234.05,
+   "recurso": "toma de la clienta con su antes/después (ya en el bruto) + bajada de música + impacto + píldora «−7 kg · +5 meses», sin subtítulos",
+   "funcion": "prueba social (pedido expreso del alumno)",
+   "regla": "nota del alumno + 18-11-M16"
+  },
+  {
+   "t": 263.33,
+   "recurso": "transición + riser en «Si lo piensas» + tarjetas Rebote ✕ / Vivir después ✓",
+   "funcion": "explicar la causa real del rebote",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 280.41,
+   "recurso": "CTA con foto de perfil y botón Seguir → Siguiendo",
+   "funcion": "convertir",
+   "regla": "18-11-L4"
+  },
+  {
+   "t": 0,
+   "recurso": "claves en morado #A259FF, letra sequel a 84 px (relleno sf_med a 44 px), rojo para lo negativo",
+   "funcion": "palabras destacadas en morado y más grandes (pedido del alumno)",
+   "regla": "nota del alumno + 6124-P3"
+  },
+  {
+   "t": 0,
+   "recurso": "música phoenix-1901 (una sola pista; se mezcla al nivel por defecto de la regla de sonido)",
+   "funcion": "energía constante para retener",
+   "regla": "nota del alumno + 18-11-M16"
+  }
+ ],
+ "faltan_imagenes": [
+  "Foto del antes/después de la clienta en archivo aparte para sacarla a pantalla completa (ahora solo está metida en el bruto, en la mitad de abajo)",
+  "Foto real de cenas fuera / oficina / reloj para la clave 3 (van con emoji)",
+  "Foto real de una persona en la báscula para el gancho (va con el recorte de la báscula)"
+ ]
+}

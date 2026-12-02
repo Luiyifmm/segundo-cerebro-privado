@@ -1,0 +1,218 @@
+[
+{
+"texto": "que",
+"inicio": 0.97,
+"fin": 1.07,
+"score": 0.517
+},
+{
+"texto": "la",
+"inicio": 1.11,
+"fin": 1.15,
+"score": 0.983
+},
+{
+"texto": "tripa",
+"inicio": 1.19,
+"fin": 1.37,
+"score": 0.782
+},
+{
+"texto": "de",
+"inicio": 1.39,
+"fin": 1.451,
+"score": 0.7
+},
+{
+"texto": "las",
+"inicio": 1.491,
+"fin": 1.551,
+"score": 0.983
+},
+{
+"texto": "ocho",
+"inicio": 1.611,
+"fin": 1.731,
+"score": 0.79
+},
+{
+"texto": "de",
+"inicio": 1.751,
+"fin": 1.791,
+"score": 0.576
+},
+{
+"texto": "la",
+"inicio": 1.811,
+"fin": 1.911,
+"score": 0.503
+},
+{
+"texto": "mañana",
+"inicio": 1.951,
+"fin": 2.191,
+"score": 0.743
+},
+{
+"texto": "no",
+"inicio": 2.231,
+"fin": 2.291,
+"score": 0.755
+},
+{
+"texto": "esté",
+"inicio": 2.311,
+"fin": 2.452,
+"score": 0.547
+},
+{
+"texto": "igual",
+"inicio": 2.472,
+"fin": 2.692,
+"score": 0.832
+},
+{
+"texto": "que",
+"inicio": 2.712,
+"fin": 2.832,
+"score": 0.626
+},
+{
+"texto": "la",
+"inicio": 2.852,
+"fin": 2.912,
+"score": 0.746
+},
+{
+"texto": "de",
+"inicio": 2.952,
+"fin": 3.012,
+"score": 0.776
+},
+{
+"texto": "las",
+"inicio": 3.032,
+"fin": 3.112,
+"score": 0.594
+},
+{
+"texto": "seis",
+"inicio": 3.172,
+"fin": 3.312,
+"score": 0.855
+},
+{
+"texto": "de",
+"inicio": 3.332,
+"fin": 3.392,
+"score": 0.867
+},
+{
+"texto": "la",
+"inicio": 3.432,
+"fin": 3.493,
+"score": 0.956
+},
+{
+"texto": "tarde,",
+"inicio": 3.573,
+"fin": 3.853,
+"score": 0.926
+},
+{
+"texto": "es",
+"inicio": 4.454,
+"fin": 4.534,
+"score": 0.668
+},
+{
+"texto": "normal,",
+"inicio": 4.574,
+"fin": 4.894,
+"score": 0.945
+},
+{
+"texto": "no",
+"inicio": 5.034,
+"fin": 5.094,
+"score": 0.495
+},
+{
+"texto": "eres",
+"inicio": 5.114,
+"fin": 5.334,
+"score": 0.685
+},
+{
+"texto": "la",
+"inicio": 5.394,
+"fin": 5.455,
+"score": 0.954
+},
+{
+"texto": "única.",
+"inicio": 5.555,
+"fin": 5.855,
+"score": 0.974
+},
+{
+"texto": "Etiqueta",
+"inicio": 6.816,
+"fin": 7.316,
+"score": 0.867
+},
+{
+"texto": "a",
+"inicio": 7.336,
+"fin": 7.356,
+"score": 0.602
+},
+{
+"texto": "tu",
+"inicio": 7.416,
+"fin": 7.497,
+"score": 0.99
+},
+{
+"texto": "amiga",
+"inicio": 7.537,
+"fin": 7.757,
+"score": 0.816
+},
+{
+"texto": "de",
+"inicio": 7.797,
+"fin": 7.857,
+"score": 0.978
+},
+{
+"texto": "la",
+"inicio": 7.897,
+"fin": 7.937,
+"score": 0.994
+},
+{
+"texto": "barliga",
+"inicio": 7.997,
+"fin": 8.257,
+"score": 0.883
+},
+{
+"texto": "de",
+"inicio": 8.297,
+"fin": 8.357,
+"score": 0.857
+},
+{
+"texto": "las",
+"inicio": 8.377,
+"fin": 8.458,
+"score": 0.768
+},
+{
+"texto": "seis.",
+"inicio": 8.538,
+"fin": 8.758,
+"score": 0.738
+}
+]

@@ -1,0 +1,95 @@
+{
+ "direccion": {
+  "formato": "Talking head de mito y verdad, con prueba personal (antes y después) y lista de causas. Fitness rápido, informal, de tú a tú.",
+  "mensaje": "Si tus piernas no crecen no es por la genética: te falla el sistema, la nutrición o la constancia (sobre todo el finde).",
+  "emocion": "Que se sienta pillado («ese soy yo», sobre todo con el finde) y luego con esperanza: «si lo hago bien, crecen sí o sí».",
+  "gancho": "La queja del cliente como mensaje de Instagram que se escribe sobre el pecho, con zoom out y sonido de entrada. Luego un corte seco a «Falso.» con golpe de zoom e impacto. Funciona porque es la queja del espectador y se la rompe en menos de 3 s.",
+  "quitar": "Solo silencios entre tomas: 2,14→2,94 (se queda en 0,7 s), 24,80→25,86 y 26,48→27,57 (se quedan en ~0,45 s cada uno). Tras «A mí tampoco me crecían» dejo ~0,6 s de silencio como pausa antes de mostrar la prueba. Ninguna frase se quita.",
+  "reforzar": "El clip del antes y después (prueba, 10–12,9 s), las 3 causas (píldoras), la semana frente al finde (calendario), «no es un factor limitante» (gráfico central) y el remate «sí o sí».",
+  "respirar": "La pausa antes del clip (9,05–9,9). El «y… ya sabemos lo que haces» (silencio 23,36–23,88 antes del remate). Y el cierre 32,5–35,8 con la persona limpia y un zoom lento."
+ },
+ "decisiones": [
+  {
+   "t": 0.36,
+   "recurso": "dm (mensaje de Instagram con «escribiendo…») + zoom out de entrada con sonido",
+   "funcion": "identificación: es la queja del espectador; el zoom out marca el arranque",
+   "regla": "18-11-M7 + 15-11-L4 + 18-11-L10"
+  },
+  {
+   "t": 2.94,
+   "recurso": "golpe de zoom 1.15 + impacto + clave roja «Falso.»",
+   "funcion": "contrastar: romper la creencia",
+   "regla": "15-11-L8 + color con sentido (6124-P3)"
+  },
+  {
+   "t": 7.87,
+   "recurso": "zoom 1.10 en «A mí tampoco me crecían»",
+   "funcion": "conectar: confesión personal",
+   "regla": "recurso de zoom con función"
+  },
+  {
+   "t": 9.05,
+   "recurso": "silencio + riser hacia el clip del antes y después, sonido «magic» al aparecer",
+   "funcion": "emocionar: silencio antes del momento fuerte, la prueba",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 10.1,
+   "recurso": "pill «Mis piernas, antes y ahora» encima del clip (y 400)",
+   "funcion": "explicar qué se está viendo",
+   "regla": "16-11-L11 (la prueba a pantalla completa ya viene así en el bruto)"
+  },
+  {
+   "t": 13.77,
+   "recurso": "píldoras UI de la lista de 3 causas, debajo de los subtítulos (y 1330)",
+   "funcion": "explicar y retener la lista; se mantiene entera porque es el núcleo del mensaje",
+   "regla": "18-11-L6 (píldoras UI) · excepción razonada a 6124-P1"
+  },
+  {
+   "t": 20.6,
+   "recurso": "calendario motion graphic: lunes–viernes llenos, sábado pizza, domingo vino; deco «objetos»",
+   "funcion": "identificación + contraste visual semana/finde",
+   "regla": "15-11-L5 + 18-11-M3 + 18-11-L1 (alimentos con foto real, recortes existentes)"
+  },
+  {
+   "t": 23.88,
+   "recurso": "corte de vuelta a la persona + zoom 1.15 en el remate «ya sabemos lo que haces»",
+   "funcion": "humor: remate del chiste",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 25.86,
+   "recurso": "impacto + clave roja «Así no funciona.»",
+   "funcion": "reforzar la frase fuerte",
+   "regla": "efectos 15-11-L3"
+  },
+  {
+   "t": 30.41,
+   "recurso": "tarjeta suelta (motion graphic claro) 🧬 «No es un factor limitante»",
+   "funcion": "contrastar: el giro del vídeo",
+   "regla": "18-11-M5 + 18-11-M3"
+  },
+  {
+   "t": 32.48,
+   "recurso": "zoom lento 1.06 + clave «sí o sí» en amarillo",
+   "funcion": "cierre con esperanza",
+   "regla": "color con sentido"
+  },
+  {
+   "t": 33.3,
+   "recurso": "CTA con foto de perfil, botón Seguir → Siguiendo",
+   "funcion": "conversión al final de la promesa",
+   "regla": "18-11-L4"
+  },
+  {
+   "t": 0.0,
+   "recurso": "música connor-price trendsetter (la de la marca propuesta), sin cambios",
+   "funcion": "ritmo de fitness rápido",
+   "regla": "18-11-L13 (fitness rápido: tema de tendencia)"
+  }
+ ],
+ "faltan_imagenes": [
+  "ADN o genética en foto real para el gráfico de 30,4 s (ahora va emoji 🧬)",
+  "Cerveza o copas de finde para el domingo del calendario (va vino.cut.png, que existe)"
+ ]
+}

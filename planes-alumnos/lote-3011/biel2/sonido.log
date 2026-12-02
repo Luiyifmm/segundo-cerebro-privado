@@ -1,0 +1,47 @@
+> /Users/luiyi/Videos-Remotion/herramientas/entornos/whisperx/bin/python /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/lote-3011/reel_alumno.py /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trai
+6 eventos
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/from_cues.py /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/lote-3011/biel2/eventos.json --video /private/tmp/claude-501/lote-1711/biel
+checking the cue list against the picture (frame analysis of the render) ...
+sync: cannot be verified (1 wipe/hit/thump events, 1 of them near a picture change). Static camera, small objects or too few structural events: look at the frames (look.py --at T) around the first events before you trust the times.
+NOTE: could not hear the synthesized layer in the render's audio (a music or voice bed can hide a quiet one). A project that keeps a typed event list usually synthesizes from it, so assume it is there unless you know the render was made without it: stems, the project's own voice and music files (--base-audio), or a render without the synthesized layer.
+6 cues from 6 events (0 dropped from runs faster than 14/s, 0 fused)
+declared 6 events: 6 voiced, 0 silent (kinds with no mapping or no sound), 0 thinned
+routed: click=3, whoosh=1, hit=1, tick=1
+routes: click -> library:click, hit -> library:hit, tick -> library:click, whoosh -> library:whoosh
+picture moments with no sound within 150 ms (3), look at their frames:
+     3.73s  burst   strength 1.00  
+    10.73s  cut     strength 0.72  
+    13.40s  cut     strength 0.71  
+-> /private/tmp/claude-501/lote-1711/biel2/sfx/cues.json
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/mix.py /private/tmp/claude-501/lote-1711/biel2/sfx/cues.json --out /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx.mp4 --voice-safe --sfx-tri
+SFX under speech (normal): 6.4 dB off the SFX energy on average over the whole film (mean power, not gated)
+cues: 6 (6 library, 0 uisfx), 6 distinct files
+video: /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx.mp4
+sfx track: /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx_sfx_track.wav (before the master gain; for analysis and for stacking under your own mix)
+loudness: sfx -34.6 LUFS, final -16.8 LUFS, true peak -5.0 dBTP
+report: /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx_cue_report.md
+resolved cues: /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx_resolved_cues.json   (use this one with verify.py, review.py and critique.py)
+ folded to mono (0 = the channels agree, 3 = unrelated, 6+ = parts cancel); 0 of 6 sounds lose more than 6 dB; the film loses 0.0 LU in mono against 0.0 LU for the original (+0.0 added) |
+
+**FIX**: lowest axis 2.6 (every axis must reach 8; ok to show)
+
+Three worst problems, fix only these, re-render, run again:
+1. pacing: nothing happens between 0.90s and 18.50s (17.6 s)
+2. audibility: 2 sounds (click) are 30+ dB under the film's own sound in the mix: they cannot be heard. The ducking took them out: --voice-depth light (or normal), or a higher gain_db on those
+
+Listen to these 2 moments, on headphones and then once on a phone speaker. This script cannot hear: they are the places where the numbers above are least certain, and none of them says that it sounds good:
+  1.    0.00s  'whoosh': the first sound of the film: the hook; also 'hit' at 0.05s: the quietest by perceived loudness among the sounds that are not ticks. Listen for: does it land with the picture at once, and is it clearly there under the music or the voice? / can it be heard at all?
+  2.   19.80s  'click': the highest peak of the film (-8 dBFS before the master). Listen for: is it big without hurting on headphones, and does the music under it pump?
+  (--listen-out FILE.wav cuts them into one file of the film's own sound)
+
+Still to judge by eye on review.png: character fit (each sound suits its picture), cleanliness (no mud in the low end under music/voice, nothing masks speech), taste (designed, not sprayed on).
+
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx.mp4 -vn -ar 48000 -ac 2 /private/tmp/claude-501/lote-1711/biel2/mezcla_sin_musica.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx.mp4 -i /private/tmp/claude-501/lote-1711/biel2/mezcla_sin_musica.wav -map 0:v -map 1:a -c:v libx264 -crf 20 -maxrat
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/MEDIA/Biel Medina Hernandez/Biel - Juanma record en banca (biel2) - v2 lote (sin música).mp4 -13.9 LUFS
+> ffmpeg -v error -nostdin -y -stream_loop -1 -ss 0 -t 23.300 -i /Users/luiyi/Proyectos/amin/sala-edicion/public/lib/musica/life-in-rio-brazilian-phonk.mp3 -af anull,afade=t=in:d=0.15,afade=t=out:st=22.
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/mus_0.wav -af volume=-3.90dB,adelay=0|0 /private/tmp/claude-501/lote-1711/biel2/mus_0.wav.g.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/mus_0.wav.g.wav -t 23.300 /private/tmp/claude-501/lote-1711/biel2/mus_cruda.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/mezcla_sin_musica.wav -i /private/tmp/claude-501/lote-1711/biel2/mus_cruda.wav -i /private/tmp/claude-501/lote-1711/biel2/voz.wav
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/lote-1711/biel2/sfx/video_sfx.mp4 -i /private/tmp/claude-501/lote-1711/biel2/mezcla_con_musica.wav -map 0:v -map 1:a -c:v libx264 -crf 20 -maxrat
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/MEDIA/Biel Medina Hernandez/Biel - Juanma record en banca (biel2) - v2 lote (música).mp4 -13.9 LUFS

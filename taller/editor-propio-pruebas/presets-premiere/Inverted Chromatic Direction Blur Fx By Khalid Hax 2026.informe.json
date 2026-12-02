@@ -1,0 +1,10 @@
+{
+ "imported": [
+  "Inverted Chromatic Direction Blur Fx By Khalid Hax 2026"
+ ],
+ "skipped": [],
+ "warning_count": 1,
+ "warnings": [
+  "Inverted Chromatic Direction Blur Fx By Khalid Hax 2026: parameters not supported by FilmCraft: Angle, Chromatic Aberration, Controls, Controls, Saturation, Blend Mode and 1 more"
+ ]
+}

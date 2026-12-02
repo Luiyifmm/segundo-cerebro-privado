@@ -1,0 +1,47 @@
+> /Users/luiyi/Videos-Remotion/herramientas/entornos/whisperx/bin/python /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/reel_alumno.py /Users/luiyi/EDICION/3 PROYECTOS/Alum
+42 eventos
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/from_cues.py /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/carlos10-motor/eventos.json --video /private/tmp/claude-5
+checking the cue list against the picture (frame analysis of the render) ...
+sync: 67% of the declared wipes and hits sit on a picture change (median offset +17 ms): the list belongs to this render
+NOTE: could not hear the synthesized layer in the render's audio (a music or voice bed can hide a quiet one). A project that keeps a typed event list usually synthesizes from it, so assume it is there unless you know the render was made without it: stems, the project's own voice and music files (--base-audio), or a render without the synthesized layer.
+42 cues from 42 events (0 dropped from runs faster than 14/s, 0 fused)
+declared 42 events: 42 voiced, 0 silent (kinds with no mapping or no sound), 0 thinned
+routed: pop=16, whoosh=11, drop=4, riser=4, click=4, hit=2, tick=1
+routes: click -> library:click, drop -> library:sub_drop, hit -> library:hit, pop -> library:pop, riser -> library:riser, tick -> library:click, whoosh -> library:whoosh
+picture moments with no sound within 150 ms (1), look at their frames:
+    40.77s  burst   strength 1.00  
+-> /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/cues.json
+> python3 /Users/luiyi/.claude/skills/real-sfx/scripts/mix.py /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/cues.json --out /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/vi
+level: 7 cue(s) brought to the perceived level of their role (equal peak is not equal loudness; largest -6.0 dB at 8.09s; --no-level-roles keeps the peaks equal)
+SFX under speech (normal): 8.8 dB off the SFX energy on average over the whole film (mean power, not gated)
+cues: 42 (42 library, 0 uisfx), 33 distinct files
+WARN 1 pair(s) of similar cues are closer than 80 ms and will smear, e.g. cues 1-2 at 0.00s (50 ms) (intended pairs are fine; otherwise move one)
+WARN ES_Bass Drop - SFX Producer.mp3 is used 4 times: vary the sound
+video: /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx.mp4
+sfx track: /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx_sfx_track.wav (before the master gain; for analysis and for stacking under your own mix)
+loudness: sfx -24.5 LUFS, final -17.3 LUFS, true peak -4.4 dBTP
+report: /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx_cue_report.md
+resolved cues: /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx_resolved_cues.json   (use this one with verify.py, review.py and critique.py)
+s already there (-24 dB); lower it 17 dB, highpass >= 140 Hz (the check measures 30-140 Hz: 90 Hz is not enough), or drop its sub layer
+
+Listen to these 5 moments, on headphones and then once on a phone speaker. This script cannot hear: they are the places where the numbers above are least certain, and none of them says that it sounds good:
+  1.    0.00s  'whoosh': the first sound of the film: the hook. Listen for: does it land with the picture at once, and is it clearly there under the music or the voice?
+  2.    8.09s  'whoosh x0.45': brought 6 dB down to the perceived level of its role; also '' at 9.44s: the busiest two seconds (7 sounds). Listen for: a sound brought down that far can get lost: does it still carry its moment? / is every sound still distinct, or does it turn to mud?
+  3.   13.90s  'pop': its peak sits -14 ms from the moment. Listen for: does it feel early or late against the picture?
+  4.   21.18s  'riser': its attack was moved 350 ms so that it lands on the moment. Listen for: does the lead-in still read as part of the sound?
+  5.   35.48s  'click': the highest peak of the film (-8 dBFS before the master). Listen for: is it big without hurting on headphones, and does the music under it pump?
+  (--listen-out FILE.wav cuts them into one file of the film's own sound)
+
+Still to judge by eye on review.png: character fit (each sound suits its picture), cleanliness (no mud in the low end under music/voice, nothing masks speech), taste (designed, not sprayed on).
+
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx.mp4 -vn -ar 48000 -ac 2 /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mezcla_sin_musica
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx.mp4 -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mezcla_sin_musica.wav -map 0:v -ma
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/salida/Carlos López Segura/PRUEBA motor - carlos10-motor - motor lote (sin música).mp4 -14.0 LUFS
+> ffmpeg -v error -nostdin -y -stream_loop -1 -ss 0 -t 42.080 -i /Users/luiyi/Proyectos/amin/sala-edicion/public/lib/musica/metro-boomin-too-many-nights-instrumental-128-ytsh.mp3 -af anull,afade=t=in:d=
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_0.wav -af volume=-5.40dB,adelay=0|0 /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_0.wav.g.wav
+> ffmpeg -v error -nostdin -y -stream_loop -1 -ss 0 -t 15.320 -i /Users/luiyi/Proyectos/amin/sala-edicion/public/lib/musica/golden-hour-piano-version.mp3 -af anull,afade=t=in:d=1.2,afade=t=out:st=14.620
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_1.wav -af volume=-5.30dB,adelay=40880|40880 /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_1.w
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_0.wav.g.wav -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_1.wav.g.wav -filter_complex [0:a
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mezcla_sin_musica.wav -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mus_cruda.wav -i /private/tmp/
+> ffmpeg -v error -nostdin -y -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/sfx/video_sfx.mp4 -i /private/tmp/claude-501/prueba-motor-2311/carlos10-motor/mezcla_con_musica.wav -map 0:v -ma
+master /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/salida/Carlos López Segura/PRUEBA motor - carlos10-motor - motor lote (música).mp4 -14.1 LUFS

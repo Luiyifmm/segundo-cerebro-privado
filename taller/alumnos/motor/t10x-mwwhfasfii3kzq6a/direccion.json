@@ -1,0 +1,97 @@
+{
+ "direccion": {
+  "formato": "Talking head educativo de lista (problema → giro → 3 claves → cierre → CTA), fitness/hábitos",
+  "mensaje": "No dejas el plan por falta de fuerza de voluntad: lo dejas porque no encaja con tu vida, y un plan que encaja tiene 3 cosas.",
+  "emocion": "Identificación y alivio («no eres tú») que pasa a confianza («se diseña»)",
+  "gancho": "Lo pidió la alumna: plano de Alba levantando la mano en señal de stop con «Deja de intentar ser disciplinada» y zoom out con sonido. Rompe la creencia del espectador antes de que hable. Justo después, un calendario donde el lunes va a tope y el miércoles ya lo has dejado: la mayoría se ve ahí.",
+  "quitar": "Todas las pausas de más de 0,4 s, en las que Alba mira abajo o a un lado entre frases (a 7,98, 10,03, 14,91, 18,91, 22,59, 28,75, 31,51, 33,0, 38,5, 39,8, 48,95, 53,57, 56,03, 60,77, 63,0, 64,94, 66,51), y los 0,3 s vacíos del principio",
+  "reforzar": "La tesis («tu plan no encaja con tu vida»), el contraste 40 h de trabajo frente a 3 h libres, las 3 claves con su título, un par A/B en cada clave y el giro «Esto no es disciplina, es organización» como gráfico a pantalla completa",
+  "respirar": "En «Porque cuando un plan encaja en tu vida… / No necesitas obligarte cada día» (59–63 s) solo hay subtítulos, un zoom lento y la cara de Alba, sin gráficos. Hay un silencio de música justo antes de «Esto no es disciplina»."
+ },
+ "decisiones": [
+  {
+   "t": 0.3,
+   "recurso": "Plano de stop con título «Deja de intentar / SER DISCIPLINADA» y zoom out con sonido",
+   "funcion": "gancho: rompe la creencia; lo pide la alumna",
+   "regla": "nota del alumno > 15-11-L4"
+  },
+  {
+   "t": 2.5,
+   "recurso": "Calendario semanal: lunes 🔥, martes 👍, miércoles ❌",
+   "funcion": "identificación: el espectador ve su propia semana",
+   "regla": "15-11-L5 (tarjetas tipo interfaz)"
+  },
+  {
+   "t": 9.25,
+   "recurso": "Tarjeta 🪫 «Fuerza de voluntad» que se marca ✕ en «no eres tú»",
+   "funcion": "contrastar: quita la culpa",
+   "regla": "6124-P6 / 6124-P3"
+  },
+  {
+   "t": 13.55,
+   "recurso": "Tarjeta 🧩 «Tu plan no encaja», golpe de zoom y hit en «encaja»",
+   "funcion": "reforzar la tesis",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 16.6,
+   "recurso": "Tarjeta 💼 «40 h a la semana», luego 🥱 «Reventada» con zoom",
+   "funcion": "identificación",
+   "regla": "18-11-M11"
+  },
+  {
+   "t": 25.75,
+   "recurso": "Tarjeta ⏳ «3 h libres al día» que se marca ✕ en «no nos sirve»",
+   "funcion": "contrastar con las 40 h",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 29.9,
+   "recurso": "Motion graphic suelto con 3 objetos en órbita (kettlebell, plato, 🔧)",
+   "funcion": "explicar: anuncia las 3 claves",
+   "regla": "18-11-M4 + 18-11-M3 (objetos)"
+  },
+  {
+   "t": 32.8,
+   "recurso": "Título «Clave 1/2/3» con riser en cada cambio de bloque",
+   "funcion": "estructura y recuperar la atención",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 35.4,
+   "recurso": "Pares A/B: kettlebell «20-30 min» ✓ frente a 🕐 «Hora y media» ✕; plato «Una comida para todos» ✓ frente a 🍽️ «Dos menús» ✕",
+   "funcion": "contrastar",
+   "regla": "6118-P2 / 6124-P3"
+  },
+  {
+   "t": 50.5,
+   "recurso": "Tarjeta 🔧 «Ajuste cuando se tuerza»",
+   "funcion": "explicar la clave 3",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 54.16,
+   "recurso": "Silencio de música y motion graphic con círculo: «Esto no es disciplina» / «ES ORGANIZACIÓN»",
+   "funcion": "reforzar el giro como centro de atención",
+   "regla": "18-11-M5 + 18-11-M16"
+  },
+  {
+   "t": 58.2,
+   "recurso": "Zoom de golpe y hit en «se diseña» (en serif)",
+   "funcion": "emocionar con el remate",
+   "regla": "15-11-L8 / 18-11-M17"
+  },
+  {
+   "t": 63.5,
+   "recurso": "CTA sin foto con el botón «Mensaje», que pasa a «Guía ✓»",
+   "funcion": "conectar",
+   "regla": "18-11-L4 (no hay foto)"
+  }
+ ],
+ "faltan_imagenes": [
+  "Foto de perfil de @albii_23 para el CTA",
+  "Llave inglesa o agenda con ajustes (clave 3): uso el emoji 🔧",
+  "Reloj de arena o reloj de pared (3 h / hora y media): uso emojis",
+  "Maletín u oficina (40 h): uso el emoji 💼"
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 3.242,
+   "fin": 3.562,
+   "texto": "a tope,",
+   "especial": "tope",
+   "dur": 1.101
+  },
+  {
+   "n": 2,
+   "ini": 4.343,
+   "fin": 5.003,
+   "texto": "el martes bien,",
+   "especial": "martes bien",
+   "dur": 1.38
+  },
+  {
+   "n": 3,
+   "ini": 5.723,
+   "fin": 7.024,
+   "texto": "y el miércoles ya lo dejado.",
+   "especial": "dejado",
+   "dur": 1.721
+  },
+  {
+   "n": 4,
+   "ini": 7.444,
+   "fin": 7.984,
+   "texto": "Y piensas,",
+   "especial": "piensas",
+   "dur": 1.3809999999999993
+  },
+  {
+   "n": 5,
+   "ini": 8.825,
+   "fin": 10.005,
+   "texto": "que no fuerza de voluntad.",
+   "especial": "voluntad",
+   "dur": 2.2010000000000005
+  },
+  {
+   "n": 6,
+   "ini": 11.026,
+   "fin": 11.366,
+   "texto": "Y no,",
+   "especial": "no",
+   "dur": 0.7599999999999998
+  },
+  {
+   "n": 7,
+   "ini": 11.786,
+   "fin": 12.986,
+   "texto": "el problema no eres tú,",
+   "especial": "eres",
+   "dur": 1.620000000000001
+  },
+  {
+   "n": 8,
+   "ini": 13.406,
+   "fin": 14.927,
+   "texto": "que tu plan no encaja con tu vida.",
+   "especial": "tu vida",
+   "dur": 2.4619999999999997
+  },
+  {
+   "n": 9,
+   "ini": 15.868,
+   "fin": 17.428,
+   "texto": "Yo trabajo 40 horas a la semana,",
+   "especial": "semana",
+   "dur": 1.8800000000000008
+  },
+  {
+   "n": 10,
+   "ini": 17.748,
+   "fin": 18.889,
+   "texto": "como casi todo el mundo.",
+   "especial": "mundo",
+   "dur": 2.401
+  },
+  {
+   "n": 11,
+   "ini": 20.149,
+   "fin": 20.389,
+   "texto": "Y,",
+   "especial": "Y",
+   "dur": 0.7409999999999997
+  },
+  {
+   "n": 12,
+   "ini": 20.89,
+   "fin": 21.75,
+   "texto": "casa igual que tú,",
+   "especial": "casa igual",
+   "dur": 1.1999999999999993
+  },
+  {
+   "n": 13,
+   "ini": 22.09,
+   "fin": 22.59,
+   "texto": "reventada.",
+   "especial": "reventada",
+   "dur": 1.8810000000000002
+  },
+  {
+   "n": 14,
+   "ini": 23.971,
+   "fin": 25.872,
+   "texto": "Así han pensado para alguien con tres",
+   "especial": "tres",
+   "dur": 2.521000000000001
+  },
+  {
+   "n": 15,
+   "ini": 26.492,
+   "fin": 27.132,
+   "texto": "libres día,",
+   "especial": "libres día",
+   "dur": 1.0799999999999983
+  },
+  {
+   "n": 16,
+   "ini": 27.572,
+   "fin": 28.753,
+   "texto": "no nos sirve ni a ti ni a mí.",
+   "especial": "nos sirve",
+   "dur": 2.4209999999999994
+  },
+  {
+   "n": 17,
+   "ini": 29.993,
+   "fin": 31.534,
+   "texto": "Un plan que encaja tiene tres cosas.",
+   "especial": "tres cosas",
+   "dur": 2.8610000000000007
+  },
+  {
+   "n": 18,
+   "ini": 32.854,
+   "fin": 32.994,
+   "texto": "1.",
+   "especial": "1",
+   "dur": 1.2610000000000028
+  },
+  {
+   "n": 19,
+   "ini": 34.115,
+   "fin": 35.295,
+   "texto": "Entrens que caben en tu día.",
+   "especial": "tu día",
+   "dur": 2.8810000000000002
+  },
+  {
+   "n": 20,
+   "ini": 36.996,
+   "fin": 38.476,
+   "texto": "minutos, nada de hora y media.",
+   "especial": "media",
+   "dur": 2.620999999999995
+  },
+  {
+   "n": 21,
+   "ini": 39.617,
+   "fin": 39.797,
+   "texto": "2.",
+   "especial": "2",
+   "dur": 2.3810000000000002
+  },
+  {
+   "n": 22,
+   "ini": 41.998,
+   "fin": 44.539,
+   "texto": "Comida normal, que cocinas una vez come toda la",
+   "especial": "come toda",
+   "dur": 2.600999999999999
+  },
+  {
+   "n": 23,
+   "ini": 44.599,
+   "fin": 44.879,
+   "texto": "casa.",
+   "especial": "casa",
+   "dur": 0.6200000000000045
+  },
+  {
+   "n": 24,
+   "ini": 45.219,
+   "fin": 47.48,
+   "texto": "Nada de hacer dos menús.",
+   "especial": "dos menús",
+   "dur": 2.4009999999999962
+  },
+  {
+   "n": 25,
+   "ini": 47.62,
+   "fin": 47.78,
+   "texto": "3.",
+   "especial": "3",
+   "dur": 0.4610000000000056
+  },
+  {
+   "n": 26,
+   "ini": 48.081,
+   "fin": 48.941,
+   "texto": "El más importante.",
+   "especial": "importante",
+   "dur": 2.320999999999998
+  },
+  {
+   "n": 27,
+   "ini": 50.402,
+   "fin": 52.022,
+   "texto": "Que alguien lo ajuste cuando tú se van se",
+   "especial": "van",
+   "dur": 1.6599999999999966
+  },
+  {
+   "n": 28,
+   "ini": 52.062,
+   "fin": 53.563,
+   "texto": "tuerza, porque se va a torcer.",
+   "especial": "torcer",
+   "dur": 2.1810000000000045
+  },
+  {
+   "n": 29,
+   "ini": 54.243,
+   "fin": 55.244,
+   "texto": "Esto no es disciplina,",
+   "especial": "disciplina",
+   "dur": 1.0210000000000008
+  },
+  {
+   "n": 30,
+   "ini": 55.264,
+   "fin": 56.024,
+   "texto": "es organización.",
+   "especial": "organización",
+   "dur": 1.779999999999994
+  },
+  {
+   "n": 31,
+   "ini": 57.044,
+   "fin": 58.105,
+   "texto": "La constancia no se tiene,",
+   "especial": "tiene",
+   "dur": 1.1610000000000014
+  },
+  {
+   "n": 32,
+   "ini": 58.205,
+   "fin": 60.486,
+   "texto": "se diseña, porque cuando un plan encaja en tu",
+   "especial": "encaja",
+   "dur": 2.321000000000005
+  },
+  {
+   "n": 33,
+   "ini": 60.526,
+   "fin": 60.766,
+   "texto": "vida,",
+   "especial": "vida",
+   "dur": 1.0319999999999965
+  },
+  {
+   "n": 34,
+   "ini": 61.558,
+   "fin": 63.0,
+   "texto": "no necesitas obligarte cada día.",
+   "especial": "cada día",
+   "dur": 2.0619999999999976
+  },
+  {
+   "n": 35,
+   "ini": 63.62,
+   "fin": 64.941,
+   "texto": "quieres un plan que encaje en tu vida,",
+   "especial": "tu vida",
+   "dur": 1.7820000000000036
+  },
+  {
+   "n": 36,
+   "ini": 65.402,
+   "fin": 66.463,
+   "texto": "escriben por mensaje",
+   "especial": "mensaje",
+   "dur": 1.9620000000000033
+  },
+  {
+   "n": 37,
+   "ini": 67.364,
+   "fin": 68.505,
+   "texto": "te envío mi gratis.",
+   "especial": "gratis",
+   "dur": 1.6409999999999911
+  },
+  {
+   "n": 38,
+   "ini": 69.005,
+   "fin": 69.746,
+   "texto": "Semanas tiempo.",
+   "especial": "tiempo",
+   "dur": 0.7409999999999997
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F18774",
+    "#863527",
+    "#F4E8E6",
+    "#160F0D"
+   ]
+  },
+  {
+   "nombre": "Rosa · del plano",
+   "c": [
+    "#F174B9",
+    "#86275B",
+    "#F4E6EE",
+    "#160D12"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

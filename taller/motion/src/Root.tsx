@@ -34,6 +34,9 @@ import { Titulo } from "./Titulo";
 import { Trial, framesDe } from "./Trials";
 import { Trial6118, framesDe6118 } from "./Trials6118";
 import { VtrialReticula } from "./VtrialReticula";
+import { Rejilla, RejillaProps } from "./Rejilla";
+import { PalabraFondo, PalabraFondoProps } from "./PalabraFondo";
+import { Reloj, RelojProps } from "./Reloj";
 import { EricCalcula } from "./EricCalcula";
 import { EricTriste } from "./EricTriste";
 import { EmausFuera } from "./EmausFuera";
@@ -58,6 +61,13 @@ export const Root: React.FC = () => {
       <Composition id="EricGuia" component={EricGuia} durationInFrames={200} fps={50} width={1080} height={1920} defaultProps={{ dur: 4 }} />
       <Composition id="EricBuscador" component={EricBuscador} durationInFrames={150} fps={50} width={1080} height={1920} defaultProps={{ palabra: "FIT", tEscribe: 0.88 }} />
       <Composition id="Showreel" component={Showreel} durationInFrames={330} fps={30} width={1080} height={1920} />
+      {/* PROPUESTA 24-11 · palabra gigante de fondo y reloj (prueba 7327 estilo EarnEdits); duración por --frames o defaultProps */}
+      <Composition id="PalabraFondo" component={PalabraFondo} durationInFrames={53} fps={30} width={1080} height={1920} defaultProps={{ palabra: "pobres" } as PalabraFondoProps} />
+      <Composition id="Reloj" component={Reloj} durationInFrames={156} fps={30} width={1080} height={1920} defaultProps={{} as RelojProps} />
+      {/* PROPUESTA 24-11 · rejilla de imágenes: la duración sale de props.duracion (s) */}
+      <Composition id="Rejilla" component={Rejilla} durationInFrames={150} fps={30} width={1080} height={1920}
+        defaultProps={{ imagenes: ["amin-6887-11/01entrenador.jpg", "amin-6887-11/02gimnasio.jpg", "amin-6887-11/03inmobiliaria.jpg", "amin-6887-11/04concesionario.jpg", "amin-6887-11/05centromedico.jpg", "amin-6887-11/06gasolinera.jpg", "amin-6887-11/07cafeteria.jpg", "amin-6887-11/08franquicia.jpg", "amin-6887-11/09peluqueria.jpg", "amin-6887-11/10restaurante.jpg"], resaltar: { indice: 6, t: 2.5 }, duracion: 5 } as RejillaProps}
+        calculateMetadata={({ props }) => ({ durationInFrames: Math.round((props.duracion ?? 5) * 30) })} />
       <Composition id="VtrialReticula" component={VtrialReticula} durationInFrames={785} fps={30} width={1080} height={1920} defaultProps={{ video: "amin/original-editado.mp4", partes: [["¿Cuál", true], [" es tu ", false], ["mujer", true], ["?", false]] }} />
       {[21, 22, 23, 24, 25].map((n) => (
         <Composition key={"v" + n} id={`Vtrial${n}`} component={Trial6118} durationInFrames={framesDe6118(n)} fps={30} width={1080} height={1920} defaultProps={{ n }} />

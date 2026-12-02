@@ -1,0 +1,56 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 4.866,
+   "fin": 5.788,
+   "texto": "no te preocupes tu brazo",
+   "especial": "tu brazo",
+   "dur": 0.9220000000000006
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F1A074",
+    "#864827",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#748AF1",
+    "#273886",
+    "#E6E9F4",
+    "#0D0F16"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#74E1F1",
+    "#277A86",
+    "#E6F2F4",
+    "#0D1516"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

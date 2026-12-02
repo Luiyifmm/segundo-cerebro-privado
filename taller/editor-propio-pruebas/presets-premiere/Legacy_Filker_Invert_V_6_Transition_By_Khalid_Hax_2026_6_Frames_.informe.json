@@ -1,0 +1,10 @@
+{
+ "imported": [
+  "Legacy Filker Invert ( V.6 )  Transition By Khalid Hax 2026 ( 6 Frames )"
+ ],
+ "skipped": [],
+ "warning_count": 1,
+ "warnings": [
+  "Legacy Filker Invert ( V.6 )  Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Noise Type, (RGB) Black Input Level, (RGB) White Input Level, (RGB) Black Output Level, (RGB) White Output Level, (R) Black Input Level and 14 more"
+ ]
+}

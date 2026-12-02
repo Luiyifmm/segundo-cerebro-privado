@@ -49,3 +49,5 @@ Manual base zip: `~/EDICION/0 CLAUDE EDITOR/6 EXPORTACIONES DEL MÉTODO/Manual-b
 - Claude 1 will run `luis/trabajador.py` on Amin's Mac.
 - PRs: edicion-motor #3 (norms + delegation). sala-edicion #2 approved.
 - Blocker: Amin must create R2 bucket `sala-edicion-videos` (public) plus 2 tokens.
+
+**2026-12-02, Trainer10x en marcha:** credenciales nuevas (BD + R2) pasadas a `~/.config/claude-editor/alumnos.json` (copia previa `alumnos.json.antes-2026-12-02`, txt a la Papelera). Las cuentas Luiyifmm y javisanchezz ya tenían escritura en edicion-motor y sala-edicion (no había invitaciones pendientes). El LaunchAgent `com.luis.alumnos` (cada 60 s, `EDITOR_CONF=alumnos.json`, log `~/Proyectos/amin/trabajos/alumnos.log`) arrancó a las 09:02 y empezó a editar; cola: 25 en_cola + 1 editando (Verónica: 1 en cola). edicion-motor sigue en la rama `luis/claude-sin-cupo` con el «motor con estilo» sin commitear en `luis/trabajador.py`. La URL de BD es del usuario `neondb_owner` (no el usuario limitado que se pidió).

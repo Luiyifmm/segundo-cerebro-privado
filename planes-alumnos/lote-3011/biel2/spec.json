@@ -1,0 +1,137 @@
+{
+ "alumno": "Biel Medina Hernandez",
+ "video_id": "mwtsowhy2tuasof5",
+ "titulo_salida": "Biel - Juanma record en banca (biel2)",
+ "bruto": "bruto.mp4",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "tramos": [
+  [
+   0.5,
+   23.8
+  ]
+ ],
+ "marca": {
+  "nombre": "Biel Medina",
+  "inicial": "B",
+  "usuario": "@bielmedina.fit",
+  "rol": "Entrenador",
+  "bueno": "#FFC233",
+  "malo": "#FF453A",
+  "clave_font": "montserrat"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1250,
+ "frases": [
+  "@0.6|Vamos a llegar al *140* en banca.",
+  "@1.9|¡Vamos!",
+  "@3.2|¿Juanma?",
+  "@7.9|¡Juanma!",
+  "@8.9|*!¡Ayuda!*",
+  "@9.8|Tú puedes, pero no te preocupes.",
+  "@11.1|Son *tus brazos,* tú puedes.",
+  "@12.0|*!¡Oh, no!*"
+ ],
+ "elementos": [
+  {
+   "tipo": "rotulo",
+   "t0": 0.5,
+   "t1": 3.7,
+   "piezas": [
+    {
+     "texto": "Vas a por tu récord en banca",
+     "x": 540,
+     "y": 280,
+     "fuente": "sf_bold",
+     "tam": 58,
+     "ancho": 920,
+     "col": "blanco"
+    },
+    {
+     "texto": "y el que te ayuda es",
+     "x": 540,
+     "y": 360,
+     "fuente": "sf_bold",
+     "tam": 58,
+     "ancho": 920,
+     "col": "blanco",
+     "t": 1.0
+    },
+    {
+     "texto": "JUANMA",
+     "x": 540,
+     "y": 470,
+     "fuente": "marca",
+     "tam": 110,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 1.4
+    }
+   ]
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 19.0,
+   "t1": 23.8,
+   "piezas": [
+    {
+     "texto": "Todos tenemos un",
+     "x": 540,
+     "y": 1380,
+     "fuente": "sf_bold",
+     "tam": 62,
+     "ancho": 900,
+     "col": "blanco"
+    },
+    {
+     "texto": "JUANMA",
+     "x": 540,
+     "y": 1490,
+     "fuente": "marca",
+     "tam": 130,
+     "ancho": 900,
+     "col": "bueno",
+     "t": 19.3
+    },
+    {
+     "texto": "Etiqueta al que te ayuda así",
+     "x": 540,
+     "y": 1600,
+     "fuente": "sf_med",
+     "tam": 46,
+     "ancho": 900,
+     "col": "blanco",
+     "t": 20.3,
+     "caja": "malo"
+    }
+   ]
+  }
+ ],
+ "musica": "life-in-rio-brazilian-phonk.mp3",
+ "musica_desde": 0,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "version": "v2",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "sin_subs": [
+  [
+   4.3,
+   7.85
+  ],
+  [
+   13.0,
+   19.0
+  ],
+  [
+   19.0,
+   23.8
+  ]
+ ]
+}

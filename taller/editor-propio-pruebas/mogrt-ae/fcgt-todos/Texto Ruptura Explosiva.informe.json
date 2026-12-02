@@ -1,0 +1,25 @@
+{
+ "mogrt": "Texto Ruptura Explosiva",
+ "convertido": [
+  "Gradación de degradado → degradado del texto (abarca la caja del texto, no los puntos exactos)",
+  "capa de texto «Text Effect (Shatter Effects)» (Apple Garamond Bold Italic)",
+  "capa de texto «Shatter (Shatter Effects)» (Inter 18pt Bold)",
+  "«Text Effect (Edit this)»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (tracking)",
+  "capa de texto «Text Effect (Edit this)» (Apple Garamond Bold Italic)",
+  "«Shatter (Edit this)»: entrada/salida → opacidad con retención",
+  "animador «Animator 1»: color de relleno fijo → color de la capa",
+  "capa de texto «Shatter (Edit this)» (Inter 18pt Bold)"
+ ],
+ "no_convertido": [
+  "capa av «Shake Effect» no soportada",
+  "«Text Effect (Shatter Effects)»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto Dispersión (APC Shatter) no soportado",
+  "efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado",
+  "efecto Tritono (ADBE Tritone) no soportado",
+  "efecto Transformar (ADBE Geometry2) no soportado",
+  "«Shatter (Shatter Effects)»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)"
+ ],
+ "completo": false
+}

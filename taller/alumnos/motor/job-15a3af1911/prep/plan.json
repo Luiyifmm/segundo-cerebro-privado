@@ -1,0 +1,200 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.842,
+   "fin": 2.143,
+   "texto": "camina me crecen las piernas.",
+   "especial": "piernas",
+   "dur": 2.101
+  },
+  {
+   "n": 2,
+   "ini": 2.943,
+   "fin": 3.283,
+   "texto": "Falso.",
+   "especial": "Falso",
+   "dur": 0.5
+  },
+  {
+   "n": 3,
+   "ini": 3.443,
+   "fin": 4.463,
+   "texto": "Tus piernas sí que crecen.",
+   "especial": "crecen",
+   "dur": 1.3599999999999999
+  },
+  {
+   "n": 4,
+   "ini": 4.803,
+   "fin": 4.923,
+   "texto": "es",
+   "especial": "es",
+   "dur": 0.641
+  },
+  {
+   "n": 5,
+   "ini": 5.444,
+   "fin": 7.024,
+   "texto": "todo mal y por eso no te creterán las",
+   "especial": "creterán",
+   "dur": 1.6399999999999997
+  },
+  {
+   "n": 6,
+   "ini": 7.084,
+   "fin": 7.444,
+   "texto": "piernas.",
+   "especial": "piernas",
+   "dur": 0.7800000000000002
+  },
+  {
+   "n": 7,
+   "ini": 7.864,
+   "fin": 9.005,
+   "texto": "A mí tampoco me crecían.",
+   "especial": "crecían",
+   "dur": 5.202000000000001
+  },
+  {
+   "n": 8,
+   "ini": 13.066,
+   "fin": 14.866,
+   "texto": "no estás aplicando un sistema de entrenamiento adecuado?",
+   "especial": "adecuado",
+   "dur": 1.8199999999999985
+  },
+  {
+   "n": 9,
+   "ini": 14.886,
+   "fin": 16.827,
+   "texto": "¿O no estás tu cuerpo los nutrientes que necesitas",
+   "especial": "necesitas",
+   "dur": 1.9810000000000016
+  },
+  {
+   "n": 10,
+   "ini": 16.867,
+   "fin": 17.667,
+   "texto": "para recuperarse?",
+   "especial": "recuperarse",
+   "dur": 0.8200000000000003
+  },
+  {
+   "n": 11,
+   "ini": 17.687,
+   "fin": 19.968,
+   "texto": "¿O no estás aplicando la constancia que necesita?",
+   "especial": "necesita",
+   "dur": 3.2409999999999997
+  },
+  {
+   "n": 12,
+   "ini": 20.928,
+   "fin": 21.929,
+   "texto": "toda la semana bonita",
+   "especial": "bonita",
+   "dur": 1.8409999999999975
+  },
+  {
+   "n": 13,
+   "ini": 22.769,
+   "fin": 23.309,
+   "texto": "el fin de semana",
+   "especial": "semana",
+   "dur": 1.1000000000000014
+  },
+  {
+   "n": 14,
+   "ini": 23.869,
+   "fin": 24.789,
+   "texto": "ya lo que haces.",
+   "especial": "haces",
+   "dur": 1.9810000000000016
+  },
+  {
+   "n": 15,
+   "ini": 25.85,
+   "fin": 26.47,
+   "texto": "Así no funciona.",
+   "especial": "funciona",
+   "dur": 2.317
+  },
+  {
+   "n": 16,
+   "ini": 28.167,
+   "fin": 30.309,
+   "texto": "un papel fundamental el desarrollo muscular de las piernas,",
+   "especial": "piernas",
+   "dur": 2.2419999999999973
+  },
+  {
+   "n": 17,
+   "ini": 30.409,
+   "fin": 32.391,
+   "texto": "pero no es un factor limitante ni mucho menos.",
+   "especial": "mucho menos",
+   "dur": 2.182000000000002
+  },
+  {
+   "n": 18,
+   "ini": 32.591,
+   "fin": 33.292,
+   "texto": "haces las cosas bien,",
+   "especial": "cosas bien",
+   "dur": 0.7209999999999965
+  },
+  {
+   "n": 19,
+   "ini": 33.312,
+   "fin": 35.514,
+   "texto": "tus piernas van a crecer sí o sí.",
+   "especial": "crecer",
+   "dur": 2.2020000000000053
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19B74",
+    "#864527",
+    "#F4EAE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#748AF1",
+    "#273886",
+    "#E6E8F4",
+    "#0D0F16"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F174A1",
+    "#862749",
+    "#F4E6EB",
+    "#160D11"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

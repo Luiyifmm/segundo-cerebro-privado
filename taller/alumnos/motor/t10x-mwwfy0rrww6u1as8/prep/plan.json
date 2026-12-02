@@ -1,0 +1,160 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 1.755,
+   "fin": 2.075,
+   "texto": "Lunes,",
+   "especial": "Lunes",
+   "dur": 0.7600000000000002
+  },
+  {
+   "n": 2,
+   "ini": 2.515,
+   "fin": 3.596,
+   "texto": "nada de pan.",
+   "especial": "pan",
+   "dur": 1.121
+  },
+  {
+   "n": 3,
+   "ini": 3.636,
+   "fin": 3.916,
+   "texto": "Vale.",
+   "especial": "Vale",
+   "dur": 1.141
+  },
+  {
+   "n": 4,
+   "ini": 4.777,
+   "fin": 5.417,
+   "texto": "Vua, a",
+   "especial": "Vua",
+   "dur": 1.681
+  },
+  {
+   "n": 5,
+   "ini": 6.458,
+   "fin": 6.858,
+   "texto": "Martes,",
+   "especial": "Martes",
+   "dur": 0.7999999999999998
+  },
+  {
+   "n": 6,
+   "ini": 7.258,
+   "fin": 7.959,
+   "texto": "nada de chocolate.",
+   "especial": "chocolate",
+   "dur": 3.463
+  },
+  {
+   "n": 7,
+   "ini": 10.721,
+   "fin": 11.461,
+   "texto": "No.",
+   "especial": "No",
+   "dur": 0.7599999999999998
+  },
+  {
+   "n": 8,
+   "ini": 11.481,
+   "fin": 13.503,
+   "texto": "Mircoles, de salir cenar fuera con amigos.",
+   "especial": "amigos",
+   "dur": 3.8629999999999995
+  },
+  {
+   "n": 9,
+   "ini": 15.344,
+   "fin": 15.905,
+   "texto": "Les digo que no.",
+   "especial": "Les digo",
+   "dur": 2.982000000000001
+  },
+  {
+   "n": 10,
+   "ini": 18.326,
+   "fin": 18.627,
+   "texto": "Eso es.",
+   "especial": "Eso",
+   "dur": 0.9009999999999998
+  },
+  {
+   "n": 11,
+   "ini": 19.227,
+   "fin": 19.547,
+   "texto": "Jueves,",
+   "especial": "Jueves",
+   "dur": 0.7210000000000001
+  },
+  {
+   "n": 12,
+   "ini": 19.948,
+   "fin": 20.828,
+   "texto": "manzana para cenar.",
+   "especial": "cenar",
+   "dur": 13.706000000000003
+  },
+  {
+   "n": 13,
+   "ini": 33.654,
+   "fin": 34.416,
+   "texto": "¿Pero qué haces?",
+   "especial": "qué haces",
+   "dur": 2.405999999999999
+  },
+  {
+   "n": 14,
+   "ini": 36.06,
+   "fin": 36.161,
+   "texto": "¿Es",
+   "especial": "Es",
+   "dur": 0.10099999999999909
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1DA74",
+    "#867527",
+    "#F4F2E6",
+    "#16150D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F18A74",
+    "#863827",
+    "#F4E9E6",
+    "#160F0D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#747FF1",
+    "#272F86",
+    "#E6E7F4",
+    "#0D0E16"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

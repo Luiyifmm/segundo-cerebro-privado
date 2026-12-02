@@ -1,0 +1,113 @@
+{
+ "direccion": {
+  "formato": "Comparativa A/B «comer esto o esto» (serie #3), talking head con los platos ya puestos por el alumno + bloque de consejo + CTA",
+  "mensaje": "La mejor dieta no es la más estricta, es la que puedes mantener: come algo rico que te apetezca repetir.",
+  "emocion": "Identificación («a mí me pasa: aguanto 2 semanas y lo dejo») y después alivio.",
+  "gancho": "Pregunta directa «¿Qué prefieres comer durante un año?» con zoom out y su sonido + riser bajo la pregunta + golpe en cada «esto» mientras aparecen sus platos, y una píldora «📅 1 año» encima de la cabeza. Es una elección y obliga a decidir; el título fijo no es el gancho por defecto (18-11-L10).",
+  "quitar": "Los huecos de más de 0,4 s (9,3–9,7; 11,9–12,3; 15,6–16,1; 23,1–23,6; 26,5–27,0; 32,2–32,7) y el aire inicial. No hay tomas repetidas.",
+  "reforzar": "Las semanas que aguantas (contador en píldoras), lo bueno del plato rico (píldoras ✓ en morado), el contraste «comer menos y peor» frente a «algo que te apetezca repetir» (tarjetas A/B) y la tesis en un motion graphic a pantalla completa.",
+  "respirar": "Silencio antes de la tesis (27,0) y la transición a «Ahora mira este» (12,24)."
+ },
+ "decisiones": [
+  {
+   "t": 0.25,
+   "recurso": "gancho zoom out + sonido, riser bajo la pregunta",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 1.19,
+   "recurso": "pill «📅 1 año» encima de la cabeza",
+   "funcion": "reforzar la condición de la pregunta",
+   "regla": "18-11-L10"
+  },
+  {
+   "t": 1.77,
+   "recurso": "hit en cada «esto» (los platos del alumno ya entran)",
+   "funcion": "contrastar",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 3.67,
+   "recurso": "pill roja «La dieta de siempre»",
+   "funcion": "explicar qué plato es el malo; rojo = negativo",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 6.55,
+   "recurso": "píldoras UI ⏳ 1 sem / 2 sem / 🍀 3",
+   "funcion": "identificación: contador de lo poco que dura",
+   "regla": "18-11-L6"
+  },
+  {
+   "t": 10.02,
+   "recurso": "riser corto + zoom de golpe en «¿qué pasa?»",
+   "funcion": "pregunta y cambio de bloque",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 10.84,
+   "recurso": "tarjeta pizza (foto real) tachada «Vuelves a lo de antes»",
+   "funcion": "ilustrar el sustantivo con imagen real",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 12.24,
+   "recurso": "transición + magic en «Ahora mira este»",
+   "funcion": "giro al plato bueno",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 13.44,
+   "recurso": "píldoras UI ✓ moradas: rico / sacia / minutos",
+   "funcion": "reforzar; mismo componente que las semanas, ahora en positivo",
+   "regla": "18-11-L6"
+  },
+  {
+   "t": 17.58,
+   "recurso": "zoom + «absolutamente todas» en serif",
+   "funcion": "énfasis; otra fuente para la palabra (pedido del alumno)",
+   "regla": "18-11-M17"
+  },
+  {
+   "t": 19.82,
+   "recurso": "tarjeta plato dieta ✕ «Comer menos y peor» / tarjeta plato rico ✓ «Que te apetezca repetir»",
+   "funcion": "contraste A/B, una imagen por frase",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 20.56,
+   "recurso": "zoom de golpe + hit en «peor»",
+   "funcion": "frase fuerte",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 23.88,
+   "recurso": "tarjeta con SU plato de dieta, tachada en «nada»",
+   "funcion": "conectar con la imagen del principio",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 27.0,
+   "recurso": "stopdown + motion graphic suelto (plato rico en el centro, círculo, órbita ❌ estricta / ✅ la que mantienes, deco objetos)",
+   "funcion": "la tesis del vídeo, centro de atención",
+   "regla": "18-11-M3 / 18-11-M4 / 18-11-M5"
+  },
+  {
+   "t": 31.3,
+   "recurso": "pill roja «📈 Rebote asegurado» + hit",
+   "funcion": "reforzar la consecuencia",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 32.85,
+   "recurso": "CTA abajo con foto de perfil, botón Seguir → Siguiendo ✓",
+   "funcion": "conectar / convertir; abajo porque en el selfie la cara ocupa la parte alta",
+   "regla": "18-11-L4 / 18-11-M1"
+  }
+ ],
+ "faltan_imagenes": [
+  "Báscula o gráfico subiendo para «el rebote está asegurado» (usé el emoji 📈)",
+  "Calendario o reloj real para las semanas y «en minutos» (usé ⏳ y emoji en píldoras)"
+ ]
+}

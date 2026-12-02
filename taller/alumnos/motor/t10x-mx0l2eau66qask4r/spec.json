@@ -1,0 +1,426 @@
+{
+ "alumno": "Alba Galisteo del Pino",
+ "video_id": "mx0l2eau66qask4r",
+ "titulo_salida": "t10x-mx0l2eau66qask4r",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.0,
+   1.5
+  ],
+  [
+   2.9,
+   4.0
+  ],
+  [
+   5.22,
+   8.85
+  ],
+  [
+   9.26,
+   11.35
+  ],
+  [
+   11.55,
+   13.8
+  ],
+  [
+   14.15,
+   15.05
+  ],
+  [
+   16.08,
+   17.85
+  ],
+  [
+   19.35,
+   20.95
+  ],
+  [
+   21.48,
+   24.2
+  ],
+  [
+   24.62,
+   26.55
+  ],
+  [
+   29.5,
+   31.2
+  ],
+  [
+   31.6,
+   35.3
+  ],
+  [
+   35.66,
+   38.65
+  ],
+  [
+   39.95,
+   43.75
+  ]
+ ],
+ "marca": {
+  "nombre": "Alba Galisteo",
+  "inicial": "A",
+  "usuario": "@albii_23",
+  "rol": "Comer bien también en el trabajo",
+  "bueno": "#2ECC71",
+  "malo": "#FF453A",
+  "clave_font": "poppins"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1150,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   8.16,
+   8.85,
+   1.1
+  ],
+  [
+   12.96,
+   13.75,
+   1.08
+  ],
+  [
+   31.7,
+   32.68,
+   1.12
+  ],
+  [
+   37.28,
+   38.6,
+   1.08
+  ],
+  [
+   40.09,
+   43.7,
+   1.05
+  ]
+ ],
+ "transiciones": [
+  2.9,
+  5.22,
+  21.48,
+  29.5,
+  39.95
+ ],
+ "frases": [
+  "@5.32|Si en tu trabajo",
+  "los tuppers de los demás",
+  "*!huelen mejor* que el tuyo,",
+  "*quédate.*",
+  "@9.36|Hoy llevo *lasaña de calabacín.*",
+  "@11.70|Los monto siempre igual,",
+  "en *tres partes.*",
+  "@14.29|Una *que llene,*",
+  "@16.19|que sea una base de *arroz,*",
+  "@19.45|*pasta, patata.*",
+  "@21.61|Una *proteína,*",
+  "ya sea *pollo,*",
+  "@24.72|*pescado, huevo.*",
+  "@29.62|Y la *verdura* que más te guste.",
+  "@31.70|*!No la que te dé pena.*",
+  "@32.80|Y un tupper que *te apetece*",
+  "es un tupper *que te comes.*",
+  "@35.76|Y si te lo comes *a gusto,*",
+  "luego *!no picas* entre horas.",
+  "@40.09|*Sígueme*",
+  "que la *parte 2* todavía está mejor.",
+  "Y la subo *la semana que viene.*"
+ ],
+ "sin_subs": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   32.78,
+   35.3
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 0.0,
+   "t1": 8.85,
+   "y": 250,
+   "linea1": "Tuppers que NO dan pena",
+   "linea2": "PARTE 1",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 9.36,
+   "t1": 11.35,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "emoji": "🥒",
+   "texto": "Lasaña de calabacín",
+   "marca": "si"
+  },
+  {
+   "tipo": "titulo",
+   "t0": 14.29,
+   "t1": 20.95,
+   "y": 250,
+   "linea1": "1 de 3",
+   "linea2": "QUE LLENE",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 14.29,
+   "t1": 15.05,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Que llene",
+   "img": "../_flow/nuevas/plato-rico.cut.png"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 17.25,
+   "t1": 17.85,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Arroz",
+   "img": "../_flow/nuevas/arroz.cut.png"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 19.45,
+   "t1": 20.15,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Pasta",
+   "emoji": "🍝"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 20.19,
+   "t1": 20.95,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Patata",
+   "emoji": "🥔"
+  },
+  {
+   "tipo": "titulo",
+   "t0": 21.61,
+   "t1": 26.5,
+   "y": 250,
+   "linea1": "2 de 3",
+   "linea2": "PROTEÍNA",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 23.41,
+   "t1": 24.2,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Pollo",
+   "img": "../_flow/nuevas/pollo.cut.png"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 24.72,
+   "t1": 25.74,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Pescado",
+   "emoji": "🐟"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 25.78,
+   "t1": 26.55,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Huevo",
+   "img": "../_flow/nuevas/huevos.cut.png"
+  },
+  {
+   "tipo": "titulo",
+   "t0": 29.62,
+   "t1": 32.68,
+   "y": 250,
+   "linea1": "3 de 3",
+   "linea2": "VERDURA",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 29.84,
+   "t1": 31.2,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "La que más te guste",
+   "img": "../_flow/nuevas/brocoli.cut.png",
+   "marca": "si",
+   "t_marca": 30.48
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 31.7,
+   "t1": 32.68,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "La que te dé pena",
+   "emoji": "🥀",
+   "marca": "no",
+   "t_marca": 31.75
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 32.8,
+   "t1": 35.3,
+   "x": 540,
+   "y": 760,
+   "lado": 380,
+   "emoji": "🍱",
+   "texto": "Si te apetece, te lo comes",
+   "tam": 58,
+   "orbita": [
+    {
+     "img": "../_flow/nuevas/arroz.cut.png",
+     "x": 220,
+     "y": 1260,
+     "lado": 210,
+     "t": 33.0
+    },
+    {
+     "img": "../_flow/nuevas/pollo.cut.png",
+     "x": 540,
+     "y": 1300,
+     "lado": 210,
+     "t": 33.24
+    },
+    {
+     "img": "../_flow/nuevas/brocoli.cut.png",
+     "x": 860,
+     "y": 1260,
+     "lado": 210,
+     "t": 33.44
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 37.28,
+   "t1": 38.65,
+   "x": 230,
+   "y": 430,
+   "lado": 340,
+   "texto": "Picar entre horas",
+   "emoji": "🍪",
+   "marca": "no",
+   "t_marca": 37.64
+  },
+  {
+   "tipo": "cta",
+   "t0": 40.09,
+   "t_clic": 40.6,
+   "y": 250,
+   "boton": "Seguir",
+   "boton_hecho": "Siguiendo ✓"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 42.41,
+   "t1": 43.75,
+   "x": 230,
+   "y": 560,
+   "lado": 340,
+   "texto": "Parte 2 · próxima semana",
+   "emoji": "🗓️",
+   "marca": "si"
+  }
+ ],
+ "mg_deco": "objetos",
+ "mg_esquinas": [
+  {
+   "img": "../_flow/nuevas/plato-rico.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/nuevas/aguacate.cut.png",
+   "pos": "id"
+  }
+ ],
+ "musica": "young-folks-instrumentals.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  32.8
+ ],
+ "eventos_extra": [
+  {
+   "t": 0.02,
+   "type": "sub_drop"
+  },
+  {
+   "t": 2.92,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 13.69,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 21.0,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 29.0,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 32.8,
+   "type": "magic"
+  },
+  {
+   "t": 37.64,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 39.5,
+   "type": "riser",
+   "len": 0.6
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx0l2eau66qask4r"
+}

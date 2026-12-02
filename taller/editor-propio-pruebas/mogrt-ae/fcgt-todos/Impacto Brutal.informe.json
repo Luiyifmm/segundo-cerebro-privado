@@ -1,0 +1,16 @@
+{
+ "mogrt": "Impacto Brutal",
+ "convertido": [
+  "«escribe aquí»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (position, tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «escribe aquí» (Shadows Into Light Regular)",
+  "«MODERN»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (tracking)",
+  "capa de texto «MODERN» (Balboa Condensed)"
+ ],
+ "no_convertido": [
+  "efecto Bordes rugosos (ADBE Roughen Edges) no soportado"
+ ],
+ "completo": false
+}

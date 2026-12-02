@@ -1,0 +1,38 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.034,
+   "fin": 0.139,
+   "texto": "de la",
+   "especial": "la",
+   "dur": 0.10500000000000001
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1C974",
+    "#866827",
+    "#F4F0E6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

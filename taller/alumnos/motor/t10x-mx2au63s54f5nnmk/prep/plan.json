@@ -1,0 +1,216 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 7.838,
+   "fin": 9.159,
+   "texto": "de trabajar ni me he quitado el bolso,",
+   "especial": "bolso",
+   "dur": 1.3609999999999998
+  },
+  {
+   "n": 2,
+   "ini": 9.199,
+   "fin": 9.519,
+   "texto": "así que",
+   "especial": "así",
+   "dur": 0.7409999999999997
+  },
+  {
+   "n": 3,
+   "ini": 9.94,
+   "fin": 10.88,
+   "texto": "el tiempo empieza ya,",
+   "especial": "empieza",
+   "dur": 1.4400000000000013
+  },
+  {
+   "n": 4,
+   "ini": 11.38,
+   "fin": 12.041,
+   "texto": "sartén fuego,",
+   "especial": "sartén fuego",
+   "dur": 1.4609999999999985
+  },
+  {
+   "n": 5,
+   "ini": 12.841,
+   "fin": 14.082,
+   "texto": "batimos huevos",
+   "especial": "huevos",
+   "dur": 10.187
+  },
+  {
+   "n": 6,
+   "ini": 23.028,
+   "fin": 24.109,
+   "texto": "y lo echamos a la sartén.",
+   "especial": "sartén",
+   "dur": 3.562000000000001
+  },
+  {
+   "n": 7,
+   "ini": 26.59,
+   "fin": 28.631,
+   "texto": "Emito que se echarle un poquito de orégano",
+   "especial": "orégano",
+   "dur": 10.196000000000002
+  },
+  {
+   "n": 8,
+   "ini": 36.786,
+   "fin": 37.346,
+   "texto": "Cortamos",
+   "especial": "Cortamos",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 9,
+   "ini": 37.887,
+   "fin": 38.947,
+   "texto": "trozo de la tortilla.",
+   "especial": "tortilla",
+   "dur": 3.1809999999999974
+  },
+  {
+   "n": 10,
+   "ini": 41.068,
+   "fin": 43.449,
+   "texto": "Le ponemos las rodajitas de tomate.",
+   "especial": "tomate",
+   "dur": 9.484000000000002
+  },
+  {
+   "n": 11,
+   "ini": 50.552,
+   "fin": 53.533,
+   "texto": "Le ponemos una lonchita de queso enrollamos.",
+   "especial": "enrollamos",
+   "dur": 7.823
+  },
+  {
+   "n": 12,
+   "ini": 58.375,
+   "fin": 59.476,
+   "texto": "Y así queda inflatado.",
+   "especial": "inflatado",
+   "dur": 2.1409999999999982
+  },
+  {
+   "n": 13,
+   "ini": 60.516,
+   "fin": 61.336,
+   "texto": "Y nos han sobrado",
+   "especial": "sobrado",
+   "dur": 3.422000000000004
+  },
+  {
+   "n": 14,
+   "ini": 63.938,
+   "fin": 64.838,
+   "texto": "2 minutos medio.",
+   "especial": "minutos medio",
+   "dur": 4.444999999999993
+  },
+  {
+   "n": 15,
+   "ini": 68.383,
+   "fin": 70.065,
+   "texto": "reventada no te falta voluntad,",
+   "especial": "voluntad",
+   "dur": 1.9429999999999978
+  },
+  {
+   "n": 16,
+   "ini": 70.326,
+   "fin": 71.568,
+   "texto": "falta tener la cena decidida.",
+   "especial": "decidida",
+   "dur": 1.6020000000000039
+  },
+  {
+   "n": 17,
+   "ini": 71.928,
+   "fin": 73.03,
+   "texto": "Cuando sabes que vas a cenar 10",
+   "especial": "cenar",
+   "dur": 1.5630000000000024
+  },
+  {
+   "n": 18,
+   "ini": 73.491,
+   "fin": 75.013,
+   "texto": "minutos bastan para cenar bien.",
+   "especial": "cenar bien",
+   "dur": 2.0430000000000064
+  },
+  {
+   "n": 19,
+   "ini": 75.534,
+   "fin": 77.417,
+   "texto": "Quieres 7 cenas así con su lista de la",
+   "especial": "lista",
+   "dur": 1.9629999999999939
+  },
+  {
+   "n": 20,
+   "ini": 77.497,
+   "fin": 77.838,
+   "texto": "compra,",
+   "especial": "compra",
+   "dur": 0.7609999999999957
+  },
+  {
+   "n": 21,
+   "ini": 78.258,
+   "fin": 80.582,
+   "texto": "escribe por mensaje plan te las mando.",
+   "especial": "mando",
+   "dur": 2.323999999999998
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19F74",
+    "#864827",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17499",
+    "#862743",
+    "#F4E6EA",
+    "#160D10"
+   ]
+  },
+  {
+   "nombre": "Lima · del plano",
+   "c": [
+    "#E3F174",
+    "#7C8627",
+    "#F3F4E6",
+    "#15160D"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

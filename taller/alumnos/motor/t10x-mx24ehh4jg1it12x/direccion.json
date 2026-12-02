@@ -1,0 +1,103 @@
+{
+ "direccion": {
+  "formato": "Ranking / lista del 1 al 10 contada a cámara en tono de entrevista (mira fuera de plano, tomas sueltas en el sofá). La escala que pide el alumno es el eje de todo el vídeo.",
+  "mensaje": "Para perder peso, lo que mejor funciona es el entrenamiento de fuerza; muchas de las actividades típicas (bici estática, clases dirigidas, correr con sobrepeso, abdominales) están abajo del todo.",
+  "emocion": "Curiosidad y expectación por saber cuál es el número 1, con ratos de sorpresa (‘¿correr un 8?’) y humor en el perchero.",
+  "gancho": "En el primer segundo, zoom out con riser, y los 10 círculos turquesa vacíos de la escala entran uno detrás de otro mientras el icono de correr aparece sobre la cabeza con ‘Salir a correr. Mala opción’. La escala vacía promete 10 puestos y engancha hasta el final. No pongo título fijo porque la escala ya explica el formato (regla 18-11-L10).",
+  "quitar": "Todos los silencios ≥ 0,3 s entre frases y entre tomas. También quito «Te lo suele recomendar en México» (30,23–31,51): la transcripción es dudosa, la frase no aporta y así se gana ritmo (hay que escucharla).",
+  "reforzar": "Cada colocación en la escala, con whoosh al viajar y pop al encajar. Los ‘pero no…’ de cada actividad llevan zoom de golpe. El remate del perchero y el número 1 (fuerza) llevan stopdown, riser, hit, cambio de música y el zoom más fuerte.",
+  "respirar": "Corte a 68,82: la última toma (la frontal, 2,3 s) se queda limpia, solo con el ranking completo resaltado y la píldora del @, sin más gráficos."
+ },
+ "decisiones": [
+  {
+   "t": 0.06,
+   "recurso": "Gancho: zoom out + riser; la escala del 1 al 10 entra escalonada con círculos vacíos",
+   "funcion": "recuperar la atención y crear curiosidad (10 huecos por llenar)",
+   "regla": "15-11-L4 / 18-11-L10"
+  },
+  {
+   "t": 0.1,
+   "recurso": "Escala vertical fija a la derecha (x 915, círculos de 96 px, y de 380 a 1500, el 1 arriba), con números blancos dentro de un aro turquesa y relleno oscuro suave para que se lean sobre la pared clara",
+   "funcion": "explicar: es lo que pide el alumno y el hilo de todo el vídeo",
+   "regla": "nota del alumno (manda) · 18-11-M15 · 16-11-L10"
+  },
+  {
+   "t": 0.54,
+   "recurso": "Cada actividad aparece como icono de 200 px flotando sobre la cabeza (470, 470). Al decir el puesto viaja por encima de la cabeza y baja por el lateral hasta su círculo, encogiéndose a 84 px",
+   "funcion": "reforzar cada puesto y mantener el ranking a la vista; el recorrido nunca cruza la cara",
+   "regla": "nota del alumno · 15-11-L6 · lección 17-11 (rodear la cara)"
+  },
+  {
+   "t": 5.84,
+   "recurso": "SFX en cada colocación: whoosh al salir y pop al encajar (10 veces, el mismo efecto a propósito)",
+   "funcion": "reforzar y dar identidad al vídeo",
+   "regla": "nota del alumno · 15-11-L3/18-11-L12"
+  },
+  {
+   "t": 12.31,
+   "recurso": "Reencuadre por toma con zooms largos (sin golpe): toma lejana 12,3–29,1 a 1,05; tomas medias a 1,08–1,10; la toma cercana (50,2–57,7) y la frontal a 1,0",
+   "funcion": "igualar el tamaño de la cara entre tomas, como pide el alumno",
+   "regla": "nota del alumno · lección 17-11 (zoom largo = reencuadre)"
+  },
+  {
+   "t": 12.31,
+   "recurso": "Transiciones (zoom + desenfoque) solo en los cambios de toma: 12,31 · 29,37 · 50,25 · 58,27 · 68,82",
+   "funcion": "que los saltos de encuadre se sientan naturales",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 20.71,
+   "recurso": "Zoom de golpe en cada ‘pero no…’ (pilates, clases, natación, grupo) y en ‘muy buena opción’ (funcional)",
+   "funcion": "contrastar la virtud con el defecto de cada actividad y mantener el ritmo",
+   "regla": "nota del alumno (zooms dinámicos)"
+  },
+  {
+   "t": 55.31,
+   "recurso": "Zoom 1,15 en el remate del perchero + hit",
+   "funcion": "emocionar (humor): remate del chiste",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 61.2,
+   "recurso": "Stopdown, riser bajo ‘Entrenamiento de fuerza’, zoom 1,22 en ‘Puesto número 1’, hit al encajar y cruce de música a un tema épico",
+   "funcion": "revelación: el momento fuerte del vídeo",
+   "regla": "18-11-M16 · 18-11-L13+M14"
+  },
+  {
+   "t": 0.1,
+   "recurso": "Subtítulos sf_med [44, 84], palabra a palabra, en y 1360 (pecho) y ancho 600, para no pisar la escala. Actividad buena en turquesa, mala en rojo, neutra en crema; ‘número N’ en crema",
+   "funcion": "explicar y resaltar palabras clave (lo pide el alumno), con color según el sentido",
+   "regla": "18-11-L11 · 6124-P3 (color con sentido)"
+  },
+  {
+   "t": 69.94,
+   "recurso": "Píldora ‘@marinfitcoach’ abajo a la izquierda (y 1480), sin foto porque no hay",
+   "funcion": "conectar: CTA de seguir sin tapar el ranking final",
+   "regla": "18-11-L4 (sin foto disponible)"
+  },
+  {
+   "t": 68.82,
+   "recurso": "Final: ranking completo resaltado (pulso y glow) durante los 2,33 s de la última toma. Además ya está completo desde 61,9",
+   "funcion": "cerrar con todo el ranking a la vista ≥ 2 s, como pide el alumno",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 0,
+   "recurso": "Música: tensión cinematográfica a −21 LUFS que baja con la voz, con cruce de 1 s a un tema épico de motivación en el número 1",
+   "funcion": "expectación sin tapar la voz y cambio de emoción en la revelación",
+   "regla": "nota del alumno · 18-11-M16 · 18-11-L13"
+  }
+ ],
+ "faltan_imagenes": [
+  "Abdominales (crunch): foto real de Flow sobre croma. Ahora va el emoji 🤸, que no lo representa bien.",
+  "Correr, caminar, pilates, clases dirigidas, natación, entrenamiento en grupo y bicicleta estática: van con emoji. Lo ideal sería un objeto o foto de Flow recortado para cada uno, con una sola estética junto a la kettlebell y la mancuerna, que sí son recortes reales."
+ ],
+ "avisos": [
+  "El elemento «escala» NO aparece en el manual del generador (lo más cercano es «columnas», en horizontal). Lo he definido aquí con todos sus campos porque la nota del alumno lo exige. Si el generador no lo soporta, hay que añadirlo antes de renderizar. NO VERIFICADO.",
+  "No he podido leer el generador (acceso bloqueado fuera de la carpeta del vídeo). Tampoco he comprobado qué hacen con exactitud cara_y y el ancla de los zooms, ni los tipos de evento «pop» y «whoosh» (según las lecciones existen).",
+  "Los números de puesto están marcados (?) en la transcripción. El reparto 8, 7, 2, 6, 9, 4, 5, 3, 10, 1 es coherente (los 10 distintos, la bici con el perchero en el 10 y la fuerza en el 1), pero hay que escucharlo.",
+  "Palabras dudosas que se mantienen en el subtítulo: ‘apostado’ (¿enfocado?, 42,36). ‘adonificar’ se subtitula como ‘tonificar’ (una palabra por otra). Hay que escuchar y corregir si hace falta.",
+  "La frase de 30,23–31,51 (‘Te lo suele recomendar en México’) se quita por dudosa. Escucharla antes de entregar, porque no se puede descartar solo por la transcripción (6887-P3).",
+  "Pendiente tras el render: cortes.py, margenes.py, el paso caras (0 avisos) y earshot critique."
+ ]
+}

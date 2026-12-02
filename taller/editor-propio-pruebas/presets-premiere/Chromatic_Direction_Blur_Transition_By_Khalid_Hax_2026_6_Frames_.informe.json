@@ -1,0 +1,10 @@
+{
+ "imported": [
+  "Chromatic Direction Blur Transition By Khalid Hax 2026 ( 6 Frames )"
+ ],
+ "skipped": [],
+ "warning_count": 1,
+ "warnings": [
+  "Chromatic Direction Blur Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Angle, Chromatic Aberration, Controls, Controls, Saturation, Blend Mode and 1 more"
+ ]
+}

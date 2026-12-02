@@ -1,0 +1,446 @@
+[
+{
+"texto": "Mierda.",
+"inicio": 15.248,
+"fin": 15.618,
+"score": 0.771
+},
+{
+"texto": "lunes",
+"inicio": 165.458,
+"fin": 165.938,
+"score": 0.696
+},
+{
+"texto": "nada",
+"inicio": 166.079,
+"fin": 169.682,
+"score": 0.585
+},
+{
+"texto": "lunes",
+"inicio": 169.722,
+"fin": 170.062,
+"score": 0.705
+},
+{
+"texto": "nada",
+"inicio": 170.122,
+"fin": 170.282,
+"score": 0.366
+},
+{
+"texto": "de",
+"inicio": 170.362,
+"fin": 170.442,
+"score": 0.444
+},
+{
+"texto": "pan",
+"inicio": 170.482,
+"fin": 170.622,
+"score": 0.564
+},
+{
+"texto": "lunes",
+"inicio": 171.843,
+"fin": 172.224,
+"score": 0.737
+},
+{
+"texto": "nada",
+"inicio": 172.684,
+"fin": 172.844,
+"score": 0.7
+},
+{
+"texto": "de",
+"inicio": 172.884,
+"fin": 172.964,
+"score": 0.717
+},
+{
+"texto": "pan",
+"inicio": 173.004,
+"fin": 173.285,
+"score": 0.738
+},
+{
+"texto": "lunes",
+"inicio": 174.446,
+"fin": 174.846,
+"score": 0.786
+},
+{
+"texto": "lunes",
+"inicio": 176.267,
+"fin": 176.647,
+"score": 0.845
+},
+{
+"texto": "nada",
+"inicio": 177.188,
+"fin": 177.388,
+"score": 0.506
+},
+{
+"texto": "de",
+"inicio": 177.408,
+"fin": 177.508,
+"score": 0.5
+},
+{
+"texto": "pan",
+"inicio": 177.528,
+"fin": 177.828,
+"score": 0.716
+},
+{
+"texto": "mar",
+"inicio": 184.194,
+"fin": 184.454,
+"score": 0.715
+},
+{
+"texto": "mar",
+"inicio": 187.557,
+"fin": 187.817,
+"score": 0.723
+},
+{
+"texto": "mar",
+"inicio": 188.798,
+"fin": 189.018,
+"score": 0.676
+},
+{
+"texto": "lunes",
+"inicio": 190.479,
+"fin": 190.899,
+"score": 0.833
+},
+{
+"texto": "lunes",
+"inicio": 192.28,
+"fin": 192.681,
+"score": 0.819
+},
+{
+"texto": "Lunes.",
+"inicio": 196.578,
+"fin": 196.768,
+"score": 0.268
+},
+{
+"texto": "Martes,",
+"inicio": 287.69,
+"fin": 288.051,
+"score": 0.715
+},
+{
+"texto": "nada",
+"inicio": 288.652,
+"fin": 288.873,
+"score": 0.449
+},
+{
+"texto": "de",
+"inicio": 288.913,
+"fin": 288.953,
+"score": 0.849
+},
+{
+"texto": "suerte",
+"inicio": 288.973,
+"fin": 289.153,
+"score": 0.224
+},
+{
+"texto": "Martes,",
+"inicio": 289.173,
+"fin": 289.494,
+"score": 0.621
+},
+{
+"texto": "nada",
+"inicio": 291.017,
+"fin": 298.13,
+"score": 0.534
+},
+{
+"texto": "de",
+"inicio": 298.15,
+"fin": 298.27,
+"score": 0.574
+},
+{
+"texto": "suerte",
+"inicio": 299.132,
+"fin": 299.432,
+"score": 0.584
+},
+{
+"texto": "mierda",
+"inicio": 351.138,
+"fin": 351.598,
+"score": 0.395
+},
+{
+"texto": "mierda",
+"inicio": 353.379,
+"fin": 353.919,
+"score": 0.717
+},
+{
+"texto": "no",
+"inicio": 353.959,
+"fin": 354.199,
+"score": 0.874
+},
+{
+"texto": "como",
+"inicio": 361.483,
+"fin": 361.723,
+"score": 0.591
+},
+{
+"texto": "en",
+"inicio": 361.783,
+"fin": 361.823,
+"score": 0.222
+},
+{
+"texto": "japonés",
+"inicio": 361.843,
+"fin": 362.223,
+"score": 0.666
+},
+{
+"texto": "como",
+"inicio": 366.425,
+"fin": 366.665,
+"score": 0.596
+},
+{
+"texto": "en",
+"inicio": 366.685,
+"fin": 366.725,
+"score": 0.002
+},
+{
+"texto": "japonés",
+"inicio": 366.745,
+"fin": 367.105,
+"score": 0.674
+},
+{
+"texto": "como",
+"inicio": 369.386,
+"fin": 369.586,
+"score": 0.414
+},
+{
+"texto": "en",
+"inicio": 369.646,
+"fin": 369.686,
+"score": 0.106
+},
+{
+"texto": "japonés",
+"inicio": 369.706,
+"fin": 369.987,
+"score": 0.551
+},
+{
+"texto": "Martes,",
+"inicio": 399.426,
+"fin": 399.666,
+"score": 0.373
+},
+{
+"texto": "nada",
+"inicio": 399.806,
+"fin": 400.007,
+"score": 0.516
+},
+{
+"texto": "de",
+"inicio": 400.027,
+"fin": 400.067,
+"score": 0.72
+},
+{
+"texto": "chocolate.",
+"inicio": 400.087,
+"fin": 400.527,
+"score": 0.702
+},
+{
+"texto": "no",
+"inicio": 517.602,
+"fin": 517.642,
+"score": 0.179
+},
+{
+"texto": "no",
+"inicio": 517.662,
+"fin": 517.702,
+"score": 0.096
+},
+{
+"texto": "no",
+"inicio": 517.722,
+"fin": 517.762,
+"score": 0.058
+},
+{
+"texto": "no",
+"inicio": 517.802,
+"fin": 517.842,
+"score": 0.098
+},
+{
+"texto": "no",
+"inicio": 517.862,
+"fin": 517.922,
+"score": 0.104
+},
+{
+"texto": "no",
+"inicio": 517.962,
+"fin": 518.002,
+"score": 0.203
+},
+{
+"texto": "Eso",
+"inicio": 660.054,
+"fin": 660.254,
+"score": 0.349
+},
+{
+"texto": "es,",
+"inicio": 660.294,
+"fin": 660.435,
+"score": 0.72
+},
+{
+"texto": "eso",
+"inicio": 661.396,
+"fin": 661.516,
+"score": 0.843
+},
+{
+"texto": "es,",
+"inicio": 661.597,
+"fin": 661.697,
+"score": 0.934
+},
+{
+"texto": "jueves",
+"inicio": 662.278,
+"fin": 662.638,
+"score": 0.853
+},
+{
+"texto": "manzana",
+"inicio": 662.859,
+"fin": 663.199,
+"score": 0.829
+},
+{
+"texto": "para",
+"inicio": 663.219,
+"fin": 663.359,
+"score": 0.497
+},
+{
+"texto": "cenar.",
+"inicio": 663.4,
+"fin": 664.682,
+"score": 0.766
+},
+{
+"texto": "Eso",
+"inicio": 664.742,
+"fin": 664.882,
+"score": 0.965
+},
+{
+"texto": "es,",
+"inicio": 664.942,
+"fin": 665.042,
+"score": 0.917
+},
+{
+"texto": "jueves",
+"inicio": 665.643,
+"fin": 665.984,
+"score": 0.812
+},
+{
+"texto": "manzana",
+"inicio": 666.364,
+"fin": 666.765,
+"score": 0.87
+},
+{
+"texto": "para",
+"inicio": 666.805,
+"fin": 666.905,
+"score": 0.973
+},
+{
+"texto": "cenar.",
+"inicio": 666.965,
+"fin": 667.186,
+"score": 0.801
+},
+{
+"texto": "vamos",
+"inicio": 744.13,
+"fin": 744.391,
+"score": 0.112
+},
+{
+"texto": "a",
+"inicio": 744.411,
+"fin": 744.431,
+"score": 0.199
+},
+{
+"texto": "tope",
+"inicio": 744.471,
+"fin": 744.671,
+"score": 0.602
+},
+{
+"texto": "esto",
+"inicio": 746.536,
+"fin": 746.777,
+"score": 0.785
+},
+{
+"texto": "me",
+"inicio": 746.797,
+"fin": 746.837,
+"score": 0.014
+},
+{
+"texto": "lo",
+"inicio": 746.857,
+"fin": 746.937,
+"score": 0.591
+},
+{
+"texto": "llevo",
+"inicio": 746.977,
+"fin": 747.218,
+"score": 0.781
+},
+{
+"texto": "Gracias.",
+"inicio": 892.866,
+"fin": 893.07,
+"score": 0.142
+}
+]

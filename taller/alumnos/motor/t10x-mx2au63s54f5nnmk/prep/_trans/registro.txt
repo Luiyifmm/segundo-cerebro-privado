@@ -1,0 +1,8 @@
+2026-12-01 21:14:47 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx2au63s54f5nnmk/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 113, "sin_tiempo": 0, "texto": "llegar de trabajar ni me he quitado el bolso, así que el tiempo empieza ya, sartén al fuego, batimos los huevos y lo echamos a la sartén. Emito que se echarle un poquito de orégano y sal. Cortamos un trozo de la tortilla. Le ponemos las rodajitas de tomate. Le ponemos una lonchita de queso y enrollamos. Y así queda inflatado. Y nos han sobrado 2 minutos y medio. Cuando llegas reventada no te falta voluntad, te falta tener la cena decidida. Cuando sabes que vas a cenar 10 minutos te bastan para cenar bien. Quieres 7 cenas así con su lista de la compra, escribe por mensaje plan y te las mando.", "s_carga": 0.8, "s_transcripcion": 12.0, "s_alineado": 3.4, "s_total": 16.2}
+bruto.palabras.json contra bruto.mov: 113 palabras
+  voz principal ≈ -29 dB (umbral -50 dB) · ruido ≈ -81 dB
+  principal 112 · voz baja 1 · sin voz 0 · sin tiempo 0 · FIABLES 100 (88 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx2au63s54f5nnmk/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

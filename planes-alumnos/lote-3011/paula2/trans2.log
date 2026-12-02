@@ -1,0 +1,9 @@
+2026-11-30 14:02:56 - whisperx.asr - INFO - No language specified, language will be detected for each audio file (increases inference time)
+2026-11-30 14:02:56 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+2026-11-30 14:02:57 - whisperx.asr - WARNING - Audio is shorter than 30s, language detection may be inaccurate
+2026-11-30 14:03:23 - whisperx.asr - INFO - Detected language: ru (0.15) in first 30s of audio
+AVISO: idioma detectado «ru» (ni español ni inglés): comprobar y repetir con --idioma es|en
+{"salida": "/Users/luiyi/Videos-Remotion/voz/salida-whisperx/paula2_bruto.palabras.json", "idioma": "ru", "palabras": 2, "sin_tiempo": 0, "texto": "До свидания.", "s_carga": 1.7, "s_transcripcion": 76.2, "s_alineado": 361.7, "s_total": 439.6}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/voz/salida-whisperx/paula2_bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

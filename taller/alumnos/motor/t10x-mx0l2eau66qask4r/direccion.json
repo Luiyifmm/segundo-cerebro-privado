@@ -1,0 +1,88 @@
+{
+ "direccion": {
+  "formato": "Serie práctica de cocina y nutrición (parte 1 de una serie): talking head con una lista de 3 pasos y CTA a la parte 2",
+  "mensaje": "Un tupper bueno se monta siempre igual, en tres partes (algo que llene, proteína y la verdura que te guste), y si te apetece te lo comes y no picas.",
+  "emocion": "Identificación y ganas («el mío también da pena»), seguidas de sensación de que es fácil, y curiosidad por la parte 2",
+  "gancho": "Lo pide la alumna: abre la tapa hacia cámara y enseña la comida, con el título «Tuppers que NO dan pena · Parte 1», zoom out y sonido de entrada. Recorto el silencio de 5 s a 2,4 s (tapa y tupper a cámara). Después la frase de dolor, «los tuppers de los demás huelen mejor que el tuyo», cierra el gancho con un zoom en «quédate».",
+  "quitar": "Los 5,3 s de silencio iniciales (quedan 2,4 s), las pausas internas de las listas (14.9→16.2, 17.7→19.4, 24.1→24.7) y la pausa de 3,2 s entre proteína y verdura (26.4→29.6). El bruto de cocina (44–73.7) queda fuera porque el spec no tiene b-roll de vídeo.",
+  "reforzar": "La estructura de 3 partes con un título por bloque (1 de 3, 2 de 3, 3 de 3) y una tarjeta con imagen real para cada alimento que nombra. La frase clave «un tupper que te apetece es un tupper que te comes» va como motion graphic que junta las 3 partes. «No picas entre horas» se marca en rojo.",
+  "respirar": "Tras «quédate.» (zoom y corte), en el motion graphic de la frase clave (con un stopdown antes) y en el CTA, que lleva un zoom lento y sin gráficos encima de la cara."
+ },
+ "decisiones": [
+  {
+   "t": 0.0,
+   "recurso": "Tramos 0–1.5 (tapa) y 2.9–4.0 (tupper a cámara), con título «Tuppers que NO dan pena · PARTE 1», zoom out de entrada y sub_drop",
+   "funcion": "Gancho visual pedido por la alumna: la curiosidad de ver qué hay dentro",
+   "regla": "nota del alumno + 15-11-L4"
+  },
+  {
+   "t": 2.9,
+   "recurso": "Transición con golpe (hit) al enseñar el tupper",
+   "funcion": "Recuperar la atención y marcar el «mira qué llevo»",
+   "regla": "18-11-M16 (sonido en cada corte)"
+  },
+  {
+   "t": 8.16,
+   "recurso": "Zoom de golpe en «quédate»",
+   "funcion": "Cerrar el gancho con fuerza",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 9.36,
+   "recurso": "Tarjeta 🥒 «Lasaña de calabacín» a la izquierda",
+   "funcion": "Identificar el plato (el tupper en plano queda pequeño y fuera de la zona segura)",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 14.29,
+   "recurso": "Títulos de bloque «1 de 3 / QUE LLENE», «2 de 3 / PROTEÍNA», «3 de 3 / VERDURA», cada uno con riser corto",
+   "funcion": "Explicar la estructura y orientar al espectador en la lista",
+   "regla": "15-11-L3 + 18-11-L12 (riser en cambio de bloque)"
+  },
+  {
+   "t": 16.19,
+   "recurso": "Tarjetas con imagen real que se sustituyen en el mismo sitio (arroz, pasta, patata, pollo, pescado, huevos, brócoli), con sonido UI en cada una",
+   "funcion": "Ilustrar cada sustantivo; lista rápida y visual",
+   "regla": "6124-P6 + 6887-P1"
+  },
+  {
+   "t": 31.7,
+   "recurso": "Zoom y tarjeta «La que te dé pena» marcada en rojo",
+   "funcion": "Contrastar y rematar la frase con gracia",
+   "regla": "15-11-L8 + 6124-P3"
+  },
+  {
+   "t": 32.8,
+   "recurso": "Motion graphic suelto (claro, rejilla, deco «objetos») con las 3 partes orbitando y el texto de la frase clave; stopdown antes",
+   "funcion": "Reforzar la idea central y juntar los 3 pasos en un tupper",
+   "regla": "18-11-M3 + 18-11-M4 + 18-11-M16"
+  },
+  {
+   "t": 37.64,
+   "recurso": "Tarjeta 🍪 «Picar entre horas» que pasa a ✕ y golpe",
+   "funcion": "Mostrar el beneficio final como contraste",
+   "regla": "6124-P3 + 15-11-L3"
+  },
+  {
+   "t": 40.09,
+   "recurso": "CTA «Seguir → Siguiendo ✓», tarjeta 🗓️ «Parte 2 · próxima semana» y zoom lento",
+   "funcion": "Conectar con la serie y generar curiosidad por la parte 2. Sin foto de perfil porque no la hay.",
+   "regla": "18-11-L4 (sin foto disponible)"
+  },
+  {
+   "t": 0.0,
+   "recurso": "Música young-folks-instrumentals (alegre, de tendencia)",
+   "funcion": "Tono ligero de descanso de comida; recetas rápidas",
+   "regla": "18-11-L13"
+  }
+ ],
+ "faltan_imagenes": [
+  "Foto real de lasaña de calabacín (Flow); mejor aún, usar su propio bruto de cocina 44–73.7 s como b-roll si el motor lo admite",
+  "Pasta (Flow, croma) — de momento emoji 🍝",
+  "Patata (Flow, croma) — de momento emoji 🥔",
+  "Pescado (Flow, croma) — de momento emoji 🐟",
+  "Verdura triste o mustia para «la que te dé pena» — de momento emoji 🥀",
+  "Galletas o snack para «picar entre horas» — de momento emoji 🍪",
+  "Tupper con las 3 partes para el centro del motion graphic — de momento emoji 🍱"
+ ]
+}

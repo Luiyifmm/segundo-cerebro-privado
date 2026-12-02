@@ -20,6 +20,7 @@ actualizado: 2026-11-07
 | Qué recurso explica qué idea, y por qué (criterio) | `11 BANCO DE CRITERIO/BANCO.md` · skill `criterio` |
 | Estilos disponibles (opciones) | [[8 BIBLIOTECA DE ESTILOS/00 Índice]] |
 | Formatos narrativos (qué lenguaje pide cada tipo de vídeo) | [[10 BIBLIOTECA DE FORMATOS/00 Índice]] |
+| Vídeos animados sin rodaje (IA escribe el código: pictogramas, corto 2D, 3D toon) | skill `video-animado` · [[4 ENTRENAMIENTO/Vídeos animados con IA · RECURSOS (2026-12-02)]] |
 | Referencias analizadas | `1 REFERENCIAS/LEEME.md` |
 | Cómo entrenarme | [[00 CÓMO FUNCIONA]] |
 | Fase en curso: 8 (eficiencia), auditoría pendiente de aprobación | [[FASE 8 - INFORME 8A AUDITORÍA (2026-11-08)]] |

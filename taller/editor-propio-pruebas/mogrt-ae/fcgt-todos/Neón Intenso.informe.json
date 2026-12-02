@@ -1,0 +1,24 @@
+{
+ "mogrt": "Neón Intenso",
+ "convertido": [
+  "animador «Animator 2» (tracking)",
+  "Relleno → color de la capa",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «Creative» (Apple Garamond Bold Italic)",
+  "animador «Animator 1» (position)",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "animador «Animator 3» (tracking)",
+  "capa de texto «text layer» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "«Creative»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 3 (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Creative»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "«text layer»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "«text layer»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

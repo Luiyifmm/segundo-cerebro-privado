@@ -1,0 +1,8 @@
+2026-11-15 19:42:18 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/alvaro/bruto/_trans2/Álvaro - bruto.palabras.json", "idioma": "es", "palabras": 74, "sin_tiempo": 0, "texto": "Mierda. lunes nada lunes nada de pan lunes nada de pan lunes lunes nada de pan mar mar mar lunes lunes Lunes. Martes, nada de suerte Martes, nada de suerte mierda mierda no como en japonés como en japonés como en japonés Martes, nada de chocolate. no no no no no no Eso es, eso es, jueves manzana para cenar. Eso es, jueves manzana para cenar. vamos a tope esto me lo llevo Gracias.", "s_carga": 3.1, "s_transcripcion": 81.4, "s_alineado": 10.0, "s_total": 94.5}
+Álvaro - bruto.palabras.json contra Álvaro - bruto.mp4: 74 palabras
+  voz principal ≈ -28 dB (umbral -49 dB) · ruido ≈ -64 dB
+  principal 67 · voz baja 4 · sin voz 3 · sin tiempo 0 · FIABLES 44 (59 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/alvaro/bruto/_trans2/Álvaro - bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

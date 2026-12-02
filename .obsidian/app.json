@@ -1,0 +1,17 @@
+{
+  "userIgnoreFilters": [
+    ".git/",
+    "/\\.(mp4|mov|wav|mp3|svg|aep|log|vtt)$/",
+    "1 REFERENCIAS/Analizadas por Claude/2026-11-14 estilo minimal podcast/desgloses/",
+    "5 TALLER (código y herramientas)/",
+    "6 EXPORTACIONES DEL MÉTODO/",
+    "9 ARCHIVO (no se carga)/",
+    "externos/",
+    "node_modules/",
+    "skills/synced/",
+    "taller/herramientas/earshot/"
+  ],
+  "newLinkFormat": "shortest",
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "./ejemplos"
+}

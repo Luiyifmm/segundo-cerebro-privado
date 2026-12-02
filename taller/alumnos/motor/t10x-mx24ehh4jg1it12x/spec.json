@@ -1,0 +1,530 @@
+{
+ "alumno": "Pedro Marín",
+ "video_id": "mx24ehh4jg1it12x",
+ "titulo_salida": "t10x-mx24ehh4jg1it12x",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.06,
+   8.38
+  ],
+  [
+   9.05,
+   11.99
+  ],
+  [
+   12.31,
+   12.82
+  ],
+  [
+   13.26,
+   16.6
+  ],
+  [
+   16.81,
+   18.16
+  ],
+  [
+   18.39,
+   22.62
+  ],
+  [
+   22.91,
+   23.73
+  ],
+  [
+   23.95,
+   24.98
+  ],
+  [
+   25.27,
+   29.08
+  ],
+  [
+   29.37,
+   29.9
+  ],
+  [
+   31.55,
+   33.72
+  ],
+  [
+   33.93,
+   44.47
+  ],
+  [
+   44.68,
+   46.97
+  ],
+  [
+   47.26,
+   49.94
+  ],
+  [
+   50.25,
+   52.32
+  ],
+  [
+   52.57,
+   57.7
+  ],
+  [
+   58.27,
+   59.02
+  ],
+  [
+   59.78,
+   68.31
+  ],
+  [
+   68.82,
+   71.12
+  ]
+ ],
+ "marca": {
+  "nombre": "Pedro Marín",
+  "inicial": "P",
+  "usuario": "@marinfitcoach",
+  "rol": "Entrenador · pérdida de peso",
+  "bueno": "#22D3C5",
+  "malo": "#FF453A",
+  "clave_font": "sequel"
+ },
+ "cara_y": 0.44,
+ "sub_y": 1360,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 600,
+ "subs_fuente": "sf_med",
+ "subs_palabra": true,
+ "sombra": 200,
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   0.06,
+   1.55,
+   1.08
+  ],
+  [
+   1.6,
+   3.05,
+   1.18
+  ],
+  [
+   3.1,
+   11.4,
+   1.08
+  ],
+  [
+   11.44,
+   11.99,
+   1.18
+  ],
+  [
+   12.31,
+   20.66,
+   1.05
+  ],
+  [
+   20.71,
+   22.62,
+   1.12
+  ],
+  [
+   22.91,
+   26.1,
+   1.05
+  ],
+  [
+   26.15,
+   29.08,
+   1.12
+  ],
+  [
+   29.37,
+   33.9,
+   1.1
+  ],
+  [
+   33.97,
+   35.85,
+   1.18
+  ],
+  [
+   35.99,
+   41.7,
+   1.1
+  ],
+  [
+   41.76,
+   44.47,
+   1.18
+  ],
+  [
+   44.68,
+   47.25,
+   1.1
+  ],
+  [
+   47.3,
+   49.94,
+   1.18
+  ],
+  [
+   55.31,
+   57.7,
+   1.15
+  ],
+  [
+   58.27,
+   61.2,
+   1.1
+  ],
+  [
+   61.24,
+   62.0,
+   1.22
+  ],
+  [
+   62.02,
+   65.15,
+   1.1
+  ],
+  [
+   65.19,
+   68.31,
+   1.18
+  ]
+ ],
+ "transiciones": [
+  12.31,
+  29.37,
+  50.25,
+  58.27,
+  68.82
+ ],
+ "elementos": [
+  {
+   "tipo": "escala",
+   "t0": 0.1,
+   "t1": 99,
+   "x": 915,
+   "y_arriba": 380,
+   "y_abajo": 1500,
+   "orden": "1_arriba",
+   "lado": 96,
+   "aro": "#22D3C5",
+   "aro_grosor": 6,
+   "relleno": "rgba(0,0,0,0.28)",
+   "numeros": "#FFFFFF",
+   "num_tam": 44,
+   "num_sombra": true,
+   "entrada": {
+    "t": 0.1,
+    "escalonado": 0.05,
+    "sonido": "pop"
+   },
+   "flota": {
+    "x": 470,
+    "y": 470,
+    "lado": 200
+   },
+   "lado_final": 84,
+   "ruta": "arriba_lateral",
+   "sonido_mover": "whoosh",
+   "sonido_colocar": "pop",
+   "final": {
+    "t": 68.86,
+    "resalta": true
+   },
+   "items": [
+    {
+     "emoji": "🏃",
+     "texto": "Correr",
+     "t": 0.54,
+     "puesto": 8,
+     "t_mover": 5.3,
+     "t_colocar": 5.84
+    },
+    {
+     "emoji": "🤸",
+     "texto": "Abdominales",
+     "t": 6.86,
+     "puesto": 7,
+     "t_mover": 9.5,
+     "t_colocar": 9.98
+    },
+    {
+     "emoji": "🚶",
+     "texto": "Caminar",
+     "t": 12.35,
+     "puesto": 2,
+     "t_mover": 17.13,
+     "t_colocar": 17.53
+    },
+    {
+     "emoji": "🧘",
+     "texto": "Pilates",
+     "t": 17.63,
+     "puesto": 6,
+     "t_mover": 23.23,
+     "t_colocar": 23.69
+    },
+    {
+     "emoji": "💃",
+     "texto": "Clases dirigidas",
+     "t": 23.99,
+     "puesto": 9,
+     "t_mover": 28.51,
+     "t_colocar": 29.03
+    },
+    {
+     "emoji": "🏊",
+     "texto": "Natación",
+     "t": 29.41,
+     "puesto": 4,
+     "t_mover": 36.27,
+     "t_colocar": 36.55
+    },
+    {
+     "emoji": "👥",
+     "texto": "Entrenamiento en grupo",
+     "t": 36.58,
+     "puesto": 5,
+     "t_mover": 45.0,
+     "t_colocar": 45.28
+    },
+    {
+     "img": "../_flow/v3/kettlebell.cut.png",
+     "emoji": "🏋️",
+     "texto": "Entrenamiento funcional",
+     "t": 45.32,
+     "puesto": 3,
+     "t_mover": 50.51,
+     "t_colocar": 50.79
+    },
+    {
+     "emoji": "🚴",
+     "texto": "Bicicleta estática",
+     "t": 50.81,
+     "puesto": 10,
+     "t_mover": 58.65,
+     "t_colocar": 58.97
+    },
+    {
+     "img": "../_flow/v3/mancuerna.cut.png",
+     "emoji": "🏋️",
+     "texto": "Entrenamiento de fuerza",
+     "t": 59.82,
+     "puesto": 1,
+     "t_mover": 61.48,
+     "t_colocar": 61.9
+    }
+   ]
+  },
+  {
+   "tipo": "pill",
+   "t0": 69.94,
+   "t1": 71.12,
+   "y": 1480,
+   "emoji": "➕",
+   "texto": "@marinfitcoach",
+   "col": "bueno"
+  }
+ ],
+ "frases": [
+  "@0.10|Salir a *correr.*",
+  "*!Mala opción*",
+  "si tienes 30 kilos de sobrepeso,",
+  "te vas a *!joder las rodillas,*",
+  "en el puesto *~número 8.*",
+  "@5.86|Hacer *!abdominales*",
+  "para perder la barriga.",
+  "@9.10|Puesto *~número 7,*",
+  "no se puede perder la grasa",
+  "de forma *!localizada.*",
+  "@12.35|*Caminar.*",
+  "@13.30|Una *muy buena opción*",
+  "si eres sedentario,",
+  "aparte no tiene *impacto ninguno.*",
+  "@16.85|Puesto *~número 2.*",
+  "@17.63|*~Pilates.*",
+  "@18.43|Ideal para trabajar la coordinación",
+  "y la estabilidad,",
+  "pero *!no es lo mejor*",
+  "si quieres perder grasa.",
+  "@22.95|Puesto *~número 6.*",
+  "@23.99|*!Clases dirigidas.*",
+  "@25.31|Muy entretenido,",
+  "pero *!no está adaptado*",
+  "a tus necesidades.",
+  "@28.23|Puesto *~número 9.*",
+  "@29.41|*Natación.*",
+  "@31.59|Es una actividad *sin impacto*",
+  "y trabajas *todo el cuerpo,*",
+  "@33.97|pero *!no es lo ideal*",
+  "para perder la grasa.",
+  "Puesto *~número 4.*",
+  "@36.58|*~Entrenamiento en grupo.*",
+  "Puede ayudarte a *motivarte*",
+  "dado que trabajas con otras personas,",
+  "pero no está apostado realmente",
+  "a tu objetivo ni a tus *!necesidades.*",
+  "@44.72|Puesto *~número 5.*",
+  "@45.32|*Entrenamiento funcional.*",
+  "@47.30|Muy *buena opción*",
+  "si aumentas la *intensidad*",
+  "y *progresas* con el tiempo.",
+  "@50.29|Puesto *~número 3.*",
+  "@50.81|*!Bicicleta estática.*",
+  "@52.61|Mucha gente se la compra",
+  "pensando que con eso",
+  "van a bajar *10 kilos*",
+  "y al final acaba como *!perchero*",
+  "en el trasero de tu casa.",
+  "@58.31|Puesto *~número 10.*",
+  "@59.82|*Entrenamiento de fuerza.*",
+  "@61.24|Puesto *número 1.*",
+  "Te ayuda a *perder grasa,*",
+  "*ganar músculo*",
+  "y *tonificar* tu cuerpo.",
+  "@65.19|No solamente quemas *calorías*",
+  "durante el entreno",
+  "sino *también después.*",
+  "@68.86|Y esto lo sabes",
+  "porque sigues *a esta cuenta.*"
+ ],
+ "eventos_extra": [
+  {
+   "t": 0.08,
+   "type": "riser",
+   "len": 0.8
+  },
+  {
+   "t": 5.3,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.84,
+   "type": "pop"
+  },
+  {
+   "t": 9.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 9.98,
+   "type": "pop"
+  },
+  {
+   "t": 17.13,
+   "type": "whoosh"
+  },
+  {
+   "t": 17.53,
+   "type": "pop"
+  },
+  {
+   "t": 23.23,
+   "type": "whoosh"
+  },
+  {
+   "t": 23.69,
+   "type": "pop"
+  },
+  {
+   "t": 28.51,
+   "type": "whoosh"
+  },
+  {
+   "t": 29.03,
+   "type": "pop"
+  },
+  {
+   "t": 36.27,
+   "type": "whoosh"
+  },
+  {
+   "t": 36.55,
+   "type": "pop"
+  },
+  {
+   "t": 45.0,
+   "type": "whoosh"
+  },
+  {
+   "t": 45.28,
+   "type": "pop"
+  },
+  {
+   "t": 50.51,
+   "type": "whoosh"
+  },
+  {
+   "t": 50.79,
+   "type": "pop"
+  },
+  {
+   "t": 56.15,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 58.65,
+   "type": "whoosh"
+  },
+  {
+   "t": 58.97,
+   "type": "pop"
+  },
+  {
+   "t": 59.82,
+   "type": "riser",
+   "len": 1.4
+  },
+  {
+   "t": 61.48,
+   "type": "whoosh"
+  },
+  {
+   "t": 61.9,
+   "type": "pop"
+  },
+  {
+   "t": 61.9,
+   "type": "hit",
+   "g": 0.9
+  }
+ ],
+ "ganancias": {
+  "pop": 6,
+  "whoosh": -4
+ },
+ "stopdowns": [
+  61.2
+ ],
+ "musicas": [
+  {
+   "archivo": "tension-cinematic-nocopyright-background-music-the.mp3",
+   "desde": 0,
+   "t0": 0,
+   "cruce": 1.0
+  },
+  {
+   "archivo": "future-last-breath-creed-motivation-2.mp3",
+   "desde": 0,
+   "t0": 61.24
+  }
+ ],
+ "sin_subs": [],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx24ehh4jg1it12x"
+}

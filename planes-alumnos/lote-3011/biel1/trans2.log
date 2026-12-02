@@ -1,0 +1,8 @@
+2026-11-30 13:56:38 - whisperx.asr - INFO - No language specified, language will be detected for each audio file (increases inference time)
+2026-11-30 13:56:38 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+2026-11-30 13:56:41 - whisperx.asr - WARNING - Audio is shorter than 30s, language detection may be inaccurate
+2026-11-30 13:56:56 - whisperx.asr - INFO - Detected language: es (0.71) in first 30s of audio
+{"salida": "/Users/luiyi/Videos-Remotion/voz/salida-whisperx/biel1_bruto.palabras.json", "idioma": "es", "palabras": 11, "sin_tiempo": 0, "texto": "tu puedes bro no te preocupes son tus brazos tu puedes", "s_carga": 1.2, "s_transcripcion": 60.8, "s_alineado": 3.1, "s_total": 65.1}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/voz/salida-whisperx/biel1_bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

@@ -1,0 +1,8 @@
+2026-12-01 20:58:36 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx0l2eau66qask4r/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 97, "sin_tiempo": 0, "texto": "sin tu trabajo los tapas de los demás huelen mejor que el tuyo, quédate. Hoy llevo la hazaña de calabacín. Los monto siempre igual en tres partes, una que llene, que sea una base de arroz, pasta, patata, una proteína, ya sea pollo, pescado, huevo y la verdura que más te guste. no la que te de pena y un taper que te apetece es un taper que te comes y si te lo comes a gusto luego no picas entre horas sígueme que la parte 2 todavía está mejor y la subo la semana que viene", "s_carga": 0.6, "s_transcripcion": 9.8, "s_alineado": 2.4, "s_total": 12.9}
+bruto.palabras.json contra bruto.mov: 97 palabras
+  voz principal ≈ -30 dB (umbral -40 dB) · ruido ≈ -68 dB
+  principal 88 · voz baja 8 · sin voz 1 · sin tiempo 0 · FIABLES 82 (85 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx0l2eau66qask4r/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

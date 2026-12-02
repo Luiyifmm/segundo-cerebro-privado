@@ -1,0 +1,753 @@
+[
+ {
+  "mogrt": "Texto Rebote Dinámico.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Rebote Dinámico.aep",
+  "comp": "Bounce Text animation",
+  "effects": [
+   "ADBE Slider Control"
+  ]
+ },
+ {
+  "mogrt": "Texto líquido.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto líquido.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Posterize Time",
+   "ADBE Ramp",
+   "ADBE Turbulent Displace",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Turbulento.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Turbulento.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Posterize Time",
+   "ADBE Ramp",
+   "ADBE Turbulent Displace"
+  ]
+ },
+ {
+  "mogrt": "Three Aesthetic Words.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Three Aesthetic Words.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Gaussian Blur 2",
+   "ADBE Geometry2",
+   "ADBE Ramp"
+  ]
+ },
+ {
+  "mogrt": "Texto 3D vertical (avanzado).mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto 3D vertical (avanzado).aep",
+  "comp": "Comp 2",
+  "effects": []
+ },
+ {
+  "mogrt": "Texto Escrito.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Escrito.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Posterize Time",
+   "ADBE Ramp",
+   "ADBE Turbulent Displace",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Cinemático.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Cinemático.aep",
+  "comp": "Cinematic Text",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Gaussian Blur 2"
+  ]
+ },
+ {
+  "mogrt": "Texto 3D (avanzado).mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto 3D (avanzado).aep",
+  "comp": "Comp 2",
+  "effects": []
+ },
+ {
+  "mogrt": "Texto Destello Premium.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Destello Premium.aep",
+  "comp": "Shine Text Effect",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Círculo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Círculo.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Checkbox Control",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "ADBE Slider Control",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Elegante Animado.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Elegante Animado.aep",
+  "comp": "Classy Text animation",
+  "effects": [
+   "ADBE Box Blur2",
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto 3D (básico).mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto 3D (básico).aep",
+  "comp": "Comp 2",
+  "effects": [
+   "ADBE Ramp"
+  ]
+ },
+ {
+  "mogrt": "Texto ardiente.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto ardiente.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Geometry2",
+   "ADBE Glo2",
+   "ADBE Posterize Time",
+   "ADBE Ramp",
+   "ADBE Turbulent Displace",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto con Número.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto con Número.aep",
+  "comp": "ENG - Text with Number.aep",
+  "effects": [
+   "ADBE Fill",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Ruptura Explosiva.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Ruptura Explosiva.aep",
+  "comp": "Text Shatter Effect",
+  "effects": [
+   "ADBE Box Blur2",
+   "ADBE Geometry2",
+   "ADBE Ramp",
+   "ADBE Tritone",
+   "APC Shatter",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Onda Fluida.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Onda Fluida.aep",
+  "comp": "Wave Text animation",
+  "effects": [
+   "ADBE Slider Control",
+   "ADBE Tint"
+  ]
+ },
+ {
+  "mogrt": "Texto Elegante.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Elegante.aep",
+  "comp": "ENG - Underlined text",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Impacto Supremo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Impacto Supremo.aep",
+  "comp": "King text Animations",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Gaussian Blur 2",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Tint",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Pulso Dinámico.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Pulso Dinámico.aep",
+  "comp": "Flicker Shine Effect ",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Texto Premium Animado.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Texto Premium Animado.aep",
+  "comp": "Premium Text Animation",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Geometry2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Bounce Left.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Bounce Left.aep",
+  "comp": "Comp 6",
+  "effects": [
+   "ADBE Fill"
+  ]
+ },
+ {
+  "mogrt": "Blur Text.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Blur Text.aep",
+  "comp": "Comp 2",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Gaussian Blur 2"
+  ]
+ },
+ {
+  "mogrt": "Barrido Rápido de Brillo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Barrido Rápido de Brillo.aep",
+  "comp": "Fast Wip Shine Animation",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Apple Texto Rebote Pro.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Texto Rebote Pro.aep",
+  "comp": "Apple Bounce Animation",
+  "effects": [
+   "ADBE Ramp"
+  ]
+ },
+ {
+  "mogrt": "Apple Texto Deslizante.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Texto Deslizante.aep",
+  "comp": "Apple Text Slide",
+  "effects": [
+   "ADBE Slider Control",
+   "ADBE Tint"
+  ]
+ },
+ {
+  "mogrt": "Apple Línea Elegante.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Línea Elegante.aep",
+  "comp": "Apple Under Line ",
+  "effects": [
+   "ADBE Turbulent Displace"
+  ]
+ },
+ {
+  "mogrt": "Apple Selección Dinámica.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Selección Dinámica.aep",
+  "comp": "Apple Text Selection",
+  "effects": [
+   "ADBE Checkbox Control",
+   "ADBE Fill",
+   "ADBE Slider Control",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Apple Texto Deslizante 2.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Texto Deslizante 2.aep",
+  "comp": "Apple Text Slide 2",
+  "effects": [
+   "ADBE Slider Control",
+   "ADBE Tint"
+  ]
+ },
+ {
+  "mogrt": "Apple Giro Dinámico.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Giro Dinámico.aep",
+  "comp": "Apple Rotation Animation",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Apple Escritura Fluida.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Escritura Fluida.aep",
+  "comp": "Apple Texting Animation",
+  "effects": [
+   "ADBE Slider Control",
+   "ADBE Tint"
+  ]
+ },
+ {
+  "mogrt": "Apple Degradado Premium.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Apple Degradado Premium.aep",
+  "comp": "Apple Text Gradient",
+  "effects": [
+   "ADBE 4ColorGradient",
+   "ADBE Slider Control"
+  ]
+ },
+ {
+  "mogrt": "Animación Regular.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Animación Regular.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control"
+  ]
+ },
+ {
+  "mogrt": "Animación Rápida Con Brillo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Animación Rápida Con Brillo.aep",
+  "comp": "Fast Wip Shine Animation",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Animación Limpia Rápida.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Animación Limpia Rápida.aep",
+  "comp": "Comp 2",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control"
+  ]
+ },
+ {
+  "mogrt": "3D Metal.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/3D Metal.aep",
+  "comp": "Comp 5",
+  "effects": [
+   "ADBE Basic 3D",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "3D Basic.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/3D Basic.aep",
+  "comp": "Comp 4",
+  "effects": [
+   "ADBE Basic 3D",
+   "ADBE Fill"
+  ]
+ },
+ {
+  "mogrt": "Text List 1.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Text List 1.aep",
+  "comp": "Text List 1",
+  "effects": [
+   "ADBE Box Blur2",
+   "ADBE Brightness & Contrast 2",
+   "ADBE Displacement Map",
+   "ADBE Fill",
+   "ADBE Geometry2",
+   "ADBE Set Matte3",
+   "ADBE Slider Control",
+   "ADBE Tritone"
+  ]
+ },
+ {
+  "mogrt": "Text Highlight.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Text Highlight.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Tachar Texto.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Tachar Texto.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Box Blur2",
+   "ADBE Fill"
+  ]
+ },
+ {
+  "mogrt": "Subtítulos Fáciles.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Subtítulos Fáciles.aep",
+  "comp": "Easy Captions",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Tachar Texto Doble.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Tachar Texto Doble.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Box Blur2",
+   "ADBE Fill"
+  ]
+ },
+ {
+  "mogrt": "Rebote con Destello.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Rebote con Destello.aep",
+  "comp": "Bouncy Shine Text Effect",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Premium Text.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Premium Text.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Glo2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Pop Up Animation.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Pop Up Animation.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp"
+  ]
+ },
+ {
+  "mogrt": "Neón Intenso.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Neón Intenso.aep",
+  "comp": "Neon Glow.aep",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Metallic Rise.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Metallic Rise.aep",
+  "comp": "Comp 2",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Metal Slide.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Metal Slide.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Geometry2",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Metal Slide Subrayado.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Metal Slide Subrayado.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Geometry2",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Mask Text.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Mask Text.aep",
+  "comp": "Comp 3",
+  "effects": [
+   "ADBE Fill"
+  ]
+ },
+ {
+  "mogrt": "Línea Circular.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Línea Circular.aep",
+  "comp": "Circle Marker",
+  "effects": [
+   "ADBE Brush Strokes",
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Letras Doradas.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Letras Doradas.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Impacto Brutal.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Impacto Brutal.aep",
+  "comp": "Rough",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Roughen Edges"
+  ]
+ },
+ {
+  "mogrt": "Focus Rising.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Focus Rising.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Focus Rising Draw.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Focus Rising Draw.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Focus Revelation.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Focus Revelation.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Estilo Viral Pro.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Estilo Viral Pro.aep",
+  "comp": "Viral Davin Style",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Fill",
+   "ADBE Geometry2",
+   "ADBE Glo2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Estilo Instagram Pro.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Estilo Instagram Pro.aep",
+  "comp": "ENG - Pro Instagram Style",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Geometry2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Error Highlight.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Error Highlight.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Exposure2",
+   "ADBE Geometry2",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Entrada Magnética.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Entrada Magnética.aep",
+  "comp": "Attractive Animation",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Gaussian Blur 2",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Tint",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Entrada Blur Suave con Destello.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Entrada Blur Suave con Destello.aep",
+  "comp": "Blur Fade In with Shine",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Efecto Flicker Con Brillo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Efecto Flicker Con Brillo.aep",
+  "comp": "Flicker Shine Effect ",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Efecto Brillo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Efecto Brillo.aep",
+  "comp": "Comp 4",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Dúo Cinemático.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Dúo Cinemático.aep",
+  "comp": "ENG - Cinematic Duo.aep",
+  "effects": [
+   "ADBE Drop Shadow",
+   "ADBE Gaussian Blur 2",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Drug Text.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Drug Text.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE 4ColorGradient",
+   "ADBE Glo2",
+   "ADBE HUE SATURATION",
+   "ADBE Optics Compensation",
+   "ADBE Turbulent Displace",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Drawn Revelation.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Drawn Revelation.aep",
+  "comp": "Comp 1",
+  "effects": [
+   "ADBE Checkbox Control",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "ADBE Slider Control",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Desenfoque Cinemático.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Desenfoque Cinemático.aep",
+  "comp": "Comp 3",
+  "effects": [
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control"
+  ]
+ },
+ {
+  "mogrt": "Desenfoque Con Brillo.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Desenfoque Con Brillo.aep",
+  "comp": "Blur Fade In with Shine",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Glo2",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Degradado Premium.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Degradado Premium.aep",
+  "comp": "Gradient",
+  "effects": [
+   "ADBE 4ColorGradient",
+   "ADBE Drop Shadow",
+   "CC Light Sweep"
+  ]
+ },
+ {
+  "mogrt": "Comentario Destacado.mogrt",
+  "aep": "/Users/luiyi/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav/Comentario Destacado.aep",
+  "comp": "Comment Word.aep",
+  "effects": [
+   "ADBE Brightness & Contrast 2",
+   "ADBE Exposure2",
+   "ADBE Fill",
+   "ADBE Gaussian Blur 2",
+   "ADBE Glo2",
+   "ADBE Ramp",
+   "ADBE Slider Control",
+   "ADBE Vibrance",
+   "CC Light Sweep"
+  ]
+ }
+]

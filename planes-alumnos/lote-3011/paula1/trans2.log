@@ -1,0 +1,25 @@
+2026-11-30 14:01:24 - whisperx.asr - INFO - No language specified, language will be detected for each audio file (increases inference time)
+2026-11-30 14:01:24 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+2026-11-30 14:01:25 - whisperx.vads.silero - WARNING - No active speech found in audio
+2026-11-30 14:01:25 - whisperx.asr - WARNING - Audio is shorter than 30s, language detection may be inaccurate
+2026-11-30 14:01:44 - whisperx.asr - INFO - Detected language: jw (0.36) in first 30s of audio
+AVISO: idioma detectado «jw» (ni español ni inglés): comprobar y repetir con --idioma es|en
+2026-11-30 14:01:44 - whisperx.alignment - ERROR - No default alignment model for language: jw. Please find a wav2vec2.0 model finetuned on this language at https://huggingface.co/models, then pass the model name via --align_model [MODEL_NAME]
+Traceback (most recent call last):
+  File "/Users/luiyi/Videos-Remotion/voz/transcribir-whisperx.py", line 33, in <module>
+    am, meta = whisperx.load_align_model(language_code=idi, device="cpu")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/luiyi/Videos-Remotion/herramientas/entornos/whisperx/lib/python3.12/site-packages/whisperx/__init__.py", line 11, in load_align_model
+    return alignment.load_align_model(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/luiyi/Videos-Remotion/herramientas/entornos/whisperx/lib/python3.12/site-packages/whisperx/alignment.py", line 91, in load_align_model
+    raise ValueError(f"No default align-model for language: {language_code}")
+ValueError: No default align-model for language: jw
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 5 (char 4)

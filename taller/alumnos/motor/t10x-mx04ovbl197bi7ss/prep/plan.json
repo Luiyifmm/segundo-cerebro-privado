@@ -1,0 +1,1183 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 1.206,
+   "fin": 2.506,
+   "texto": "¿Puedes salir cenar perder grasa?",
+   "especial": "perder grasa",
+   "dur": 2.961
+  },
+  {
+   "n": 2,
+   "ini": 4.167,
+   "fin": 4.567,
+   "texto": "¿Puedes salir",
+   "especial": "Puedes salir",
+   "dur": 2.1400000000000006
+  },
+  {
+   "n": 3,
+   "ini": 6.307,
+   "fin": 7.688,
+   "texto": "¿Puedes salir a cenar perder grasa?",
+   "especial": "perder grasa",
+   "dur": 2.6609999999999996
+  },
+  {
+   "n": 4,
+   "ini": 8.968,
+   "fin": 9.328,
+   "texto": "grasa?",
+   "especial": "grasa",
+   "dur": 2.8610000000000007
+  },
+  {
+   "n": 5,
+   "ini": 11.829,
+   "fin": 13.87,
+   "texto": "¿Puedes salir a cenar perder grasa?",
+   "especial": "perder grasa",
+   "dur": 2.5009999999999994
+  },
+  {
+   "n": 6,
+   "ini": 14.33,
+   "fin": 15.13,
+   "texto": "cenar grasa?",
+   "especial": "cenar grasa",
+   "dur": 2.3409999999999993
+  },
+  {
+   "n": 7,
+   "ini": 16.671,
+   "fin": 17.831,
+   "texto": "salir a cenar perder grasa?",
+   "especial": "perder grasa",
+   "dur": 5.181000000000001
+  },
+  {
+   "n": 8,
+   "ini": 21.852,
+   "fin": 21.892,
+   "texto": "a",
+   "especial": "a",
+   "dur": 2.320999999999998
+  },
+  {
+   "n": 9,
+   "ini": 24.173,
+   "fin": 24.933,
+   "texto": "¿Puedes",
+   "especial": "Puedes",
+   "dur": 3.641000000000002
+  },
+  {
+   "n": 10,
+   "ini": 27.814,
+   "fin": 28.014,
+   "texto": "¿Pued",
+   "especial": "Pued",
+   "dur": 1.5799999999999983
+  },
+  {
+   "n": 11,
+   "ini": 29.394,
+   "fin": 31.155,
+   "texto": "Estas tres cosas son las mis clientas",
+   "especial": "clientas",
+   "dur": 3.041000000000004
+  },
+  {
+   "n": 12,
+   "ini": 32.435,
+   "fin": 34.316,
+   "texto": "Estas tres cosas son las hacen mis clientas tienen",
+   "especial": "tienen",
+   "dur": 1.9609999999999985
+  },
+  {
+   "n": 13,
+   "ini": 34.396,
+   "fin": 35.317,
+   "texto": "salidas, cumpleaños",
+   "especial": "cumpleaños",
+   "dur": 1.7609999999999957
+  },
+  {
+   "n": 14,
+   "ini": 36.157,
+   "fin": 36.937,
+   "texto": "Estas tres cosas son",
+   "especial": "cosas son",
+   "dur": 1.7010000000000005
+  },
+  {
+   "n": 15,
+   "ini": 37.858,
+   "fin": 39.318,
+   "texto": "Estas tres cosas son las que...",
+   "especial": "cosas son",
+   "dur": 2.0400000000000063
+  },
+  {
+   "n": 16,
+   "ini": 39.898,
+   "fin": 40.519,
+   "texto": "Estas tres cosas",
+   "especial": "tres cosas",
+   "dur": 1.7409999999999997
+  },
+  {
+   "n": 17,
+   "ini": 41.639,
+   "fin": 42.259,
+   "texto": "Estas tres cosas",
+   "especial": "tres cosas",
+   "dur": 0.9809999999999945
+  },
+  {
+   "n": 18,
+   "ini": 42.62,
+   "fin": 42.88,
+   "texto": "que...",
+   "especial": "que",
+   "dur": 1.1200000000000045
+  },
+  {
+   "n": 19,
+   "ini": 43.74,
+   "fin": 45.001,
+   "texto": "Estas tres cosas son las que...",
+   "especial": "cosas son",
+   "dur": 1.561
+  },
+  {
+   "n": 20,
+   "ini": 45.301,
+   "fin": 45.461,
+   "texto": "Estas",
+   "especial": "Estas",
+   "dur": 0.8799999999999955
+  },
+  {
+   "n": 21,
+   "ini": 46.181,
+   "fin": 46.381,
+   "texto": "que...",
+   "especial": "que",
+   "dur": 0.5200000000000031
+  },
+  {
+   "n": 22,
+   "ini": 46.701,
+   "fin": 47.021,
+   "texto": "cosas",
+   "especial": "cosas",
+   "dur": 0.8609999999999971
+  },
+  {
+   "n": 23,
+   "ini": 47.562,
+   "fin": 47.662,
+   "texto": "las",
+   "especial": "las",
+   "dur": 1.5200000000000031
+  },
+  {
+   "n": 24,
+   "ini": 49.082,
+   "fin": 49.723,
+   "texto": "Estas tres cosas",
+   "especial": "tres cosas",
+   "dur": 1.2610000000000028
+  },
+  {
+   "n": 25,
+   "ini": 50.343,
+   "fin": 50.423,
+   "texto": "las",
+   "especial": "las",
+   "dur": 0.9599999999999937
+  },
+  {
+   "n": 26,
+   "ini": 51.303,
+   "fin": 51.663,
+   "texto": "clientas",
+   "especial": "clientas",
+   "dur": 6.895000000000003
+  },
+  {
+   "n": 27,
+   "ini": 58.198,
+   "fin": 58.918,
+   "texto": "Que tienen cena,",
+   "especial": "tienen cena",
+   "dur": 1.6409999999999982
+  },
+  {
+   "n": 28,
+   "ini": 59.839,
+   "fin": 60.479,
+   "texto": "Estas tres cosas",
+   "especial": "tres cosas",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 29,
+   "ini": 60.94,
+   "fin": 62.68,
+   "texto": "las mis clientes que tienen cena,",
+   "especial": "tienen cena",
+   "dur": 1.8610000000000042
+  },
+  {
+   "n": 30,
+   "ini": 62.801,
+   "fin": 63.281,
+   "texto": "cumpleaños",
+   "especial": "cumpleaños",
+   "dur": 0.9600000000000009
+  },
+  {
+   "n": 31,
+   "ini": 63.761,
+   "fin": 64.001,
+   "texto": "salidas",
+   "especial": "salidas",
+   "dur": 1.1409999999999982
+  },
+  {
+   "n": 32,
+   "ini": 64.902,
+   "fin": 65.002,
+   "texto": "todo",
+   "especial": "todo",
+   "dur": 0.8799999999999955
+  },
+  {
+   "n": 33,
+   "ini": 65.782,
+   "fin": 66.062,
+   "texto": "Primero,",
+   "especial": "Primero",
+   "dur": 1.4210000000000065
+  },
+  {
+   "n": 34,
+   "ini": 67.203,
+   "fin": 68.023,
+   "texto": "Primero, primero,",
+   "especial": "primero",
+   "dur": 1.2009999999999934
+  },
+  {
+   "n": 35,
+   "ini": 68.404,
+   "fin": 69.064,
+   "texto": "el día de la cena",
+   "especial": "cena",
+   "dur": 1.0400000000000063
+  },
+  {
+   "n": 36,
+   "ini": 69.444,
+   "fin": 69.644,
+   "texto": "saltes",
+   "especial": "saltes",
+   "dur": 0.8610000000000042
+  },
+  {
+   "n": 37,
+   "ini": 70.305,
+   "fin": 70.605,
+   "texto": "Primero,",
+   "especial": "Primero",
+   "dur": 0.7199999999999989
+  },
+  {
+   "n": 38,
+   "ini": 71.025,
+   "fin": 72.046,
+   "texto": "el día de la cena saltes",
+   "especial": "saltes",
+   "dur": 1.840999999999994
+  },
+  {
+   "n": 39,
+   "ini": 72.866,
+   "fin": 73.506,
+   "texto": "llegas con un hambre",
+   "especial": "hambre",
+   "dur": 1.5409999999999968
+  },
+  {
+   "n": 40,
+   "ini": 74.407,
+   "fin": 75.648,
+   "texto": "Primero, el día de cena no",
+   "especial": "cena",
+   "dur": 2.540999999999997
+  },
+  {
+   "n": 41,
+   "ini": 76.948,
+   "fin": 79.13,
+   "texto": "llegas la cena muerta de hambre pides el doble",
+   "especial": "doble",
+   "dur": 2.64200000000001
+  },
+  {
+   "n": 42,
+   "ini": 79.59,
+   "fin": 80.45,
+   "texto": "comes el pan antes de que",
+   "especial": "pan antes",
+   "dur": 1.4209999999999923
+  },
+  {
+   "n": 43,
+   "ini": 81.011,
+   "fin": 82.632,
+   "texto": "Comes normal, proteína, verdura.",
+   "especial": "verdura",
+   "dur": 1.9410000000000025
+  },
+  {
+   "n": 44,
+   "ini": 82.952,
+   "fin": 85.413,
+   "texto": "Comes normal, proteína, verdura llegas tranquila",
+   "especial": "tranquila",
+   "dur": 3.120999999999995
+  },
+  {
+   "n": 45,
+   "ini": 86.073,
+   "fin": 86.994,
+   "texto": "Segundo, segundo.",
+   "especial": "segundo",
+   "dur": 1.4010000000000105
+  },
+  {
+   "n": 46,
+   "ini": 87.474,
+   "fin": 88.355,
+   "texto": "En la mesa elige.",
+   "especial": "mesa elige",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 47,
+   "ini": 88.575,
+   "fin": 88.895,
+   "texto": "Segundo.",
+   "especial": "Segundo",
+   "dur": 0.7809999999999917
+  },
+  {
+   "n": 48,
+   "ini": 89.356,
+   "fin": 90.076,
+   "texto": "En la mesa elige.",
+   "especial": "mesa elige",
+   "dur": 1.1410000000000053
+  },
+  {
+   "n": 49,
+   "ini": 90.497,
+   "fin": 90.577,
+   "texto": "te",
+   "especial": "te",
+   "dur": 0.5
+  },
+  {
+   "n": 50,
+   "ini": 90.997,
+   "fin": 91.357,
+   "texto": "Segundo.",
+   "especial": "Segundo",
+   "dur": 0.8010000000000019
+  },
+  {
+   "n": 51,
+   "ini": 91.798,
+   "fin": 92.478,
+   "texto": "En la mesa elige.",
+   "especial": "mesa elige",
+   "dur": 1.0600000000000023
+  },
+  {
+   "n": 52,
+   "ini": 92.858,
+   "fin": 93.719,
+   "texto": "quieres el postre lo",
+   "especial": "postre",
+   "dur": 2.0819999999999936
+  },
+  {
+   "n": 53,
+   "ini": 94.94,
+   "fin": 95.601,
+   "texto": "quieres una copa...",
+   "especial": "copa",
+   "dur": 1.7819999999999965
+  },
+  {
+   "n": 54,
+   "ini": 96.722,
+   "fin": 97.062,
+   "texto": "Segundo.",
+   "especial": "Segundo",
+   "dur": 0.6800000000000068
+  },
+  {
+   "n": 55,
+   "ini": 97.402,
+   "fin": 97.742,
+   "texto": "Segundo.",
+   "especial": "Segundo",
+   "dur": 0.7009999999999934
+  },
+  {
+   "n": 56,
+   "ini": 98.103,
+   "fin": 98.923,
+   "texto": "En la mesa elige.",
+   "especial": "mesa elige",
+   "dur": 1.3610000000000042
+  },
+  {
+   "n": 57,
+   "ini": 99.464,
+   "fin": 101.165,
+   "texto": "apetece el postre lo puedes compartir.",
+   "especial": "compartir",
+   "dur": 2.182000000000002
+  },
+  {
+   "n": 58,
+   "ini": 101.646,
+   "fin": 102.206,
+   "texto": "quieres una copa",
+   "especial": "copa",
+   "dur": 0.980000000000004
+  },
+  {
+   "n": 59,
+   "ini": 102.626,
+   "fin": 103.287,
+   "texto": "tomas una la",
+   "especial": "tomas",
+   "dur": 1.5819999999999936
+  },
+  {
+   "n": 60,
+   "ini": 104.208,
+   "fin": 104.628,
+   "texto": "No es todo",
+   "especial": "todo",
+   "dur": 5.564000000000007
+  },
+  {
+   "n": 61,
+   "ini": 109.772,
+   "fin": 110.713,
+   "texto": "Y por último el tercero.",
+   "especial": "tercero",
+   "dur": 1.2209999999999894
+  },
+  {
+   "n": 62,
+   "ini": 110.993,
+   "fin": 111.854,
+   "texto": "Y por último tercero.",
+   "especial": "tercero",
+   "dur": 1.1810000000000116
+  },
+  {
+   "n": 63,
+   "ini": 112.174,
+   "fin": 112.614,
+   "texto": "que más cambia",
+   "especial": "cambia",
+   "dur": 1.5609999999999928
+  },
+  {
+   "n": 64,
+   "ini": 113.735,
+   "fin": 114.556,
+   "texto": "por último el tercero.",
+   "especial": "tercero",
+   "dur": 1.4420000000000073
+  },
+  {
+   "n": 65,
+   "ini": 115.177,
+   "fin": 115.377,
+   "texto": "cambia",
+   "especial": "cambia",
+   "dur": 0.9599999999999937
+  },
+  {
+   "n": 66,
+   "ini": 116.137,
+   "fin": 116.778,
+   "texto": "Al día siguiente.",
+   "especial": "siguiente",
+   "dur": 1.081000000000003
+  },
+  {
+   "n": 67,
+   "ini": 117.218,
+   "fin": 118.098,
+   "texto": "te castigues comer",
+   "especial": "castigues comer",
+   "dur": 1.2800000000000011
+  },
+  {
+   "n": 68,
+   "ini": 118.498,
+   "fin": 119.559,
+   "texto": "machacándote en gimnasio.",
+   "especial": "gimnasio",
+   "dur": 1.4009999999999962
+  },
+  {
+   "n": 69,
+   "ini": 119.899,
+   "fin": 120.319,
+   "texto": "Y tercero,",
+   "especial": "tercero",
+   "dur": 1.7399999999999949
+  },
+  {
+   "n": 70,
+   "ini": 121.639,
+   "fin": 122.479,
+   "texto": "Y por último tercero,",
+   "especial": "tercero",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 71,
+   "ini": 122.74,
+   "fin": 123.28,
+   "texto": "es que más cambia",
+   "especial": "cambia",
+   "dur": 1.4000000000000057
+  },
+  {
+   "n": 72,
+   "ini": 124.14,
+   "fin": 126.581,
+   "texto": "Al siguiente, nada de machacarte gimnasio",
+   "especial": "gimnasio",
+   "dur": 2.820999999999998
+  },
+  {
+   "n": 73,
+   "ini": 126.961,
+   "fin": 127.481,
+   "texto": "de castigarte",
+   "especial": "castigarte",
+   "dur": 1.480000000000004
+  },
+  {
+   "n": 74,
+   "ini": 128.441,
+   "fin": 128.601,
+   "texto": "Sigue",
+   "especial": "Sigue",
+   "dur": 0.6800000000000068
+  },
+  {
+   "n": 75,
+   "ini": 129.121,
+   "fin": 129.401,
+   "texto": "normal",
+   "especial": "normal",
+   "dur": 1.2009999999999934
+  },
+  {
+   "n": 76,
+   "ini": 130.322,
+   "fin": 131.382,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.5200000000000102
+  },
+  {
+   "n": 77,
+   "ini": 131.842,
+   "fin": 132.902,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.339999999999975
+  },
+  {
+   "n": 78,
+   "ini": 133.182,
+   "fin": 133.562,
+   "texto": "Una cena no",
+   "especial": "cena",
+   "dur": 1.3410000000000082
+  },
+  {
+   "n": 79,
+   "ini": 134.523,
+   "fin": 135.623,
+   "texto": "que engordar es el",
+   "especial": "engordar",
+   "dur": 1.8000000000000114
+  },
+  {
+   "n": 80,
+   "ini": 136.323,
+   "fin": 136.603,
+   "texto": "total.",
+   "especial": "total",
+   "dur": 0.9599999999999795
+  },
+  {
+   "n": 81,
+   "ini": 137.283,
+   "fin": 138.264,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.5010000000000048
+  },
+  {
+   "n": 82,
+   "ini": 138.784,
+   "fin": 139.404,
+   "texto": "que engordar",
+   "especial": "engordar",
+   "dur": 1.1599999999999966
+  },
+  {
+   "n": 83,
+   "ini": 139.944,
+   "fin": 140.604,
+   "texto": "el total.",
+   "especial": "total",
+   "dur": 1.160000000000025
+  },
+  {
+   "n": 84,
+   "ini": 141.104,
+   "fin": 141.605,
+   "texto": "Ya que da.",
+   "especial": "da",
+   "dur": 1.0009999999999764
+  },
+  {
+   "n": 85,
+   "ini": 142.105,
+   "fin": 142.905,
+   "texto": "Y pones liarla.",
+   "especial": "liarla",
+   "dur": 1.2199999999999989
+  },
+  {
+   "n": 86,
+   "ini": 143.325,
+   "fin": 144.265,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.4000000000000057
+  },
+  {
+   "n": 87,
+   "ini": 144.725,
+   "fin": 145.486,
+   "texto": "Lo que engorda es",
+   "especial": "engorda",
+   "dur": 1.1410000000000196
+  },
+  {
+   "n": 88,
+   "ini": 145.866,
+   "fin": 146.706,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.4159999999999968
+  },
+  {
+   "n": 89,
+   "ini": 147.282,
+   "fin": 148.283,
+   "texto": "Lo que engordar el",
+   "especial": "engordar",
+   "dur": 1.3810000000000002
+  },
+  {
+   "n": 90,
+   "ini": 148.663,
+   "fin": 148.923,
+   "texto": "total",
+   "especial": "total",
+   "dur": 0.7609999999999957
+  },
+  {
+   "n": 91,
+   "ini": 149.424,
+   "fin": 149.984,
+   "texto": "ya da.",
+   "especial": "da",
+   "dur": 0.820999999999998
+  },
+  {
+   "n": 92,
+   "ini": 150.245,
+   "fin": 151.225,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.3810000000000002
+  },
+  {
+   "n": 93,
+   "ini": 151.626,
+   "fin": 154.168,
+   "texto": "Lo que engordar el total ya aliado da,",
+   "especial": "aliado",
+   "dur": 2.9819999999999993
+  },
+  {
+   "n": 94,
+   "ini": 154.608,
+   "fin": 155.929,
+   "texto": "viene después pones comer.",
+   "especial": "pones comer",
+   "dur": 1.5819999999999936
+  },
+  {
+   "n": 95,
+   "ini": 156.19,
+   "fin": 157.151,
+   "texto": "Una cena hace engordar.",
+   "especial": "engordar",
+   "dur": 1.3410000000000082
+  },
+  {
+   "n": 96,
+   "ini": 157.531,
+   "fin": 158.492,
+   "texto": "Lo que engordar el",
+   "especial": "engordar",
+   "dur": 1.320999999999998
+  },
+  {
+   "n": 97,
+   "ini": 158.852,
+   "fin": 160.213,
+   "texto": "total aliado más da,",
+   "especial": "aliado más",
+   "dur": 1.7409999999999854
+  },
+  {
+   "n": 98,
+   "ini": 160.593,
+   "fin": 160.774,
+   "texto": "viene",
+   "especial": "viene",
+   "dur": 2.1420000000000243
+  },
+  {
+   "n": 99,
+   "ini": 162.735,
+   "fin": 163.976,
+   "texto": "No tienes elegir entre vida",
+   "especial": "entre vida",
+   "dur": 1.8219999999999743
+  },
+  {
+   "n": 100,
+   "ini": 164.557,
+   "fin": 165.698,
+   "texto": "No tienes que elegir entre vida",
+   "especial": "entre vida",
+   "dur": 2.0420000000000016
+  },
+  {
+   "n": 101,
+   "ini": 166.599,
+   "fin": 166.879,
+   "texto": "cuerpo.",
+   "especial": "cuerpo",
+   "dur": 0.5200000000000102
+  },
+  {
+   "n": 102,
+   "ini": 167.119,
+   "fin": 168.68,
+   "texto": "No tienes elegir entre vida social",
+   "especial": "social",
+   "dur": 1.9420000000000073
+  },
+  {
+   "n": 103,
+   "ini": 169.061,
+   "fin": 170.762,
+   "texto": "o cuidar cuerpo.",
+   "especial": "cuerpo",
+   "dur": 6.3729999999999905
+  },
+  {
+   "n": 104,
+   "ini": 175.434,
+   "fin": 177.576,
+   "texto": "Tienes que aprender organizarte salir poder...",
+   "especial": "salir poder",
+   "dur": 2.162000000000006
+  },
+  {
+   "n": 105,
+   "ini": 177.596,
+   "fin": 179.117,
+   "texto": "No tienes que elegir entre vida social",
+   "especial": "social",
+   "dur": 2.8619999999999948
+  },
+  {
+   "n": 106,
+   "ini": 180.458,
+   "fin": 181.098,
+   "texto": "No que elegir",
+   "especial": "elegir",
+   "dur": 1.561000000000007
+  },
+  {
+   "n": 107,
+   "ini": 182.019,
+   "fin": 183.14,
+   "texto": "No tienes que elegir entre tu vida",
+   "especial": "tu vida",
+   "dur": 1.7609999999999957
+  },
+  {
+   "n": 108,
+   "ini": 183.78,
+   "fin": 184.461,
+   "texto": "o cuidar cuerpo.",
+   "especial": "cuerpo",
+   "dur": 0.9410000000000025
+  },
+  {
+   "n": 109,
+   "ini": 184.721,
+   "fin": 186.822,
+   "texto": "Tienes que aprender organizar una cena como eso,",
+   "especial": "como eso",
+   "dur": 2.281000000000006
+  },
+  {
+   "n": 110,
+   "ini": 187.002,
+   "fin": 187.643,
+   "texto": "solamente.",
+   "especial": "solamente",
+   "dur": 0.6610000000000014
+  },
+  {
+   "n": 111,
+   "ini": 187.663,
+   "fin": 189.464,
+   "texto": "No tienes que elegir entre tu vida social tu",
+   "especial": "social",
+   "dur": 1.8409999999999798
+  },
+  {
+   "n": 112,
+   "ini": 189.504,
+   "fin": 189.764,
+   "texto": "cuerpo.",
+   "especial": "cuerpo",
+   "dur": 0.6210000000000093
+  },
+  {
+   "n": 113,
+   "ini": 190.125,
+   "fin": 191.706,
+   "texto": "Tienes aprender organizar una puta...",
+   "especial": "puta",
+   "dur": 1.600999999999999
+  },
+  {
+   "n": 114,
+   "ini": 191.726,
+   "fin": 193.147,
+   "texto": "No tienes que elegir entre tu vida social",
+   "especial": "social",
+   "dur": 1.781000000000006
+  },
+  {
+   "n": 115,
+   "ini": 193.507,
+   "fin": 193.767,
+   "texto": "cuerpo.",
+   "especial": "cuerpo",
+   "dur": 0.561000000000007
+  },
+  {
+   "n": 116,
+   "ini": 194.068,
+   "fin": 195.629,
+   "texto": "Tienes que aprender organizar una puta cena,",
+   "especial": "puta cena",
+   "dur": 1.7809999999999775
+  },
+  {
+   "n": 117,
+   "ini": 195.849,
+   "fin": 196.589,
+   "texto": "para sea solo eso,",
+   "especial": "solo eso",
+   "dur": 0.9210000000000207
+  },
+  {
+   "n": 118,
+   "ini": 196.77,
+   "fin": 196.85,
+   "texto": "una",
+   "especial": "una",
+   "dur": 0.5600000000000023
+  },
+  {
+   "n": 119,
+   "ini": 197.33,
+   "fin": 197.39,
+   "texto": "Y",
+   "especial": "Y",
+   "dur": 1.9609999999999843
+  },
+  {
+   "n": 120,
+   "ini": 199.291,
+   "fin": 199.371,
+   "texto": "si",
+   "especial": "si",
+   "dur": 1.5810000000000173
+  },
+  {
+   "n": 121,
+   "ini": 200.872,
+   "fin": 200.913,
+   "texto": "Y",
+   "especial": "Y",
+   "dur": 0.900999999999982
+  },
+  {
+   "n": 122,
+   "ini": 201.773,
+   "fin": 202.273,
+   "texto": "aprender aprender",
+   "especial": "aprender",
+   "dur": 1.8089999999999975
+  },
+  {
+   "n": 123,
+   "ini": 203.582,
+   "fin": 206.543,
+   "texto": "Y sígueme si quieres aprender perder y organizarte mientras",
+   "especial": "mientras",
+   "dur": 6.983000000000004
+  },
+  {
+   "n": 124,
+   "ini": 210.565,
+   "fin": 211.825,
+   "texto": "sígueme quieres perder grasa",
+   "especial": "perder grasa",
+   "dur": 1.6210000000000093
+  },
+  {
+   "n": 125,
+   "ini": 212.186,
+   "fin": 213.246,
+   "texto": "organizarte escena afuera.",
+   "especial": "afuera",
+   "dur": 1.9000000000000057
+  },
+  {
+   "n": 126,
+   "ini": 214.086,
+   "fin": 216.047,
+   "texto": "Y sígueme si quieres aprender",
+   "especial": "aprender",
+   "dur": 4.121999999999986
+  },
+  {
+   "n": 127,
+   "ini": 218.208,
+   "fin": 218.988,
+   "texto": "a perder grasa",
+   "especial": "perder grasa",
+   "dur": 1.1610000000000014
+  },
+  {
+   "n": 128,
+   "ini": 219.369,
+   "fin": 219.889,
+   "texto": "organizarte.",
+   "especial": "organizarte",
+   "dur": 1.5999999999999943
+  },
+  {
+   "n": 129,
+   "ini": 220.969,
+   "fin": 222.11,
+   "texto": "Y sígueme",
+   "especial": "sígueme",
+   "dur": 2.540999999999997
+  },
+  {
+   "n": 130,
+   "ini": 223.51,
+   "fin": 224.511,
+   "texto": "si quieres aprender perder grasa",
+   "especial": "perder grasa",
+   "dur": 1.3610000000000184
+  },
+  {
+   "n": 131,
+   "ini": 224.871,
+   "fin": 226.171,
+   "texto": "a tener un plan en el que puedas salir",
+   "especial": "puedas salir",
+   "dur": 1.5999999999999943
+  },
+  {
+   "n": 132,
+   "ini": 226.471,
+   "fin": 226.732,
+   "texto": "afuera.",
+   "especial": "afuera",
+   "dur": 1.061000000000007
+  },
+  {
+   "n": 133,
+   "ini": 227.532,
+   "fin": 228.212,
+   "texto": "Y sígueme si",
+   "especial": "sígueme",
+   "dur": 3.0209999999999866
+  },
+  {
+   "n": 134,
+   "ini": 230.553,
+   "fin": 230.933,
+   "texto": "perder grasa",
+   "especial": "perder grasa",
+   "dur": 0.7599999999999909
+  },
+  {
+   "n": 135,
+   "ini": 231.313,
+   "fin": 232.354,
+   "texto": "organizarte tener un plan",
+   "especial": "plan",
+   "dur": 1.8170000000000073
+  },
+  {
+   "n": 136,
+   "ini": 233.13,
+   "fin": 233.51,
+   "texto": "Y sígueme",
+   "especial": "sígueme",
+   "dur": 1.7620000000000005
+  },
+  {
+   "n": 137,
+   "ini": 234.892,
+   "fin": 235.172,
+   "texto": "sígueme",
+   "especial": "sígueme",
+   "dur": 0.8010000000000161
+  },
+  {
+   "n": 138,
+   "ini": 235.693,
+   "fin": 238.576,
+   "texto": "aprender pregrasa y organizarte tener un plan aunque tengas",
+   "especial": "tengas",
+   "dur": 3.843999999999994
+  },
+  {
+   "n": 139,
+   "ini": 239.537,
+   "fin": 239.938,
+   "texto": "Y sígueme",
+   "especial": "sígueme",
+   "dur": 0.921999999999997
+  },
+  {
+   "n": 140,
+   "ini": 240.459,
+   "fin": 241.079,
+   "texto": "aprender perder,",
+   "especial": "perder",
+   "dur": 1.3009999999999877
+  },
+  {
+   "n": 141,
+   "ini": 241.76,
+   "fin": 242.04,
+   "texto": "sígueme",
+   "especial": "sígueme",
+   "dur": 0.8610000000000184
+  },
+  {
+   "n": 142,
+   "ini": 242.621,
+   "fin": 245.544,
+   "texto": "aprender pregrasa y organizarte y tener plan con salida",
+   "especial": "salida",
+   "dur": 3.7439999999999998
+  },
+  {
+   "n": 143,
+   "ini": 246.365,
+   "fin": 247.707,
+   "texto": "Y yo me voy que llego tarde quedado",
+   "especial": "quedado",
+   "dur": 1.3419999999999845
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1CC74",
+    "#866A27",
+    "#F4F0E6",
+    "#16140D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F1747C",
+    "#86272E",
+    "#F4E6E7",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

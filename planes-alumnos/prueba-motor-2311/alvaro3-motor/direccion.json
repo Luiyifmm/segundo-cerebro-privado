@@ -1,0 +1,119 @@
+{
+ "direccion": {
+  "formato": "Contraste A/B con plato (\"comer esto o esto\") que acaba en una idea; persona hablando a cámara con los platos ya puestos por el alumno",
+  "mensaje": "La mejor dieta no es la más estricta, sino la que te apetece repetir y puedes mantener.",
+  "emocion": "Primero sentirse identificado con el cansancio de la dieta de siempre, luego alivio y ganas de probar el plato rico.",
+  "gancho": "Pregunta directa con zoom out y riser + whoosh, en el momento en que aparecen los dos platos. La elección entre los dos platos ya es el gancho visual, así que no hace falta un título fijo arriba.",
+  "quitar": "Pausas largas entre bloques (9,3–9,7; 15,7–16,1; 23,15–23,6; 32,3–32,7), el fotograma movido de 26,6 s y el silencio inicial.",
+  "reforzar": "Cuánto se aguanta la dieta típica (píldoras de semanas en rojo), lo que tiene el plato bueno (píldoras ✓ en morado), el contraste \"menos y peor\" frente a \"apetezca repetir\" con foto real de cada plato, y la frase central como motion graphic.",
+  "respirar": "16,1–19,5 (solo subtítulos y un golpe de zoom en \"absolutamente todas\") y 23,6–25,4 (subtítulos y un empujón suave)."
+ },
+ "decisiones": [
+  {
+   "t": 0.25,
+   "recurso": "zoom out de entrada + riser/whoosh (gancho)",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4, 18-11-L10"
+  },
+  {
+   "t": 0.29,
+   "recurso": "subtítulos sf_med 44/84, claves en Sequel morado; algunas en serif (mira este, odiar la dieta) y una manuscrita (repetir)",
+   "funcion": "lo que pide el alumno: palabras destacadas en morado, con otro tamaño y otra fuente",
+   "regla": "18-11-L11, 18-11-M17, nota del alumno"
+  },
+  {
+   "t": 3.67,
+   "recurso": "píldora roja \"El plato de dieta de siempre\" arriba",
+   "funcion": "identificación con el plato de dieta típico",
+   "regla": "6124-P3 (rojo = negativo)"
+  },
+  {
+   "t": 6.4,
+   "recurso": "píldoras UI 1 semana / 2 / con suerte 3 (sin subtítulos)",
+   "funcion": "convertir en algo visible cuánto dura la dieta",
+   "regla": "18-11-L6, 15-11-L5"
+  },
+  {
+   "t": 9.74,
+   "recurso": "riser bajo \"¿qué pasa?\" + reencuadre 1,06 que tapa el salto de corte",
+   "funcion": "tensión en la pregunta",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 10.84,
+   "recurso": "tarjeta con foto de pizza \"Vuelta a lo de antes\" ✕",
+   "funcion": "explicar qué es \"lo de antes\" con una imagen concreta",
+   "regla": "6124-P6, 18-11-L1"
+  },
+  {
+   "t": 12.34,
+   "recurso": "golpe de zoom en \"Ahora mira este\" + riser",
+   "funcion": "marcar el giro hacia el plato bueno",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 13.44,
+   "recurso": "píldoras ✓ morado: rico / sacia / minutos (sin subtítulos), en el mismo sitio que las rojas",
+   "funcion": "contraste con el bloque de la dieta típica",
+   "regla": "6118-P2, 18-11-L6"
+  },
+  {
+   "t": 16.12,
+   "recurso": "transición zoom + desenfoque al cambiar de bloque",
+   "funcion": "lo que pide el alumno (transición en los cambios de plano); separa el bloque del problema del de la solución",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 17.58,
+   "recurso": "golpe de zoom + hit en \"absolutamente todas\"",
+   "funcion": "reforzar la frase fuerte",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 19.82,
+   "recurso": "tarjetas A/B: plato de dieta ✕ \"Menos y peor\" frente a plato rico ✓ \"Te apetece repetir\"",
+   "funcion": "contraste, una imagen por frase",
+   "regla": "6118-P2, 6124-P6"
+  },
+  {
+   "t": 23.6,
+   "recurso": "transición en el cambio de plano (más cerrado)",
+   "funcion": "ocultar el salto y dar ritmo",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 25.46,
+   "recurso": "píldora roja \"Abandonas el día 10\" + hit",
+   "funcion": "reforzar la consecuencia",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 27.0,
+   "recurso": "stopdown + motion graphic centrado (plato rico en círculo morado, texto a dos niveles, órbita estricta ✕ / la mantienes ✓, decoración de objetos)",
+   "funcion": "la frase central del vídeo pasa a ser el centro de atención; además tapa el plano selfie, donde la cara no deja sitio para subtítulos",
+   "regla": "18-11-M5, 18-11-M3, 18-11-M4, 18-11-M16"
+  },
+  {
+   "t": 30.0,
+   "recurso": "dos píldoras rojas en y 1500 (\"Si odias lo que comes\", \"Rebote asegurado\") + hit en rebote, sin subtítulos",
+   "funcion": "reforzar el aviso sin tapar la cara, que llega a y 1380",
+   "regla": "18-11-M1, 6124-P3"
+  },
+  {
+   "t": 33.45,
+   "recurso": "CTA con foto de perfil y botón Seguir → Siguiendo ✓, en y 1300 (la cara queda arriba)",
+   "funcion": "cierre que convierte",
+   "regla": "18-11-L4"
+  },
+  {
+   "t": 0.0,
+   "recurso": "música phoenix-1901 (instrumental animado, la propuesta en la marca)",
+   "funcion": "ritmo positivo de hábitos; un solo tema, porque en 35 s la emoción no cambia de verdad",
+   "regla": "18-11-M16, 18-11-L13"
+  }
+ ],
+ "faltan_imagenes": [
+  "Gráfica o báscula subiendo para \"el rebote está asegurado\" (uso emoji 📈)",
+  "Calendario o tarjeta tipo Apple \"Día 10\" (uso emoji 📅)"
+ ]
+}

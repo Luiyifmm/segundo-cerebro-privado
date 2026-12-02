@@ -1,0 +1,47 @@
+{
+ "filas": [],
+ "paletas": [
+  {
+   "nombre": "Dorado",
+   "c": [
+    "#F1D674",
+    "#867127",
+    "#F4F1E6",
+    "#16140D"
+   ]
+  },
+  {
+   "nombre": "Verde",
+   "c": [
+    "#74F1A6",
+    "#27864D",
+    "#E6F4EC",
+    "#0D1611"
+   ]
+  },
+  {
+   "nombre": "Violeta",
+   "c": [
+    "#B274F1",
+    "#572786",
+    "#EDE6F4",
+    "#120D16"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

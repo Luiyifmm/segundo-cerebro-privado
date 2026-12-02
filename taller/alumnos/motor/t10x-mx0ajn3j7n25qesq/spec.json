@@ -1,0 +1,390 @@
+{
+ "alumno": "José Fernández Casadevall",
+ "titulo_salida": "t10x-mx0ajn3j7n25qesq",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.05,
+   19.56
+  ],
+  [
+   19.88,
+   26.05
+  ],
+  [
+   26.41,
+   33.36
+  ],
+  [
+   33.63,
+   39.38
+  ],
+  [
+   39.62,
+   42.42
+  ],
+  [
+   42.74,
+   44.68
+  ],
+  [
+   45.0,
+   46.22
+  ],
+  [
+   46.48,
+   50.7
+  ],
+  [
+   51.08,
+   53.88
+  ],
+  [
+   54.02,
+   57.44
+  ],
+  [
+   57.83,
+   58.45
+  ]
+ ],
+ "marca": {
+  "nombre": "José Fernández",
+  "inicial": "J",
+  "usuario": "@josefitcasadevall",
+  "rol": "Entrenador · fuerza y suplementación sin humo",
+  "bueno": "#E3262F",
+  "malo": "#FF453A",
+  "clave_font": "sequel"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1150,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   6.26,
+   7.3,
+   1.1
+  ],
+  [
+   24.29,
+   25.29,
+   1.1
+  ],
+  [
+   45.06,
+   46.16,
+   1.1
+  ]
+ ],
+ "transiciones": [
+  14.45,
+  45.0
+ ],
+ "frases": [
+  "Hoy te traigo el *pre-entreno,*",
+  "suplemento que *!no necesitas.*",
+  "¿Y por qué digo esto?",
+  "@4.12|Porque al final es un suplemento",
+  "que *!no te hace ganar*",
+  "*masa muscular* por sí solo.",
+  "@7.42|Entonces, ¿por qué yo tomo *pre-entreno?*",
+  "@9.06|Por el simple hecho que también",
+  "muy bien vestido a gimnasio,",
+  "para venir con esa motivación y esas ganas,",
+  "pues esto también es una ayuda.",
+  "@14.45|¿Y de qué se compone?",
+  "@15.61|Pues el primer componente",
+  "y el que más vas a notar es la *cafeína.*",
+  "Te va a dar el *foco mental...*",
+  "@19.92|y también esa *energía* para entrenar.",
+  "@21.34|Segundo es la *taurina,*",
+  "que también está relacionada con el rendimiento,",
+  "pero yo *!no lo veo tan útil* como la cafeína.",
+  "@25.39|En tercer lugar,",
+  "@26.47|tiene *citrulina malato,*",
+  "que es *mi favorito*",
+  "y es porque nos ayuda a activar el *flujo sanguíneo,*",
+  "a dar esa sensación de *bombeo* al entrenar.",
+  "@33.69|Y por último, está la *betalanina,*",
+  "que es como el más querido,",
+  "porque te da esa sensación de *picazón*",
+  "que a mucha gente le gusta, pero realmente",
+  "@39.68|es un componente más enfocado",
+  "para deportes de *alto rendimiento* y",
+  "@42.80|entrenos más largos.",
+  "@44.20|Entonces,",
+  "@45.06|¿tienes que tomar *pre-entreno?*",
+  "@46.54|Pues hazte la pregunta",
+  "de si ir *bien vestido* al gimnasio",
+  "a ti te ayuda o no.",
+  "@49.94|Es una *ayuda más,*",
+  "@51.14|pero *!no es lo más esencial*",
+  "de la cadena para ganar masa muscular.",
+  "@54.06|Y si quieres que hable más sobre estos temas,",
+  "suplementos, qué es necesario y qué no,",
+  "@57.89|*dale a seguir.*"
+ ],
+ "sin_subs": [
+  [
+   9.06,
+   14.43
+  ],
+  [
+   51.08,
+   53.88
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "tarjeta",
+   "t0": 0.76,
+   "t1": 3.9,
+   "x": 800,
+   "y": 760,
+   "lado": 340,
+   "emoji": "🥤",
+   "texto": "Pre-entreno",
+   "marca": "no",
+   "t_marca": 2.38
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 5.76,
+   "t1": 7.36,
+   "x": 260,
+   "y": 820,
+   "lado": 340,
+   "emoji": "💪",
+   "texto": "Masa muscular",
+   "marca": "no",
+   "t_marca": 6.8
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 9.21,
+   "t1": 14.43,
+   "x": 540,
+   "y": 760,
+   "lado": 380,
+   "emoji": "👕",
+   "texto_arriba": "Como ir",
+   "texto": "Bien vestido",
+   "tam": 64,
+   "circulo": true,
+   "orbita": [
+    {
+     "emoji": "🔥",
+     "texto": "Motivación",
+     "x": 230,
+     "y": 1240,
+     "lado": 210,
+     "t": 12.21
+    },
+    {
+     "emoji": "⚡",
+     "texto": "Ganas",
+     "x": 540,
+     "y": 1290,
+     "lado": 210,
+     "t": 12.89
+    },
+    {
+     "emoji": "✅",
+     "texto": "Una ayuda",
+     "x": 850,
+     "y": 1240,
+     "lado": 210,
+     "t": 14.11
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 17.74,
+   "t1": 21.3,
+   "x": 800,
+   "y": 820,
+   "lado": 340,
+   "emoji": "☕",
+   "texto": "1 · Cafeína",
+   "marca": "si",
+   "t_marca": 18.8
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 21.72,
+   "t1": 25.99,
+   "x": 240,
+   "y": 820,
+   "lado": 340,
+   "emoji": "🧪",
+   "texto": "2 · Taurina",
+   "marca": "no",
+   "t_marca": 24.0
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 26.75,
+   "t1": 33.36,
+   "x": 800,
+   "y": 820,
+   "lado": 340,
+   "emoji": "🩸",
+   "texto": "3 · Citrulina",
+   "marca": "si",
+   "t_marca": 28.53
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 34.81,
+   "t1": 43.92,
+   "x": 240,
+   "y": 820,
+   "lado": 340,
+   "emoji": "⚡",
+   "texto": "4 · Beta-alanina"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 47.0,
+   "t1": 50.7,
+   "x": 800,
+   "y": 820,
+   "lado": 340,
+   "emoji": "👕",
+   "texto": "¿Te ayuda?",
+   "marca": "si",
+   "t_marca": 49.38
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 51.08,
+   "t1": 53.88,
+   "x": 540,
+   "y": 760,
+   "lado": 380,
+   "emoji": "🥤",
+   "texto_arriba": "Una ayuda más",
+   "texto": "No es lo esencial",
+   "marca": "no",
+   "tam": 60,
+   "orbita": [
+    {
+     "img": "../_flow/v3/mancuerna.cut.png",
+     "texto": "Entreno",
+     "x": 230,
+     "y": 1240,
+     "lado": 210,
+     "t": 52.38
+    },
+    {
+     "img": "../_flow/nuevas/plato-dieta.cut.png",
+     "texto": "Dieta",
+     "x": 540,
+     "y": 1290,
+     "lado": 210,
+     "t": 52.58
+    },
+    {
+     "emoji": "😴",
+     "texto": "Descanso",
+     "x": 850,
+     "y": 1240,
+     "lado": 210,
+     "t": 52.8
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "t0": 55.8,
+   "t_clic": 58.11,
+   "y": 250,
+   "boton": "Seguir",
+   "boton_hecho": "Siguiendo ✓"
+  }
+ ],
+ "mg_esquinas": [
+  {
+   "img": "../_flow/v3/mancuerna.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/v3/kettlebell.cut.png",
+   "pos": "id"
+  }
+ ],
+ "mg_deco": "objetos",
+ "musica": "connor-price-haviah-mighty-koren-trendsetter-instr.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  51.08
+ ],
+ "eventos_extra": [
+  {
+   "t": 0.02,
+   "type": "sub_drop"
+  },
+  {
+   "t": 2.38,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 2.5,
+   "type": "riser",
+   "len": 0.4
+  },
+  {
+   "t": 7.45,
+   "type": "riser",
+   "len": 0.45
+  },
+  {
+   "t": 9.21,
+   "type": "magic"
+  },
+  {
+   "t": 13.95,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 43.75,
+   "type": "riser",
+   "len": 0.45
+  },
+  {
+   "t": 51.14,
+   "type": "hit"
+  },
+  {
+   "t": 57.89,
+   "type": "riser",
+   "len": 0.4
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx0ajn3j7n25qesq"
+}

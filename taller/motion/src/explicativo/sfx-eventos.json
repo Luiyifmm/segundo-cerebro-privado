@@ -1,0 +1,11 @@
+[{"t":0.20,"type":"whoosh","len":0.6,"g":0.6},{"t":1.0,"type":"pop","g":0.6},
+ {"t":2.06,"type":"whoosh","len":0.4,"g":0.5},{"t":2.55,"type":"thump","g":0.7},
+ {"t":4.36,"type":"whoosh","len":0.6,"g":0.6},{"t":4.9,"type":"tick","g":0.6},
+ {"t":6.84,"type":"whoosh","len":0.4,"g":0.5},{"t":7.5,"type":"hit","g":0.7},
+ {"t":9.37,"type":"whoosh","len":0.4,"g":0.5},{"t":9.6,"type":"hit","g":1.0},
+ {"t":12.06,"type":"whoosh","len":0.5,"g":0.6},{"t":12.4,"type":"thump","g":0.6},
+ {"t":13.68,"type":"whoosh","len":0.5,"g":0.5},
+ {"t":16.12,"type":"hit","g":1.0},
+ {"t":18.30,"type":"whoosh","len":0.5,"g":0.5},{"t":19.55,"type":"thump","g":0.8},
+ {"t":20.36,"type":"whoosh","len":0.6,"g":0.4},
+ {"t":23.40,"type":"whoosh","len":0.6,"g":0.6},{"t":24.0,"type":"chime","g":0.7}]

@@ -1,0 +1,320 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.346,
+   "fin": 2.227,
+   "texto": "20 cosas que roban la energía después de los",
+   "especial": "después",
+   "dur": 1.9209999999999998
+  },
+  {
+   "n": 2,
+   "ini": 2.267,
+   "fin": 3.068,
+   "texto": "40.",
+   "especial": "40",
+   "dur": 0.9210000000000003
+  },
+  {
+   "n": 3,
+   "ini": 3.188,
+   "fin": 3.908,
+   "texto": "Cuántas haces tú?",
+   "especial": "Cuántas haces",
+   "dur": 0.8799999999999994
+  },
+  {
+   "n": 4,
+   "ini": 4.068,
+   "fin": 5.569,
+   "texto": "Dormir con el móvil en la mesilla.",
+   "especial": "mesilla",
+   "dur": 1.681
+  },
+  {
+   "n": 5,
+   "ini": 5.749,
+   "fin": 5.929,
+   "texto": "Mirar",
+   "especial": "Mirar",
+   "dur": 0.681
+  },
+  {
+   "n": 6,
+   "ini": 6.43,
+   "fin": 7.811,
+   "texto": "en la cama antes de dormir.",
+   "especial": "dormir",
+   "dur": 1.5410000000000004
+  },
+  {
+   "n": 7,
+   "ini": 7.971,
+   "fin": 8.811,
+   "texto": "Dormir menos",
+   "especial": "Dormir menos",
+   "dur": 1.2599999999999998
+  },
+  {
+   "n": 8,
+   "ini": 9.231,
+   "fin": 10.512,
+   "texto": "7 casi todos los días.",
+   "especial": "días",
+   "dur": 1.5009999999999994
+  },
+  {
+   "n": 9,
+   "ini": 10.732,
+   "fin": 13.414,
+   "texto": "Saltarte comidas llegar la siguiente con un hambre feroz.",
+   "especial": "hambre feroz",
+   "dur": 3.110000000000001
+  },
+  {
+   "n": 10,
+   "ini": 13.842,
+   "fin": 15.944,
+   "texto": "beber agua solo cuando acuerdas pasar",
+   "especial": "acuerdas pasar",
+   "dur": 2.522999999999998
+  },
+  {
+   "n": 11,
+   "ini": 16.365,
+   "fin": 17.185,
+   "texto": "horas sentada",
+   "especial": "sentada",
+   "dur": 1.181000000000001
+  },
+  {
+   "n": 12,
+   "ini": 17.546,
+   "fin": 19.928,
+   "texto": "sin levantarte el café de las de la tarde",
+   "especial": "tarde",
+   "dur": 2.6419999999999995
+  },
+  {
+   "n": 13,
+   "ini": 20.188,
+   "fin": 22.49,
+   "texto": "comer de pie mientras haces otra cosa casi nada",
+   "especial": "casi nada",
+   "dur": 2.3420000000000023
+  },
+  {
+   "n": 14,
+   "ini": 22.53,
+   "fin": 24.733,
+   "texto": "de proteína en el día picar algo dulce a",
+   "especial": "algo dulce",
+   "dur": 2.222999999999999
+  },
+  {
+   "n": 15,
+   "ini": 24.753,
+   "fin": 26.674,
+   "texto": "media tarde para aguantar cenar tarde",
+   "especial": "cenar tarde",
+   "dur": 2.3019999999999996
+  },
+  {
+   "n": 16,
+   "ini": 27.055,
+   "fin": 30.158,
+   "texto": "pesado la cópita de entre semana para desconectar no",
+   "especial": "desconectar",
+   "dur": 3.1630000000000003
+  },
+  {
+   "n": 17,
+   "ini": 30.218,
+   "fin": 32.22,
+   "texto": "ver la luz del día por la mañana no",
+   "especial": "mañana",
+   "dur": 2.041999999999998
+  },
+  {
+   "n": 18,
+   "ini": 32.26,
+   "fin": 32.981,
+   "texto": "entrenar nunca",
+   "especial": "entrenar nunca",
+   "dur": 1.1410000000000053
+  },
+  {
+   "n": 19,
+   "ini": 33.401,
+   "fin": 36.003,
+   "texto": "fuerza vivir con prisa todo el día no parar",
+   "especial": "parar",
+   "dur": 2.641999999999996
+  },
+  {
+   "n": 20,
+   "ini": 36.043,
+   "fin": 38.466,
+   "texto": "ni cinco minutos para respirar decir que sí",
+   "especial": "respirar decir",
+   "dur": 2.939
+  },
+  {
+   "n": 21,
+   "ini": 38.982,
+   "fin": 39.302,
+   "texto": "A todo.",
+   "especial": "todo",
+   "dur": 0.5
+  },
+  {
+   "n": 22,
+   "ini": 39.482,
+   "fin": 41.703,
+   "texto": "Llevar en la cabeza lista pendientes de toda la",
+   "especial": "toda",
+   "dur": 2.280999999999999
+  },
+  {
+   "n": 23,
+   "ini": 41.763,
+   "fin": 42.003,
+   "texto": "casa.",
+   "especial": "casa",
+   "dur": 0.46000000000000085
+  },
+  {
+   "n": 24,
+   "ini": 42.223,
+   "fin": 43.964,
+   "texto": "No tener 10 minutos al día para ti.",
+   "especial": "día",
+   "dur": 1.9209999999999994
+  },
+  {
+   "n": 25,
+   "ini": 44.144,
+   "fin": 45.365,
+   "texto": "Y la que más energía te roba,",
+   "especial": "roba",
+   "dur": 1.4609999999999985
+  },
+  {
+   "n": 26,
+   "ini": 45.605,
+   "fin": 46.505,
+   "texto": "estar pendiente de todo",
+   "especial": "todo",
+   "dur": 1.3000000000000043
+  },
+  {
+   "n": 27,
+   "ini": 46.905,
+   "fin": 47.306,
+   "texto": "de todos.",
+   "especial": "todos",
+   "dur": 0.6009999999999991
+  },
+  {
+   "n": 28,
+   "ini": 47.506,
+   "fin": 48.026,
+   "texto": "Menos de ti.",
+   "especial": "Menos",
+   "dur": 0.8599999999999994
+  },
+  {
+   "n": 29,
+   "ini": 48.366,
+   "fin": 50.147,
+   "texto": "Así que déjame decirte que la energía no solo",
+   "especial": "solo",
+   "dur": 1.820999999999998
+  },
+  {
+   "n": 30,
+   "ini": 50.187,
+   "fin": 50.927,
+   "texto": "se pierde por la edad.",
+   "especial": "edad",
+   "dur": 0.980000000000004
+  },
+  {
+   "n": 31,
+   "ini": 51.167,
+   "fin": 53.628,
+   "texto": "Se pierden por los hábitos pequeños suman cada día.",
+   "especial": "cada día",
+   "dur": 2.7209999999999965
+  },
+  {
+   "n": 32,
+   "ini": 53.888,
+   "fin": 55.249,
+   "texto": "Y casi todos se pueden cambiar.",
+   "especial": "cambiar",
+   "dur": 1.3810000000000002
+  },
+  {
+   "n": 33,
+   "ini": 55.269,
+   "fin": 56.189,
+   "texto": "¿Cuál me he dejado?",
+   "especial": "dejado",
+   "dur": 1.0799999999999983
+  },
+  {
+   "n": 34,
+   "ini": 56.349,
+   "fin": 57.67,
+   "texto": "Te leo en comentarios.",
+   "especial": "comentarios",
+   "dur": 1.321000000000005
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1C874",
+    "#866727",
+    "#F4F0E6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#74A7F1",
+    "#274E86",
+    "#E6ECF4",
+    "#0D1116"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F1747B",
+    "#86272C",
+    "#F4E6E7",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

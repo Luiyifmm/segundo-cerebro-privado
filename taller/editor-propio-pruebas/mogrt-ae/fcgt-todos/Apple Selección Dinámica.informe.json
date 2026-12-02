@@ -1,0 +1,25 @@
+{
+ "mogrt": "Apple Selección Dinámica",
+ "convertido": [
+  "«Dinámica»: entrada/salida → opacidad con retención",
+  "animador «Cursor Blink» (opacity)",
+  "capa de texto «Dinámica» (SF Pro Display Bold)",
+  "«Selección»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (opacity, tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «Selección» (SF Pro Display Bold)",
+  "animador «Animator 1» (position, opacity)",
+  "capa de texto «apple» (Tempting Regular)"
+ ],
+ "no_convertido": [
+  "«Dinámica»: desenfoque de movimiento no soportado",
+  "expresión en animador «Cursor Blink» › Opacidad: sin hornear",
+  "selector de expresión «Expression Selector 1»: patrón no reconocido",
+  "«Selección»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "capa shape «Selection Shape» no soportada",
+  "«apple»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

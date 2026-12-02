@@ -1,0 +1,132 @@
+{
+ "direccion": {
+  "formato": "Lista de 3 consejos a cámara (talking head con los pasos numerados), con gancho de contraste y CTA con remate de humor",
+  "mensaje": "Puedes salir a cenar y perder grasa si organizas el día de la cena, la mesa y el día siguiente: una cena no engorda, engorda el «ya la he liado» de después.",
+  "emocion": "Alivio («no tengo que renunciar a mi vida social») y control («tengo un plan»), con una sonrisa final.",
+  "gancho": "La toma de 16,47 s («Puedes salir a cenar y perder grasa, pero no cuatro veces por semana sin ningún plan»). Es la toma más limpia y empieza en la primera palabra. Entra con un zoom out y sonido. Sobre la cabeza aparecen dos tarjetas reales (plato / balanza) que plantean el contraste. «No cuatro veces por semana sin ningún plan» va en rojo con un golpe de zoom. Funciona porque rompe la creencia de que salir a cenar arruina la dieta y deja abierta la pregunta del plan.",
+  "quitar": "Todas las tomas falsas y los arranques repetidos («Estas tres cosas…» ×14, «Primero…» ×4, «Segundo, segundo», «No tienes que elegir…» ×8, «Y sígueme…» ×6). Quito también las tres salidas de plano (22,5 s, 105–107 s, 161–162 s), el bloque de 207–234 s sin voz y la duplicación «quédate/míralo hasta el final» (me quedo con una sola). Me quedo con las variantes más completas: «pides el doble y te comes el pan antes de que llegue a la mesa», «te tomas una y la disfrutas», «ya la he liado, qué más da, que viene después y te pones a comer» y «una puta cena para que sea solo eso, una cena». Duración ≈ 54 s.",
+  "reforzar": "Los 3 pasos con su rótulo numerado y una transición en cada cambio de bloque. Las cosas que nombra, con tarjetas de imagen real detrás de él y sobre la cabeza: plato, balanza, pollo, brócoli, tarta, vino, mancuerna. Motion graphic con órbita para «estas tres cosas». Calendario semanal para la idea central «engorda el total, no una cena». Zoom al remate «me voy, que llego tarde y he quedado para salir a cenar».",
+  "respirar": "Hay silencio de música (stopdown) justo antes de «Una cena no te hace engordar» (150,2 s) y un grave en «el total». Tras «No es todo o nada» va un impacto y luego un plano limpio sin gráficos (104,2–105 s). En «Sigues tu rutina normal, como si nada» solo queda una tarjeta tranquila."
+ },
+ "decisiones": [
+  {
+   "t": 16.45,
+   "recurso": "Zoom out de entrada con sonido (gancho)",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 16.97,
+   "recurso": "Tarjetas detrás: plato (cenar fuera) y balanza (perder grasa)",
+   "funcion": "explicar el contraste del gancho con imágenes reales",
+   "regla": "6124-P6 / 6118-P2"
+  },
+  {
+   "t": 19.13,
+   "recurso": "Golpe de zoom 1.12 + clave roja «no cuatro veces por semana sin ningún plan»",
+   "funcion": "contrastar: el problema no es cenar, es no tener plan",
+   "regla": "6124-P3 (color con sentido)"
+  },
+  {
+   "t": 43.74,
+   "recurso": "Motion graphic: tarjeta suelta con órbita (pizza, plato, tarta), deco «objetos» con vino y balanza",
+   "funcion": "anunciar la estructura de 3 y abrir la intriga",
+   "regla": "18-11-M4 / 18-11-M3"
+  },
+  {
+   "t": 74.41,
+   "recurso": "Rótulo «1 · El día de la cena / NO TE SALTES COMIDAS» + transición",
+   "funcion": "marcar el bloque y que la lista se siga",
+   "regla": "18-11-L10 (rótulo de bloque, no gancho)"
+  },
+  {
+   "t": 77.59,
+   "recurso": "Golpe de zoom en «muerta de hambre» + tarjetas en rojo «El doble» y «El pan»",
+   "funcion": "identificación: la escena que todos conocemos",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 83.77,
+   "recurso": "Tarjetas pollo y brócoli con ✓ morado",
+   "funcion": "explicar qué comer: es la parte correcta",
+   "regla": "6124-P3 / 6124-P6"
+  },
+  {
+   "t": 91.0,
+   "recurso": "Rótulo «2 · En la mesa / ELIGE» + transición",
+   "funcion": "marcar el bloque",
+   "regla": "18-11-L10"
+  },
+  {
+   "t": 93.24,
+   "recurso": "Tarjetas tarta (compartir) y vino (una copa) con ✓",
+   "funcion": "explicar con el objeto literal de cada frase",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 104.21,
+   "recurso": "Zoom 1.15 + impacto en «No es todo o nada»",
+   "funcion": "reforzar la frase fuerte",
+   "regla": "15-11-L3 + 18-11-L12"
+  },
+  {
+   "t": 121.64,
+   "recurso": "Riser corto + rótulo «3 · El que más cambia / EL DÍA SIGUIENTE» + transición",
+   "funcion": "cambio de bloque y subir la expectativa del último punto",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 125.4,
+   "recurso": "Tarjetas en rojo (mancuerna «Machacarte en el gym», plato de dieta «Castigarte sin comer») y después ✓ «Rutina normal»",
+   "funcion": "contrastar lo que no hay que hacer con lo correcto",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 150.2,
+   "recurso": "Stopdown de música + zoom en «Una cena no te hace engordar»",
+   "funcion": "emocionar: silencio antes de la revelación",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 151.63,
+   "recurso": "Calendario semanal: lunes-jueves normal, viernes la cena (✓), sábado y domingo el atracón (✕); grave en «total»",
+   "funcion": "explicar la idea abstracta «engorda el total» con un objeto visual",
+   "regla": "15-11-L5 (tarjetas tipo interfaz)"
+  },
+  {
+   "t": 192.71,
+   "recurso": "Tarjetas «Vida social» (vino) y «Tu cuerpo» (mancuerna), las dos con ✓",
+   "funcion": "explicar que no hay que elegir: las dos caben",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 195.19,
+   "recurso": "Golpe de zoom en «una puta cena» y clave final en manuscrita «una cena»",
+   "funcion": "emocionar y cerrar la idea con su propia voz",
+   "regla": "18-11-M17"
+  },
+  {
+   "t": 241.64,
+   "recurso": "CTA con foto de perfil real y botón «Seguir» → «Siguiendo ✓»",
+   "funcion": "conectar / convertir",
+   "regla": "18-11-L4"
+  },
+  {
+   "t": 246.9,
+   "recurso": "Zoom 1.18 al remate «me voy, que llego tarde…»",
+   "funcion": "remate de humor que deja buen sabor y empuja a ver otra vez",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 16.45,
+   "recurso": "Música phoenix-1901 (instrumental) en todo el vídeo",
+   "funcion": "ritmo ligero y desenfadado, con un solo tono de principio a fin; el alumno pidió una música que cuadre",
+   "regla": "18-11-L13 + M14 / nota del alumno"
+  }
+ ],
+ "faltan_imagenes": [
+  "Pan de mesa / cesta de pan (uso el emoji 🥖)",
+  "Hamburguesa y donut para el atracón del finde en el calendario (uso emoji)",
+  "Copa compartida / grupo cenando (b-roll de cena con amigos para el gancho: no existe; uso tarjetas)"
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "alumno": "Alba Galisteo del Pino",
+ "video_id": "mx2ard1e7505ax51",
+ "titulo_salida": "t10x-mx2ard1e7505ax51",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.2,
+   3.4
+  ],
+  [
+   5.4,
+   7.6
+  ],
+  [
+   9.55,
+   11.85
+  ],
+  [
+   13.4,
+   15.1
+  ],
+  [
+   16.65,
+   17.5
+  ],
+  [
+   18.9,
+   19.6
+  ],
+  [
+   21.1,
+   22.0
+  ],
+  [
+   23.15,
+   25.9
+  ],
+  [
+   29.9,
+   36.45
+  ],
+  [
+   40.0,
+   41.75
+  ],
+  [
+   43.65,
+   54.15
+  ]
+ ],
+ "marca": {
+  "nombre": "Alba Galisteo",
+  "inicial": "A",
+  "usuario": "@albii_23",
+  "rol": "Entrenadora · comer bien sin ser perfecta",
+  "bueno": "#34C759",
+  "malo": "#FF453A",
+  "clave_font": "sequel"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1300,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   14.27,
+   14.95,
+   1.1
+  ],
+  [
+   40.1,
+   40.9,
+   1.12
+  ],
+  [
+   43.7,
+   44.5,
+   1.12
+  ],
+  [
+   45.34,
+   50.5,
+   1.06
+  ]
+ ],
+ "transiciones": [
+  29.9,
+  45.32
+ ],
+ "frases": [
+  "@0.26|Esta semana sí,",
+  "*ensalada,* gimnasio",
+  "y dormir a las *10.*",
+  "@5.50|Tía, son las *!9 y media.*",
+  "@6.66|*!Pizza.*",
+  "@9.66|¿*!Pizza?*",
+  "Sí, llevamos *dos días perfectos.*",
+  "@13.53|Pues por eso *me lo merezco.*",
+  "@16.81|*Ensalada.*",
+  "@19.03|*!Pizza.*",
+  "@21.25|*Ensalada.*",
+  "@23.29|*!Pizza.*",
+  "@30.25|Ni para ti *ni para mí.*",
+  "@31.57|Huevos, verdura del congelador",
+  "y una tostada.",
+  "*10 minutos* y cenada.",
+  "@40.08|*Vale.*",
+  "@43.68|*Vale.*",
+  "@45.34|No tienes que elegir",
+  "entre ser *perfecta*",
+  "o *!tirarlo todo.*",
+  "Casi siempre hay una *opción en medio*",
+  "que te cabe en *10 minutos.*",
+  "@50.59|¿Cuál eres *hoy?*",
+  "@51.67|¿La del *~miércoles*",
+  "o la del *lunes?*",
+  "@53.27|Dímelo en *comentarios.*"
+ ],
+ "sin_subs": [
+  [
+   6.6,
+   7.6
+  ],
+  [
+   16.65,
+   17.5
+  ],
+  [
+   18.9,
+   19.6
+  ],
+  [
+   21.1,
+   22.0
+  ],
+  [
+   23.15,
+   24.0
+  ],
+  [
+   31.55,
+   36.45
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 0.2,
+   "t1": 7.6,
+   "y": 250,
+   "linea1": "LA ALBA DEL LUNES vs.",
+   "linea2": "LA ALBA DEL MIÉRCOLES",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 6.66,
+   "t1": 7.6,
+   "x": 800,
+   "y": 470,
+   "lado": 340,
+   "texto": "Pizza",
+   "img": "../_flow/nuevas/pizza.cut.png",
+   "marca": "no"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 16.75,
+   "t1": 17.5,
+   "x": 800,
+   "y": 1050,
+   "lado": 340,
+   "texto": "Ensalada",
+   "img": "../_flow/nuevas/plato-dieta.cut.png",
+   "marca": "si"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 18.98,
+   "t1": 19.6,
+   "x": 800,
+   "y": 470,
+   "lado": 340,
+   "texto": "Pizza",
+   "img": "../_flow/nuevas/pizza.cut.png",
+   "marca": "no"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 21.2,
+   "t1": 22.0,
+   "x": 800,
+   "y": 1050,
+   "lado": 340,
+   "texto": "Ensalada",
+   "img": "../_flow/nuevas/plato-dieta.cut.png",
+   "marca": "si"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 23.25,
+   "t1": 24.4,
+   "x": 800,
+   "y": 470,
+   "lado": 340,
+   "texto": "Pizza",
+   "img": "../_flow/nuevas/pizza.cut.png",
+   "marca": "no"
+  },
+  {
+   "tipo": "pill",
+   "t0": 29.95,
+   "t1": 31.5,
+   "y": 420,
+   "emoji": "🍳",
+   "texto": "LA ALBA DE EN MEDIO",
+   "col": "bueno"
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "circulo": true,
+   "t0": 31.55,
+   "t1": 36.45,
+   "x": 540,
+   "y": 780,
+   "lado": 380,
+   "emoji": "⏱️",
+   "texto_arriba": "Ni ensalada ni pizza",
+   "texto": "Cena en 10 minutos",
+   "tam": 58,
+   "orbita": [
+    {
+     "img": "../_flow/nuevas/huevos.cut.png",
+     "texto": "Huevos",
+     "x": 220,
+     "y": 1260,
+     "lado": 210,
+     "t": 31.6
+    },
+    {
+     "img": "../_flow/nuevas/brocoli.cut.png",
+     "texto": "Verdura congelada",
+     "x": 540,
+     "y": 1300,
+     "lado": 210,
+     "t": 31.92
+    },
+    {
+     "emoji": "🍞",
+     "texto": "Tostada",
+     "x": 860,
+     "y": 1260,
+     "lado": 210,
+     "t": 33.9
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 46.46,
+   "t1": 48.3,
+   "x": 200,
+   "y": 415,
+   "lado": 340,
+   "texto": "Perfecta",
+   "img": "../_flow/nuevas/plato-dieta.cut.png",
+   "marca": "si"
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 46.98,
+   "t1": 48.3,
+   "x": 800,
+   "y": 415,
+   "lado": 340,
+   "texto": "Tirarlo todo",
+   "img": "../_flow/nuevas/pizza.cut.png",
+   "marca": "no"
+  },
+  {
+   "tipo": "pill",
+   "t0": 48.38,
+   "t1": 50.55,
+   "y": 420,
+   "emoji": "⏱️",
+   "texto": "Una opción en medio · 10 min",
+   "col": "bueno"
+  },
+  {
+   "tipo": "cta",
+   "t0": 51.67,
+   "t_clic": 53.6,
+   "y": 250,
+   "boton": "Comentar",
+   "boton_hecho": "Comentado ✓"
+  }
+ ],
+ "mg_esquinas": [
+  {
+   "img": "../_flow/nuevas/pizza.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/nuevas/plato-dieta.cut.png",
+   "pos": "id"
+  }
+ ],
+ "mg_deco": "objetos",
+ "musica": "young-folks-instrumentals.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  29.9
+ ],
+ "eventos_extra": [
+  {
+   "t": 0.05,
+   "type": "riser",
+   "len": 1.2
+  },
+  {
+   "t": 29.95,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 31.57,
+   "type": "magic"
+  },
+  {
+   "t": 34.55,
+   "type": "hit"
+  },
+  {
+   "t": 46.98,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 50.2,
+   "type": "riser",
+   "len": 0.5
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx2ard1e7505ax51"
+}

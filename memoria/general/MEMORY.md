@@ -1,8 +1,9 @@
+- **Otra memoria (sesiones abiertas en ~/EDICION):** índice en `~/.claude/projects/-Users-luiyi-EDICION/memory/MEMORY.md` (formato, subtítulos, alumnos, panel, repo del segundo cerebro). Las reglas vigentes están en la bóveda, no en la memoria.
 - [Communication style](communication-style.md) — Spanish, direct, short bullets: comunicado / necesito / pendiente
-- [Skills y proyecto del estudio](organizacion-skills-y-proyecto.md) — 5 skills cortas + ~/Videos-Remotion/CLAUDE.md; cargar la skill antes que la memoria larga
+- [Skills y proyecto del estudio](organizacion-skills-y-proyecto.md) — ~40 skills, puerta editor-maestro / video-animado; cargar la skill antes que la memoria larga
 - [Video tooling setup](video-tooling-setup.md) — paths and commands for Remotion, After Effects and Premiere connector
 - [User: video editor](user-video-editor.md) — pro Premiere editor, wants free motion graphics tooling
-- [Clients and workload](clientes-y-carga-de-trabajo.md) — Amin is the only active client (Eric/Natalia archived 06-11); goal: cut 4–6 h per reel
+- [Clients and workload](clientes-y-carga-de-trabajo.md) — Amin + alumnos Trainer10x activos, Víctor Hugo prospecto, Eric/Natalia archivados; goal: cut 4–6 h per reel
 - [Notion: Estudio de Edición](notion-estudio-de-edicion.md) — hub page Claude maintains; link, sub-pages and how it is written
 - [Target style: S Project](estilo-objetivo-sproject.md) — elegant minimalist reel style the user wants; recipe + local references
 - [How to deliver edits](como-editar-para-el-usuario.md) — trials free-form; from-scratch edits fully editable in Premiere; Amin = SF Pro + second font
@@ -20,3 +21,6 @@
 - [Who edits what](reparto-de-trabajo-por-cliente.md) — Amin: markers or full edit depending on the project
 - [Amin system + worker](sistema-amin-trabajador.md) — since 30-10 I edit Amin panels via worker; repos, PRs, rules, pending creds
 - [System phases (06-11 → 07-11)](arquitectura-sistema-fases.md) — phases 1–5 done; WhisperX default; P3/P4 pending variants; raws moved to Drive 07-11
+- [Editor propio](editor-propio.md) — XTrainer Editor (fork FilmCraft) + XTrainer Effects (fork EffectCraft); sincronizar al segundo cerebro al cerrar
+- [No robar el foco](no-robar-foco-con-pulsaciones.md) — nada de bucles de teclas automáticas; preguntar cómo desatascar una app
+- [Vídeos animados sin rodaje](explicativo-linea-virales-ia.md) — estilo 12 probado, 13/14 documentados, skill video-animado

@@ -1,0 +1,289 @@
+{
+ "alumno": "Jorge Robledo",
+ "video_id": "mwwm6b26mz8nq6dx",
+ "titulo_salida": "t10x-mwwm6b26mz8nq6dx",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   0.45,
+   3.05
+  ],
+  [
+   3.3,
+   16.55
+  ],
+  [
+   17.45,
+   18.45
+  ],
+  [
+   19.5,
+   36.1
+  ],
+  [
+   36.5,
+   38.1
+  ]
+ ],
+ "marca": {
+  "nombre": "Jorge Robledo",
+  "inicial": "J",
+  "usuario": "@robledojorge8",
+  "rol": "Entrenador · nutrición sin rodeos",
+  "bueno": "#FFD60A",
+  "malo": "#FF4D4D",
+  "clave_font": "sequel",
+  "foto": "../_perfiles/robledojorge8.jpg"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1200,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   2.57,
+   3.02,
+   1.1
+  ],
+  [
+   3.3,
+   4.4,
+   1.08
+  ],
+  [
+   21.97,
+   22.6,
+   1.08
+  ],
+  [
+   31.54,
+   32.2,
+   1.15
+  ],
+  [
+   36.5,
+   38.1,
+   1.06
+  ]
+ ],
+ "transiciones": [
+  12.7,
+  20.45,
+  32.4
+ ],
+ "frases": [
+  "Si comes mucho *frutos secos,*",
+  "igual tienes *!un problema* y",
+  "@3.37|todavía *!no lo sabes.*",
+  "El gasto total *energético promedio*",
+  "de hombres en España",
+  "es de unas *2.500 calorías*",
+  "y en mujeres de unas *2.000*",
+  "y esto en personas",
+  "*ligeramente activas.*",
+  "Para que te hagas una idea,",
+  "esto son unas *!700 calorías*",
+  "en frutos secos",
+  "@17.51|y es que te las comes",
+  "@19.59|*!como pipas.*",
+  "Y no deja de ser",
+  "un alimento *sano,*",
+  "el *!problema* está en que",
+  "ya viene preparado,",
+  "es muy fácil,",
+  "es muy cómodo,",
+  "es muy rápido de consumir",
+  "y además no sacia.",
+  "Y te comes un paquetito",
+  "de *!200 gramos*",
+  "en *!5 minutos*",
+  "y te has metido",
+  "*!1400 calorías.*",
+  "Este es *!el problema.*",
+  "@32.60|*Comparte este vídeo*",
+  "con esa persona",
+  "que come muchos *frutos secos*",
+  "y realmente",
+  "@36.58|no sabe bien *qué está haciendo.*"
+ ],
+ "sin_subs": [
+  [
+   7.4,
+   11.6
+  ],
+  [
+   22.69,
+   26.3
+  ],
+  [
+   29.55,
+   31.45
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 7.4,
+   "t1": 11.6,
+   "x": 540,
+   "y": 760,
+   "lado": 360,
+   "emoji": "🔥",
+   "texto": "Gasto diario",
+   "texto_arriba": "Promedio en España",
+   "tam": 58,
+   "orbita": [
+    {
+     "emoji": "🧔",
+     "texto": "Hombres 2.500 kcal",
+     "x": 290,
+     "y": 1250,
+     "lado": 230,
+     "t": 8.24
+    },
+    {
+     "emoji": "👩",
+     "texto": "Mujeres 2.000 kcal",
+     "x": 790,
+     "y": 1250,
+     "lado": 230,
+     "t": 10.3
+    }
+   ]
+  },
+  {
+   "tipo": "pill",
+   "t0": 14.2,
+   "t1": 16.55,
+   "y": 380,
+   "emoji": "🔥",
+   "texto": "700 kcal",
+   "col": "malo"
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "t0": 19.59,
+   "t1": 20.42,
+   "x": 760,
+   "y": 520,
+   "lado": 260,
+   "emoji": "🌻",
+   "texto": "Como pipas"
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t0": 22.83,
+   "t1": 26.3,
+   "y": 1105,
+   "tam": 44,
+   "items": [
+    {
+     "t": 22.83,
+     "texto": "Ya viene preparado",
+     "marca": "no"
+    },
+    {
+     "t": 23.55,
+     "texto": "Fácil y cómodo",
+     "marca": "no"
+    },
+    {
+     "t": 24.63,
+     "texto": "Rápido de consumir",
+     "marca": "no"
+    },
+    {
+     "t": 25.61,
+     "texto": "No sacia",
+     "marca": "no"
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "circulo": true,
+   "t0": 29.6,
+   "t1": 31.45,
+   "x": 540,
+   "y": 820,
+   "lado": 380,
+   "emoji": "🔥",
+   "texto": "1400 kcal",
+   "texto_arriba": "200 g en 5 minutos",
+   "tam": 84
+  },
+  {
+   "tipo": "cta",
+   "t0": 32.6,
+   "t_clic": 33.66,
+   "y": 250,
+   "boton": "Compartir",
+   "boton_hecho": "Enviado ✓"
+  }
+ ],
+ "mg_deco": "objetos",
+ "mg_esquinas": [
+  {
+   "img": "../_flow/v3/balanza.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/nuevas/plato-rico.cut.png",
+   "pos": "id"
+  }
+ ],
+ "musica": "connor-price-haviah-mighty-koren-trendsetter-instr.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  29.55
+ ],
+ "eventos_extra": [
+  {
+   "t": 7.0,
+   "type": "riser",
+   "len": 0.45
+  },
+  {
+   "t": 21.55,
+   "type": "riser",
+   "len": 0.4
+  },
+  {
+   "t": 28.7,
+   "type": "riser",
+   "len": 0.85
+  },
+  {
+   "t": 29.6,
+   "type": "hit"
+  },
+  {
+   "t": 32.25,
+   "type": "riser",
+   "len": 0.35
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mwwm6b26mz8nq6dx"
+}

@@ -1,0 +1,35 @@
+{
+ "nombre": "7337",
+ "salida": "/tmp/lista-acumulada-ejemplo",
+ "lienzo": [2160, 3840],
+ "fuente": "/Users/luiyi/Library/Fonts/NyghtSerif-BoldItalic.otf",
+ "tamano": 60,
+ "color_numero": [255, 212, 0],
+ "color_texto": [255, 255, 255],
+ "numero": "{n} ",
+ "sombra": {"desplaza": 4, "desenfoque": 8, "opacidad": 230},
+ "y0": 1690,
+ "paso": 118,
+ "columnas": [{"x": 40, "filas": 6, "limite": 1500}, {"x": 1560, "filas": 6}],
+ "items": [
+  {"texto": "Ponte en forma", "t": 1.77},
+  {"texto": "No porno", "t": 2.56},
+  {"texto": "Cero móvil", "t": 3.29},
+  {"texto": "Un mentor", "t": 4.53},
+  {"texto": "No historias", "t": 6.40},
+  {"texto": "Calla tus metas", "t": 8.12},
+  {"texto": "Sal del grupo", "t": 9.45},
+  {"texto": "Di NO al 99%", "t": 10.85},
+  {"texto": "Aprende a vender", "t": 12.78},
+  {"texto": "Cobra más caro", "t": 13.37},
+  {"texto": "Acostúmbrate", "t": 17.02},
+  {"texto": "Hazlo con miedo", "t": 17.78}
+ ],
+ "fin": 23.69,
+ "premiere": {
+  "secuencia": "<nombre de la secuencia>",
+  "pista": 5,
+  "bandeja": "7337 LISTA capas",
+  "guardia": {"proyecto": "<proyecto.prproj>", "secuencia": "<nombre de la secuencia>"}
+ }
+}

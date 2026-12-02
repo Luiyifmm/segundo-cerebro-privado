@@ -1,0 +1,5 @@
+2026-12-02 11:50:37 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/job-235502540c/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 36, "sin_tiempo": 0, "texto": "que la tripa de las ocho de la mañana no esté igual que la de las seis de la tarde, es normal, no eres la única. Etiqueta a tu amiga de la barliga de las seis.", "s_carga": 1.2, "s_transcripcion": 54.8, "s_alineado": 1.4, "s_total": 57.4}
+ERROR: casi no hay voz en el audio
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/job-235502540c/prep/_trans/bruto.verificada.json (código 2: 0 = coherente, 1 = NO corresponde a este audio)

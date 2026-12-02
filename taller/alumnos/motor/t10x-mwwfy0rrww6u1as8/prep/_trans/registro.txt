@@ -1,0 +1,8 @@
+2026-12-01 18:50:45 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwfy0rrww6u1as8/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 43, "sin_tiempo": 0, "texto": "Vale. Lunes, nada de pan. Vale. Vua, como me voy a poner. Vua. Martes, nada de chocolate. Vale. No. Mircoles, nada de salir a cenar fuera con amigos. Les digo que no. Eso es. Jueves, manzana para cenar. ¿Pero qué haces? ¿Es bienes?", "s_carga": 0.7, "s_transcripcion": 9.7, "s_alineado": 2.1, "s_total": 12.6}
+bruto.palabras.json contra bruto.mov: 43 palabras
+  voz principal ≈ -4 dB (umbral -22 dB) · ruido ≈ -28 dB
+  principal 43 · voz baja 0 · sin voz 0 · sin tiempo 0 · FIABLES 33 (77 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwfy0rrww6u1as8/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

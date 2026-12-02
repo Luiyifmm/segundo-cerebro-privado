@@ -69,3 +69,12 @@ Recetas aprendidas: ver `0 CLAUDE EDITOR/4 ENTRENAMIENTO/PROPUESTAS DE REGLAS.md
 - Flow: la imagen grande ya no se baja con curl (necesita sesión): se descarga desde la página (`=s2000`, una cada 5 s; si van seguidas se pierden) a Descargas y se mueve al lote.
 - **Audio (18-11):** `earshot critique <mp4> --profile ~/Videos-Remotion/herramientas/earshot/perfiles/favoritas-luis.json` (CLI: `~/Videos-Remotion/herramientas/earshot/.venv/bin/python -m earshot …`). Spec: `stopdowns` [t], `musicas[].filtro` (ffmpeg), `musicas[].db`, `ticks_auto: false` si sale «busy». La música se repite sola si es más corta que el vídeo.
 - **Subtítulos (Miro texto especial):** `subs_fuente: sf_med`; `*&clave*` serif, `*$clave*` script (Aston Script).
+
+## v4 (01/02-12, lote 01-12 con el motor de estilo `~/Videos-Remotion/alumnos/motor/`)
+- Cola sin tokens del lote: `PLANES/lote-0112/cola.py` (motor_estilo.py por vídeo, salta los hechos; log `cola.log`). Si el motor inventa un elemento que no existe (KeyError/TypeError en el render), arreglar el spec a mano y `./render_v2.sh <job>` + `verificar.py <motor> <job>`: no repetir la IA.
+- Elementos nuevos en `reel_alumno.py` del motor: `flash` (pantalla de color en modo trama + brillo + turbulencia; `col`, `dur`, `fuerza`, `turb`, `brillo`; acompañar con campana en `capas_sonido`) · `foco` con `forma: "circulo"`, `bn: false`, `grosor` · spec `realce_voz: true` (presencia, cuerpo, de-esser, compresión; equivalente ffmpeg, no el preset de Premiere).
+- Emojis con tono de piel o ZWJ (👩🏽, 👱‍♀️) salen como caja (Pillow sin raqm). Pintarlos a PNG con `osascript -l JavaScript ~/Videos-Remotion/alumnos/motor/emoji_png.js "<emojis>" _flow/emoji/<n>.cut.png` (AppKit) y usar `img`. Swift no compila en este Mac.
+- `verificar.py`: la duración esperada redondea cada tramo al fotograma siguiente (antes daba FALLA falsa con ≥ 10 tramos).
+- Cortes: Whisper NO transcribe repeticiones, trabas ni arranques en falso. Revisar huecos > 0,5 s dentro de un tramo con la envolvente (astats) y transcribir el trozo aislado (large-v3); se encontraron 3 en un lote.
+- Los textos en `dm` no pintan emojis: ponerlos en `emoji` (avatar).
+- Auditoría: `auditoria.py` copiado a cada lote admite vídeos sin MP4 (ranking de Pedro).

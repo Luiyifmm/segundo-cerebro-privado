@@ -1,0 +1,36 @@
+{
+ "mogrt": "Texto Impacto Supremo",
+ "convertido": [
+  "«Quality»: entrada/salida → opacidad con retención",
+  "animador «Animator 2» (position, opacity, tracking)",
+  "animador «Animator 3» (tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «Quality» (Nyght Serif Dark Italic)",
+  "«Alta»: entrada/salida → opacidad con retención",
+  "animador «Animator 1» (position, opacity)",
+  "animador «Animator 5» (tracking)",
+  "capa de texto «Alta» (Inter Bold)",
+  "«بالمونتاج»: entrada/salida → opacidad con retención",
+  "animador «Animator 6» (tracking)",
+  "animador «Animator 7»: color de relleno fijo → color de la capa",
+  "capa de texto «بالمونتاج» (Inter Bold)"
+ ],
+ "no_convertido": [
+  "«Quality»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 1» › Espaciado interlinear: sin hornear",
+  "animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto #1 Shine (CC Light Sweep) no soportado",
+  "efecto #2 Shine (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Quality»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Exposición (ADBE Exposure2) no soportado",
+  "efecto Brillo y contraste (ADBE Brightness & Contrast 2) no soportado",
+  "efecto Intensidad (ADBE Vibrance) no soportado",
+  "«Alta»: desenfoque de movimiento no soportado",
+  "expresión en animador «Animator 4» › Espaciado interlinear: sin hornear",
+  "animador «Animator 4»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto Tinción en «Alta»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Tinción en «بالمونتاج»: hay varias capas y el efecto de clip las afectaría a todas (omitido)"
+ ],
+ "completo": false
+}

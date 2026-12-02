@@ -1,0 +1,256 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 3.994,
+   "fin": 4.354,
+   "texto": "entiendo,",
+   "especial": "entiendo",
+   "dur": 0.8809999999999998
+  },
+  {
+   "n": 2,
+   "ini": 4.875,
+   "fin": 6.435,
+   "texto": "quiere sus abogados bailando,",
+   "especial": "bailando",
+   "dur": 2.12
+  },
+  {
+   "n": 3,
+   "ini": 6.995,
+   "fin": 8.856,
+   "texto": "pero hay una gran diferencia entre venderte",
+   "especial": "venderte",
+   "dur": 2.5219999999999994
+  },
+  {
+   "n": 4,
+   "ini": 9.517,
+   "fin": 10.037,
+   "texto": "informar.",
+   "especial": "informar",
+   "dur": 2.1400000000000006
+  },
+  {
+   "n": 5,
+   "ini": 11.657,
+   "fin": 15.119,
+   "texto": "Venderte es prometer, voy a ganar todos mis casos,",
+   "especial": "mis casos",
+   "dur": 3.782
+  },
+  {
+   "n": 6,
+   "ini": 15.439,
+   "fin": 17.82,
+   "texto": "y eso no es nunca.",
+   "especial": "nunca",
+   "dur": 3.402000000000001
+  },
+  {
+   "n": 7,
+   "ini": 18.841,
+   "fin": 20.401,
+   "texto": "E informar es explicar,",
+   "especial": "explicar",
+   "dur": 1.6400000000000006
+  },
+  {
+   "n": 8,
+   "ini": 20.481,
+   "fin": 22.862,
+   "texto": "por ejemplo, tres cosas que si puedes publicar.",
+   "especial": "publicar",
+   "dur": 3.821999999999999
+  },
+  {
+   "n": 9,
+   "ini": 24.303,
+   "fin": 27.024,
+   "texto": "Una, una pregunta que siempre hace,",
+   "especial": "siempre hace",
+   "dur": 3.221
+  },
+  {
+   "n": 10,
+   "ini": 27.524,
+   "fin": 28.785,
+   "texto": "que algo si me despiden,",
+   "especial": "despiden",
+   "dur": 1.7010000000000005
+  },
+  {
+   "n": 11,
+   "ini": 29.225,
+   "fin": 30.145,
+   "texto": "se puede explicar",
+   "especial": "explicar",
+   "dur": 1.4609999999999985
+  },
+  {
+   "n": 12,
+   "ini": 30.686,
+   "fin": 31.386,
+   "texto": "fácilmente.",
+   "especial": "fácilmente",
+   "dur": 1.6000000000000014
+  },
+  {
+   "n": 13,
+   "ini": 32.286,
+   "fin": 35.468,
+   "texto": "dos, como es una consulta contigo que trae cuánto",
+   "especial": "cuánto",
+   "dur": 3.3019999999999996
+  },
+  {
+   "n": 14,
+   "ini": 35.588,
+   "fin": 35.968,
+   "texto": "dura",
+   "especial": "dura",
+   "dur": 1.6000000000000014
+  },
+  {
+   "n": 15,
+   "ini": 37.188,
+   "fin": 38.569,
+   "texto": "tres, la que más confianza",
+   "especial": "confianza",
+   "dur": 1.8810000000000002
+  },
+  {
+   "n": 16,
+   "ini": 39.069,
+   "fin": 41.05,
+   "texto": "tu cara porque haces esto",
+   "especial": "haces esto",
+   "dur": 3.141999999999996
+  },
+  {
+   "n": 17,
+   "ini": 42.211,
+   "fin": 44.051,
+   "texto": "y lo que nunca debes hacer es",
+   "especial": "debes hacer",
+   "dur": 2.2210000000000036
+  },
+  {
+   "n": 18,
+   "ini": 44.432,
+   "fin": 47.353,
+   "texto": "dar información de tus clientes porque información privada",
+   "especial": "privada",
+   "dur": 3.561
+  },
+  {
+   "n": 19,
+   "ini": 47.993,
+   "fin": 49.194,
+   "texto": "hablar más de colegas",
+   "especial": "colegas",
+   "dur": 3.0009999999999977
+  },
+  {
+   "n": 20,
+   "ini": 50.994,
+   "fin": 51.355,
+   "texto": "y sobre",
+   "especial": "sobre",
+   "dur": 0.7210000000000036
+  },
+  {
+   "n": 21,
+   "ini": 51.715,
+   "fin": 53.976,
+   "texto": "prometer resultados son seguras",
+   "especial": "seguras",
+   "dur": 3.600999999999999
+  },
+  {
+   "n": 22,
+   "ini": 55.316,
+   "fin": 57.077,
+   "texto": "y ante la lo marque tu",
+   "especial": "marque",
+   "dur": 2.120999999999995
+  },
+  {
+   "n": 23,
+   "ini": 57.437,
+   "fin": 58.678,
+   "texto": "colegio tu código",
+   "especial": "código",
+   "dur": 2.7690000000000055
+  },
+  {
+   "n": 24,
+   "ini": 60.206,
+   "fin": 62.349,
+   "texto": "Entonces, publicar no te quita seriedad.",
+   "especial": "seriedad",
+   "dur": 5.706999999999994
+  },
+  {
+   "n": 25,
+   "ini": 65.913,
+   "fin": 67.795,
+   "texto": "Lo que quita seriedad prometer",
+   "especial": "prometer",
+   "dur": 2.743000000000009
+  },
+  {
+   "n": 26,
+   "ini": 68.656,
+   "fin": 70.678,
+   "texto": "y informarte, convierte en referencia.",
+   "especial": "referencia",
+   "dur": 2.0219999999999914
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F19C74",
+    "#864527",
+    "#F4EBE6",
+    "#16100D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#749BF1",
+    "#274586",
+    "#E6EAF4",
+    "#0D1016"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F174A3",
+    "#86274B",
+    "#F4E6EB",
+    "#160D11"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

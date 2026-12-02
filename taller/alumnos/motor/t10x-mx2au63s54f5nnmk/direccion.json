@@ -1,0 +1,109 @@
+{
+ "direccion": {
+  "formato": "Receta contrarreloj (POV de un día real) con cierre a cámara y CTA",
+  "mensaje": "Cenar sano después del trabajo no es cuestión de voluntad: con la cena decidida, 10 minutos bastan.",
+  "emocion": "Identificación (llego reventada, con el bolso puesto) → ritmo y satisfacción viéndola cocinar → alivio («nos han sobrado 2 minutos y medio») → ganas de pedir el plan.",
+  "gancho": "Lo que pide la nota: Alba entra con el bolso y enseña el temporizador a 10:00, con el texto «Cena en 10 minutos / con el bolso puesto». Le añado un zoom out de entrada con sub-drop. El reloj a la vista plantea el reto en menos de 3 s.",
+  "quitar": "La entrada larga (0–3,4 s), el tramo en que coge el móvil (4,5–5,9 s), las esperas de cocción sin voz, la búsqueda del orégano (26,5–36,7 s, con la frase mal transcrita), la mayor parte del enrollado, el manoseo del móvil (61,5–63 s) y el logo de CapCut (81+ s). Resultado: unos 42 s, por debajo de 1 min, como pide la nota.",
+  "reforzar": "Cada ingrediente con su tarjeta cuando lo nombra (o lo pone): ordena la receta. La prueba final (el móvil con 02:26) con zoom de golpe y una píldora verde. En la reflexión, contraste en color: voluntad en rojo, «decidida» en verde.",
+  "respirar": "Un stopdown justo antes de la reflexión (67,75 s) para separar la carrera de la idea. La toma del plato emplatado (58,3 s) queda limpia, sin tarjetas."
+ },
+ "decisiones": [
+  {
+   "t": 3.4,
+   "recurso": "zoom out de entrada + sub-drop",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 3.4,
+   "recurso": "título «Cena en 10 minutos / CON EL BOLSO PUESTO»",
+   "funcion": "gancho literal pedido por la alumna (la nota manda sobre 18-11-L10)",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 5.95,
+   "recurso": "corte directo al temporizador a 10:00 a cámara",
+   "funcion": "plantear el reto (el reloj es la promesa)",
+   "regla": "nota del alumno"
+  },
+  {
+   "t": 9.94,
+   "recurso": "zoom de golpe + hit en «el tiempo empieza ya»",
+   "funcion": "salida de la carrera, reforzar",
+   "regla": "15-11-L3 / 18-11-L12"
+  },
+  {
+   "t": 13.62,
+   "recurso": "tarjeta con foto real de huevos (arriba a la derecha, lejos de la cabeza)",
+   "funcion": "explicar el ingrediente",
+   "regla": "6124-P6 / 18-11-L1"
+  },
+  {
+   "t": 16.9,
+   "recurso": "inserto de 1,5 s de manos en la sartén",
+   "funcion": "ritmo, mostrar el proceso sin voz",
+   "regla": "18-11-M11"
+  },
+  {
+   "t": 42.19,
+   "recurso": "tarjeta 🍅 Tomate (no hay foto)",
+   "funcion": "explicar el ingrediente",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 45.3,
+   "recurso": "inserto del jamón + tarjeta 🥓 Jamón york",
+   "funcion": "explicar un paso que no se dice en voz",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 51.35,
+   "recurso": "tarjeta 🧀 Queso (la foto de queso que hay es una tarrina: no sirve)",
+   "funcion": "explicar el ingrediente",
+   "regla": "6124-P6"
+  },
+  {
+   "t": 58.38,
+   "recurso": "zoom de golpe al plato + magic",
+   "funcion": "deseo, plato terminado como protagonista",
+   "regla": "16-11-L11"
+  },
+  {
+   "t": 63.94,
+   "recurso": "zoom al móvil con 02:26 + píldora verde «Sobran 2:30» + hit, sin subtítulos",
+   "funcion": "la prueba del reto; el verde marca el logro",
+   "regla": "16-11-L11 / 6124-P3"
+  },
+  {
+   "t": 67.75,
+   "recurso": "stopdown + transición + riser",
+   "funcion": "cambio de bloque: de la carrera a la reflexión",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 69.44,
+   "recurso": "claves de color: «reventada» y «voluntad» en rojo, «decidida» en verde; zoom de golpe en el remate",
+   "funcion": "contrastar la falsa causa con la real",
+   "regla": "6124-P3 / 15-11-L8"
+  },
+  {
+   "t": 72.99,
+   "recurso": "píldora ⏱️ 10 minutos por encima de la cabeza",
+   "funcion": "reforzar la cifra de la promesa",
+   "regla": "18-11-M5"
+  },
+  {
+   "t": 75.53,
+   "recurso": "CTA con botón Mensaje → PLAN ✓ (sin foto: no hay)",
+   "funcion": "conversión",
+   "regla": "18-11-L4 (sin foto disponible)"
+  }
+ ],
+ "faltan_imagenes": [
+  "Tomate en rodajas (foto real, croma): ahora va con emoji 🍅",
+  "Lonchas de jamón york (foto real): ahora va con emoji 🥓",
+  "Loncha de queso (la de la biblioteca es una tarrina de queso fresco): ahora va con emoji 🧀",
+  "Foto de perfil de @albii_23 para el CTA"
+ ]
+}

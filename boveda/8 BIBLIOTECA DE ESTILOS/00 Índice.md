@@ -27,6 +27,9 @@ actualizado: 2026-11-07
 | [[08 Invisible (Marco Said)]] | Un efecto fuerte una vez (entrada o impacto) y gráficos que demuestran lo que se dice; medido en su AEP | 9:16 | ✅ 3 ejercicios propios (07-11) | Medio: los principios sí; la materialización y los rayos chocan con «natural y elegante» |
 | [[10 Podcast minimal (Dope Motions)]] | Clip hablado mitad persona con texto, mitad escenas diseñadas sobre fondo claro; 16 reglas medidas en 10 referencias + [[10 Podcast minimal · AUDITORÍA|auditoría]] | 9:16 | 🟡 medido, sin aprobar (14-11) | Por probar; skill `minimal-corto` |
 | [[11 Fitness con pruebas (minimal adaptado)]] | El minimal adaptado a entrenadores: cada afirmación con su prueba (ángulo, músculo, contador, estudio, progreso fijo); 7 referencias de Jeff Nippard | 9:16 | 🟡 propuesta (14-11) | Para los alumnos de Trainer10x |
+| [[12 Explicativo de línea (pictogramas)]] | Reel sin rodaje: una metáfora dibujada en línea blanca sobre negro, un acento rojo, karaoke arriba; todo en Remotion, sin vídeo IA. Incluye variantes A2–A5 y la familia B (personajes 3D IA) | 9:16 | ✅ prototipo «vaso de agua» (29-11), sin aprobar | Contenido propio / nuevos clientes; no es estilo de Amin |
+| [[13 Corto 2D de personaje (disciplina)]] | Corto narrado de 2–3 min: negro, personaje propio con cara, un acento, letra a mano y contador «DÍA 64»; historia caída → avances → recaída → frase final | 16:9 (adaptable 9:16) | 🟡 documentado (02-12), kit Señal Verde | Alumnos Trainer10x / canal propio |
+| [[14 Y si… 3D toon (three.js)]] | «¿Y si…?» en 2.ª persona en un mundo 3D toon hecho con código (three.js), barras de cine, series largas | 16:9 cine | 🟡 documentado (02-12), prioridad baja | No es de Amin; canal propio o cliente nuevo |
 
 **Piloto 06-11:** las 3 pruebas con Amin están en `7 TRABAJOS EN CURSO/PILOTO HYPERFRAMES (fase 3).md`. Ninguna está aprobada todavía.
 

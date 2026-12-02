@@ -1,0 +1,182 @@
+{
+ "alumno": "Álvaro Cabrera",
+ "video_id": "mwwfy0rrww6u1as8",
+ "titulo_salida": "t10x-mwwfy0rrww6u1as8",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor v2",
+ "tramos": [
+  [
+   0.0,
+   37.88
+  ]
+ ],
+ "marca": {
+  "nombre": "Álvaro Cabrera",
+  "inicial": "Á",
+  "usuario": "@alvarocabrerafitness",
+  "rol": "Hábitos sin dietas raras",
+  "bueno": "#3A86FF",
+  "malo": "#FF5F57",
+  "clave_font": "sequel",
+  "foto": "../_perfiles/alvarocabrerafitness.jpg"
+ },
+ "cara_y": 0.3,
+ "sub_y": 1380,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   4.78,
+   5.82,
+   1.1
+  ],
+  [
+   33.65,
+   34.42,
+   1.1
+  ],
+  [
+   36.06,
+   36.6,
+   1.15
+  ]
+ ],
+ "transiciones": [
+  9.75,
+  17.25,
+  21.75
+ ],
+ "frases": [
+  "@0.99|Vale.",
+  "@1.75|Lunes, nada de *!pan.*",
+  "@3.64|Vale.",
+  "@4.78|Vua, cómo me voy a *!poner.*",
+  "@5.66|Vua.",
+  "@6.46|Martes, nada de *!chocolate.*",
+  "@7.98|Vale.",
+  "@10.72|No.",
+  "@11.48|Miércoles, nada de *!salir a cenar*",
+  "fuera con amigos.",
+  "@15.34|Les digo que *!no.*",
+  "@18.33|Eso es.",
+  "@19.23|Jueves, *manzana* para cenar.",
+  "@33.65|¿Pero qué *!haces?*",
+  "@36.06|¿Es *viernes?*"
+ ],
+ "sin_subs": [
+  [
+   1.75,
+   3.62
+  ],
+  [
+   6.46,
+   7.97
+  ],
+  [
+   11.48,
+   13.52
+  ],
+  [
+   19.23,
+   20.85
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 0.1,
+   "t1": 3.6,
+   "y": 560,
+   "linea1": "Dieta estricta de lunes a jueves",
+   "linea2": "Y LLEGA EL VIERNES…",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 1.75,
+   "t1": 4.7,
+   "y": 300,
+   "emoji": "🍞",
+   "texto": "Lunes · nada de pan",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 6.46,
+   "t1": 9.7,
+   "y": 300,
+   "emoji": "🍫",
+   "texto": "Martes · nada de chocolate",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 11.48,
+   "t1": 17.2,
+   "y": 300,
+   "emoji": "🍽️",
+   "texto": "Miércoles · nada de cenar fuera",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 19.23,
+   "t1": 21.7,
+   "y": 300,
+   "emoji": "🍏",
+   "texto": "Jueves · manzana para cenar",
+   "col": "malo"
+  },
+  {
+   "tipo": "pill",
+   "t0": 22.2,
+   "t1": 25.0,
+   "y": 300,
+   "emoji": "🕛",
+   "texto": "Jueves · 23:59",
+   "col": "bueno"
+  }
+ ],
+ "musicas": [
+  {
+   "archivo": "young-folks-instrumentals.mp3",
+   "desde": 0,
+   "t0": 0
+  }
+ ],
+ "stopdowns": [
+  35.95
+ ],
+ "eventos_extra": [
+  {
+   "t": 21.0,
+   "type": "riser",
+   "len": 0.75
+  },
+  {
+   "t": 31.8,
+   "type": "hit"
+  },
+  {
+   "t": 33.2,
+   "type": "riser",
+   "len": 0.45
+  },
+  {
+   "t": 36.06,
+   "type": "sub_drop"
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mwwfy0rrww6u1as8"
+}

@@ -1,0 +1,12 @@
+{
+ "mogrt": "Apple Degradado Premium",
+ "convertido": [
+  "capa de texto «Apple Degradado» (SF Pro Display Medium)"
+ ],
+ "no_convertido": [
+  "expresión en animador «Animator 1» › Espaciado interlinear: sin hornear",
+  "animador «Animator 1»: propiedad Espaciado interlinear (ADBE Text Line Spacing) no soportada",
+  "efecto Degradado de 4 colores (ADBE 4ColorGradient) no soportado"
+ ],
+ "completo": false
+}

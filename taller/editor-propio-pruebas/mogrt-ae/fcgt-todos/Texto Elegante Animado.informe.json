@@ -1,0 +1,24 @@
+{
+ "mogrt": "Texto Elegante Animado",
+ "convertido": [
+  "Relleno → color de la capa",
+  "capa de texto «Textos» (Aston Script Bold Bold)",
+  "animador «Animator 1» (position)",
+  "animador «Animator 2»: color de relleno fijo → color de la capa",
+  "animador «Animator 2» (tracking)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «destaquen» (SF Pro Display Bold)",
+  "animador «Animator 3» (tracking)",
+  "capa de texto «Haz que tus» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "«Textos»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "Resplandor basado en alfa → Alpha Glow (aproximado: sin modos de composición)",
+  "efecto Resplandor en «Textos»: hay varias capas y el efecto de clip las afectaría a todas (omitido)",
+  "efecto Desenfoque de cuadro rápido (ADBE Box Blur2) no soportado",
+  "«destaquen»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)"
+ ],
+ "completo": false
+}

@@ -1,0 +1,34 @@
+== Chromatic_Direction_Blur_Transition_By_Khalid_Hax_2026_6_Frames_.prfpset
+{"imported":["Chromatic Direction Blur Transition By Khalid Hax 2026 ( 6 Frames )"],"skipped":[],"warning_count":1,"warnings":["Chromatic Direction Blur Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Error occurred, Controls, parameter 8040, Seed, Angle, Amount and 29 more"]}
+
+== Creator Club - Presets Minimalistas V3.prfpset
+{"imported":["Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)","Creator Club - Presets Minimalistas ▸ Blur In (text)","Creator Club - Presets Minimalistas ▸ Blur Out (text)","Creator Club - Presets Minimalistas ▸ Camera Pull (Intro)","Creator Club - Presets Minimalistas ▸ Camera Zoom In","Creator Club - Presets Minimalistas ▸ Deslizar de derecha","Creator Club - Presets Minimalistas ▸ Deslizar de derecha (slow)","Creator Club - Presets Minimalistas ▸ Deslizar de izquierda","Creator Club - Presets Minimalistas ▸ Deslizar de izquierda (slow)","Creator Club - Preset
+== Flashy_Invert_Flicker_Transition_V1_By_Khalid_Hax_6_Frames_.prfpset
+{"imported":["Flashy Invert Flicker Transition V1 By Khalid Hax ( 6 Frames )"],"skipped":[],"warning_count":1,"warnings":["Flashy Invert Flicker Transition V1 By Khalid Hax ( 6 Frames ): parameters not supported by FilmCraft: (RGB) Black Input Level, (RGB) White Input Level, (RGB) Black Output Level, (RGB) White Output Level, (R) Black Input Level, (R) White Input Level and 13 more"]}
+
+== Inverted Chromatic Direction Blur Fx By Khalid Hax 2026.prfpset
+{"imported":["Inverted Chromatic Direction Blur Fx By Khalid Hax 2026"],"skipped":[],"warning_count":1,"warnings":["Inverted Chromatic Direction Blur Fx By Khalid Hax 2026: parameters not supported by FilmCraft: Error occurred, Controls, parameter 8040, Seed, Angle, Amount and 29 more"]}
+
+== Legacy_Filker_Invert_V_4_Transition_By_Khalid_Hax_2026_6_Frames_.prfpset
+{"imported":["Legacy Filker Invert ( V.4 ) Transition By Khalid Hax 2026 ( 6 Frames )"],"skipped":[],"warning_count":1,"warnings":["Legacy Filker Invert ( V.4 ) Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Noise Type, (RGB) Black Input Level, (RGB) White Input Level, (RGB) Black Output Level, (RGB) White Output Level, (R) Black Input Level and 14 more"]}
+
+== Legacy_Filker_Invert_V_6_Transition_By_Khalid_Hax_2026_6_Frames_.prfpset
+{"imported":["Legacy Filker Invert ( V.6 )  Transition By Khalid Hax 2026 ( 6 Frames )"],"skipped":[],"warning_count":1,"warnings":["Legacy Filker Invert ( V.6 )  Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Noise Type, (RGB) Black Input Level, (RGB) White Input Level, (RGB) Black Output Level, (RGB) White Output Level, (R) Black Input Level and 14 more"]}
+
+== Legacy_Filker_Invert_V_7_Transition_By_Khalid_Hax_2026_6_Frames_.prfpset
+{"imported":["Legacy Filker Invert ( V.7 )  Transition By Khalid Hax 2026 ( 6 Frames )"],"skipped":[],"warning_count":1,"warnings":["Legacy Filker Invert ( V.7 )  Transition By Khalid Hax 2026 ( 6 Frames ): parameters not supported by FilmCraft: Noise Type, Vertical Prism FX, Horizontal Prism FX, parameter -1, Fill Color"]}
+
+== Legacy_Glowing_Transition_Effect_Preset_By_Khalid_Hax_2026_6_frames.prfpset
+{"imported":["Legacy Glowing Transition Effect Preset By Khalid Hax 2026"],"skipped":[],"warning_count":1,"warnings":["Legacy Glowing Transition Effect Preset By Khalid Hax 2026: parameters not supported by FilmCraft: parameter 5, Split Percent"]}
+
+== Mis presets de efectos (Premiere 26, copia).prfpset
+{"imported":["gausian text","pop up numeros","Vocal enhancer","Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)","Creator Club - Presets Minimalistas ▸ Blur In (text)","Creator Club - Presets Minimalistas ▸ Blur Out (text)","Creator Club - Presets Minimalistas ▸ Camera Pull (Intro)","Creator Club - Presets Minimalistas ▸ Camera Zoom In","Creator Club - Presets Minimalistas ▸ deslizamiento hacia arriba rapido","Creator Club - Presets Minimalistas ▸ Deslizar de derecha","Creator Club - Presets Minimalistas ▸ Deslizar de derecha (slow)","Creator Club - Presets Minimali
+== Mis presets de efectos (Premiere 27, copia).prfpset
+{"imported":["gausian text","pop up numeros","Vocal enhancer","Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)","Creator Club - Presets Minimalistas ▸ Blur In (text)","Creator Club - Presets Minimalistas ▸ Blur Out (text)","Creator Club - Presets Minimalistas ▸ Camera Pull (Intro)","Creator Club - Presets Minimalistas ▸ Camera Zoom In","Creator Club - Presets Minimalistas ▸ deslizamiento hacia arriba rapido","Creator Club - Presets Minimalistas ▸ Deslizar de derecha","Creator Club - Presets Minimalistas ▸ Deslizar de derecha (slow)","Creator Club - Presets Minimali
+== Perfil Premiere 27 (actual).prfpset
+{"imported":["audioenchancer","Chromatic Direction Blur Transition By Khalid Hax 2026 ( 6 Frames )","Flashy Invert Flicker Transition V1 By Khalid Hax ( 6 Frames )","Inverted Chromatic Direction Blur Fx By Khalid Hax 2026","Legacy Filker Invert ( V.4 ) Transition By Khalid Hax 2026 ( 6 Frames )","Legacy Filker Invert ( V.6 )  Transition By Khalid Hax 2026 ( 6 Frames )","gausian text","pop up numeros","Vocal enhancer","Creator Club - Presets Minimalistas ▸ \"Deep Glow\" (textos)","Creator Club - Presets Minimalistas ▸ Blur In (text)","Creator Club - Presets Minimalistas ▸ Blur Out (text)"
+== Solazzo Zooms Presets.prfpset
+{"imported":["Solazzo Presets ▸ ZOOMS ▸ Zoom centro smooth","Solazzo Presets ▸ ZOOMS ▸ Zoom derecha smooth","Solazzo Presets ▸ ZOOMS ▸ Zoom in","Solazzo Presets ▸ ZOOMS ▸ Zoom izquierda smooth","Solazzo Presets ▸ ZOOMS ▸ Zoom out"],"skipped":[],"warning_count":5,"warnings":["Solazzo Presets ▸ ZOOMS ▸ Zoom centro smooth: parameters not supported by FilmCraft: Muestreo","Solazzo Presets ▸ ZOOMS ▸ Zoom derecha smooth: parameters not supported by FilmCraft: Muestreo","Solazzo Presets ▸ ZOOMS ▸ Zoom in: parameters not supported by FilmCraft: Muestreo","Solazzo Preset
+== Thunder_Transition_Preset_By_V6_Khalid_Hax_2026_8_Frames_.prfpset
+{"imported":["Thunder Transition Preset By ( V6 )  Khalid Hax 2026 ( 8 Frames )"],"skipped":[],"warning_count":1,"warnings":["Thunder Transition Preset By ( V6 )  Khalid Hax 2026 ( 8 Frames ): parameters not supported by FilmCraft: Sampling"]}
+

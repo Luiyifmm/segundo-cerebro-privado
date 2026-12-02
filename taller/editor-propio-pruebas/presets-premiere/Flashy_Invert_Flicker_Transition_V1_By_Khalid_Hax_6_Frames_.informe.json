@@ -1,0 +1,10 @@
+{
+ "imported": [
+  "Flashy Invert Flicker Transition V1 By Khalid Hax ( 6 Frames )"
+ ],
+ "skipped": [],
+ "warning_count": 1,
+ "warnings": [
+  "Flashy Invert Flicker Transition V1 By Khalid Hax ( 6 Frames ): parameters not supported by FilmCraft: (RGB) Black Input Level, (RGB) White Input Level, (RGB) Black Output Level, (RGB) White Output Level, (R) Black Input Level, (R) White Input Level and 13 more"
+ ]
+}

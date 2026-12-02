@@ -1,0 +1,120 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 1.715,
+   "fin": 3.338,
+   "texto": "eres la torre de pisa o Y si quieres",
+   "especial": "quieres",
+   "dur": 1.663
+  },
+  {
+   "n": 2,
+   "ini": 3.378,
+   "fin": 5.501,
+   "texto": "inclinarte no lo hagas hacia el contrario sino hacia",
+   "especial": "sino hacia",
+   "dur": 2.183
+  },
+  {
+   "n": 3,
+   "ini": 5.561,
+   "fin": 7.784,
+   "texto": "la polea, porque así el recorrido será mucho mayor.",
+   "especial": "mucho mayor",
+   "dur": 2.6029999999999998
+  },
+  {
+   "n": 4,
+   "ini": 8.164,
+   "fin": 8.906,
+   "texto": "polea de soporte.",
+   "especial": "soporte",
+   "dur": 1.362
+  },
+  {
+   "n": 5,
+   "ini": 9.526,
+   "fin": 10.348,
+   "texto": "inclinas un poco",
+   "especial": "poco",
+   "dur": 1.543000000000001
+  },
+  {
+   "n": 6,
+   "ini": 11.069,
+   "fin": 11.569,
+   "texto": "y subes",
+   "especial": "subes",
+   "dur": 1.5219999999999985
+  },
+  {
+   "n": 7,
+   "ini": 12.591,
+   "fin": 13.092,
+   "texto": "hasta aquí,",
+   "especial": "hasta aquí",
+   "dur": 0.9010000000000016
+  },
+  {
+   "n": 8,
+   "ini": 13.492,
+   "fin": 15.255,
+   "texto": "en cada mano que suba por encima del hombre.",
+   "especial": "hombre",
+   "dur": 2.142999999999999
+  },
+  {
+   "n": 9,
+   "ini": 15.635,
+   "fin": 17.478,
+   "texto": "Y así sí lo estarás haciendo correctamente.",
+   "especial": "correctamente",
+   "dur": 1.8430000000000017
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1BD74",
+    "#865F27",
+    "#F4EEE6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#747BF1",
+    "#272D86",
+    "#E6E7F4",
+    "#0D0E16"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17483",
+    "#862733",
+    "#F4E6E8",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

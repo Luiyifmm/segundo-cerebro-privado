@@ -1,0 +1,28 @@
+19:19:29 prompt 43234 caracteres → Claude (opus) escribe el spec
+19:23:02 Claude: 0.82 USD, 211 s
+19:23:02 controles antes del render:
+alvaro3-motor   MEDIA PALABRA
+    tramo 0 termina en 9.31 dentro de «tres.» (9.07-9.28)
+    tramo 1 termina en 15.67 dentro de «minutos.» (15.34-15.64)
+    tramo 2 termina en 23.15 dentro de «repetir.» (22.82-23.12)
+alvaro3-motor   OK
+total 0
+alvaro3-motor   OK
+19:23:43 Claude: 0.46 USD, 40 s
+19:23:43 controles antes del render:
+alvaro3-motor   OK
+alvaro3-motor   OK
+total 0
+alvaro3-motor   OK
+19:23:43 render (base → sujeto → anim → hoja → sonido → caras)…
+19:25:38 ok /private/tmp/claude-501/prueba-motor-2311/alvaro3-motor/video_voz.mp4
+hoja /Users/luiyi/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES/prueba-motor-2311/alvaro3-motor/hoja.jpg
+caras: 122 fotogramas mirados, 0 con la cara tapada
+LISTO alvaro3-motor
+19:25:43 controles tras el render:
+alvaro3-motor   OK
+alvaro3-motor   OK
+total 0
+alvaro3-motor   OK
+caras: 122 fotogramas mirados, 0 con la cara tapada
+19:25:46 OK    alvaro3-motor    33.0 s · -14.0 LUFS · TP -1.8 · 29 MB

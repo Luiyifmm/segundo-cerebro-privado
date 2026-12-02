@@ -32,7 +32,7 @@ Marca personal: negocios y masculinidad. Vídeo vertical 9:16 (2160×3840), bust
    - clips estirables con el ratón (recortar con `end` y `outPoint`).
 6. **Muletillas y arranques repetidos, fuera** ("pera", "espérate", frases dichas dos veces).
 7. **Imágenes que retengan:** conceptuales o satíricas (Pinterest), no stock neutro.
-8. **Comparativas:** lo malo a la derecha y lo bueno a la izquierda.
+8. **Comparativas:** qué lado es lo malo y cuál lo bueno depende del vídeo (Luis, 23-11; antes: «lo malo a la derecha y lo bueno a la izquierda»).
 9. **Motion graphics con acción y desenlace** (golpear, romper cadenas), mejor que un símbolo que aparece sin más.
 10. **Velocidad:** si se acelera, la voz, la imagen y los efectos van en clips separados.
 
@@ -79,6 +79,7 @@ Marca personal: negocios y masculinidad. Vídeo vertical 9:16 (2160×3840), bust
 ## Correcciones confirmadas (fecha → regla)
 | Fecha | Regla |
 |---|---|
+| 23-11 | No recortar la promesa del CTA por un tropiezo leve [6887-P4]. El estilo general aprobado está en `4 ENTRENAMIENTO/Estilo de edición · reglas aprobadas.md` |
 | 09-10 | Subtítulos sencillos, editables y con animación mínima |
 | 09-10 | Clave en SF Pro azul, ~2,4×, bloque compacto a la izquierda |
 | 10-10 | Sin halo blanco en las claves: sombra negra 100/38/16 |

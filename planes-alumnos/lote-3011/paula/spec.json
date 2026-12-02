@@ -1,0 +1,59 @@
+{
+ "alumno": "Paula Font Arrayas",
+ "video_id": "mw9rv9j8n7492uff",
+ "titulo_salida": "Paula - El gimnasio segun TikTok 2026",
+ "bruto": "bruto.mp4",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "tramos": [
+  [
+   0,
+   16.15
+  ]
+ ],
+ "audio": "ninguno",
+ "marca": {
+  "nombre": "Paula Font",
+  "inicial": "P",
+  "usuario": "@bypaulaafitt",
+  "rol": "Entrenadora",
+  "bueno": "#E84A8A",
+  "malo": "#FF453A",
+  "clave_font": "montserrat"
+ },
+ "cara_y": 0.35,
+ "frases": [],
+ "sin_subs": [
+  [
+   0,
+   99
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "texto",
+   "t0": 0.1,
+   "t1": 16.1,
+   "y": 330,
+   "lineas": [
+    "El gimnasio según",
+    "*TikTok 2026*"
+   ],
+   "paso": 0.4,
+   "tam": 62,
+   "tam_esp": 110
+  }
+ ],
+ "transiciones": [
+  2.83,
+  7.83,
+  12.83
+ ],
+ "musica": "g3oxem-gigachad-theme-phonk-house-version.mp3",
+ "musica_desde": 0,
+ "version": "v1",
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ }
+}

@@ -1,0 +1,26 @@
+[
+{
+"texto": "A",
+"inicio": 2.262,
+"fin": 2.344,
+"score": 0.171
+},
+{
+"texto": "ver,",
+"inicio": 2.364,
+"fin": 2.445,
+"score": 0.083
+},
+{
+"texto": "róbalo.",
+"inicio": 2.465,
+"fin": 3.054,
+"score": 0.406
+},
+{
+"texto": "Rópelo.",
+"inicio": 3.075,
+"fin": 3.42,
+"score": 0.631
+}
+]

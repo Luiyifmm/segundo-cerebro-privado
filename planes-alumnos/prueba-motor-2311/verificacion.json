@@ -1,0 +1,14 @@
+[
+ {
+  "video": "alvaro3-motor",
+  "alumno": "Álvaro Cabrera",
+  "info": "33.0 s · -14.0 LUFS · TP -1.8 · 29 MB",
+  "fallos": []
+ },
+ {
+  "video": "carlos10-motor",
+  "alumno": "Carlos López Segura",
+  "info": "56.2 s · -14.1 LUFS · TP -1.8 · 38 MB",
+  "fallos": []
+ }
+]

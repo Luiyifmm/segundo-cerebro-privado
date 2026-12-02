@@ -1,0 +1,8 @@
+2026-12-01 21:09:46 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx2ard1e7505ax51/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 89, "sin_tiempo": 0, "texto": "Esta semana sí, ensalada, gimnasio y dormir a las 10. Tía, son las 9 y media. Pizza. Pizza. Sí, llevamos dos días perfectos. Pues por eso me lo merezco. Ensalada. Pizza. Ensalada. Pizza. ni para ti ni para mi. Huevos, verdura del congelador y una tostada. 10 minutos y cenada. Vale. Vale. No tienes que elegir entre ser perfecta o tu eras rotodo. Casi siempre hay una opción en medio que te cabe en 10 minutos. ¿Cuál eres hoy? ¿La del miércoles o la del lunes? Dímelo en comentarios.", "s_carga": 0.7, "s_transcripcion": 7.7, "s_alineado": 2.2, "s_total": 10.5}
+bruto.palabras.json contra bruto.mov: 89 palabras
+  voz principal ≈ -27 dB (umbral -51 dB) · ruido ≈ -86 dB
+  principal 88 · voz baja 1 · sin voz 0 · sin tiempo 0 · FIABLES 75 (84 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mx2ard1e7505ax51/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

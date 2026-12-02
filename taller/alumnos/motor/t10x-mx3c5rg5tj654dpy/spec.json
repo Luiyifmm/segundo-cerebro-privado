@@ -1,0 +1,416 @@
+{
+ "alumno": "Jonatan Leonato (Leo Fitness)",
+ "video_id": "mx3c5rg5tj654dpy",
+ "titulo_salida": "t10x-mx3c5rg5tj654dpy",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor",
+ "tramos": [
+  [
+   29.28,
+   29.58
+  ],
+  [
+   30.45,
+   31.42
+  ],
+  [
+   32.0,
+   35.62
+  ],
+  [
+   36.24,
+   38.3
+  ],
+  [
+   39.18,
+   40.17
+  ],
+  [
+   40.85,
+   43.33
+  ],
+  [
+   44.43,
+   46.47
+  ],
+  [
+   46.86,
+   49.28
+  ],
+  [
+   50.45,
+   57.86
+  ],
+  [
+   58.76,
+   59.98
+  ],
+  [
+   60.53,
+   61.56
+  ],
+  [
+   62.14,
+   65.3
+  ],
+  [
+   66.64,
+   71.31
+  ],
+  [
+   72.77,
+   75.55
+  ],
+  [
+   76.33,
+   80.6
+  ]
+ ],
+ "marca": {
+  "nombre": "Jonatan Leonato",
+  "inicial": "J",
+  "usuario": "@leofitness85",
+  "rol": "Leo Fitness · entrenador",
+  "bueno": "#00C2FF",
+  "malo": "#FF3B30",
+  "clave_font": "sequel"
+ },
+ "cara_y": 0.5,
+ "sub_y": 1460,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "sombra": 255,
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   40.85,
+   41.4,
+   1.12
+  ],
+  [
+   54.4,
+   55.0,
+   1.1
+  ],
+  [
+   76.33,
+   78.2,
+   1.05
+  ],
+  [
+   79.6,
+   80.2,
+   1.12
+  ]
+ ],
+ "transiciones": [
+  44.43,
+  50.45,
+  58.76
+ ],
+ "frases": [
+  "@29.35|Uno.",
+  "@30.52|Empezaba *!a tope.*",
+  "@32.06|Cinco, seis días",
+  "entrenando a la semana.",
+  "Casi dos horas de entrenamiento.",
+  "@36.30|Y luego la comida",
+  "medio controlada.",
+  "@38.16|Y a las tres semanas,",
+  "@40.95|*!fuera.*",
+  "*!Reventado* y sin ganas.",
+  "@44.51|Dos, entrenaba",
+  "cuando me sobraba *tiempo.*",
+  "@46.93|Y con mi *trabajo*",
+  "nunca me sobraba *!nada de tiempo.*",
+  "@50.51|Tres, esperaba",
+  "tener *ganas.*",
+  "Y la verdad es que",
+  "las ganas *!nunca vienen solas.*",
+  "@55.20|¿Qué cambié",
+  "*esta vez?*",
+  "@58.84|Le puse una *hora fija,*",
+  "@60.61|como en el *trabajo.*",
+  "@62.22|Voy, ¿tenga ganas",
+  "o no tenga ganas?",
+  "Lo tengo como *obligación.*",
+  "@66.72|Y fuera del gimnasio *me muevo.*",
+  "Ahora mismo estoy saliendo",
+  "para llegar a mis *pasos diarios.*",
+  "@72.85|Llevo así",
+  "*año y medio sin fallar.*",
+  "@76.41|No lo dejas porque seas *!flojo.*",
+  "@78.23|Lo dejas porque",
+  "no cabe *el plan en tu vida.*"
+ ],
+ "sin_subs": [
+  [
+   32.0,
+   38.3
+  ],
+  [
+   47.25,
+   49.28
+  ],
+  [
+   73.98,
+   75.55
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "titulo",
+   "t0": 29.28,
+   "t1": 31.42,
+   "y": 260,
+   "linea1": "13:00 · sumando pasos",
+   "linea2": "LO DEJÉ 3 VECES. POR ESTO.",
+   "col": "malo"
+  },
+  {
+   "tipo": "calendario",
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 32.0,
+   "t1": 38.3,
+   "y": 760,
+   "ancho": 860,
+   "dias": 7,
+   "emoji": "🏋️",
+   "titulo": "Error 1 · empezar a tope",
+   "t_llenar": [
+    32.36,
+    32.9
+   ],
+   "por_dia": {
+    "7": {
+     "emoji": "😴",
+     "t": 32.9
+    }
+   },
+   "orbita": [
+    {
+     "emoji": "⏱️",
+     "texto": "Casi 2 h",
+     "x": 300,
+     "y": 1130,
+     "lado": 210,
+     "t": 34.56
+    },
+    {
+     "emoji": "🥗",
+     "texto": "Comida controlada",
+     "x": 780,
+     "y": 1130,
+     "lado": 210,
+     "t": 37.28
+    }
+   ]
+  },
+  {
+   "tipo": "pill",
+   "t0": 39.24,
+   "t1": 43.3,
+   "y": 330,
+   "emoji": "🥵",
+   "texto": "3 semanas y fuera",
+   "col": "malo"
+  },
+  {
+   "tipo": "titulo",
+   "t0": 44.45,
+   "t1": 46.45,
+   "y": 260,
+   "linea1": "Error 2",
+   "linea2": "SI SOBRABA TIEMPO",
+   "col": "malo"
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "circulo": true,
+   "t0": 47.25,
+   "t1": 49.28,
+   "x": 540,
+   "y": 820,
+   "lado": 380,
+   "emoji": "💼",
+   "texto_arriba": "Con mi trabajo…",
+   "texto": "Tiempo libre: 0",
+   "marca": "no",
+   "t_marca": 48.27,
+   "tam": 58,
+   "orbita": [
+    {
+     "emoji": "📧",
+     "x": 230,
+     "y": 1280,
+     "lado": 200,
+     "t": 47.6
+    },
+    {
+     "emoji": "⏰",
+     "x": 850,
+     "y": 1280,
+     "lado": 200,
+     "t": 47.95
+    }
+   ]
+  },
+  {
+   "tipo": "titulo",
+   "t0": 50.5,
+   "t1": 52.75,
+   "y": 260,
+   "linea1": "Error 3",
+   "linea2": "ESPERAR A TENER GANAS",
+   "col": "malo"
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t0": 58.84,
+   "t1": 71.31,
+   "y": 300,
+   "tam": 46,
+   "items": [
+    {
+     "t": 59.34,
+     "texto": "Hora fija, como el trabajo",
+     "emoji": "⏰",
+     "marca": "si"
+    },
+    {
+     "t": 62.42,
+     "texto": "Con o sin ganas",
+     "emoji": "✅",
+     "marca": "si"
+    },
+    {
+     "t": 67.18,
+     "texto": "Me muevo fuera",
+     "emoji": "👟",
+     "marca": "si"
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "circulo": true,
+   "t0": 73.98,
+   "t1": 75.55,
+   "x": 540,
+   "y": 820,
+   "lado": 380,
+   "emoji": "🔥",
+   "texto_arriba": "Llevo así",
+   "texto": "AÑO Y MEDIO",
+   "texto_abajo": "sin fallar",
+   "marca": "si",
+   "tam": 64,
+   "orbita": [
+    {
+     "img": "../_flow/v3/mancuerna.cut.png",
+     "x": 230,
+     "y": 1290,
+     "lado": 220,
+     "t": 74.25
+    },
+    {
+     "img": "../_flow/v3/kettlebell.cut.png",
+     "x": 850,
+     "y": 1290,
+     "lado": 220,
+     "t": 74.59
+    }
+   ]
+  },
+  {
+   "tipo": "pill",
+   "t0": 79.4,
+   "t1": 80.6,
+   "y": 420,
+   "emoji": "💬",
+   "texto": "¿Cuántas veces lo has dejado tú?",
+   "col": "bueno"
+  },
+  {
+   "tipo": "cta",
+   "t0": 79.4,
+   "t_clic": 80.1,
+   "y": 260,
+   "boton": "Comentar",
+   "boton_hecho": "Comentado ✓"
+  }
+ ],
+ "mg_deco": "objetos",
+ "mg_esquinas": [
+  {
+   "img": "../_flow/v3/mancuerna.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/v3/kettlebell.cut.png",
+   "pos": "id"
+  }
+ ],
+ "musica": "the-racer.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  75.3
+ ],
+ "eventos_extra": [
+  {
+   "t": 41.0,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 43.9,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 49.85,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 54.45,
+   "type": "hit",
+   "g": 0.8
+  },
+  {
+   "t": 56.3,
+   "type": "riser",
+   "len": 1.2
+  },
+  {
+   "t": 74.05,
+   "type": "sub_drop"
+  },
+  {
+   "t": 79.6,
+   "type": "hit"
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx3c5rg5tj654dpy"
+}

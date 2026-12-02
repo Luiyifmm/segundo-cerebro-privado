@@ -1,0 +1,127 @@
+{
+ "direccion": {
+  "formato": "Lista de 3 errores con autoridad (caso de cliente) + moraleja + CTA de palabra clave",
+  "mensaje": "No bajas la barriga aunque comas sano porque comes de más, te falta proteína y el finde te borra la semana.",
+  "emocion": "Reconocerse («ese soy yo») y alivio: no es la genética, tiene arreglo.",
+  "gancho": "Su propia toma con el táper de arroz en la mano + pregunta directa; zoom out de entrada con riser y la tarjeta 🧬 'Genética' tachada en 'No es tu genética'. El objeto real ya hace de imagen y la negación de la excusa engancha más que un título fijo.",
+  "quitar": "Pausas entre clips (5,5–7,8 s; 11,5–12,1 s; 27–30 s; 32,4–35,4 s; 38,5–39,6 s; 51,7–52,3 s; 62–63 s). No falta ninguna idea del guion salvo 'Tenía los tres' y 'De lunes a jueves', que no están en el bruto.",
+  "reforzar": "La prueba (−20 kg en 3 meses) a pantalla completa; cada error con su título de bloque; los alimentos con foto real; los tres días del finde como píldoras UI; el cambio de música en la moraleja.",
+  "respirar": "Silencio de música (stopdown) justo antes de la moraleja, en 55,13 s; entra piano con 1 s de cruce."
+ },
+ "decisiones": [
+  {
+   "t": 1.2,
+   "recurso": "zoom out de entrada + sub_drop + riser",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 3.11,
+   "recurso": "tarjeta 🧬 'Genética' tachada en rojo",
+   "funcion": "contrastar: quita la excusa",
+   "regla": "6124-P6 / 6124-P3"
+  },
+  {
+   "t": 7.76,
+   "recurso": "transición (cambio de plano gancho → historia)",
+   "funcion": "disimular el salto de clip del que se queja Carlos",
+   "regla": "6887-P5"
+  },
+  {
+   "t": 10.35,
+   "recurso": "dm con «escribiendo…»: 'Carlos…' / 'si yo como bien 🤷‍♂️'",
+   "funcion": "identificación: es lo que dice el espectador",
+   "regla": "18-11-M7"
+  },
+  {
+   "t": 12.08,
+   "recurso": "zoom de golpe en el corte interno",
+   "funcion": "ocultar el salto y preparar la prueba",
+   "regla": "16-11-L11"
+  },
+  {
+   "t": 12.95,
+   "recurso": "gráfico animado a pantalla completa: balanza + 'Bajó / 20 kilos en 3 meses', decoración «objetos»",
+   "funcion": "la prueba a pantalla completa (autoridad)",
+   "regla": "16-11-L11 / 18-11-M3 / 18-11-M5"
+  },
+  {
+   "t": 16.72,
+   "recurso": "transición + riser + título 'Error 1 / SANO ≠ POCO'",
+   "funcion": "cambio de bloque, orientar",
+   "regla": "15-11-L3 / 18-11-L10"
+  },
+  {
+   "t": 19.85,
+   "recurso": "tarjetas seguidas a la izquierda de la cara: aceite (foto), frutos secos (🥜), arroz (foto)",
+   "funcion": "explicar: sustantivos con imagen real",
+   "regla": "6124-P6 / 18-11-L1"
+  },
+  {
+   "t": 26.45,
+   "recurso": "zoom de golpe + sub_drop en 'todo suma'",
+   "funcion": "reforzar la frase fuerte",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 30.09,
+   "recurso": "transición + riser + título 'Error 2 / POCA PROTEÍNA' + tarjeta pollo",
+   "funcion": "cambio de bloque",
+   "regla": "18-11-L10 / 6124-P6"
+  },
+  {
+   "t": 36.08,
+   "recurso": "tarjeta ⏰ '1 hora después' → 🍪 'Picoteo' en rojo",
+   "funcion": "explicar la causa y el efecto",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 40.5,
+   "recurso": "tarjeta mancuerna 'Músculo' en verde",
+   "funcion": "reforzar el beneficio",
+   "regla": "6124-P3"
+  },
+  {
+   "t": 43.48,
+   "recurso": "transición + riser + título 'Error 3 · el que más frena / EL FINDE'",
+   "funcion": "cambio de bloque al punto más fuerte",
+   "regla": "18-11-L10"
+  },
+  {
+   "t": 46.12,
+   "recurso": "píldoras UI Viernes/Sábado/Domingo con emoji, sin subtítulos",
+   "funcion": "elementos fijos (días); identificación",
+   "regla": "18-11-L6 / 15-11-L5"
+  },
+  {
+   "t": 52.35,
+   "recurso": "tarjeta balanza 'Tu semana' que pasa a rojo en 'dos días' + zoom de golpe + sub_drop",
+   "funcion": "revelación: pierde lo ganado",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 55.13,
+   "recurso": "stopdown + cambio de música a piano",
+   "funcion": "respirar: cambia la emoción a reflexión",
+   "regla": "18-11-M16 / 18-11-L13"
+  },
+  {
+   "t": 60.1,
+   "recurso": "tarjeta 📅 '7 días' en verde + zoom de golpe en 'no los cuatro'",
+   "funcion": "contrastar 7 frente a 4",
+   "regla": "6118-P2"
+  },
+  {
+   "t": 62.97,
+   "recurso": "riser + CTA con foto de perfil a la altura del pecho; el botón cambia en 'cambio'",
+   "funcion": "conversión",
+   "regla": "18-11-L4"
+  }
+ ],
+ "faltan_imagenes": [
+  "frutos secos (foto real recortada) — ahora 🥜",
+  "snack/galletas de picoteo (foto real recortada) — ahora 🍪",
+  "caña de cerveza para 'el sábado, cañas' — ahora 🍺 en píldora",
+  "reloj para '1 hora después' — ahora ⏰"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+{
+"texto": "no",
+"inicio": 4.866,
+"fin": 4.906,
+"score": 0.128
+},
+{
+"texto": "te",
+"inicio": 4.926,
+"fin": 4.966,
+"score": 0.064
+},
+{
+"texto": "preocupes",
+"inicio": 4.986,
+"fin": 5.568,
+"score": 0.278
+},
+{
+"texto": "tu",
+"inicio": 5.588,
+"fin": 5.648,
+"score": 0.215
+},
+{
+"texto": "brazo",
+"inicio": 5.688,
+"fin": 5.788,
+"score": 0.133
+}
+]

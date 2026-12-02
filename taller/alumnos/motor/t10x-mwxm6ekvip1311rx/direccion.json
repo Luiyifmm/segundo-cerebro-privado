@@ -1,0 +1,102 @@
+{
+ "direccion": {
+  "formato": "Hablado a cámara para ganar seguidoras: problema, causa real, historia de clientas, solución y CTA de seguir",
+  "mensaje": "No te falta fuerza de voluntad: te falta estructura y alguien que te acompañe.",
+  "emocion": "Primero alivio y sentirse identificada («no soy vaga, me pasa a mí»), luego esperanza y confianza en Laura.",
+  "gancho": "«No eres constante porque seas una vaga», con zoom out y sonido en el primer fotograma y la frase destacada en rojo en el subtítulo. Ataca directamente la culpa que siente la seguidora. Sin título fijo arriba: el gancho es la frase.",
+  "quitar": "Pausas largas entre frases; «vas a tener más energía» (la lista se queda en 2); «Que alguien te anime… una barbaridad» (repite la idea de acompañar); el segundo «por eso creé Chiqui Workouts» (repetido); «Y vaya pelos que tengo» (toma falsa del final).",
+  "reforzar": "Las excusas que se desmontan (píldoras ✕), la causa real «sin estructura» (motion graphic), las clientas (motion graphic de identificación), «qué toca cada día» (calendario), alguien que te dice qué hacer (DM) y el CTA de seguir.",
+  "respirar": "«Y al principio es peor…» (17-21 s) y «Tu disciplina es la misma… resultados» (61-67 s): solo la persona, con un zoom suave, sin gráficos."
+ },
+ "decisiones": [
+  {
+   "t": 0.95,
+   "recurso": "zoom out de entrada con sonido; subtítulo con la clave en rojo",
+   "funcion": "Gancho: recupera la atención y ataca la culpa",
+   "regla": "15-11-L4, 18-11-L10, 6124-P3"
+  },
+  {
+   "t": 3.5,
+   "recurso": "píldoras UI ✕ (Vaga, Sin ganas, Historias en tu cabeza) arriba, por encima de la cabeza",
+   "funcion": "Contrastar: desmonta las excusas una a una",
+   "regla": "18-11-L6, 15-11-L3"
+  },
+  {
+   "t": 5.98,
+   "recurso": "reencuadre 1.08 en el salto de toma",
+   "funcion": "Disimular el corte",
+   "regla": "6887-P1"
+  },
+  {
+   "t": 12.12,
+   "recurso": "motion graphic suelto claro con objetos en órbita y esquinas (mancuerna/kettlebell)",
+   "funcion": "Explicar la causa real: falta de estructura",
+   "regla": "18-11-M3, 18-11-M4, 18-11-M5"
+  },
+  {
+   "t": 13.51,
+   "recurso": "zoom lento 1.1 en «sola y perdida»",
+   "funcion": "Emocionar e identificarse",
+   "regla": "6124-P5 (opción)"
+  },
+  {
+   "t": 24.74,
+   "recurso": "zoom de golpe 1.15 + golpe sonoro en «la tripa sigue ahí»",
+   "funcion": "Reforzar el punto de dolor que pidió la alumna",
+   "regla": "18-11-M16, 15-11-L3"
+  },
+  {
+   "t": 31.1,
+   "recurso": "motion graphic: clientas al centro y «Hacían ejercicio / Comían sano» en órbita",
+   "funcion": "Identificación: le pasa a mujeres como ella",
+   "regla": "18-11-L8, 18-11-M4"
+  },
+  {
+   "t": 35.77,
+   "recurso": "zoom de golpe en «lo dejaban» + golpe sonoro",
+   "funcion": "Remate emocional antes del giro",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 38.12,
+   "recurso": "parada de música + riser + título «Para eso creé / CHIQUI WORKOUTS»",
+   "funcion": "Silencio antes del momento fuerte: presenta la marca",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 46.9,
+   "recurso": "zoom de golpe + golpe sonoro en «dejes de hacerlo sola» (clave en caja de marca)",
+   "funcion": "Reforzar la tesis que pidió la alumna",
+   "regla": "18-11-M6, 6124-P3"
+  },
+  {
+   "t": 50.38,
+   "recurso": "calendario claro con un entreno por día",
+   "funcion": "Explicar visualmente la estructura (frente a improvisar)",
+   "regla": "15-11-L5"
+  },
+  {
+   "t": 53.9,
+   "recurso": "burbujas de DM con «escribiendo…»",
+   "funcion": "Mostrar que alguien te acompaña y te dice qué hacer",
+   "regla": "18-11-M7"
+  },
+  {
+   "t": 60.34,
+   "recurso": "zoom de golpe en «constante»",
+   "funcion": "Cerrar el círculo con la primera frase",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 78.1,
+   "recurso": "CTA @chiquiworkouts arriba, el botón Seguir cambia en «sígueme» (ella señala hacia arriba)",
+   "funcion": "Conversión clara y limpia, como pidió la alumna",
+   "regla": "18-11-L4 (sin foto: no hay)"
+  }
+ ],
+ "faltan_imagenes": [
+  "Foto de perfil real de @chiquiworkouts para el CTA (va sin foto)",
+  "Foto real (Flow) de una mujer de 45-50 años entrenando con pesas, para un b-roll en la historia de las clientas",
+  "Foto real (Flow) de una cinta métrica o tripa, para «la tripa sigue ahí» (ahora se resuelve con zoom y subtítulo)"
+ ]
+}

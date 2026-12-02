@@ -1,0 +1,8 @@
+2026-12-01 19:16:07 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwvn1sii8383a3k/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 62, "sin_tiempo": 0, "texto": "Si no, que eres la torre de pisa o que. Y si quieres inclinarte no lo hagas hacia el lado contrario sino hacia la polea, porque así el recorrido será mucho mayor. Esta es la polea de soporte. Te inclinas un poco y subes hasta aquí, en cada mano que suba por encima del hombre. Y así sí lo estarás haciendo correctamente.", "s_carga": 2.9, "s_transcripcion": 32.0, "s_alineado": 3.8, "s_total": 38.7}
+bruto.palabras.json contra bruto.mov: 62 palabras
+  voz principal ≈ -29 dB (umbral -47 dB) · ruido ≈ -59 dB
+  principal 62 · voz baja 0 · sin voz 0 · sin tiempo 0 · FIABLES 53 (85 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwvn1sii8383a3k/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

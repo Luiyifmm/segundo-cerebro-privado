@@ -1,0 +1,132 @@
+{
+ "direccion": {
+  "formato": "Educativo fitness en el gimnasio: gancho de identificación, problema (4x10 siempre igual), dos soluciones con ejemplo numérico, la trampa y el CTA por mensaje. Varios planos distintos en el gimnasio, ya montados por el alumno.",
+  "mensaje": "Si siempre haces el mismo 4x10 con el mismo peso, no progresas: las series tienen que costar y cada semana hay que apuntar y subir (de 8 a 12 repeticiones, más peso y vuelta a 8), sin perder técnica.",
+  "emocion": "Primero «me ha pillado» (identificación con el 4x10) y luego alivio por tener un método claro que puede aplicar esta semana.",
+  "gancho": "Su primera frase tal cual («Hay una fase en el gimnasio que te tienes que saltar… y casi seguro que estás en ella»), sobre el plano andando con mancuernas. Lleva zoom out de entrada con su sonido, riser y un golpe de zoom en «estás en ella». No hay título fijo arriba: el gancho es su frase, que ya interpela al espectador. En el segundo 6 entra el rótulo «4×10» como golpe de identificación.",
+  "quitar": "Pausas internas de la explicación de las repeticiones (35,84→36,76 y 41,05→41,43) y los silencios entre tomas. No se quita ninguna idea: el vídeo dura 70 s y cada bloque aporta algo.",
+  "reforzar": "El problema (píldoras ✕ con lo que se repite), «las series te tienen que costar» (tarjetas de 10 reps frente a reps de sobra), el método 8→12→más peso→8 (motion graphic a pantalla completa, porque es la parte difícil de seguir solo de oído), la trampa de la técnica (píldoras ✓/✕) y el remate «ir a entrenar no es ir a explorar».",
+  "respirar": "La pausa de 53,6→54,2 antes de «y si el peso y las repeticiones no suben…» (silencio antes de la revelación, con bajada de música) y la bajada de música en 59,7 antes del remate."
+ },
+ "decisiones": [
+  {
+   "t": 0.62,
+   "recurso": "gancho: zoom out con sonido y riser",
+   "funcion": "recuperar la atención en el primer segundo",
+   "regla": "15-11-L4"
+  },
+  {
+   "t": 3.64,
+   "recurso": "golpe de zoom en «estás en ella»",
+   "funcion": "interpelar: el espectador se siente señalado",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 5.94,
+   "recurso": "título «La fase del / 4×10» en rojo",
+   "funcion": "identificación: nombra la fase con la cifra que todos conocen",
+   "regla": "18-11-L10 + 6124-P3"
+  },
+  {
+   "t": 7.04,
+   "recurso": "píldoras UI ✕ (mismos ejercicios, mismas series, durante semanas)",
+   "funcion": "explicar el estancamiento como lista de repeticiones",
+   "regla": "15-11-L5 + 18-11-L6"
+  },
+  {
+   "t": 10.8,
+   "recurso": "golpe de zoom en «sigues igual» + transición en el cambio de plano (12,3)",
+   "funcion": "remate del problema",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 16.6,
+   "recurso": "golpe de zoom en «dos cosas» (él enseña dos dedos) + riser al bloque",
+   "funcion": "anunciar la estructura",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 17.89,
+   "recurso": "título «1 · Las series / TE TIENEN QUE COSTAR»",
+   "funcion": "marcar el bloque 1",
+   "regla": "18-11-M5"
+  },
+  {
+   "t": 20.65,
+   "recurso": "dos tarjetas detrás de la persona: «10 repeticiones» y «Te sobraban reps» (✕)",
+   "funcion": "contrastar la serie cómoda con la serie que cambia el cuerpo",
+   "regla": "6118-P2 + 18-11-L8"
+  },
+  {
+   "t": 28.3,
+   "recurso": "golpe de zoom en «no poder más» + impacto",
+   "funcion": "reforzar la frase fuerte",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 29.86,
+   "recurso": "título «2 · Apunta / Y SUBE»",
+   "funcion": "marcar el bloque 2",
+   "regla": "18-11-M5"
+  },
+  {
+   "t": 34.5,
+   "recurso": "motion graphic centrado (tarjeta suelta, claro, cuadrícula, esquinas de objetos con mancuerna y kettlebell) con 4 pasos que entran al decirlos: 8 reps → 12 reps → sube el peso → vuelta a 8",
+   "funcion": "explicar el método, la parte que más cuesta seguir de oído; tapa además dos cortes por pausa",
+   "regla": "18-11-L9 + 18-11-M3 + 18-11-M4"
+  },
+  {
+   "t": 44.62,
+   "recurso": "zoom de reencuadre 1,06 en la vuelta del motion graphic",
+   "funcion": "disimular el corte en el mismo plano",
+   "regla": "6887-P5"
+  },
+  {
+   "t": 47.23,
+   "recurso": "título «Ojo con / LA TRAMPA» + riser",
+   "funcion": "cambio de bloque y curiosidad",
+   "regla": "15-11-L3"
+  },
+  {
+   "t": 48.51,
+   "recurso": "píldoras UI: «Subes el peso» ✓, «Técnica estancada» ✕, «Técnica que se pierde» ✕",
+   "funcion": "contrastar lo que crees que va bien con lo que falla",
+   "regla": "6124-P3 + 18-11-L6"
+  },
+  {
+   "t": 52.46,
+   "recurso": "golpe de zoom en «no estaría progresando» + impacto",
+   "funcion": "remate del bloque de la trampa",
+   "regla": "15-11-L8"
+  },
+  {
+   "t": 54.64,
+   "recurso": "tarjetas detrás de la persona: «Peso» y «Repeticiones», que pasan a ✕ en «no suben»",
+   "funcion": "explicar las dos variables que tienen que subir",
+   "regla": "6124-P6 + 18-11-L8"
+  },
+  {
+   "t": 57.9,
+   "recurso": "golpe de zoom + grave en «ningún motivo para cambiar»",
+   "funcion": "revelación: el porqué de todo",
+   "regla": "18-11-M16"
+  },
+  {
+   "t": 59.7,
+   "recurso": "bajada de música + reencuadre 1,12 en «ir a entrenar no es ir a explorar»",
+   "funcion": "silencio antes de la frase fuerte; remate",
+   "regla": "18-11-M16 + 15-11-L8"
+  },
+  {
+   "t": 64.44,
+   "recurso": "CTA con su foto de perfil; el botón pasa a «CAMBIO ✓» cuando dice la palabra",
+   "funcion": "conectar: acción concreta",
+   "regla": "18-11-L4"
+  }
+ ],
+ "faltan_imagenes": [
+  "Libreta de entrenamiento con apuntes (Flow, croma) para «apunta y sube»: no existe, no la he usado",
+  "Disco o barra con discos (Flow, croma) para el paso «Sube el peso» del motion graphic: va con el emoji ⬆️",
+  "Foto real de una serie llevada al límite (Flow) para un b-roll a pantalla completa en «de no poder más»: va con zoom en su lugar"
+ ]
+}

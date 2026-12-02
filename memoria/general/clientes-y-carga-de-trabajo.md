@@ -1,11 +1,11 @@
 ---
 name: clientes-y-carga-de-trabajo
-description: The user's three video clients, daily volume, current time per reel, and the efficiency goal I'm helping with
+description: Clientes activos (Amin + alumnos de Trainer10x, Víctor Hugo prospecto), tiempo por reel y objetivo de eficiencia
 metadata:
   type: project
 ---
 
-As of 2026-11-06 Amin (@aminbusinesss) is the only active client (Eric and Natalia were dropped and archived). On 2026-10-08 each reel took the user 4–6 hours and they asked me to take over every mechanical step I can shorten and to help them control their time.
+**Actualizado 02-12-2026:** clientes activos = Amin (@aminbusinesss) y, por encargo suyo, los alumnos de Trainer10x; Víctor Hugo es prospecto (no publicar a su nombre sin su sí). Eric y Natalia archivados desde 06-11. Fuente vigente: `~/.claude/CLAUDE.md` y las FICHAS de la bóveda. On 2026-10-08 each reel took the user 4–6 hours and they asked me to take over every mechanical step I can shorten and to help them control their time.
 
 **Why:** 4 reels at 4–6 h each does not fit in a day.
 

@@ -1,0 +1,375 @@
+{
+ "alumno": "Lorena Castaño (Lore)",
+ "video_id": "mx0auaj35j1hcwby",
+ "titulo_salida": "t10x-mx0auaj35j1hcwby",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "hdr": true,
+ "tiempos": "bruto",
+ "version": "motor",
+ "tramos": [
+  [
+   3.89,
+   6.55
+  ],
+  [
+   6.95,
+   8.95
+  ],
+  [
+   9.42,
+   10.2
+  ],
+  [
+   11.55,
+   17.95
+  ],
+  [
+   18.78,
+   22.95
+  ],
+  [
+   24.22,
+   27.08
+  ],
+  [
+   27.45,
+   28.85
+  ],
+  [
+   29.18,
+   30.2
+  ],
+  [
+   30.62,
+   31.45
+  ],
+  [
+   32.2,
+   36.3
+  ],
+  [
+   37.12,
+   38.68
+  ],
+  [
+   39.0,
+   41.15
+  ],
+  [
+   42.15,
+   47.42
+  ],
+  [
+   47.92,
+   49.25
+  ],
+  [
+   50.93,
+   54.05
+  ],
+  [
+   55.26,
+   58.75
+  ],
+  [
+   60.14,
+   62.7
+  ],
+  [
+   65.85,
+   68.1
+  ],
+  [
+   68.5,
+   71.35
+  ]
+ ],
+ "marca": {
+  "nombre": "Lorena Castaño",
+  "inicial": "L",
+  "usuario": "@jlenlacedigital",
+  "rol": "Contenido ético para abogados",
+  "bueno": "#D4AF37",
+  "malo": "#C0392B",
+  "clave_font": "playfair",
+  "foto": "../_perfiles/jlenlacedigital.jpg"
+ },
+ "sub_y": 800,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "subs_fuente": "sf_med",
+ "sombra": 255,
+ "pregunta_xy": [
+  540,
+  600
+ ],
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   6.0,
+   6.5,
+   1.1
+  ],
+  [
+   16.42,
+   17.85,
+   1.1
+  ],
+  [
+   39.05,
+   39.7,
+   1.12
+  ],
+  [
+   67.0,
+   67.85,
+   1.12
+  ],
+  [
+   69.9,
+   70.8,
+   1.06
+  ]
+ ],
+ "transiciones": [
+  18.78,
+  42.15,
+  60.14
+ ],
+ "frases": [
+  "@3.91|Te entiendo,",
+  "nadie quiere ver",
+  "a sus abogados *!bailando,*",
+  "@7.00|pero hay una *gran diferencia*",
+  "entre *!venderte*",
+  "e *informar.*",
+  "@11.66|Venderte es *!prometer:*",
+  "«voy a ganar",
+  "todos mis casos»,",
+  "y eso no es *!nunca.*",
+  "@18.84|E informar es *explicar.*",
+  "Por ejemplo,",
+  "*tres cosas* que sí puedes publicar.",
+  "@24.30|*Una:*",
+  "una pregunta que siempre hacen:",
+  "@27.52|?¿Qué hago si me despiden?",
+  "@29.23|Se puede explicar *fácilmente.*",
+  "@32.29|*Dos:* cómo es una consulta contigo,",
+  "qué traer, *cuánto dura.*",
+  "@37.19|*Tres:* la que más confianza da:",
+  "@39.07|*tu cara,*",
+  "por qué haces esto.",
+  "@42.21|Y lo que *!nunca* debes hacer",
+  "es dar *!información de tus clientes,*",
+  "porque es información privada,",
+  "@47.99|*!hablar mal* de colegas",
+  "@50.99|y sobre todo, *!prometer resultados*",
+  "que no son seguros.",
+  "@55.32|Y ante la duda,",
+  "lo que marque tu *colegio y tu código.*",
+  "@60.21|Entonces, publicar",
+  "no te quita *seriedad.*",
+  "@65.91|Lo que quita seriedad",
+  "es *!prometer.*",
+  "@68.66|Y informar te convierte",
+  "en *referencia.*"
+ ],
+ "sin_subs": [
+  [
+   21.06,
+   22.95
+  ],
+  [
+   60.14,
+   62.7
+  ]
+ ],
+ "elementos": [
+  {
+   "tipo": "dm",
+   "t0": 3.89,
+   "t1": 6.55,
+   "y": 600,
+   "emoji": "👤",
+   "items": [
+    {
+     "t": 3.95,
+     "texto": "Los abogados no deberían hacer publicidad."
+    },
+    {
+     "t": 5.0,
+     "texto": "Queda poco serio."
+    }
+   ],
+   "escribiendo": 0.35
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 10.2,
+   "y": 420,
+   "tam": 46,
+   "items": [
+    {
+     "t": 8.4,
+     "texto": "Venderte",
+     "marca": "no"
+    },
+    {
+     "t": 9.52,
+     "texto": "Informar",
+     "marca": "si"
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 13.5,
+   "t1": 17.9,
+   "x": 540,
+   "y": 470,
+   "lado": 340,
+   "emoji": "🏆",
+   "texto": "«Gano todos mis casos»",
+   "marca": "no",
+   "t_marca": 16.42
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 21.06,
+   "t1": 22.95,
+   "x": 540,
+   "y": 760,
+   "lado": 380,
+   "emoji": "📲",
+   "texto": "3 cosas que sí puedes publicar",
+   "tam": 58
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 41.15,
+   "y": 330,
+   "tam": 46,
+   "items": [
+    {
+     "t": 24.3,
+     "texto": "1 · Las dudas de consulta",
+     "marca": "si"
+    },
+    {
+     "t": 32.29,
+     "texto": "2 · Tu primera consulta",
+     "marca": "si"
+    },
+    {
+     "t": 37.19,
+     "texto": "3 · Tu cara",
+     "marca": "si"
+    }
+   ]
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 54.05,
+   "y": 330,
+   "tam": 46,
+   "items": [
+    {
+     "t": 44.61,
+     "texto": "Datos de clientes",
+     "marca": "no"
+    },
+    {
+     "t": 47.99,
+     "texto": "Hablar mal de colegas",
+     "marca": "no"
+    },
+    {
+     "t": 51.72,
+     "texto": "Prometer resultados",
+     "marca": "no"
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "t0": 56.5,
+   "t1": 58.75,
+   "x": 540,
+   "y": 470,
+   "lado": 340,
+   "emoji": "⚖️",
+   "texto": "Tu colegio y tu código",
+   "marca": "si",
+   "blanca": true
+  },
+  {
+   "tipo": "titulo",
+   "t0": 60.21,
+   "t1": 62.7,
+   "y": 250,
+   "linea1": "Publicar",
+   "linea2": "no te quita seriedad",
+   "col": "bueno"
+  },
+  {
+   "tipo": "cta",
+   "t0": 69.0,
+   "t_clic": 70.1,
+   "y": 250,
+   "boton": "Mensaje",
+   "boton_hecho": "CLIENTES ✓"
+  }
+ ],
+ "musica": "golden-hour-piano-version.mp3",
+ "musica_desde": 0,
+ "mg_deco": "formas",
+ "stopdowns": [
+  65.85
+ ],
+ "eventos_extra": [
+  {
+   "t": 16.42,
+   "type": "hit",
+   "g": 0.6
+  },
+  {
+   "t": 20.46,
+   "type": "riser",
+   "len": 0.6
+  },
+  {
+   "t": 40.6,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 51.72,
+   "type": "hit",
+   "g": 0.6
+  },
+  {
+   "t": 59.6,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 67.03,
+   "type": "sub_drop"
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mx0auaj35j1hcwby"
+}

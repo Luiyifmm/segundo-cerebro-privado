@@ -1,0 +1,352 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.094,
+   "fin": 2.877,
+   "texto": "Hoy te traigo el preentreno suplemento que no necesitas.",
+   "especial": "necesitas",
+   "dur": 2.803
+  },
+  {
+   "n": 2,
+   "ini": 2.897,
+   "fin": 3.899,
+   "texto": "¿Y por qué digo esto?",
+   "especial": "digo esto",
+   "dur": 1.222
+  },
+  {
+   "n": 3,
+   "ini": 4.119,
+   "fin": 5.561,
+   "texto": "Porque al final es un suplemento que no te",
+   "especial": "suplemento",
+   "dur": 1.6420000000000003
+  },
+  {
+   "n": 4,
+   "ini": 5.761,
+   "fin": 7.303,
+   "texto": "ganar más a muscular o sí solo.",
+   "especial": "sí solo",
+   "dur": 2.0220000000000002
+  },
+  {
+   "n": 5,
+   "ini": 7.783,
+   "fin": 8.885,
+   "texto": "¿por qué yo tomo preentreno?",
+   "especial": "preentreno",
+   "dur": 1.2819999999999991
+  },
+  {
+   "n": 6,
+   "ini": 9.065,
+   "fin": 10.627,
+   "texto": "Por el simple hecho que también voy bien vestido",
+   "especial": "vestido",
+   "dur": 1.5820000000000007
+  },
+  {
+   "n": 7,
+   "ini": 10.647,
+   "fin": 10.667,
+   "texto": "a",
+   "especial": "a",
+   "dur": 0.6809999999999992
+  },
+  {
+   "n": 8,
+   "ini": 11.328,
+   "fin": 12.609,
+   "texto": "para venir con esa motivación,",
+   "especial": "motivación",
+   "dur": 1.3209999999999997
+  },
+  {
+   "n": 9,
+   "ini": 12.649,
+   "fin": 14.452,
+   "texto": "esas ganas, pues esto también es una ayuda.",
+   "especial": "ayuda",
+   "dur": 1.8230000000000004
+  },
+  {
+   "n": 10,
+   "ini": 14.472,
+   "fin": 15.453,
+   "texto": "¿Y de qué se compone?",
+   "especial": "compone",
+   "dur": 1.141
+  },
+  {
+   "n": 11,
+   "ini": 15.613,
+   "fin": 17.295,
+   "texto": "Pues el primer componente el que más vas a",
+   "especial": "más vas",
+   "dur": 1.7220000000000013
+  },
+  {
+   "n": 12,
+   "ini": 17.335,
+   "fin": 18.356,
+   "texto": "notar es la cafeína.",
+   "especial": "cafeína",
+   "dur": 1.3219999999999992
+  },
+  {
+   "n": 13,
+   "ini": 18.657,
+   "fin": 19.398,
+   "texto": "el foco mental?",
+   "especial": "mental",
+   "dur": 1.2650000000000006
+  },
+  {
+   "n": 14,
+   "ini": 19.922,
+   "fin": 21.282,
+   "texto": "y también esa energía para entrenar.",
+   "especial": "entrenar",
+   "dur": 1.4199999999999982
+  },
+  {
+   "n": 15,
+   "ini": 21.342,
+   "fin": 23.043,
+   "texto": "Segundo, es la teoría que también está relacionada con",
+   "especial": "relacionada",
+   "dur": 1.721
+  },
+  {
+   "n": 16,
+   "ini": 23.063,
+   "fin": 24.743,
+   "texto": "el rendimiento, pero yo no lo veo útil como",
+   "especial": "útil como",
+   "dur": 1.7409999999999997
+  },
+  {
+   "n": 17,
+   "ini": 24.804,
+   "fin": 25.284,
+   "texto": "la cafeína.",
+   "especial": "cafeína",
+   "dur": 0.6600000000000001
+  },
+  {
+   "n": 18,
+   "ini": 25.464,
+   "fin": 25.984,
+   "texto": "Tercer lugar",
+   "especial": "Tercer lugar",
+   "dur": 1.0
+  },
+  {
+   "n": 19,
+   "ini": 26.464,
+   "fin": 29.485,
+   "texto": "tiene Citrulina Malato, que es mi favorito es porque",
+   "especial": "porque",
+   "dur": 3.0410000000000004
+  },
+  {
+   "n": 20,
+   "ini": 29.505,
+   "fin": 29.585,
+   "texto": "nos",
+   "especial": "nos",
+   "dur": 0.6799999999999997
+  },
+  {
+   "n": 21,
+   "ini": 30.185,
+   "fin": 31.365,
+   "texto": "a activar el flujo sanguíneo,",
+   "especial": "sanguíneo",
+   "dur": 1.4009999999999998
+  },
+  {
+   "n": 22,
+   "ini": 31.586,
+   "fin": 33.306,
+   "texto": "dar esa sensación de bombeo al entrenar.",
+   "especial": "entrenar",
+   "dur": 2.1000000000000014
+  },
+  {
+   "n": 23,
+   "ini": 33.686,
+   "fin": 35.367,
+   "texto": "Y por último, está la Betalanina,",
+   "especial": "Betalanina",
+   "dur": 1.7209999999999965
+  },
+  {
+   "n": 24,
+   "ini": 35.407,
+   "fin": 36.367,
+   "texto": "que es como el más querido,",
+   "especial": "querido",
+   "dur": 0.980000000000004
+  },
+  {
+   "n": 25,
+   "ini": 36.387,
+   "fin": 38.388,
+   "texto": "porque te esa sensación de picazón mucha gente le",
+   "especial": "mucha gente",
+   "dur": 2.040999999999997
+  },
+  {
+   "n": 26,
+   "ini": 38.428,
+   "fin": 39.308,
+   "texto": "gusta, realmente",
+   "especial": "realmente",
+   "dur": 1.240000000000002
+  },
+  {
+   "n": 27,
+   "ini": 39.668,
+   "fin": 42.309,
+   "texto": "es un componente más enfocado deportes de alto rendimiento",
+   "especial": "rendimiento",
+   "dur": 3.121000000000002
+  },
+  {
+   "n": 28,
+   "ini": 42.789,
+   "fin": 43.909,
+   "texto": "entrenos más largos.",
+   "especial": "largos",
+   "dur": 1.3999999999999986
+  },
+  {
+   "n": 29,
+   "ini": 44.189,
+   "fin": 46.13,
+   "texto": "Entonces, ¿tienes que pre-entreno?",
+   "especial": "pre-entreno",
+   "dur": 2.488999999999997
+  },
+  {
+   "n": 30,
+   "ini": 46.678,
+   "fin": 49.26,
+   "texto": "hazte la pregunta si ir bien vestido asignacio ti",
+   "especial": "asignacio",
+   "dur": 2.7020000000000053
+  },
+  {
+   "n": 31,
+   "ini": 49.38,
+   "fin": 49.84,
+   "texto": "ayuda o no.",
+   "especial": "ayuda",
+   "dur": 0.5599999999999952
+  },
+  {
+   "n": 32,
+   "ini": 49.94,
+   "fin": 50.641,
+   "texto": "Es una ayuda más,",
+   "especial": "ayuda más",
+   "dur": 1.2010000000000005
+  },
+  {
+   "n": 33,
+   "ini": 51.141,
+   "fin": 52.662,
+   "texto": "pero no es lo más esencial de la cadena",
+   "especial": "cadena",
+   "dur": 1.6409999999999982
+  },
+  {
+   "n": 34,
+   "ini": 52.782,
+   "fin": 52.902,
+   "texto": "para",
+   "especial": "para",
+   "dur": 0.7410000000000068
+  },
+  {
+   "n": 35,
+   "ini": 53.523,
+   "fin": 53.783,
+   "texto": "culo.",
+   "especial": "culo",
+   "dur": 0.6199999999999974
+  },
+  {
+   "n": 36,
+   "ini": 54.143,
+   "fin": 55.724,
+   "texto": "si quieres más sobre estos temas,",
+   "especial": "estos temas",
+   "dur": 1.6610000000000014
+  },
+  {
+   "n": 37,
+   "ini": 55.804,
+   "fin": 57.405,
+   "texto": "suplementos, que es necesario y que no,",
+   "especial": "necesario",
+   "dur": 2.2220000000000013
+  },
+  {
+   "n": 38,
+   "ini": 58.026,
+   "fin": 58.346,
+   "texto": "a seguir.",
+   "especial": "seguir",
+   "dur": 0.3199999999999932
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Naranja · del plano",
+   "c": [
+    "#F1A374",
+    "#864B27",
+    "#F4EBE6",
+    "#16110D"
+   ]
+  },
+  {
+   "nombre": "Rosa · del plano",
+   "c": [
+    "#F174E1",
+    "#86277A",
+    "#F4E6F2",
+    "#160D15"
+   ]
+  },
+  {
+   "nombre": "Lima · del plano",
+   "c": [
+    "#EDF174",
+    "#848627",
+    "#F4F4E6",
+    "#16160D"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

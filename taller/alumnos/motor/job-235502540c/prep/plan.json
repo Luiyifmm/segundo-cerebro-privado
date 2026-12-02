@@ -1,0 +1,87 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.97,
+   "fin": 2.191,
+   "texto": "que la tripa de las ocho de la mañana",
+   "especial": "mañana",
+   "dur": 1.261
+  },
+  {
+   "n": 2,
+   "ini": 2.231,
+   "fin": 3.392,
+   "texto": "no esté igual que la de las seis de",
+   "especial": "seis",
+   "dur": 1.201
+  },
+  {
+   "n": 3,
+   "ini": 3.432,
+   "fin": 3.853,
+   "texto": "la tarde,",
+   "especial": "tarde",
+   "dur": 1.0219999999999998
+  },
+  {
+   "n": 4,
+   "ini": 4.454,
+   "fin": 5.855,
+   "texto": "es normal, no eres la única.",
+   "especial": "única",
+   "dur": 2.362
+  },
+  {
+   "n": 5,
+   "ini": 6.816,
+   "fin": 8.458,
+   "texto": "Etiqueta a tu amiga de la barliga de las",
+   "especial": "barliga",
+   "dur": 1.7220000000000004
+  },
+  {
+   "n": 6,
+   "ini": 8.538,
+   "fin": 8.758,
+   "texto": "seis.",
+   "especial": "seis",
+   "dur": 0.21999999999999886
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1BD74",
+    "#865E27",
+    "#F4EEE6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F1747E",
+    "#86272F",
+    "#F4E6E7",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

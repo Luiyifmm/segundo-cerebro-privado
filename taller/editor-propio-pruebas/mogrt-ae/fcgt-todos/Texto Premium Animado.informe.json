@@ -1,0 +1,24 @@
+{
+ "mogrt": "Texto Premium Animado",
+ "convertido": [
+  "animador «Animator 1»: color de relleno fijo → color de la capa",
+  "animador «Animator 2» (tracking)",
+  "Sombra paralela → sombra de la capa",
+  "capa de texto «animados» (SF Pro Display Bold)",
+  "animador «Animator 1» (tracking)",
+  "Relleno → color de la capa",
+  "capa de texto «seconds» (Apple Garamond Bold Italic)",
+  "capa de texto «Elementos» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "«animados»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "«animados»: desenfoque de movimiento no soportado",
+  "efecto Transformar (ADBE Geometry2) no soportado",
+  "«seconds»: entra/sale a mitad y su opacidad ya tiene keys (se ignora el recorte)",
+  "«seconds»: desenfoque de movimiento no soportado",
+  "efecto CC Light Sweep (CC Light Sweep) no soportado",
+  "efecto CC Light Sweep 2 (CC Light Sweep) no soportado",
+  "«Elementos»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

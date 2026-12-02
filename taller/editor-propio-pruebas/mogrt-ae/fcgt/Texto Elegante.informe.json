@@ -1,0 +1,13 @@
+{
+ "mogrt": "Texto Elegante",
+ "convertido": [
+  "selector de expresión «Expression Selector 1» → rebote inercial por characters",
+  "animador «Animator 1» (position, scale, rotation, opacity)",
+  "capa de texto «Undelined Text» (SF Pro Display Bold)"
+ ],
+ "no_convertido": [
+  "capa shape «Marker» no soportada",
+  "«Undelined Text»: desenfoque de movimiento no soportado"
+ ],
+ "completo": false
+}

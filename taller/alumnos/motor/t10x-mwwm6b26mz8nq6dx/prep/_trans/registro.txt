@@ -1,0 +1,8 @@
+2026-12-01 19:08:09 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwm6b26mz8nq6dx/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 134, "sin_tiempo": 0, "texto": "Si comes mucho frutos secos, igual tienes un problema y todavía no lo sabes. El gasto total energético promedio de hombres en España es de unas 2.500 calorías y en mujeres de unas 2.000 y esto en personas ligeramente activas. Para que te hagas una idea, esto son unas 700 calorías en frutos secos y es que te las comes como pipar. Y no deja de ser un alimento sano, el problema está es que ya viene preparado, es muy fácil, es muy cómodo, es muy rápido de consumir y además nos hacía. Y te comes un paquetito de 200 gramos en 5 minutos y te has metido 1400 calorías. Este es el problema. Comparte este vídeo con esa persona que come muchos frutos secos y realmente no sabe bien qué está haciendo. Mira.", "s_carga": 1.2, "s_transcripcion": 16.5, "s_alineado": 3.3, "s_total": 21.0}
+bruto.palabras.json contra bruto.mov: 134 palabras
+  voz principal ≈ -17 dB (umbral -35 dB) · ruido ≈ -37 dB
+  principal 132 · voz baja 0 · sin voz 2 · sin tiempo 0 · FIABLES 117 (87 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwwm6b26mz8nq6dx/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

@@ -1,0 +1,146 @@
+[
+{
+"texto": "Vamos",
+"inicio": 0.602,
+"fin": 0.762,
+"score": 0.78
+},
+{
+"texto": "a",
+"inicio": 0.782,
+"fin": 0.802,
+"score": 0.619
+},
+{
+"texto": "tirar",
+"inicio": 0.822,
+"fin": 0.982,
+"score": 0.503
+},
+{
+"texto": "140",
+"inicio": 1.002,
+"fin": 1.102,
+"score": 0.879
+},
+{
+"texto": "en",
+"inicio": 1.162,
+"fin": 1.283,
+"score": 0.617
+},
+{
+"texto": "banca.",
+"inicio": 1.323,
+"fin": 1.483,
+"score": 0.432
+},
+{
+"texto": "Vamos.",
+"inicio": 1.503,
+"fin": 1.743,
+"score": 0.457
+},
+{
+"texto": "Alza,",
+"inicio": 1.803,
+"fin": 2.523,
+"score": 0.708
+},
+{
+"texto": "alza,",
+"inicio": 2.643,
+"fin": 2.763,
+"score": 0.252
+},
+{
+"texto": "ayuda.",
+"inicio": 2.783,
+"fin": 3.224,
+"score": 0.331
+},
+{
+"texto": "Tú",
+"inicio": 3.244,
+"fin": 3.524,
+"score": 0.674
+},
+{
+"texto": "puedes,",
+"inicio": 3.924,
+"fin": 6.466,
+"score": 0.577
+},
+{
+"texto": "pero",
+"inicio": 6.486,
+"fin": 6.926,
+"score": 0.646
+},
+{
+"texto": "no",
+"inicio": 7.306,
+"fin": 7.867,
+"score": 0.802
+},
+{
+"texto": "te",
+"inicio": 7.907,
+"fin": 7.967,
+"score": 0.283
+},
+{
+"texto": "preocupes.",
+"inicio": 7.987,
+"fin": 8.687,
+"score": 0.368
+},
+{
+"texto": "Son",
+"inicio": 8.707,
+"fin": 8.867,
+"score": 0.567
+},
+{
+"texto": "tus",
+"inicio": 8.887,
+"fin": 8.987,
+"score": 0.223
+},
+{
+"texto": "brazos,",
+"inicio": 9.027,
+"fin": 9.788,
+"score": 0.609
+},
+{
+"texto": "tú",
+"inicio": 9.808,
+"fin": 9.868,
+"score": 0.124
+},
+{
+"texto": "puedes.",
+"inicio": 9.908,
+"fin": 10.108,
+"score": 0.486
+},
+{
+"texto": "No,",
+"inicio": 10.168,
+"fin": 10.288,
+"score": 0.344
+},
+{
+"texto": "no,",
+"inicio": 10.308,
+"fin": 10.368,
+"score": 0.287
+},
+{
+"texto": "no.",
+"inicio": 10.388,
+"fin": 10.468,
+"score": 0.378
+}
+]

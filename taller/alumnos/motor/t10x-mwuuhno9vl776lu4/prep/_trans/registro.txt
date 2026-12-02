@@ -1,0 +1,8 @@
+2026-12-01 18:39:10 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwuuhno9vl776lu4/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 125, "sin_tiempo": 0, "texto": "Jorge, si camina me crecen las piernas. Falso. Tus piernas sí que crecen. Otra cosa es que estés haciendo todo mal y que por eso no te creterán las piernas. A mí tampoco me crecían. ¿O no estás aplicando un sistema de entrenamiento adecuado? ¿O no estás dando tu cuerpo los nutrientes que necesitas para recuperarse? ¿O no estás aplicando la constancia que necesita? Luego te tiras toda la semana muy bonita haciendo todo muy bien, llega el fin de semana y ya sabemos lo que haces. Así no funciona. La genética juega un papel fundamental en el desarrollo muscular de las piernas, pero no es un factor limitante ni mucho menos. Si haces las cosas bien, tus piernas van a crecer sí o sí.", "s_carga": 0.7, "s_transcripcion": 10.5, "s_alineado": 2.0, "s_total": 13.2}
+bruto.palabras.json contra bruto.mov: 125 palabras
+  voz principal ≈ -29 dB (umbral -47 dB) · ruido ≈ -50 dB
+  principal 125 · voz baja 0 · sin voz 0 · sin tiempo 0 · FIABLES 99 (79 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/t10x-mwuuhno9vl776lu4/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

@@ -22,4 +22,5 @@ Hay un acceso con su nombre antiguo, `~/Videos-Remotion/referencias`, para que n
 | `lote/`, `hojas/` | 156 reels del nicho con hojas de fotogramas | 7 formatos que se repiten (skill `edicion-video`) |
 | `ig-*.mp4`, `yt-*.vtt` | Referencias sueltas descargadas | |
 | `2026-11-14 editar con Claude (Joseph + Santiago)/` | Dos tutoriales: principios del talking head premium, entrenar un estilo, flujo con plan; repos evaluados | skill `talking-head-premium` |
+| `2026-11-24 EarnEdits (previews)/` | 3 vídeos de muestra de earnedits.com (Rulvas, Bottled Water, Elon Musk), vistos en el navegador sin descargar: fichas con enlace + hojas de fotogramas | Banco de criterio c114–c119 (todo 👁) |
 | `2026-11-14 estilo minimal podcast/` | Tus 34 referencias numeradas (r01–r34), 10 desglosadas palabra a palabra (r16–r25) | Estilo [[10 Podcast minimal (Dope Motions)]], skill `minimal-corto` |

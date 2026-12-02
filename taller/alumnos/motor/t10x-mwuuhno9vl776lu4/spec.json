@@ -1,0 +1,340 @@
+{
+ "alumno": "Jorge Robledo",
+ "video_id": "mwuuhno9vl776lu4",
+ "titulo_salida": "t10x-mwuuhno9vl776lu4",
+ "bruto": "bruto.mov",
+ "palabras": "prep/palabras.json",
+ "tiempos": "bruto",
+ "hdr": true,
+ "version": "motor v2",
+ "tramos": [
+  [
+   0.36,
+   2.3
+  ],
+  [
+   2.86,
+   7.55
+  ],
+  [
+   7.8,
+   24.95
+  ],
+  [
+   25.78,
+   26.62
+  ],
+  [
+   27.48,
+   35.85
+  ]
+ ],
+ "marca": {
+  "nombre": "Jorge Robledo",
+  "inicial": "J",
+  "usuario": "@robledojorge8",
+  "rol": "Entrenador personal",
+  "bueno": "#FFD60A",
+  "malo": "#FF4D4D",
+  "clave_font": "sequel",
+  "foto": "../_perfiles/robledojorge8.jpg"
+ },
+ "cara_y": 0.45,
+ "sub_y": 1180,
+ "subs_tam": [
+  44,
+  84
+ ],
+ "subs_ancho": 840,
+ "gancho": {
+  "zoom_out": true,
+  "sonido": true
+ },
+ "zooms": [
+  [
+   2.94,
+   3.4,
+   1.15
+  ],
+  [
+   7.87,
+   9.05,
+   1.1
+  ],
+  [
+   23.88,
+   24.85,
+   1.15
+  ],
+  [
+   25.86,
+   26.55,
+   1.1
+  ],
+  [
+   32.48,
+   35.8,
+   1.06
+  ]
+ ],
+ "transiciones": [
+  12.95,
+  27.48
+ ],
+ "frases": [
+  "Jorge, es que a mí no me crecen las piernas.",
+  "@2.94|*!Falso.*",
+  "Tus piernas *sí que crecen.*",
+  "Otra cosa es que estés haciendo *!todo mal*",
+  "y que por eso no te crezcan las piernas.",
+  "@7.87|A mí *tampoco me crecían.*",
+  "@12.97|O no estás aplicando un *sistema de entrenamiento* adecuado,",
+  "@15.03|o no estás dando a tu cuerpo los *nutrientes*",
+  "que necesita para *recuperarse,*",
+  "@18.15|o no estás aplicando la *constancia* que necesita.",
+  "@20.33|Igual te tiras toda la semana muy bonito,",
+  "haciendo todo muy bien,",
+  "llega el *!fin de semana* y",
+  "@23.88|ya sabemos *!lo que haces.*",
+  "@25.86|*!Así no funciona.*",
+  "@27.57|La genética juega un papel *fundamental*",
+  "en el desarrollo muscular de las piernas,",
+  "pero *no es un factor limitante,*",
+  "ni mucho menos.",
+  "@32.48|Si haces las cosas *bien,*",
+  "tus piernas van a crecer *sí o sí.*"
+ ],
+ "elementos": [
+  {
+   "tipo": "dm",
+   "t0": 0.36,
+   "t1": 2.3,
+   "y": 330,
+   "emoji": "😭",
+   "items": [
+    {
+     "t": 0.75,
+     "texto": "Jorge, es que a mí no me crecen las piernas"
+    }
+   ],
+   "escribiendo": 0.3
+  },
+  {
+   "tipo": "pildoras",
+   "ui": true,
+   "t1": 20.3,
+   "y": 330,
+   "tam": 44,
+   "items": [
+    {
+     "t": 13.77,
+     "texto": "Sistema de entrenamiento",
+     "emoji": "🏋️"
+    },
+    {
+     "t": 16.05,
+     "texto": "Nutrientes",
+     "emoji": "🥩"
+    },
+    {
+     "t": 19.03,
+     "texto": "Constancia",
+     "emoji": "📅"
+    }
+   ]
+  },
+  {
+   "tipo": "calendario",
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 20.6,
+   "t1": 23.86,
+   "y": 760,
+   "ancho": 860,
+   "dias": 7,
+   "emoji": "💪",
+   "titulo": "Tu semana",
+   "t_llenar": [
+    20.93,
+    22.4
+   ],
+   "por_dia": {
+    "6": {
+     "img": "../_flow/nuevas/pizza.cut.png",
+     "t": 23.04
+    },
+    "7": {
+     "img": "../_flow/nuevas/vino.cut.png",
+     "t": 23.3
+    }
+   },
+   "orbita": [
+    {
+     "emoji": "✅",
+     "texto": "Lunes a viernes",
+     "x": 300,
+     "y": 1130,
+     "lado": 210,
+     "t": 21.27
+    },
+    {
+     "emoji": "❌",
+     "texto": "El finde",
+     "x": 780,
+     "y": 1130,
+     "lado": 210,
+     "t": 23.04
+    }
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "suelta": true,
+   "desenfoca": true,
+   "grid": true,
+   "claro": true,
+   "t0": 30.41,
+   "t1": 32.45,
+   "x": 540,
+   "y": 760,
+   "lado": 380,
+   "emoji": "🧬",
+   "texto_arriba": "La genética influye",
+   "texto": "No es un factor limitante",
+   "tam": 58
+  },
+  {
+   "tipo": "cta",
+   "t0": 33.3,
+   "t_clic": 34.58,
+   "y": 250,
+   "boton": "Seguir",
+   "boton_hecho": "Siguiendo ✓"
+  },
+  {
+   "tipo": "flash",
+   "t0": 2.94,
+   "dur": 0.6,
+   "col": "#FF1E1E",
+   "fuerza": 0.55,
+   "turb": 9,
+   "brillo": 0.2
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 10.0,
+   "t1": 12.6,
+   "piezas": [
+    {
+     "texto": "ANTES",
+     "x": 270,
+     "y": 560,
+     "tam": 64,
+     "fuente": "marca",
+     "caja": "#000000",
+     "t": 10.0
+    },
+    {
+     "texto": "AHORA",
+     "x": 810,
+     "y": 560,
+     "tam": 64,
+     "fuente": "marca",
+     "caja": "malo",
+     "t": 10.4
+    }
+   ]
+  }
+ ],
+ "sin_subs": [
+  [
+   0.36,
+   2.3
+  ],
+  [
+   20.6,
+   23.86
+  ],
+  [
+   30.41,
+   32.45
+  ],
+  [
+   9.05,
+   12.95
+  ]
+ ],
+ "mg_deco": "objetos",
+ "mg_esquinas": [
+  {
+   "img": "../_flow/v3/mancuerna.cut.png",
+   "pos": "si"
+  },
+  {
+   "img": "../_flow/nuevas/plato-dieta.cut.png",
+   "pos": "id"
+  }
+ ],
+ "musica": "connor-price-haviah-mighty-koren-trendsetter-instr.mp3",
+ "musica_desde": 0,
+ "stopdowns": [
+  9.05,
+  23.4
+ ],
+ "eventos_extra": [
+  {
+   "t": 2.94,
+   "type": "hit"
+  },
+  {
+   "t": 9.1,
+   "type": "riser",
+   "len": 0.8
+  },
+  {
+   "t": 10.0,
+   "type": "magic"
+  },
+  {
+   "t": 12.55,
+   "type": "riser",
+   "len": 0.4
+  },
+  {
+   "t": 20.05,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 23.88,
+   "type": "hit",
+   "g": 0.7
+  },
+  {
+   "t": 25.86,
+   "type": "hit"
+  },
+  {
+   "t": 27.1,
+   "type": "riser",
+   "len": 0.5
+  },
+  {
+   "t": 31.32,
+   "type": "hit",
+   "g": 0.8
+  }
+ ],
+ "trabajo": "/private/tmp/motor-estilo/t10x-mwuuhno9vl776lu4",
+ "capas_sonido": [
+  {
+   "archivo": "~/Videos-Remotion/video-editor/assets/sfx/Bell Ding Sound Effect.wav",
+   "t": 2.94,
+   "dur": 1.5,
+   "db": -8,
+   "fade_in": 0.01,
+   "fade_out": 0.5
+  }
+ ]
+}
