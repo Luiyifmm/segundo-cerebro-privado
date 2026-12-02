@@ -11,7 +11,7 @@ El código de FilmCraft/EffectCraft es público (github.com/storytold); aquí so
 
 ## Qué hay en esta carpeta
 - `xtrainer-editor/` → `CLAUDE.md`, `MAPA.md`, **`FASES.md`** (estado, fases y traspasos: leer primero), `propio/` (scripts del taller: un clic de reel, subtítulos, convertidor MOGRT), `docs-propio/` (los 748 comandos), logo, `commits.txt` y `parches/` (nuestros commits; `git am parches/*.patch` sobre FilmCraft en el commit base `431d5df` los reaplica, salvo los iconos binarios que están en `assets/`).
-- `xtrainer-effects/` → lo mismo para XTrainer Effects (aparece cuando exista el fork).
+- `xtrainer-effects/` → XTrainer Effects: `propio/LEEME.md` (fases, medidas, traspaso), `propio/*.py` (medidor, MOGRT → .mov con alfa), `commits.txt` y `parches/` sobre EffectCraft.
 - `pruebas-mogrt/` → lo medido al convertir los MOGRT de AE: informes por plantilla, hojas motor vs miniatura de AE.
 - `sincronizar.sh` → vuelve a copiar todo. Se ejecuta al cerrar cada sesión del editor.
 
@@ -24,3 +24,4 @@ El código de FilmCraft/EffectCraft es público (github.com/storytold); aquí so
 
 ## Reglas del proyecto
 Sala limpia (Premiere/AE solo como especificación de comportamiento), dependencias solo con licencia permisiva, commits pequeños en `propio`, nada se publica sin el sí de Luis, una sesión = una tarea con traspaso de ≤ 10 líneas en `FASES.md`.
+- 02-12: XTrainer Effects fases 0 y 1 hechas: 27/71 MOGRT entran sin pérdidas (de 10) tras arreglar el español del importador y el selector de expresión; MOGRT → .mov con alfa y textos cambiados, comprobado en XTrainer Editor.

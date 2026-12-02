@@ -1,7 +1,7 @@
 From 9ccac8ff3666734271eb202424ffd06538c4941b Mon Sep 17 00:00:00 2001
 From: Luis <luis@local>
 Date: Mon, 30 Nov 2026 21:42:27 -0500
-Subject: [PATCH 04/14] =?UTF-8?q?Colocaci=C3=B3n=20por=20subt=C3=ADtulo=20?=
+Subject: [PATCH 04/16] =?UTF-8?q?Colocaci=C3=B3n=20por=20subt=C3=ADtulo=20?=
  =?UTF-8?q?(captions.setPlacement,=20position:%)=20y=20colocar=5Fsubs.py?=
  =?UTF-8?q?=20con=20Vision?=
 MIME-Version: 1.0

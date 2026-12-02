@@ -1,7 +1,7 @@
 From 8b7070cff25370c31666f2ef153a9cc56432be7c Mon Sep 17 00:00:00 2001
 From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
 Date: Tue, 1 Dec 2026 19:17:15 -0500
-Subject: [PATCH 09/14] Mis MOGRT: lista los MOGRT instalados para Premiere
+Subject: [PATCH 09/16] Mis MOGRT: lista los MOGRT instalados para Premiere
  (favoritos primero)
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8

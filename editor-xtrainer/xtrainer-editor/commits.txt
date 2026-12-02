@@ -1,3 +1,5 @@
+54e2dde 2026-12-02 FASES: traspaso 02-12 (XTrainer Effects fases 0 y 1)
+fb4a58e 2026-12-02 mogrt_a_fcgt: «Resplandor a partir de» 1 = alfa, 2 = canales de color (estaba al revés)
 8d80598 2026-12-01 FASES: traspaso 01-12 (5), animadores de texto y convertidor MOGRT
 4eb0716 2026-12-01 Convertidor MOGRT de AE → .fcgt y probador; rebote inercial con opacidad de 2 componentes; test de «convertido»
 453f011 2026-12-01 Plantillas .fcgt: efectos de clip (campo effects) que se añaden al aplicarlas

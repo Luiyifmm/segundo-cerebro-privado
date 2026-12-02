@@ -543,7 +543,7 @@ class Conv:
 
     def clip_effect(self, m, gv, gp, e):
         P = {}
-        if m == "ADBE Glo2" and int(gv(1, 1)) == 2:
+        if m == "ADBE Glo2" and int(gv(1, 2)) == 1:  # 1 = canal alfa, 2 = canales de color
             # resplandor a partir del canal alfa → halo alrededor de la forma
             P["glow"] = static("f", min(100.0, gv(3, 30)))
             P["brightness"] = static("f", min(255.0, 212.0 * (gv(4, 1) or 0)))

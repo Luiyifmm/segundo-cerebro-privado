@@ -1,7 +1,7 @@
 From 92b7d44cc4315ae7ce389160e1733453fbb70b43 Mon Sep 17 00:00:00 2001
 From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
 Date: Tue, 1 Dec 2026 22:32:54 -0500
-Subject: [PATCH 10/14] propio/ae/volcar_mogrt.jsx: volcado de MOGRT de AE a
+Subject: [PATCH 10/16] propio/ae/volcar_mogrt.jsx: volcado de MOGRT de AE a
  JSON (69 favoritos) + traspaso
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

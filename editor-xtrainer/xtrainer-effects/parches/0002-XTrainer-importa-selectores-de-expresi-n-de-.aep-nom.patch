@@ -1,0 +1,92 @@
+From 20d2b2ddf58080562939bd478fbbec6621bddc3f Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 00:09:13 -0500
+Subject: [PATCH 2/3] =?UTF-8?q?XTrainer:=20importa=20selectores=20de=20exp?=
+ =?UTF-8?q?resi=C3=B3n=20de=20.aep;=20nombres=20de=20par=C3=A1metro=20en?=
+ =?UTF-8?q?=20espa=C3=B1ol=20en=20expresiones=20(Deslizador=E2=80=A6)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/aep/src/import/text_anim.rs      | 15 +++++++++++++++
+ crates/expr/src/prelude.js              |  7 +++++++
+ crates/expr/src/tests/property_group.rs |  9 +++++++++
+ 3 files changed, 31 insertions(+)
+
+diff --git a/crates/aep/src/import/text_anim.rs b/crates/aep/src/import/text_anim.rs
+index 11d90eca..694888d1 100644
+--- a/crates/aep/src/import/text_anim.rs
++++ b/crates/aep/src/import/text_anim.rs
+@@ -147,6 +147,10 @@ fn animator(g: &AepGroup<'_, '_>, index: usize, cx: &mut Cx<'_, '_>) -> Option<P
+                         let r = range_selector(&sg, i, &here, cx);
+                         sels.children.push(Node::Group(r));
+                     }
++                    PropNode::Group(sg) if e.match_name == "ADBE Text Expressible Selector" => {
++                        let r = expression_selector(&sg, i, &here, cx);
++                        sels.children.push(Node::Group(r));
++                    }
+                     _ => cx.col.lose(LossCategory::TextLayers, format!("{here}: selector {} not imported", e.match_name)),
+                 }
+             }
+@@ -182,6 +186,17 @@ fn range_selector(g: &AepGroup<'_, '_>, index: usize, animator: &str, cx: &mut C
+     r
+ }
+ 
++/// An Expression Selector: Based On and the Amount with its expression (the default expression
++/// of a new selector is replaced by the stored one).
++fn expression_selector(g: &AepGroup<'_, '_>, index: usize, animator: &str, cx: &mut Cx<'_, '_>) -> PropGroup {
++    let name = g.user_name().filter(|n| !n.is_empty()).unwrap_or_else(|| format!("Expression Selector {}", index.saturating_add(1)));
++    let here = format!("{animator} '{name}'");
++    let mut r = build::expression_selector(cx.ids, &name);
++    set(&mut r, "basedOn", g, "ADBE Text Range Type2", Kind::EffectPopup(4), &here, cx);
++    set(&mut r, "amount", g, "ADBE Text Expressible Amount", Kind::Vec3Percent, &here, cx);
++    r
++}
++
+ /// Sets property `id` of `target` from the stored property `match_name` of `g`: its keys, or its
+ /// static value, and its expression.
+ fn set(target: &mut PropGroup, id: &str, g: &AepGroup<'_, '_>, match_name: &str, kind: Kind, here: &str, cx: &mut Cx<'_, '_>) {
+diff --git a/crates/expr/src/prelude.js b/crates/expr/src/prelude.js
+index 97fa64af..47402795 100644
+--- a/crates/expr/src/prelude.js
++++ b/crates/expr/src/prelude.js
+@@ -761,10 +761,17 @@ Layer.prototype = {
+ 
+ // Property groups (callable: `effect("Slider Control")("Slider")`) ---------------------------------
+ 
++// Parameter names as a Spanish After Effects writes them in expressions (seen in real templates
++// saved by After Effects 26.5 in Spanish) → the English names EffectCraft's parameters carry.
++var __PARAM_ALIAS = { 'deslizador': 'Slider', 'opacidad': 'Opacity', 'suavizado': 'Softness', 'distancia': 'Distance' };
++
+ var __GroupProto = {
+   __isGroup: true,
+   __get: function (k) {
+     var r = __child(this.__c, this.__l, this.__p, k);
++    if (r === undefined && typeof k === 'string' && __PARAM_ALIAS.hasOwnProperty(k.toLowerCase())) {
++      r = __child(this.__c, this.__l, this.__p, __PARAM_ALIAS[k.toLowerCase()]);
++    }
+     if (r === undefined) __err('Property ' + (typeof k === 'string' ? '"' + k + '"' : k) + ' not found in "' + this.__info[2] + '"');
+     return r;
+   },
+diff --git a/crates/expr/src/tests/property_group.rs b/crates/expr/src/tests/property_group.rs
+index c96045ec..cc092489 100644
+--- a/crates/expr/src/tests/property_group.rs
++++ b/crates/expr/src/tests/property_group.rs
+@@ -125,3 +125,12 @@ fn property_group_out_of_range_is_an_error_not_a_crash() {
+     // A fractional count rounds down, as an index does.
+     assert_close!(f.shape_num(SCALE_2, "thisProperty.propertyGroup(2.7).propertyIndex"), 2.0);
+ }
++
++#[test]
++fn a_spanish_parameter_name_reads_the_same_parameter() {
++    // Spanish After Effects writes `effect("…")("Deslizador")` for a slider's value.
++    let f = fx();
++    let ev = |text: &str| f.ev(f.a, "effects/#1/slider", text, 0.0).unwrap().as_f64();
++    assert_close!(ev("effect('Slider Control')('Deslizador')"), ev("effect('Slider Control')('Slider')"));
++    assert!(f.ev(f.a, "effects/#1/slider", "effect('Slider Control')('Deslizadorx')", 0.0).is_err(), "only whole names");
++}
+-- 
+2.50.1 (Apple Git-155)
+
