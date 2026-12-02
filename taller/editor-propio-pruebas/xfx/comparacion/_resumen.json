@@ -308,5 +308,45 @@
    1920,
    1080
   ]
+ },
+ "Error Highlight": {
+  "dif_media": 42.7,
+  "dif_max": 50.1,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Estilo Instagram Pro": {
+  "dif_media": 76.4,
+  "dif_max": 90.1,
+  "peor_fotograma": 3,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Estilo Viral Pro": {
+  "dif_media": 26.9,
+  "dif_max": 29.4,
+  "peor_fotograma": 2,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Focus Revelation": {
+  "dif_media": 32.7,
+  "dif_max": 35.1,
+  "peor_fotograma": 4,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
  }
 }

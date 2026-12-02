@@ -7,7 +7,7 @@
 - [Gustos de Luis (correcciones Álvaro)](gustos-luis-correcciones-alvaro.md) — gancho con zoom out + sonido, cortes J/L, tarjetas tipo Apple de Miro, música por emoción; no saltar paradas
 - [Subir vídeos al panel Trainer10x yo mismo](subir-videos-panel-trainer10x.md) — R2 + Neon con alumnos.json; subir deja «Para revisar», entregar se pregunta
 - [Lote alumnos sin tokens](lote-alumnos-sin-tokens.md) — convertir lo repetitivo en scripts; skill lote-alumnos
-- [Repo segundo cerebro en GitHub](repo-segundo-cerebro-github.md) — exportación del sistema local; actualizar con `sincronizar-todo.sh`; visibilidad pendiente de Luis
+- [Repo segundo cerebro en GitHub](repo-segundo-cerebro-github.md) — exportación del sistema local; actualizar con `sincronizar-todo.sh`; público por decisión de Luis
 - [Google Flow para imágenes](google-flow-imagenes.md) — agente en navegador integrado, 0 créditos, «pure green screen», bajar por URL firmada
 - [Estilo único y motor pausado](estilo-unico-reglas-aprobadas.md) — reglas aprobadas 23-11 en un archivo; motor de alumnos conectado (alumnos/motor)
 - [Márgenes IG y subtítulos](margenes-instagram-y-subtitulos.md) — zona segura y 240–1580, x<975; subs pequeños al pecho como las favoritas
