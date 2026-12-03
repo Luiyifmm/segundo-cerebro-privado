@@ -18,7 +18,7 @@ Reglas de upstream en `AGENTS.md` (sala limpia: los `.aep` de Luis se abren como
   - + Vibrance, Posterize Time, «Más opciones» del texto (agrupación, alineación, relleno y trazo) y estrechamiento de trazo (02-12): **57 pérdidas, 55 limpios**.
   - Controles: «Texto Rebote Dinámico», «Texto Cinemático» y «Texto Elegante» se ven como en AE (rebote por palabra o letra, subrayado con trazado recortado, desenfoque de movimiento). «Texto Escrito»: animación bien; falta el «bloque» de luz (comparar con un render real de AE, no con la miniatura).
 - [x] **1 · Render con alfa al editor**: `propio/mogrt_a_mov.py`; comprobado en XTrainer Editor sobre un mate de color (transparencia y sombras bien).
-- [ ] **2 · Plantillas vivas en el editor**: el editor llama a `effectcraft-cli render --template` como proceso externo (o crates) y cambia textos/colores desde Gráficos esenciales.
+- [x] **2 · Plantillas vivas en el editor** (03-12): XTrainer Editor › Gráficos esenciales › Mis MOGRT llama a `effectcraft-cli` como proceso (importa el `.aep` del MOGRT a una caché, pone textos/colores/números con un script y renderiza ProRes 4444 con alfa). Comandos `graphics.mogrt.check|apply|regenerate|link` del editor. 69/69 favoritos aplicables (42 sin diferencias).
 - [ ] **3 · Scripts y plugins de AE de Luis rehechos como funciones propias** (comportamiento, nunca código): rebote/elástico (BOUNCr, Smart Bounce), copiar ease (EaseCopy), Motion Tools, trim-pack, textevo, parallax, rayo tipo Saber.
 
 ## Lo que falta (de 71)
@@ -29,3 +29,4 @@ Reglas de upstream en `AGENTS.md` (sala limpia: los `.aep` de Luis se abren como
 ## Traspaso (≤ 10 líneas por sesión)
 - 02-12: fork creado y compilado; 3 arreglos propios en el importador/expresiones (español) con tests; medidor y `mogrt_a_mov.py`. Siguiente: fase 2 (plantillas vivas) o tapar Vibrance/Posterize/«Más opciones». Sin probar: la app con interfaz.
 - 02-12 (2): Vibrance, Posterize Time, «Más opciones» y estrechamiento de trazo importados; 55/71 limpios; 509 tests del importador en verde. Siguiente: render de referencia en AE para Elegante/Escrito y repaso con hojas de las 55 limpias.
+- 03-12: nombre e icono XTrainer Effects, interfaz profesional (español, cian, pestañas 23 pt, gris uniforme), Resplandor según `propio/especificaciones/resplandor.md`, plantillas vivas desde el editor. Siguiente: desfase de posición del texto importado, CC Light Sweep, fuentes que faltan.

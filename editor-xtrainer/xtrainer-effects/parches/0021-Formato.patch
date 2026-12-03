@@ -1,0 +1,30 @@
+From 04c99af7679fca0d7fe549e1df36f9beaee6f3a4 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 11:56:44 -0500
+Subject: [PATCH 21/23] Formato
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/framework.rs | 6 +-----
+ 1 file changed, 1 insertion(+), 5 deletions(-)
+
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index 919ef565..23291e54 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -118,11 +118,7 @@ fn dock_theme(t: &crate::theme::Tokens) -> Arc<ThemeDef> {
+     }
+     def.name = "XTrainer Effects".into();
+     for pins in [&mut def.pins.dark, &mut def.pins.light] {
+-        for (token, c) in [
+-            (ColorToken::SurfaceBackground, t.panel_bg),
+-            (ColorToken::SurfacePanel, t.panel_bg),
+-            (ColorToken::SurfaceChrome, t.header_bg),
+-        ] {
++        for (token, c) in [(ColorToken::SurfaceBackground, t.panel_bg), (ColorToken::SurfacePanel, t.panel_bg), (ColorToken::SurfaceChrome, t.header_bg)] {
+             pins.colors.insert(token, craft_theme::Rgba::from(c));
+             pins.refs.remove(&token);
+         }
+-- 
+2.50.1 (Apple Git-155)
+

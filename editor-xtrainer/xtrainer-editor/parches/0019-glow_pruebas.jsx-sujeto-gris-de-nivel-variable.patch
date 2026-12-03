@@ -1,0 +1,26 @@
+From b62d64d32fc3e0e6a4a93549ef86208c8c5889ff Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 22:04:36 -0500
+Subject: [PATCH 19/32] glow_pruebas.jsx: sujeto gris de nivel variable
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ propio/ae/glow_pruebas.jsx | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/propio/ae/glow_pruebas.jsx b/propio/ae/glow_pruebas.jsx
+index 64b4edb..6c16ce8 100644
+--- a/propio/ae/glow_pruebas.jsx
++++ b/propio/ae/glow_pruebas.jsx
+@@ -40,6 +40,8 @@ function glowPruebas(a) {
+         r.property("ADBE Ramp-0002").setValue([0, 0, 0, 1]);
+         r.property("ADBE Ramp-0003").setValue([1760, 100]);
+         r.property("ADBE Ramp-0004").setValue([1, 1, 1, 1]);
++    } else if (a.sujeto === "gris") {
++        capa = c.layers.addSolid([a.nivel, a.nivel, a.nivel], "gris", 300, 300, 1);
+     } else if (a.sujeto === "rojo") {
+         capa = c.layers.addSolid([1, 0.2, 0.1], "rojo", 300, 300, 1);
+     } else if (a.sujeto === "linea") {
+-- 
+2.50.1 (Apple Git-155)
+

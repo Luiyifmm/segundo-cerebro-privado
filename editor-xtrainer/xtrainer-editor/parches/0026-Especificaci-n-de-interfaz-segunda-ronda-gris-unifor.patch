@@ -1,0 +1,53 @@
+From 1019a7fb78dc9ec0e1515a61b7873a39eb71b83f Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 09:38:53 -0500
+Subject: [PATCH 26/32] =?UTF-8?q?Especificaci=C3=B3n=20de=20interfaz,=20se?=
+ =?UTF-8?q?gunda=20ronda:=20gris=20uniforme,=20iconos,=20men=C3=BAs=20nati?=
+ =?UTF-8?q?vos=20y=20m=C3=A1scara=20de=20objeto?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+---
+ docs-propio/interfaz-profesional.md | 27 +++++++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+diff --git a/docs-propio/interfaz-profesional.md b/docs-propio/interfaz-profesional.md
+index 9054543..9354c4b 100644
+--- a/docs-propio/interfaz-profesional.md
++++ b/docs-propio/interfaz-profesional.md
+@@ -74,3 +74,30 @@ Escrita el 03-12-2026 **mirando capturas** de After Effects 27 y Premiere Pro 27
+ 
+ ## Cómo comprobarlo
+ Captura de cada app en la misma vista (`screencapture -l <id de ventana>`, ids con `propio/ventanas`) y comparación con las capturas de antes, punto por punto de esta lista.
++
++## Segunda ronda (03-12, pedida por Luis)
++Medidas sobre capturas; quien implemente sigue sin mirar capturas de Adobe.
++
++### A. Color oscuro y uniforme (medido)
++- Referencia: un solo gris base `#1d1d1d` en cabecera, pestañas, paneles y línea de tiempo; **no hay franjas ni marcos de gris medio**.
++- Nuestro editor: el mismo `#1d1d1d` de base, pero ≈ 11 % de los píxeles son `#424242` (franjas de pestañas) y `#535353` (marco alrededor de cada panel). Ya pasaba antes de la primera ronda. No salen de `theme.rs` (`tab_bg` ya es `#1d1d1d`): probablemente del tema del acoplador de craft-ui.
++- Objetivo: franja de pestañas y cuerpo del panel en `#1d1d1d`; separación entre paneles con ranura negra fina (≈ 2 pt); marco del panel activo, una línea fina apagada. `#424242`/`#535353` < 1 % de la captura.
++- Lo mismo en XTrainer Effects (comprobar sus franjas de pestañas).
++
++### B. Iconos de herramientas
++- Principios: **glifos macizos y grandes** (caja visible ≈ 18–20 pt en filas de ≈ 32 pt), gris claro, una tinta, formas con peso; marca de «hay más herramientas» pequeña en la esquina; herramienta activa en cuadrado de acento.
++- Nuestros glifos: más pequeños (≈ 13–15 pt), de línea fina, y la marca de la esquina pesa casi tanto como el icono. Faltan la herramienta de forma (rectángulo) y la de máscara de objeto en la barra.
++- Dibujo propio en `icons.rs` con las metáforas habituales de cualquier editor (flecha, selección de pista, cuchilla, deslizar, pluma, rectángulo, mano, texto). No calcar ningún glifo ajeno.
++
++### C. Menús contextuales
++- En macOS, los menús de clic derecho deben ser **menús nativos del sistema** (NSMenu; ya se usa `muda` para la barra de menús): así toman el material translúcido de macOS 26. En otras plataformas, los de siempre.
++- Mismos comandos, atajos, estados desactivados, marcas y submenús que hoy. Empezar por la línea de tiempo (clip y pista) y el panel Proyecto.
++
++### D. Máscara de objeto (función nueva)
++- Comportamiento: herramienta «Máscara de objeto»; en el monitor Programa se hace clic sobre un sujeto y se crea una máscara en el efecto Opacidad del clip que sigue su contorno; opción de seguirlo fotograma a fotograma (claves de `path`), cancelable y con progreso; editable como cualquier máscara.
++- Motor propuesto: Vision de macOS (`VNGenerateForegroundInstanceMaskRequest`) en un ayudante Swift propio llamado como proceso (sin dependencias nuevas ni descargas; punto de partida: `~/Videos-Remotion/herramientas/recorte-objetos/recortar.swift`, que es nuestro).
++- Límite conocido: Vision separa sujetos destacados del primer plano, no cualquier objeto señalado. Si en el clic no hay sujeto, decirlo; no inventar una máscara.
++- Prueba: sobre una **copia** de un clip con persona, máscara creada y 2 s de seguimiento, con fotogramas de control.
++
++### E. Aspecto de las secuencias (pendiente de referencia)
++Falta una captura de Premiere con clips en la línea de tiempo y otra del menú de clic derecho. No implementar a ojo.
+-- 
+2.50.1 (Apple Git-155)
+

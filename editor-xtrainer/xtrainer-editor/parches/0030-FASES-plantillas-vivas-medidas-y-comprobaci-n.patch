@@ -1,0 +1,28 @@
+From 6a601840e9474250588df4071be926b57780a303 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 11:42:35 -0500
+Subject: [PATCH 30/32] =?UTF-8?q?FASES:=20plantillas=20vivas,=20medidas=20?=
+ =?UTF-8?q?y=20comprobaci=C3=B3n?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ FASES.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/FASES.md b/FASES.md
+index 8c747b6..721778a 100644
+--- a/FASES.md
++++ b/FASES.md
+@@ -79,3 +79,6 @@ Referencias de comportamiento (no de código): Friction, Glaxnimate.
+   Ojo: 4 MOGRT comparten nombre interno con otro (Metal Slide Subrayado=«Metal Slide», Text Highlight=«Drawn Revelation», Texto 3D vertical=«Texto 3D (avanzado)», Bounce Left=«Boince Left»): «Mis MOGRT» empareja por ese nombre → mejor emparejar por nombre de archivo.
+   Sin comprobar en la app con interfaz: el estado «Lista» (sí cubierto por test del motor) ni el aspecto en el monitor.
+ - 02-12: **XTrainer Effects** (fork EffectCraft en `~/Videos-Remotion/x-effects`, rama `propio`; leer `propio/LEEME.md`). Importa los `.aep` de los MOGRT: con 3 arreglos propios (menús y expresiones en español, selector de expresión) 27/71 sin pérdidas y Rebote/Cinemático/Elegante como en AE. `propio/mogrt_a_mov.py` → .mov con alfa y textos cambiados, comprobado aquí sobre un mate. Siguiente: fase 2 (plantillas vivas: el editor llama a `effectcraft-cli render --template`). Corregido en `mogrt_a_fcgt.py`: resplandor 1 = alfa, 2 = color (el .fcgt de «Texto Escrito» en pruebas se hizo con el error; no está instalado).
++- 03-12: **plantillas vivas** (fase 2 de XTrainer Effects). «Mis MOGRT» renderiza cualquier MOGRT de AE con XTrainer Effects como proceso (`effectcraft-cli`, o `$XTRAINER_EFFECTS_CLI`): `graphics.mogrt.check` (estado honesto, caché en `~/Library/Caches/XTrainer Editor/mogrt`), `graphics.mogrt.apply` (trabajo con progreso, `jobs.cancel`; ProRes 4444 con alfa en `MOGRT renderizados/` junto al proyecto; se coloca encima de los clips en el cabezal, en pista libre), `graphics.mogrt.regenerate` (reemplaza el metraje del clip) y `graphics.mogrt.link`. Medido: 69/69 favoritos aplicables (42 «Lista», 27 «Lista, con diferencias»: fuentes que faltan o pérdidas del importador).
++  Límite: cada control se aplica a la propiedad que tiene su valor por defecto; si dos propiedades lo comparten (dos «Color» blancos) se avisa y no se cambia. Prueba: `editor-propio-pruebas/mogrt-vivas/demo-mogrt-vivas.fcproj`.
++  Comprobado por el canal de control (03-12, app de ~/Applications): 4 favoritos renderizados y colocados (Texto Rebote Dinámico, Texto líquido, Texto Cinemático, Apple Texto Rebote Pro), cancelar borra el parcial, y en «Mis MOGRT» con el clip seleccionado: cambiar el texto → Regenerar → mismo clip con el .mov nuevo. Sin comprobar: textos de varias líneas (el campo es de una línea y el salto se pierde al editarlo).
+-- 
+2.50.1 (Apple Git-155)
+

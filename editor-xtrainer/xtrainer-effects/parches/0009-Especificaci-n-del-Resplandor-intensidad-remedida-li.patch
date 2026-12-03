@@ -1,0 +1,61 @@
+From 62b539a9559c5e321fd7c1d3827da3fd338a1038 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 21:40:22 -0500
+Subject: [PATCH 09/23] =?UTF-8?q?Especificaci=C3=B3n=20del=20Resplandor:?=
+ =?UTF-8?q?=20intensidad=20remedida=20(lineal,=20recorte=20a=201)=20y=20al?=
+ =?UTF-8?q?cance=20corregido=20(=E2=89=880,8=20=C3=97=20radio)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ propio/especificaciones/resplandor.md | 23 +++++++++++++++++------
+ 1 file changed, 17 insertions(+), 6 deletions(-)
+
+diff --git a/propio/especificaciones/resplandor.md b/propio/especificaciones/resplandor.md
+index 83cdec3f..3e6b1938 100644
+--- a/propio/especificaciones/resplandor.md
++++ b/propio/especificaciones/resplandor.md
+@@ -28,7 +28,7 @@ Renders: `~/Videos-Remotion/editor-propio-pruebas/xfx/glow-spec/{cuadro,rampa,ro
+ ### 1. Forma del halo: gaussiana con σ ≈ 0,39 × Radio
+ Cuadro blanco de 300 px. Se ajustó el perfil del alfa fuera del borde a `A · ½ · erfc(d / (σ√2))` (borde de un semiplano emborronado), con un residuo máximo ≤ 0,007:
+ 
+-| Radio | σ ajustada | σ / Radio | Alfa en el borde | Alcance (alfa < 0,02) |
++| Radio | σ ajustada | σ / Radio | Alfa en el borde | (columna anulada, ver nota) |
+ |---|---|---|---|---|
+ | 5 | 1,7 | 0,34 | 0,40 | 2 px |
+ | 10 | 3,7 | 0,37 | 0,45 | 4 px |
+@@ -37,13 +37,24 @@ Cuadro blanco de 300 px. Se ajustó el perfil del alfa fuera del borde a `A · 
+ | 100 | 38,9 | 0,39 | 0,49 | 42 px |
+ | 200 | 78,0 | 0,39 | 0,48 | 82 px |
+ 
+-- **Regla:** halo = desenfoque gaussiano de la fuente del resplandor con **σ = Radio / 2,56**. El halo visible llega a ~0,42 × Radio, **no** a Radio. Un resplandor de radio 50 se apaga a unos 21 px del borde.
++- **Regla:** halo = desenfoque gaussiano de la fuente del resplandor con **σ = Radio / 2,56**.
++- **Corrección (03-12):** la última columna estaba mal medida (multiplicaba dos veces por el alfa). Medido de nuevo en el alfa: con radio 50, el alfa vale 0,149 a 20 px y 0,016 a 40 px. **El alcance (alfa < 0,02) ≈ 0,8 × Radio** (= 2,05 σ), coherente con la σ.
+ - Amplitud A ≈ 1: el desenfoque no se escala; en el borde de una forma maciza vale ~0,5.
+ 
+-### 2. Intensidad: no ensancha el halo; satura
+-- Cuadro blanco, radio 50: los perfiles con intensidad **1, 2 y 4 son idénticos** píxel a píxel (alfa y color).
+-- Con intensidad **0,5**, el alfa del halo **no cambia**; solo el color baja a la mitad (gris al 50 % sobre el mismo alfa).
+-- **Regla:** el color del resplandor se multiplica por la intensidad y se recorta a 1 (blanco). La intensidad no toca el alfa ni el alcance del halo. Sobre algo ya blanco, intensidad > 1 no se nota.
++### 2. Intensidad: multiplica el color del halo, lineal y recortado a 1; no toca el alfa
++Remedido el 03-12 en AE 27.0 (`intensidad/`): cuadro blanco, radio 50, umbral por defecto. Los PNG de AE están premultiplicados; color real = rgb ÷ alfa.
++
++| Intensidad | Alfa a +0 / +5 / +20 / +40 px | Color real del halo (rgb ÷ alfa) |
++|---|---|---|
++| 0,1 | 0,490 / 0,392 / 0,149 / 0,016 | 0,10 |
++| 0,25 | igual | 0,25 |
++| 0,5 | igual | 0,50 |
++| 0,75 | igual | 0,75 |
++| 1 | igual | 1,00 |
++| 1,5 | igual | 1,00 (recortado) |
++
++- **Regla:** color del halo = mín(1, Intensidad × color de la fuente). Es **lineal**: no hay refuerzo previo (con intensidad 0,25, el blanco da 0,25 y no 0,92). El alfa del halo no depende de la intensidad. Dentro de la forma blanca, el original sigue a 1.
++- Si una prueba antigua dice otra cosa (p. ej. «el blanco a 0,25 da 0,92»), comprobar en qué píxel y con qué ajustes se midió. Fuera de la forma y sobre transparente, AE 27 da lo de esta tabla.
+ 
+ ### 3. Umbral: corte duro y la zona por encima se lleva a blanco
+ Franja con degradado de negro a blanco, radio 25:
+-- 
+2.50.1 (Apple Git-155)
+

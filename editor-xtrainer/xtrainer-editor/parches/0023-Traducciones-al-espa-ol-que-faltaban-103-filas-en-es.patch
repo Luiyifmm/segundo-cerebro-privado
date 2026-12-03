@@ -1,0 +1,133 @@
+From 3957ac0056bbdafc3f9a0edbf2a80c5293243146 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 08:50:37 -0500
+Subject: [PATCH 23/32] =?UTF-8?q?Traducciones=20al=20espa=C3=B1ol=20que=20?=
+ =?UTF-8?q?faltaban=20(103=20filas=20en=20es.tsv)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Ayudas del acople, panel Script, exportar subtítulos, añadir y borrar pista, etc. En el
+proyecto original irían al catálogo común (storytold/craft-i18n); aquí se añaden en local.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/i18n/es.tsv | 105 +++++++++++++++++++++++++++++++++
+ 1 file changed, 105 insertions(+)
+
+diff --git a/crates/ui-egui/src/i18n/es.tsv b/crates/ui-egui/src/i18n/es.tsv
+index 661a79a..fcd0e6b 100644
+--- a/crates/ui-egui/src/i18n/es.tsv
++++ b/crates/ui-egui/src/i18n/es.tsv
+@@ -3766,3 +3766,108 @@
+ 	Not converted yet	Sin convertir
+ 	This MOGRT still needs converting from After Effects.	Este MOGRT aún hay que convertirlo desde After Effects.
+ 	{n} controls	{n} controles
++
++# XTrainer Editor (fork propio): filas añadidas aquí; en el proyecto original irían a storytold/craft-i18n.
++	The control server can't listen on 127.0.0.1:{port}: {error}	El servidor de control no puede escuchar en 127.0.0.1:{port}: {error}
++	Drag the tab to move the panel	Arrastra la pestaña para mover el panel
++	Looks for a newer XTrainer Editor release and offers to update.	Busca una versión más reciente de XTrainer Editor y ofrece actualizarla.
++	Project saved to {path}	Proyecto guardado en {path}
++	Copy of the project saved to {path}	Copia del proyecto guardada en {path}
++	Caption Export Settings	Ajustes de exportación de subtítulos
++	Caption Track	Pista de subtítulos
++	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.	{name} ya existe, así que no se exportó nada. Para reemplazarlo, elígelo en el cuadro de guardar.
++	Exported {path} as {format}, from its file extension	Exportado {path} como {format}, según su extensión
++	Ticked attributes are removed from the selected clips.	Los atributos marcados se quitan de los clips seleccionados.
++	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	Diseño adaptable - tiempo reasigna los fotogramas clave de las capas del gráfico; los efectos del clip como Opacidad y Movimiento mantienen el tiempo del medio
++	Set as Default Transition	Establecer como transición predeterminada
++	1 frame ({seconds} s)	1 fotograma ({seconds} s)
++	{frames} frames ({seconds} s)	{frames} fotogramas ({seconds} s)
++	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	La entrada/salida del origen es de solo 1 fotograma. Elige Todo el origen para exportar la secuencia completa.
++	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	Activado: la transparencia del GIF es todo o nada; un alfa por debajo de 128 es transparente y de 128 en adelante es opaco.
++	Export .cube…	Exportar .cube…
++	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	{n} clips vinculados al guion aún necesitan revisión. Selecciona cada origen pendiente para volver a vincularlo.
++	Review Script marks	Revisar marcas del guion
++	XTrainer Editor cannot confirm this is the same footage used by linked Script takes.	XTrainer Editor no puede confirmar que sea el mismo material que usan las tomas vinculadas del guion.
++	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	Si es el mismo material, confirma la revinculación para conservar sus marcas. Si no, cancela y reemplaza las tomas en Guion.
++	Cancel relink	Cancelar revinculación
++	Confirm Same Footage and Relink	Confirmar mismo material y revincular
++	Relink canceled; Script marks were preserved.	Revinculación cancelada; se conservaron las marcas del guion.
++	Cube LUT	LUT cube
++	Exported {path}; not in the LUT: {effects}	Exportado {path}; no está en la LUT: {effects}
++	Open Script	Abrir guion
++	Find in Script	Buscar en el guion
++	Script section copied	Sección del guion copiada
++	Pasted text exceeds the 4 MiB limit.	El texto pegado supera el límite de 4 MiB.
++	Untitled Script	Guion sin título
++	Reconnected {count} Script candle(s)	Se reconectaron {count} velas del guion
++	Plain-text script	Guion en texto plano
++	Cannot read script: {error}	No se puede leer el guion: {error}
++	Script text exceeds the 4 MiB import limit	El texto del guion supera el límite de importación de 4 MiB
++	Cannot read script as UTF-8 text: {error}	No se puede leer el guion como texto UTF-8: {error}
++	Script text needs room for five leading setup lines	El texto del guion necesita espacio para cinco líneas iniciales de configuración
++	Get started with Script	Primeros pasos con Guion
++	0. Export Script text	0. Exportar el texto del guion
++	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	Exportación desde Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
++	1. Import Text	1. Importar texto
++	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	Guarda el archivo .txt como texto plano UTF-8 y elige Importar texto… arriba. O elige Nuevo para escribir un guion.
++	2. Add clips	2. Añadir clips
++	Select rows, then drag a clip from the Project panel onto the selection.	Selecciona filas y arrastra un clip del panel Proyecto sobre la selección.
++	3. Follow candles	3. Seguir las velas
++	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	Una vela muestra qué filas cubre una toma. Haz doble clic en una vela o miniatura para abrirla en Origen; pulsa Espacio para reproducir.
++	4. Add marks	4. Añadir marcas
++	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	Selecciona una fila de vela, busca el fotograma correspondiente en Origen y haz clic en el botón de marca (rombo) de Guion. Haz clic en una marca para volver a ese fotograma.
++	Replace take?	¿Reemplazar la toma?
++	This replacement could be different footage. Old script marks would point to the wrong frames.	Este reemplazo podría ser otro material. Las marcas antiguas del guion apuntarían a fotogramas equivocados.
++	This updates every matching candle in all scripts.	Esto actualiza todas las velas coincidentes en todos los guiones.
++	Replace matching candles and clear their marks?	¿Reemplazar las velas coincidentes y borrar sus marcas?
++	Replace and Clear Marks	Reemplazar y borrar marcas
++	Drag to change the script's left margin	Arrastra para cambiar el margen izquierdo del guion
++	Drag to change script wrapping	Arrastra para cambiar el ajuste de línea del guion
++	Edit Line	Editar línea
++	Insert Line Below	Insertar línea debajo
++	Delete Line	Eliminar línea
++	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	Clic para situar Origen; Comando/Ctrl y arrastrar para mover esta marca a otra línea del guion
++	Delete Mark	Eliminar marca
++	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Comando y arrastrar (Mac) o Ctrl y arrastrar (Windows) para ajustar la longitud de la vela
++	Reattach this candle's source first.	Primero vuelve a conectar el origen de esta vela.
++	Add Another Candle	Añadir otra vela
++	Move Left	Mover a la izquierda
++	Move Right	Mover a la derecha
++	Candle Color	Color de la vela
++	Clear Offscreen	Quitar fuera de cámara
++	Mark Offscreen	Marcar fuera de cámara
++	Page	Página
++	Double-click to edit Page	Doble clic para editar la página
++	Double-click to edit Scene	Doble clic para editar la escena
++	Find in Project	Buscar en el proyecto
++	Rebind to Selected Project Clip	Volver a vincular al clip seleccionado del proyecto
++	Select one available media clip, subclip, or multicamera source in Project first.	Selecciona antes en Proyecto un clip, subclip u origen multicámara disponible.
++	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	Reconecta todas las velas coincidentes en todos los guiones. El material coincidente conserva sus marcas; los demás reemplazos necesitan revisión.
++	Script help	Ayuda de Guion
++	Choose a script	Elegir un guion
++	Script settings	Ajustes del guion
++	Text size	Tamaño del texto
++	Thumbnail size	Tamaño de las miniaturas
++	Left margin	Margen izquierdo
++	Wrap margin	Margen de ajuste
++	Show row colors	Mostrar colores de fila
++	Show line numbers	Mostrar números de línea
++	Import Text…	Importar texto…
++	Plain text .txt supported.	Admite texto plano .txt.
++	Set selected candle rows to the current color; right-click for palette	Aplica el color actual a las filas de vela seleccionadas; clic derecho para la paleta
++	Candle color	Color de vela
++	Add or edit Scene on the selected line	Añadir o editar la escena en la línea seleccionada
++	Add or edit Page on the selected line	Añadir o editar la página en la línea seleccionada
++	Jump to {caption} label	Saltar a la etiqueta {caption}
++	Add a mark at the Source playhead; cues the selected candle's source if needed	Añade una marca en el cabezal de Origen; si hace falta, sitúa el origen de la vela seleccionada
++	Mark or clear the selected candle rows as off-screen	Marca o quita las filas de vela seleccionadas como fuera de cámara
++	Search text	Buscar texto
++	Previous match (Shift+Enter)	Coincidencia anterior (Mayús+Intro)
++	Next match (Enter)	Coincidencia siguiente (Intro)
++	No matches	Sin coincidencias
++	{current} of {count}	{current} de {count}
++	Choose linked take ({count})	Elegir toma vinculada ({count})
++	Line {current} of {total}	Línea {current} de {total}
++	This preference is not available yet.	Este ajuste aún no está disponible.
++	Add Track	Añadir pista
++	Delete Track	Eliminar pista
+-- 
+2.50.1 (Apple Git-155)
+

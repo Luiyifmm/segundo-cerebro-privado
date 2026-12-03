@@ -1,0 +1,55 @@
+From 5e7318b5b88a19adea895747e01e2e1ad3cf1c2a Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 08:50:37 -0500
+Subject: [PATCH 22/32] =?UTF-8?q?Proyecto=20de=20demostraci=C3=B3n:=20?=
+ =?UTF-8?q?=C2=ABXTrainer=20=E2=80=93=20Proyecto=20de=20demostraci=C3=B3n?=
+ =?UTF-8?q?=C2=BB?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Nombre visible del proyecto demo y su prueba. La secuencia «Main Edit» no cambia.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/engine/src/demo.rs  | 4 ++--
+ crates/engine/src/tests.rs | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/crates/engine/src/demo.rs b/crates/engine/src/demo.rs
+index 8f00ae1..78e1b13 100644
+--- a/crates/engine/src/demo.rs
++++ b/crates/engine/src/demo.rs
+@@ -48,14 +48,14 @@ pub fn add_generator(p: &mut Project, pool: &MediaPool, src: GeneratorSource, na
+ pub fn demo_project(pool: &MediaPool) -> (Project, ItemId) {
+     build_demo(pool).unwrap_or_else(|| {
+         // Only reachable if the built-in items could not be placed: an empty demo, not a crash.
+-        let mut p = Project::new("FilmCraft – Demo Project");
++        let mut p = Project::new("XTrainer – Proyecto de demostración");
+         let seq = p.new_sequence("Main Edit", SequenceSettings::default(), 3, 3, None);
+         (p, seq)
+     })
+ }
+ 
+ fn build_demo(pool: &MediaPool) -> Option<(Project, ItemId)> {
+-    let mut p = Project::new("FilmCraft – Demo Project");
++    let mut p = Project::new("XTrainer – Proyecto de demostración");
+     let footage = p.add_bin("Footage", None);
+     let audio_bin = p.add_bin("Audio", None);
+     let gfx = p.add_bin("Graphics", None);
+diff --git a/crates/engine/src/tests.rs b/crates/engine/src/tests.rs
+index 35f4cca..bbd5c57 100644
+--- a/crates/engine/src/tests.rs
++++ b/crates/engine/src/tests.rs
+@@ -26,7 +26,7 @@ fn clip_ids(s: &Session, track: usize) -> Vec<u64> {
+ #[test]
+ fn demo_project_is_valid_and_renders() {
+     let s = demo();
+-    assert_eq!(s.project.name, "FilmCraft – Demo Project");
++    assert_eq!(s.project.name, "XTrainer – Proyecto de demostración");
+     let q = s.active_sequence().unwrap();
+     q.check().unwrap();
+     assert_eq!(q.video_tracks[0].items.len(), 6);
+-- 
+2.50.1 (Apple Git-155)
+

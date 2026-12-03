@@ -1,0 +1,203 @@
+From e0b8d17e89862fe240fc73cb7ddfa11280d03ff9 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 20:26:54 -0500
+Subject: [PATCH 06/23] =?UTF-8?q?Especificaci=C3=B3n=20de=20comportamiento?=
+ =?UTF-8?q?=20del=20Resplandor=20(medida=20en=20renders=20de=20AE)=20y=20c?=
+ =?UTF-8?q?omparador=20con=20AE?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ propio/comparar_ae.py                 | 96 +++++++++++++++++++++++++++
+ propio/especificaciones/resplandor.md | 74 +++++++++++++++++++++
+ 2 files changed, 170 insertions(+)
+ create mode 100644 propio/comparar_ae.py
+ create mode 100644 propio/especificaciones/resplandor.md
+
+diff --git a/propio/comparar_ae.py b/propio/comparar_ae.py
+new file mode 100644
+index 00000000..6a46b37a
+--- /dev/null
++++ b/propio/comparar_ae.py
+@@ -0,0 +1,96 @@
++#!/usr/bin/env python3
++"""comparar_ae.py — XTrainer Effects frente a After Effects, fotograma a fotograma.
++
++Uso: uv run --with numpy --with pillow python propio/comparar_ae.py [nombre ...]
++Para cada carpeta de referencias de AE (`editor-propio-pruebas/xfx/ae-ref/<MOGRT>/fNNN.png`, un PNG
++cada 0,25 s guardado por propio/ae/referencias_mogrt.jsx en el editor), importa el .aep con
++XTrainer Effects, renderiza los mismos instantes al mismo tamaño y mide la diferencia sobre negro:
++  dif = media del |AE − XFX| en 0..255 de los píxeles donde alguno de los dos tiene algo.
++Escribe `xfx/comparacion/<MOGRT>.png` (fila AE arriba, XFX abajo) y `xfx/comparacion/_resumen.json`.
++"""
++import json
++import os
++import subprocess
++import sys
++
++import numpy as np
++from PIL import Image, ImageFilter
++
++HERE = os.path.dirname(os.path.abspath(__file__))
++CLI = os.path.join(HERE, "..", "target", "release", "effectcraft-cli")
++BASE = os.path.expanduser("~/Videos-Remotion/editor-propio-pruebas/xfx")
++COPIAS = os.path.expanduser("~/Videos-Remotion/editor-propio-pruebas/mogrt-ae/fav")
++PASO = 0.25
++
++
++def sobre_negro(path, size=None):
++    im = Image.open(path).convert("RGBA")
++    if size and im.size != size:
++        im = im.resize(size, Image.LANCZOS)
++    a = np.asarray(im).astype(np.float32)
++    rgb = a[..., :3] * (a[..., 3:4] / 255.0)
++    return rgb
++
++
++def una(nombre, out):
++    ref = os.path.join(BASE, "ae-ref", nombre)
++    frames = sorted(f for f in os.listdir(ref) if f.endswith(".png"))
++    if not frames:
++        return None
++    aep = os.path.join(COPIAS, nombre + ".aep")
++    if not os.path.exists(aep):
++        # nombres de archivo en NFD
++        import unicodedata
++        cand = [f for f in os.listdir(COPIAS) if unicodedata.normalize("NFC", f) == unicodedata.normalize("NFC", nombre + ".aep")]
++        aep = os.path.join(COPIAS, cand[0]) if cand else aep
++    d = os.path.join(out, "_xfx", nombre)
++    os.makedirs(d, exist_ok=True)
++    proj = os.path.join(d, "importado.ecproj")
++    r = subprocess.run([CLI, "--empty", "exec", "file.importAep", "--params", json.dumps({"path": aep, "allowLosses": True}), "--save-as", proj], capture_output=True, text=True)
++    if r.returncode:
++        return {"error": r.stderr[-300:]}
++    w, h = Image.open(os.path.join(ref, frames[0])).size
++    difs, filas_ae, filas_x = [], [], []
++    for f in frames:
++        k = int(f[1:4])
++        px = os.path.join(d, f)
++        subprocess.run([CLI, "--project", proj, "render-frame", "--time", f"{k * PASO:.4f}", "--max-side", str(max(w, h)), "--transparent", "--out", px], capture_output=True, text=True)
++        if not os.path.exists(px):
++            difs.append(255.0)
++            continue
++        a = sobre_negro(os.path.join(ref, f))
++        b = sobre_negro(px, (w, h))
++        # con un desenfoque de ~0,3 % del ancho: los desfases de 1 px en los bordes no cuentan
++        bl = lambda x: np.asarray(Image.fromarray(x.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(max(1.5, w / 320)))).astype(np.float32)
++        ab, bb = bl(a), bl(b)
++        algo = (ab.max(-1) > 8) | (bb.max(-1) > 8)
++        difs.append(float(np.abs(ab - bb)[algo].mean()) if algo.any() else 0.0)
++        filas_ae.append(a)
++        filas_x.append(b)
++    # hoja: hasta 8 fotogramas repartidos, AE arriba y XFX abajo, a 320 de ancho
++    idx = np.linspace(0, len(filas_ae) - 1, min(8, len(filas_ae))).round().astype(int) if filas_ae else []
++    th = lambda arr: np.asarray(Image.fromarray(arr.clip(0, 255).astype(np.uint8)).resize((320, max(1, round(320 * h / w)))))
++    if len(idx):
++        top = np.concatenate([th(filas_ae[i]) for i in idx], axis=1)
++        bot = np.concatenate([th(filas_x[i]) for i in idx], axis=1)
++        Image.fromarray(np.concatenate([top, bot], axis=0)).save(os.path.join(out, nombre + ".png"))
++    return {"dif_media": round(float(np.mean(difs)), 1), "dif_max": round(float(np.max(difs)), 1), "peor_fotograma": int(np.argmax(difs)), "fotogramas": len(difs), "tam": [w, h]}
++
++
++def main(nombres):
++    out = os.path.join(BASE, "comparacion")
++    os.makedirs(out, exist_ok=True)
++    todos = sorted(os.listdir(os.path.join(BASE, "ae-ref")))
++    nombres = nombres or [n for n in todos if not n.startswith(".")]
++    res = {}
++    rp = os.path.join(out, "_resumen.json")
++    if os.path.exists(rp):
++        res = json.load(open(rp, encoding="utf-8"))
++    for n in nombres:
++        res[n] = una(n, out)
++        print(n, res[n], flush=True)
++        json.dump(res, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
++
++
++if __name__ == "__main__":
++    main(sys.argv[1:])
+diff --git a/propio/especificaciones/resplandor.md b/propio/especificaciones/resplandor.md
+new file mode 100644
+index 00000000..173b2e9d
+--- /dev/null
++++ b/propio/especificaciones/resplandor.md
+@@ -0,0 +1,74 @@
++# Especificación de comportamiento · Resplandor (Glow, `ADBE Glo2`)
++
++Sala limpia: escrita **solo observando la salida** de After Effects 27.0 (renders de prueba con
++`editor-propio/propio/ae/glow_pruebas.jsx`, 02-12-2026). No se ha leído código ni la instalación de AE.
++Quien implemente esto en XTrainer Effects **no** debe abrir AE en la misma tarea.
++Renders: `~/Videos-Remotion/editor-propio-pruebas/xfx/glow-spec/{cuadro,rampa,rojo,linea,texto}/*.png` (PNG con alfa, 1920×1080).
++
++## Parámetros (orden y valores por defecto, tal como los guarda AE)
++| # | matchName | Nombre (AE en español) | Defecto |
++|---|---|---|---|
++| 1 | ADBE Glo2-0001 | Resplandor a partir de | 2 (1 = canal alfa, 2 = canales de color) |
++| 2 | ADBE Glo2-0002 | Umbral | 153 (escala 0–255; 153 = 60 %) |
++| 3 | ADBE Glo2-0003 | Radio | 10 (px) |
++| 4 | ADBE Glo2-0004 | Intensidad | 1 |
++| 5 | ADBE Glo2-0005 | Original compuesto | 2 |
++| 6 | ADBE Glo2-0006 | Operación | 3 |
++| 7 | ADBE Glo2-0007 | Colores | 1 (originales); 2 = colores A y B |
++| 8 | ADBE Glo2-0008 | Función de bucle de color | 3 |
++| 9 | ADBE Glo2-0009 | Bucles de colores | 1 |
++| 10 | ADBE Glo2-0010 | Fase de color | 0° |
++| 11 | ADBE Glo2-0011 | Punto medio A y B | 0,5 |
++| 12 | ADBE Glo2-0012 | Color A | blanco |
++| 13 | ADBE Glo2-0013 | Color B | negro |
++| 14 | ADBE Glo2-0014 | Dimensiones | 1 (horizontal y vertical); 2 = horizontal; 3 = vertical |
++
++## Comportamiento medido
++
++### 1. Forma del halo: gaussiana con σ ≈ 0,39 × Radio
++Cuadro blanco de 300 px. Se ajustó el perfil del alfa fuera del borde a `A · ½ · erfc(d / (σ√2))` (borde de un semiplano emborronado), con un residuo máximo ≤ 0,007:
++
++| Radio | σ ajustada | σ / Radio | Alfa en el borde | Alcance (alfa < 0,02) |
++|---|---|---|---|---|
++| 5 | 1,7 | 0,34 | 0,40 | 2 px |
++| 10 | 3,7 | 0,37 | 0,45 | 4 px |
++| 25 | 9,6 | 0,38 | 0,48 | 11 px |
++| 50 | 19,3 | 0,39 | 0,49 | 21 px |
++| 100 | 38,9 | 0,39 | 0,49 | 42 px |
++| 200 | 78,0 | 0,39 | 0,48 | 82 px |
++
++- **Regla:** halo = desenfoque gaussiano de la fuente del resplandor con **σ = Radio / 2,56**. El halo visible llega a ~0,42 × Radio, **no** a Radio. Un resplandor de radio 50 se apaga a unos 21 px del borde.
++- Amplitud A ≈ 1: el desenfoque no se escala; en el borde de una forma maciza vale ~0,5.
++
++### 2. Intensidad: no ensancha el halo; satura
++- Cuadro blanco, radio 50: los perfiles con intensidad **1, 2 y 4 son idénticos** píxel a píxel (alfa y color).
++- Con intensidad **0,5**, el alfa del halo **no cambia**; solo el color baja a la mitad (gris al 50 % sobre el mismo alfa).
++- **Regla:** el color del resplandor se multiplica por la intensidad y se recorta a 1 (blanco). La intensidad no toca el alfa ni el alcance del halo. Sobre algo ya blanco, intensidad > 1 no se nota.
++
++### 3. Umbral: corte duro y la zona por encima se lleva a blanco
++Franja con degradado de negro a blanco, radio 25:
++- Lo que está **por debajo** del umbral queda exactamente igual que el original (0,01 · 0,09 · 0,17… sin cambios).
++- Lo que está **por encima** pasa a **1,0 (blanco)** casi de inmediato, no de forma gradual.
++- La transición en el umbral solo está suavizada por el desenfoque (con umbral 50 %, el píxel original de 0,49 sale a 0,93 por el halo vecino).
++- Umbral 0 → toda la franja (salvo los primeros ~0,05) a blanco. Umbral 230 (90 %) o 255 → no cambia nada visible (el valor máximo de la franja es 0,82).
++- **Regla:** la fuente del resplandor son los píxeles cuyo valor supera el umbral, con ganancia muy alta (saturan). Se desenfoca y se **suma** al original. Pendiente: medir la pendiente exacta justo por encima del umbral con una rampa más fina.
++
++### 4. «A partir de»: alfa frente a color (cuadro rojo 1 · 0,2 · 0,1)
++- **Canales de color (2, defecto), radio 50:** no se ve halo apreciable, porque solo el canal rojo supera el umbral del 60 %.
++- **Canal alfa (1):** halo claro blanco-rosado alrededor y el borde interior se aclara. El halo usa el alfa como fuente, no el color.
++
++### 5. Colores A y B (cuadro rojo, A = amarillo, B = azul, radio 50)
++- Con «a partir de» = color: no cambia nada visible (mismo motivo que en el punto 4: no hay fuente por encima del umbral).
++- Con «a partir de» = alfa: **todo el cuadro** se tiñe de rosa-magenta y el borde sale naranja/amarillo. El mapa A→B se aplica según la fuerza del resplandor, también dentro de la forma, no solo en el halo.
++- **Sin caracterizar todavía:** las funciones de bucle 1–3, el punto medio, la fase y los bucles (sin cambios visibles en estas pruebas, porque no había fuente de resplandor). Hay que repetirlo con «a partir de» = alfa.
++
++### 6. Original compuesto (1–3), Operación (1–8) y Dimensiones
++- Sobre fondo transparente, las ocho operaciones y los tres modos de composición dan un resultado casi idéntico. Hay que repetirlo **sobre un fondo de color** para que se distingan.
++- Dimensiones 2 y 3: el halo solo crece en horizontal o en vertical. Pendiente de medir con la misma gaussiana en un solo eje.
++
++## Qué comprobar en XTrainer Effects (tarea de código, aparte)
++1. σ del halo = Radio / 2,56 (no σ = Radio). En las plantillas, el halo de XTrainer Effects se ve más ancho y difuso.
++2. La intensidad multiplica el color y lo recorta a 1. No debe ampliar el alfa ni el tamaño del halo.
++3. Umbral: lo de debajo queda intacto y lo de encima satura a blanco.
++4. «A partir de» alfa y los colores A/B se aplican también dentro de la forma.
++Prueba de aceptación: los mismos casos renderizados en XTrainer Effects frente a estos PNG, con diferencia media < 3/255 en los perfiles.
+-- 
+2.50.1 (Apple Git-155)
+

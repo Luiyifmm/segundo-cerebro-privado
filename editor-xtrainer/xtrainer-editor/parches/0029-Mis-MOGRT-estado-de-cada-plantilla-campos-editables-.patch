@@ -1,0 +1,376 @@
+From 22837ebce7b8a338a0129870e6d94687808fa81b Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 11:25:14 -0500
+Subject: [PATCH 29/32] Mis MOGRT: estado de cada plantilla, campos editables,
+ regenerar y cancelar
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/i18n/es.tsv                |  13 +
+ .../ui-egui/src/panels/graphics_templates.rs  | 243 ++++++++++++++++--
+ 2 files changed, 234 insertions(+), 22 deletions(-)
+
+diff --git a/crates/ui-egui/src/i18n/es.tsv b/crates/ui-egui/src/i18n/es.tsv
+index fcd0e6b..35ff863 100644
+--- a/crates/ui-egui/src/i18n/es.tsv
++++ b/crates/ui-egui/src/i18n/es.tsv
+@@ -3871,3 +3871,16 @@
+ 	This preference is not available yet.	Este ajuste aún no está disponible.
+ 	Add Track	Añadir pista
+ 	Delete Track	Eliminar pista
++	Can't be used	No se puede usar
++	Ready, with differences	Lista, con diferencias
++	Not checked yet	Sin comprobar
++	· editing the selected clip ({id})	· editando el clip seleccionado ({id})
++	Missing fonts: {fonts}	Faltan fuentes: {fonts}
++	…and {n} more	…y {n} más
++	Keep the template's value: {names}	Conservan el valor de la plantilla: {names}
++	Made in Premiere Pro: it holds no After Effects project to render.	Hecha en Premiere Pro: no contiene un proyecto de After Effects que renderizar.
++	Regenerate	Regenerar
++	This MOGRT can't be rendered (see its status).	Este MOGRT no se puede renderizar (mira su estado).
++	Check	Comprobar
++	Check {n}	Comprobar {n}
++	Find out which of these MOGRTs XTrainer Effects can render, and what changes.	Averiguar cuáles de estos MOGRT puede renderizar XTrainer Effects y qué cambia.
+diff --git a/crates/ui-egui/src/panels/graphics_templates.rs b/crates/ui-egui/src/panels/graphics_templates.rs
+index 5cd0225..fb0c348 100644
+--- a/crates/ui-egui/src/panels/graphics_templates.rs
++++ b/crates/ui-egui/src/panels/graphics_templates.rs
+@@ -23,6 +23,7 @@ use std::sync::Arc;
+ use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
+ use filmcraft_engine::graphic_templates::{LibraryEntry, library, thumbnail_cached};
+ use filmcraft_engine::mogrt::{self, MogrtEntry};
++use filmcraft_engine::mogrt_live::{self, LiveStatus};
+ use filmcraft_project::graphic::{self, layer_display_name, layer_indices};
+ use filmcraft_project::gtemplate::ControlKind;
+ use filmcraft_project::{ClipId, ParamValue, RollMode, TrackItem};
+@@ -77,6 +78,11 @@ pub struct GfxTemplatesState {
+     pub mogrt_all: bool,
+     /// "My MOGRTs" tab: the selected MOGRT's path.
+     pub mogrt_selected: Option<String>,
++    /// "My MOGRTs" tab: the values typed for the selected MOGRT (control name → value), sent to
++    /// `graphics.mogrt.apply` / `graphics.mogrt.regenerate`.
++    pub mogrt_values: std::collections::BTreeMap<String, Value>,
++    /// What `mogrt_values` belong to (a MOGRT path, or `clip:<id>` for a rendered graphic).
++    pub mogrt_values_for: String,
+     pub export: Option<ExportDraft>,
+     pub replace: Option<ReplaceDraft>,
+ }
+@@ -359,15 +365,77 @@ fn mogrt_texture(ctx: &egui::Context, path: &str) -> Option<egui::TextureHandle>
+     Some(t)
+ }
+ 
++/// The live-template status of each MOGRT (`graphics.mogrt.check`, cached by the engine on disk),
++/// re-read with the library.
++#[derive(Clone)]
++struct LiveMap(Arc<(f64, std::collections::HashMap<String, Option<LiveStatus>>)>);
++
++fn live_statuses(ctx: &egui::Context, lib: &[MogrtEntry]) -> std::collections::HashMap<String, Option<LiveStatus>> {
++    let id = egui::Id::unique("gfx-mogrt-live");
++    let now = ctx.input(|i| i.time);
++    if let Some(LiveMap(m)) = ctx.data(|d| d.get_temp::<LiveMap>(id))
++        && now - m.0 < 5.0
++        && m.1.len() == lib.len()
++    {
++        return m.1.clone();
++    }
++    let m: std::collections::HashMap<_, _> = lib.iter().map(|e| (e.path.clone(), mogrt_live::cached_status(std::path::Path::new(&e.path)))).collect();
++    ctx.data_mut(|d| d.insert_temp(id, LiveMap(Arc::new((now, m.clone())))));
++    m
++}
++
++fn forget_live_statuses(ctx: &egui::Context) {
++    ctx.data_mut(|d| d.remove::<LiveMap>(egui::Id::unique("gfx-mogrt-live")));
++}
++
++/// Card subtitle and colour for a MOGRT.
++fn mogrt_state(e: &MogrtEntry, live: Option<&LiveStatus>, t: &Tokens) -> (String, Color32) {
++    if e.app != "ae" && e.converted.is_none() {
++        return (tl!("Can't be used").to_string(), t.text_faint);
++    }
++    match live.map(|l| l.state) {
++        Some("ready") => (tl!("Ready").to_string(), t.hot_text),
++        Some("differences") => (tl!("Ready, with differences").to_string(), t.text_dim),
++        Some(_) => (tl!("Can't be used").to_string(), t.text_faint),
++        None if e.converted.is_some() => (tl!("Ready").to_string(), t.hot_text),
++        None => (tl!("Not checked yet").to_string(), t.text_faint),
++    }
++}
++
++fn color_of(v: &Value) -> Option<[f32; 3]> {
++    if let Some(h) = v.as_str().map(|s| s.trim().trim_start_matches('#')).filter(|h| h.len() == 6) {
++        let c = |i: usize| u8::from_str_radix(&h[i..i + 2], 16).ok().map(|x| x as f32 / 255.0);
++        return Some([c(0)?, c(2)?, c(4)?]);
++    }
++    let a = v.as_array()?;
++    let f = |i: usize| a.get(i).and_then(Value::as_f64).map(|x| x as f32);
++    Some([f(0)?, f(1)?, f(2)?])
++}
++
+ fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+     let t = app.tokens;
+     let ctx = ui.ctx().clone();
+     let lib = cached_mogrts(app, &ctx);
++    let live = live_statuses(&ctx, &lib);
+     let mut elems: Elems = Vec::new();
+     let mut apply: Option<String> = None;
++    let mut actions: Vec<(&'static str, Value)> = Vec::new();
++    // a selected clip rendered from a MOGRT: edit it again
++    let clip_sel = app.session.state.selection.first().copied();
++    let link = clip_sel.and_then(|c| mogrt_live::clip_link(&app.session, c).map(|l| (c, l)));
++    let st = &mut app.ui.gfx_templates;
++    if let Some((c, (_, side))) = &link {
++        let key = format!("clip:{}", c.0);
++        if st.mogrt_values_for != key {
++            st.mogrt_values_for = key;
++            st.mogrt_values =
++                side.get("values").and_then(Value::as_object).map(|o| o.iter().map(|(k, v)| (k.clone(), v.clone())).collect()).unwrap_or_default();
++            let m = side.get("mogrt").and_then(Value::as_str).unwrap_or("");
++            st.mogrt_selected = lib.iter().find(|e| mogrt_live::same_file(&e.path, m)).map(|e| e.path.clone()).or_else(|| Some(m.to_string()));
++        }
++    }
+     let mut b = ui.new_child(egui::UiBuilder::new().max_rect(rect.shrink2(vec2(10.0, 6.0))).id_salt("gfx-mogrt"));
+     b.set_clip_rect(rect);
+-    let st = &mut app.ui.gfx_templates;
+     let favs = lib.iter().filter(|e| e.favorite).count();
+     b.horizontal(|ui| {
+         let r = crate::widgets::accessible_name(
+@@ -379,17 +447,37 @@ fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+         let r = ui.checkbox(&mut only, tlf!("Favorites ({n})", n = favs));
+         elems.push(("gfxMogrt.favorites".into(), r.rect, "Favorites".into()));
+         st.mogrt_all = !only;
++        let unchecked = lib.iter().filter(|e| (st.mogrt_all || e.favorite) && e.app == "ae" && live.get(&e.path).is_some_and(Option::is_none)).count();
++        if unchecked > 0 {
++            let r =
++                ui.button(tlf!("Check {n}", n = unchecked)).on_hover_text(tl!("Find out which of these MOGRTs XTrainer Effects can render, and what changes."));
++            elems.push(("gfxMogrt.checkAll".into(), r.rect, "Check all".into()));
++            if r.clicked() {
++                actions.push(("graphics.mogrt.check", if st.mogrt_all { json!({"all": true}) } else { json!({"favorites": true}) }));
++            }
++        }
+     });
+     b.add_space(6.0);
+     let q = st.query.trim();
+     let shown: Vec<&MogrtEntry> =
+         lib.iter().filter(|e| (st.mogrt_all || e.favorite) && (crate::i18n::matches_query(&e.name, q) || crate::i18n::matches_query(&e.folder, q))).collect();
+     let selected = st.mogrt_selected.clone();
++    let sel = selected.as_ref().and_then(|p| lib.iter().find(|e| &e.path == p));
++    if let Some(e) = sel
++        && link.is_none()
++        && st.mogrt_values_for != e.path
++    {
++        st.mogrt_values_for = e.path.clone();
++        st.mogrt_values.clear();
++    }
++    let editable: Vec<&mogrt::MogrtControl> = sel.map(|e| e.controls.iter().filter(|c| mogrt_live::editable(c)).collect()).unwrap_or_default();
++    // the details under the grid: status, fields, buttons
++    let detail_h = if sel.is_some() { (104.0 + 28.0 * editable.len() as f32).min(rect.height() * 0.55) } else { 40.0 };
+     let mut new_sel: Option<String> = None;
+     let card = vec2(160.0, 90.0 + 34.0);
+     let avail = b.available_width().max(card.x);
+     let cols = ((avail + 8.0) / (card.x + 8.0)).floor().max(1.0) as usize;
+-    egui::ScrollArea::vertical().id_salt("gfx-mogrt-scroll").max_height((rect.max.y - b.cursor().min.y - 58.0).max(60.0)).auto_shrink([false, false]).show(
++    egui::ScrollArea::vertical().id_salt("gfx-mogrt-scroll").max_height((rect.max.y - b.cursor().min.y - detail_h).max(60.0)).auto_shrink([false, false]).show(
+         &mut b,
+         |ui| {
+             if shown.is_empty() {
+@@ -400,6 +488,9 @@ fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+                     for e in row {
+                         let (r, resp) = ui.allocate_exact_size(card, Sense::click());
+                         let on = selected.as_deref() == Some(e.path.as_str());
++                        let lv = live.get(&e.path).and_then(|l| l.as_ref());
++                        let (sub, sub_c) = mogrt_state(e, lv, &t);
++                        let usable = e.converted.is_some() || lv.is_none_or(|l| l.state != "unsupported") && e.app == "ae";
+                         ui.painter().rect_filled(
+                             r,
+                             4.0,
+@@ -417,28 +508,23 @@ fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+                             let sz = tex.size_vec2();
+                             let k = (ir.width() / sz.x).min(ir.height() / sz.y);
+                             let tr = Rect::from_center_size(ir.center(), sz * k);
+-                            let tint = if e.converted.is_some() { Color32::WHITE } else { Color32::from_gray(150) };
++                            let tint = if usable { Color32::WHITE } else { Color32::from_gray(150) };
+                             ui.painter().image(tex.id(), tr, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), tint);
+                         }
+                         if e.favorite {
+                             ui.painter().text(ir.right_top() + vec2(-5.0, 3.0), Align2::RIGHT_TOP, "★", Tokens::ui(12.0), t.accent_hover);
+                         }
+                         ui.painter().text(pos2(r.min.x + 6.0, ir.max.y + 6.0), Align2::LEFT_TOP, &e.name, Tokens::ui(11.5), t.text);
+-                        let sub = if e.converted.is_some() { tl!("Ready").to_string() } else { tl!("Not converted yet").to_string() };
+-                        ui.painter().text(
+-                            pos2(r.min.x + 6.0, ir.max.y + 20.0),
+-                            Align2::LEFT_TOP,
+-                            sub,
+-                            Tokens::ui(10.0),
+-                            if e.converted.is_some() { t.hot_text } else { t.text_faint },
+-                        );
++                        ui.painter().text(pos2(r.min.x + 6.0, ir.max.y + 20.0), Align2::LEFT_TOP, &sub, Tokens::ui(10.0), sub_c);
+                         if on {
+                             ui.painter().rect_stroke(r, 4.0, Stroke::new(1.5, t.accent), StrokeKind::Inside);
+                         }
+-                        elems.push((format!("gfxMogrt.item.{}", e.name), r, e.name.clone()));
++                        elems.push((format!("gfxMogrt.item.{}", e.name), r, format!("{} ({sub})", e.name)));
+                         let resp = resp.on_hover_text(if e.folder.is_empty() { e.name.clone() } else { format!("{} · {}", e.folder, e.name) });
+                         if resp.double_clicked() && e.converted.is_some() {
+                             apply = e.converted.clone();
++                        } else if resp.double_clicked() && usable {
++                            actions.push(("graphics.mogrt.apply", json!({"path": e.path})));
+                         } else if resp.clicked() {
+                             new_sel = Some(e.path.clone());
+                         }
+@@ -449,30 +535,143 @@ fn browse_mogrt(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+         },
+     );
+     b.add_space(4.0);
+-    let sel = selected.as_ref().and_then(|p| lib.iter().find(|e| &e.path == p));
++    let running: Vec<(u64, f32, String)> = app
++        .session
++        .mogrt_jobs
++        .iter()
++        .filter_map(|p| app.session.jobs.iter().find(|j| j.id == p.job))
++        .map(|j| (j.id, j.progress.fraction(), j.progress.status.lock().map(|s| s.clone()).unwrap_or_default()))
++        .collect();
++    let st = &mut app.ui.gfx_templates;
++    if let Some(e) = sel {
++        let lv = live.get(&e.path).and_then(|l| l.as_ref());
++        // what the editor can do with it, honestly
++        let (head, c) = mogrt_state(e, lv, &t);
++        b.horizontal(|ui| {
++            ui.label(egui::RichText::new(&e.name).color(t.text).strong());
++            ui.label(egui::RichText::new(head).color(c));
++            if let Some((cid, _)) = &link {
++                ui.label(egui::RichText::new(tlf!("· editing the selected clip ({id})", id = cid.0)).color(t.text_faint));
++            }
++        });
++        let mut notes: Vec<String> = Vec::new();
++        if let Some(l) = lv {
++            if !l.missing_fonts.is_empty() {
++                notes.push(tlf!("Missing fonts: {fonts}", fonts = l.missing_fonts.join(", ")).to_string());
++            }
++            notes.extend(l.reasons.iter().take(3).cloned());
++            if l.reasons.len() > 3 {
++                notes.push(tlf!("…and {n} more", n = l.reasons.len() - 3).to_string());
++            }
++            if !l.fixed_controls.is_empty() {
++                notes.push(tlf!("Keep the template's value: {names}", names = l.fixed_controls.join(", ")).to_string());
++            }
++        } else if e.app != "ae" {
++            notes.push(tl!("Made in Premiere Pro: it holds no After Effects project to render.").to_string());
++        }
++        if !notes.is_empty() {
++            let r = b.add(egui::Label::new(egui::RichText::new(notes.join(" · ")).color(t.text_faint).size(10.5)).truncate()).on_hover_text(notes.join("\n"));
++            elems.push(("gfxMogrt.status".into(), r.rect, notes.join(" · ")));
++        }
++        egui::ScrollArea::vertical().id_salt("gfx-mogrt-fields").max_height((detail_h - 104.0).max(28.0)).auto_shrink([false, true]).show(&mut b, |ui| {
++            for c in &editable {
++                ui.horizontal(|ui| {
++                    ui.add_sized(vec2(120.0, 20.0), egui::Label::new(egui::RichText::new(&c.name).color(t.text_dim).size(11.5)).truncate());
++                    let id = format!("gfxMogrt.control.{}", c.name);
++                    let cur = st.mogrt_values.get(&c.name).cloned().unwrap_or_else(|| c.default.clone());
++                    match c.kind {
++                        "text" => {
++                            let mut s = cur.as_str().unwrap_or("").to_string();
++                            let r = crate::widgets::accessible_name(
++                                ui.add(egui::TextEdit::singleline(&mut s).desired_width(ui.available_width() - 6.0)),
++                                c.name.clone(),
++                            );
++                            elems.push((id, r.rect, c.name.clone()));
++                            if r.changed() {
++                                st.mogrt_values.insert(c.name.clone(), json!(s));
++                            }
++                        }
++                        "color" => {
++                            let mut rgb = color_of(&cur).unwrap_or([1.0, 1.0, 1.0]);
++                            let r = crate::widgets::accessible_name(ui.color_edit_button_rgb(&mut rgb), c.name.clone());
++                            elems.push((id, r.rect, c.name.clone()));
++                            if r.changed() {
++                                st.mogrt_values.insert(c.name.clone(), json!([rgb[0], rgb[1], rgb[2], 1.0]));
++                            }
++                        }
++                        _ => {
++                            let mut v = cur.as_f64().unwrap_or(0.0);
++                            let r = crate::widgets::accessible_name(ui.add(egui::DragValue::new(&mut v).speed(0.1)), c.name.clone());
++                            elems.push((id, r.rect, c.name.clone()));
++                            if r.changed() {
++                                st.mogrt_values.insert(c.name.clone(), json!(v));
++                            }
++                        }
++                    }
++                });
++            }
++        });
++    }
+     b.horizontal(|ui| {
+         let ready = sel.and_then(|e| e.converted.clone());
+-        let r = ui.add_enabled(ready.is_some(), egui::Button::new(tl!("Apply")));
+-        let r = if sel.is_some() && ready.is_none() { r.on_disabled_hover_text(tl!("This MOGRT still needs converting from After Effects.")) } else { r };
++        let lv = sel.and_then(|e| live.get(&e.path).and_then(|l| l.as_ref()));
++        let live_ok = sel.is_some_and(|e| e.app == "ae") && lv.is_none_or(|l| l.state != "unsupported");
++        let values = Value::Object(st.mogrt_values.iter().map(|(k, v)| (k.clone(), v.clone())).collect());
++        if let Some((cid, _)) = &link {
++            let r = ui.add_enabled(running.is_empty(), egui::Button::new(tl!("Regenerate")));
++            elems.push(("gfxMogrt.regenerate".into(), r.rect, "Regenerate".into()));
++            if r.clicked() {
++                actions.push(("graphics.mogrt.regenerate", json!({"clip": cid.0, "values": values.clone()})));
++            }
++        }
++        let r = ui.add_enabled(ready.is_some() || live_ok, egui::Button::new(tl!("Apply")));
++        let r =
++            if sel.is_some() && !(ready.is_some() || live_ok) { r.on_disabled_hover_text(tl!("This MOGRT can't be rendered (see its status).")) } else { r };
+         elems.push(("gfxMogrt.apply".into(), r.rect, "Apply".into()));
+         if r.clicked() {
+-            apply = ready;
++            if live_ok && let Some(e) = sel {
++                actions.push(("graphics.mogrt.apply", json!({"path": e.path, "values": values})));
++            } else {
++                apply = ready;
++            }
+         }
+-        if let Some(e) = sel {
+-            let names: Vec<&str> = e.controls.iter().map(|c| c.name.as_str()).take(4).collect();
+-            let more = if e.controls.len() > 4 { "…" } else { "" };
+-            ui.label(egui::RichText::new(tlf!("{n} controls", n = e.controls.len())).color(t.text_faint)).on_hover_text(format!("{}{more}", names.join(", ")));
+-            if !e.fonts.is_empty() {
+-                ui.label(egui::RichText::new(e.fonts.join(", ")).color(t.text_faint));
++        if let Some(e) = sel
++            && e.app == "ae"
++            && lv.is_none()
++        {
++            let r = ui.button(tl!("Check"));
++            elems.push(("gfxMogrt.check".into(), r.rect, "Check".into()));
++            if r.clicked() {
++                actions.push(("graphics.mogrt.check", json!({"path": e.path})));
++            }
++        }
++        for (job, frac, status) in &running {
++            ui.add(egui::ProgressBar::new(*frac).desired_width(120.0).desired_height(8.0)).on_hover_text(status.clone());
++            ui.label(egui::RichText::new(status).color(t.text_faint).size(10.5));
++            let r = ui.button(tl!("Cancel"));
++            elems.push((format!("gfxMogrt.cancel.{job}"), r.rect, "Cancel".into()));
++            if r.clicked() {
++                actions.push(("jobs.cancel", json!({"job": job})));
+             }
+         }
+     });
++    if !running.is_empty() {
++        ctx.request_repaint_after(std::time::Duration::from_millis(200));
++    }
+     if let Some(s) = new_sel {
+         app.ui.gfx_templates.mogrt_selected = Some(s);
+     }
+     for (id, r, l) in elems {
+         app.auto.add(&id, r, &l);
+     }
++    for (cmd, p) in actions {
++        if let Err(e) = app.session.execute(cmd, p) {
++            app.ui.status = e.to_string();
++        }
++        if cmd == "graphics.mogrt.check" {
++            forget_live_statuses(&ctx);
++        }
++    }
+     if let Some(id) = apply {
+         match app.session.execute("graphics.template.apply", json!({"template": id})) {
+             Ok(_) => app.ui.gfx_templates.tab = "edit".into(),
+-- 
+2.50.1 (Apple Git-155)
+

@@ -1,3 +1,19 @@
+9c47cc9 2026-12-03 FASES: traspaso al cerrar el 03-12
+f1b3cf9 2026-12-03 Gris uniforme: las franjas de pestañas y el marco de los paneles toman el color de la app (compila; sin medir en captura)
+6a60184 2026-12-03 FASES: plantillas vivas, medidas y comprobación
+22837eb 2026-12-03 Mis MOGRT: estado de cada plantilla, campos editables, regenerar y cancelar
+5c97110 2026-12-03 Plantillas vivas: los MOGRT de After Effects se renderizan con effectcraft-cli
+138967a 2026-12-03 Especificación: aspecto de clips y menú de clic derecho (captura de Luis)
+1019a7f 2026-12-03 Especificación de interfaz, segunda ronda: gris uniforme, iconos, menús nativos y máscara de objeto
+aa75816 2026-12-03 Interfaz: pestañas de 23 pt y morado solo donde importa
+3b19209 2026-12-03 Disposición: fuera el panel Bibliotecas de los espacios de trabajo
+3957ac0 2026-12-03 Traducciones al español que faltaban (103 filas en es.tsv)
+5e7318b 2026-12-03 Proyecto de demostración: «XTrainer – Proyecto de demostración»
+e87fe6a 2026-12-02 propio/ventanas.swift: ids de ventana para capturas (screencapture -l)
+d0c29dc 2026-12-02 XTrainer Editor: últimos textos visibles sin FilmCraft, app de macOS con nombre e icono (app_mac.sh) y especificación de interfaz profesional
+b62d64d 2026-12-02 glow_pruebas.jsx: sujeto gris de nivel variable
+4fd99a4 2026-12-02 glow_pruebas.jsx: fondo opcional y búsqueda del efecto por matchName
+0bc645f 2026-12-02 AE: pruebas controladas del Resplandor y fotogramas de referencia de MOGRT (solo copias)
 54e2dde 2026-12-02 FASES: traspaso 02-12 (XTrainer Effects fases 0 y 1)
 fb4a58e 2026-12-02 mogrt_a_fcgt: «Resplandor a partir de» 1 = alfa, 2 = canales de color (estaba al revés)
 8d80598 2026-12-01 FASES: traspaso 01-12 (5), animadores de texto y convertidor MOGRT

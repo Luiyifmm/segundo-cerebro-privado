@@ -1,0 +1,68 @@
+From 228a33543502e23c791b6e3dbc8ee2146bb06bdf Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 20:41:05 -0500
+Subject: [PATCH 07/23] =?UTF-8?q?Especificaci=C3=B3n=20del=20Resplandor:?=
+ =?UTF-8?q?=20colores=20A/B=20(funciones,=20bucles,=20fase),=20operaciones?=
+ =?UTF-8?q?=20y=20modos=20de=20composici=C3=B3n=20observados?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ propio/especificaciones/resplandor.md | 35 +++++++++++++++++++++------
+ 1 file changed, 27 insertions(+), 8 deletions(-)
+
+diff --git a/propio/especificaciones/resplandor.md b/propio/especificaciones/resplandor.md
+index 173b2e9d..83cdec3f 100644
+--- a/propio/especificaciones/resplandor.md
++++ b/propio/especificaciones/resplandor.md
+@@ -57,18 +57,37 @@ Franja con degradado de negro a blanco, radio 25:
+ - **Canales de color (2, defecto), radio 50:** no se ve halo apreciable, porque solo el canal rojo supera el umbral del 60 %.
+ - **Canal alfa (1):** halo claro blanco-rosado alrededor y el borde interior se aclara. El halo usa el alfa como fuente, no el color.
+ 
+-### 5. Colores A y B (cuadro rojo, A = amarillo, B = azul, radio 50)
+-- Con «a partir de» = color: no cambia nada visible (mismo motivo que en el punto 4: no hay fuente por encima del umbral).
+-- Con «a partir de» = alfa: **todo el cuadro** se tiñe de rosa-magenta y el borde sale naranja/amarillo. El mapa A→B se aplica según la fuerza del resplandor, también dentro de la forma, no solo en el halo.
+-- **Sin caracterizar todavía:** las funciones de bucle 1–3, el punto medio, la fase y los bucles (sin cambios visibles en estas pruebas, porque no había fuente de resplandor). Hay que repetirlo con «a partir de» = alfa.
++### 5. Colores A y B: un degradado A↔B que recorre la fuerza del resplandor
++Segunda tanda (`rojo-alfa/`, `rampa-ab/`): cuadro rojo (1 · 0,2 · 0,1), «a partir de» = alfa, radio 50, A = amarillo (1 · 0,9 · 0,2), B = azul (0,1 · 0,3 · 1).
++Los PNG de AE salen con el color **premultiplicado** (rgb ≤ alfa); el color real del halo es rgb ÷ alfa.
++- Sea **t** el valor del resplandor ya desenfocado (0 lejos, ~0,5 en el borde, 1 dentro de la forma). El color del resplandor es un degradado A↔B evaluado en t, y se **suma** al original (operación por defecto). Dentro del cuadro: rojo + azul = rosa-magenta (1 · 0,5 · 1); en el borde: amarillo; más lejos vuelve hacia el azul.
++- **Función de bucle** (parámetro 8):
++  - 3 (defecto): **triángulo** B (t = 0) → A (t = 0,5) → B (t = 1);
++  - 1: **diente de sierra** B (t = 0) → A (t = 1). Dentro sale amarillo (rojo + amarillo, recortado);
++  - 2: **diente de sierra** A (t = 0) → B (t = 1).
++- **Bucles** = 3: el ciclo se repite 3 veces dentro del recorrido de t; se ven anillos amarillos y azules.
++- **Fase**: desplaza el ciclo (90° = un cuarto; 180° = medio ciclo). Con 180°, el interior pasa de B a A (amarillo).
++- **Punto medio** (0,25 / 0,75): cambia dónde se reparte la mezcla de A y B dentro de cada tramo. Con 0,75 el borde exterior sale más amarillo, y con 0,25 más mezclado. Pendiente de medir la curva exacta.
++- En la franja de negro a blanco con «a partir de» = alfa: el alfa es 1 en toda la franja, así que t = 1 en toda ella → azul sumado al gris (negro → azul; blanco → casi blanco). Borde amarillo.
++- Con «a partir de» = color y umbral 128: por debajo del umbral, intacto; por encima, azul claro sumado; en la transición, una franja amarilla (t ≈ 0,5).
+ 
+-### 6. Original compuesto (1–3), Operación (1–8) y Dimensiones
+-- Sobre fondo transparente, las ocho operaciones y los tres modos de composición dan un resultado casi idéntico. Hay que repetirlo **sobre un fondo de color** para que se distingan.
+-- Dimensiones 2 y 3: el halo solo crece en horizontal o en vertical. Pendiente de medir con la misma gaussiana en un solo eje.
++### 6. Original compuesto, Operación y Dimensiones (cuadro rojo, a partir de alfa, radio 50)
++Resultado observado por valor (los nombres de los menús no se pueden leer por script; los anoto por lo que se ve):
++- Original compuesto: **1** → el original queda casi igual, con un borde exterior oscuro y suave (el resplandor apenas se ve). **2** (defecto) y **3** → interior rojo con el borde interior y exterior aclarado hacia blanco-rosa. Se ven iguales en este caso.
++- Operación (con Original compuesto = 2):
++  - 1 → solo el anillo del resplandor; el interior queda negro o transparente;
++  - 2 y 5 → el original sin resplandor visible;
++  - 3 (defecto) y 6 → resplandor sumado (bordes aclarados; el 6, un poco más suave);
++  - 4 → interior oscuro con un anillo rojo;
++  - 7 → interior oscuro con un anillo rosa claro;
++  - 8 → interior oscuro con un anillo rojo apagado.
++  Hipótesis por verificar: 3 = suma, 6 = trama (pantalla), 7 y 8 = tipos de diferencia o resta. Hay que confirmarlo con un fondo gris uniforme.
++- Intensidad con «a partir de» = alfa: 0,5 → el borde se aclara menos; 2 → el anillo del borde llega a blanco puro (la intensidad satura hacia blanco).
++- Dimensiones = 2 (horizontal): solo se aclaran los lados izquierdo y derecho. El desenfoque va solo en el eje X.
+ 
+ ## Qué comprobar en XTrainer Effects (tarea de código, aparte)
+ 1. σ del halo = Radio / 2,56 (no σ = Radio). En las plantillas, el halo de XTrainer Effects se ve más ancho y difuso.
+ 2. La intensidad multiplica el color y lo recorta a 1. No debe ampliar el alfa ni el tamaño del halo.
+ 3. Umbral: lo de debajo queda intacto y lo de encima satura a blanco.
+-4. «A partir de» alfa y los colores A/B se aplican también dentro de la forma.
++4. «A partir de» alfa y los colores A/B se aplican también dentro de la forma; el color A/B es un degradado evaluado en t, con las funciones del punto 5.
+ Prueba de aceptación: los mismos casos renderizados en XTrainer Effects frente a estos PNG, con diferencia media < 3/255 en los perfiles.
+-- 
+2.50.1 (Apple Git-155)
+

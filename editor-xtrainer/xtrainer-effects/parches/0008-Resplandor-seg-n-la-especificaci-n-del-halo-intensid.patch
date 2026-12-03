@@ -1,0 +1,333 @@
+From 2dd89553d395a34a9f9bec0782bdec928f681892 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 21:39:15 -0500
+Subject: [PATCH 08/23] =?UTF-8?q?Resplandor=20seg=C3=BAn=20la=20especifica?=
+ =?UTF-8?q?ci=C3=B3n:=20=CF=83=20del=20halo,=20intensidad=20que=20satura?=
+ =?UTF-8?q?=20y=20colores=20A/B=20tras=20el=20desenfoque?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- σ = Radio / 2,56 − 0,2 px (ajusta la tabla de la especificación §1 y las medidas previas a radio 10 y 30).
+- Intensidad: multiplica el color del resplandor y lo recorta a blanco; ya no toca el alfa (tampoco con «a partir de» alfa) (§2).
+- Colores A/B: el degradado se evalúa sobre la fuerza ya desenfocada t, de B (t = 0) a A, ponderado por t; la fuerza satura justo por encima del umbral (§3, §5). CPU y GPU.
+- Pruebas: intensidad 1/2/4 iguales y 0,5 con el mismo alfa; umbral que deja intacto lo de debajo y satura lo de encima; colores A/B dentro y en el borde.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/effects/src/misc.rs             | 141 ++++++++++++++++++++++---
+ crates/gpu/src/effects.rs              |   8 +-
+ crates/gpu/src/fx_stylize.rs           |   8 +-
+ crates/gpu/src/shaders/fx_stylize.wgsl |   8 +-
+ crates/gpu/src/shaders/kernels.wgsl    |  36 ++++---
+ 5 files changed, 164 insertions(+), 37 deletions(-)
+
+diff --git a/crates/effects/src/misc.rs b/crates/effects/src/misc.rs
+index de6ba10b..1522c904 100644
+--- a/crates/effects/src/misc.rs
++++ b/crates/effects/src/misc.rs
+@@ -148,11 +148,13 @@ pub fn glow_ab_t(l: f32, looping: u32, loops: f32, phase: f32, mid: f32) -> f32
+     t.max(0.0).powf(0.5f32.ln() / m.ln())
+ }
+ 
+-/// Glow's blur: a Gaussian of σ = 0.384 × Glow Radius. Fitted to After Effects 2026 (cases
+-/// 807 and 808, Glow Radius 10 and 30 on a grey solid): the edge profile of the glow's
+-/// coverage is an erfc step of that σ within 1.7/255 (it was σ = radius / 2).
++/// Glow's blur: a Gaussian of σ = Glow Radius / 2.56 less 0.2 px. Behaviour spec
++/// `propio/especificaciones/resplandor.md` §1: on a white square at Radius 5 to 200 the edge
++/// profile is an erfc step whose fitted σ / Radius rises from 0.34 to 0.39; Radius / 2.56 − 0.2
++/// matches every fitted σ within 0.1 px, and the earlier fits at Radius 10 and 30 (cases 807,
++/// 808: 0.384 × Radius).
+ pub fn glow_sigma(radius: f64) -> f64 {
+-    (radius * 0.384).max(0.5)
++    (radius / 2.56 - 0.2).max(0.5)
+ }
+ 
+ /// Glow's bright pass for the original colours, per channel of the straight colour `v`:
+@@ -241,9 +243,12 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+             let c = map.iter().map(|cv| cv.as_ref().map_or(t, |cv| cv.eval(t))).collect::<Vec<f32>>();
+             *px = [c[0] * k * a, c[1] * k * a, c[2] * k * a, ga];
+         } else if use_colors {
+-            let t = glow_ab_t(l, looping, loops, phase, mid);
+-            let c = [ca[0] + (cb[0] - ca[0]) * t, ca[1] + (cb[1] - ca[1]) * t, ca[2] + (cb[2] - ca[2]) * t];
+-            *px = [c[0] * k * a, c[1] * k * a, c[2] * k * a, ga];
++            // A & B Colors: only the glow's strength is blurred (in red); the gradient is taken
++            // after the blur, from the blurred strength (spec §5). The strength saturates just
++            // above the threshold, like the original colours' bright pass (spec §3).
++            let s = glow_bright_channel(l, thr).min(1.0);
++            let ga = if alpha_based { s * a } else { a };
++            *px = [s * a, 0.0, 0.0, ga];
+         } else if alpha_based {
+             *px = [px[0] * k, px[1] * k, px[2] * k, ga];
+         } else {
+@@ -256,8 +261,16 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+     let blurred = gaussian_blur(&bright, s * kx, s * ky, false);
+     let mode = ctx.params.e("operation");
+     b.img.data.par_iter_mut().zip(blurred.data.par_iter()).for_each(|(o, g)| {
+-        // Intensity scales the glow's colour; with the colour channels its coverage stays.
+-        let g = [g[0] * intensity, g[1] * intensity, g[2] * intensity, if alpha_based { g[3] * intensity } else { g[3] }];
++        let g = if use_colors {
++            // A & B Colors (spec §5): the gradient at the blurred strength t, from B at t = 0
++            // (Sawtooth A>B: B to A; Triangle A>B>A: B, A at t = 0.5, B), weighted by t.
++            let t = g[0].clamp(0.0, 1.0);
++            let f = glow_ab_t(t, looping, loops, phase, mid);
++            [(cb[0] + (ca[0] - cb[0]) * f) * t, (cb[1] + (ca[1] - cb[1]) * f) * t, (cb[2] + (ca[2] - cb[2]) * f) * t, g[3]]
++        } else {
++            *g
++        };
++        let g = glow_intensity(g, intensity);
+         match mode {
+             // Behind: the glow shows only where the original is transparent.
+             1 => {
+@@ -283,6 +296,13 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+     b
+ }
+ 
++/// Glow Intensity on the blurred, premultiplied glow `g` (spec §2): it scales the glow's colour,
++/// which clips at white (straight colour 1), and leaves its alpha, so it never widens the halo.
++pub fn glow_intensity(g: [f32; 4], intensity: f32) -> [f32; 4] {
++    let a = g[3].max(0.0);
++    [(g[0] * intensity).min(a), (g[1] * intensity).min(a), (g[2] * intensity).min(a), g[3]]
++}
++
+ /// The margin Drop Shadow asks for around a layer: its Distance and its blur's reach (three
+ /// boxes of radius about σ = Softness / 2), both in buffer pixels. Shared with the GPU path.
+ pub fn drop_shadow_pad(dist: f64, soft: f64) -> u32 {
+@@ -1266,12 +1286,103 @@ mod tests {
+             assert!((p[ch] * 255.0 - ae).abs() <= 2.5, "{c:?} channel {ch}: {} vs AE {ae}", p[ch] * 255.0);
+             assert!((p[3] - 0.353).abs() < 3.0 / 255.0, "{c:?}: alpha {}", p[3]);
+         }
+-        // Intensity scales the colour linearly: white at Intensity 1 is 3.7 × its alpha.
+-        let white = effectcraft_raster::Image::filled(200, 200, [1.0, 1.0, 1.0, 1.0]);
+-        let o = run_fx("ec.stylize.glow", &[("threshold", num(60.0)), ("radius", num(10.0))], white, 0.0, EffectEnv::default());
+-        let (bx, by) = o.to_px([-1.5, 100.0]);
+-        let p = o.img.get(bx.floor() as i64, by.floor() as i64);
+-        assert!((p[1] / p[3] - 3.69).abs() < 0.05, "{p:?}");
++    }
++
++    /// A white `size` square in the middle of a transparent `w` × `w` image.
++    fn glow_square(w: u32, size: u32, c: [f32; 3]) -> effectcraft_raster::Image {
++        let mut img = effectcraft_raster::Image::new(w, w);
++        let o = (w - size) / 2;
++        for y in o..o + size {
++            for x in o..o + size {
++                img.set(x, y, [c[0], c[1], c[2], 1.0]);
++            }
++        }
++        img
++    }
++
++    /// The pixel `d` px left of the square's left edge (layer space), mid-height.
++    fn glow_at(o: &Buf, w: u32, size: u32, d: f64) -> [f32; 4] {
++        let (bx, by) = o.to_px([((w - size) / 2) as f64 - d, w as f64 / 2.0]);
++        o.img.get(bx.floor() as i64, by.floor() as i64)
++    }
++
++    /// Spec `resplandor.md` §2: Intensity scales the glow's colour, which clips at white, and never
++    /// its alpha. On a white square, Intensity 1, 2 and 4 give the same halo, and 0.5 keeps the
++    /// halo's alpha; based on the alpha channel too.
++    #[test]
++    fn glow_intensity_clips_the_colour_and_keeps_the_alpha() {
++        let (w, size) = (160, 60);
++        for based in [0, 1] {
++            let run = |i: f64| {
++                let set = [("based", Value::Enum(based)), ("radius", num(20.0)), ("intensity", num(i))];
++                run_fx("ec.stylize.glow", &set, glow_square(w, size, [1.0; 3]), 0.0, EffectEnv::default())
++            };
++            let (one, two, four, half) = (run(1.0), run(2.0), run(4.0), run(0.5));
++            for d in [0.5, 3.5, 8.5, 15.5] {
++                let p1 = glow_at(&one, w, size, d);
++                assert!(p1[3] > 1e-3 && p1[1] <= p1[3] + 1e-6, "based {based} at {d}: colour above white {p1:?}");
++                for other in [&two, &four] {
++                    let p = glow_at(other, w, size, d);
++                    assert!(p.iter().zip(p1).all(|(a, b)| (a - b).abs() < 1e-5), "based {based} at {d}: {p:?} vs {p1:?}");
++                }
++                let ph = glow_at(&half, w, size, d);
++                assert!((ph[3] - p1[3]).abs() < 1e-5, "based {based} at {d}: alpha {} vs {}", ph[3], p1[3]);
++            }
++        }
++    }
++
++    /// Spec `resplandor.md` §3: below the threshold a ramp is untouched; above it the glow drives
++    /// it to white.
++    #[test]
++    fn glow_threshold_leaves_what_is_below_and_saturates_what_is_above() {
++        let mut ramp = effectcraft_raster::Image::new(400, 40);
++        ramp.rows_mut().for_each(|(_, row)| {
++            for (x, px) in row.iter_mut().enumerate() {
++                let v = (x as f32 + 0.5) / 400.0;
++                *px = [v, v, v, 1.0];
++            }
++        });
++        let set = [("threshold", num(50.0)), ("radius", num(25.0))];
++        let o = run_fx("ec.stylize.glow", &set, ramp.clone(), 0.0, EffectEnv::default());
++        for x in [4, 40, 120] {
++            let (bx, by) = o.to_px([x as f64 + 0.5, 20.0]);
++            let p = o.img.get(bx.floor() as i64, by.floor() as i64);
++            assert!((p[0] - ramp.get(x, 20)[0]).abs() < 1e-4, "x {x}: {p:?}");
++        }
++        for x in [240, 300, 380] {
++            let (bx, by) = o.to_px([x as f64 + 0.5, 20.0]);
++            assert!(o.img.get(bx.floor() as i64, by.floor() as i64)[0] >= 1.0, "x {x}");
++        }
++    }
++
++    /// Spec `resplandor.md` §5: A & B Colors is a gradient taken at the blurred glow strength t
++    /// (0 far away, about 0.5 at the edge, 1 inside), added to the original. A red square based on
++    /// the alpha, A yellow, B blue: with the default triangle the inside takes B and the edge A;
++    /// the sawtooth from B to A puts A inside.
++    #[test]
++    fn glow_ab_colors_follow_the_blurred_strength() {
++        let (w, size) = (160, 60);
++        let (red, yellow, blue) = ([1.0, 0.2, 0.1], col(1.0, 0.9, 0.2), col(0.1, 0.3, 1.0));
++        let run = |looping: u32| {
++            let set = [
++                ("based", Value::Enum(0)),
++                ("radius", num(12.0)),
++                ("colors", Value::Enum(1)),
++                ("colorLooping", Value::Enum(looping)),
++                ("colorA", yellow.clone()),
++                ("colorB", blue.clone()),
++            ];
++            run_fx("ec.stylize.glow", &set, glow_square(w, size, red), 0.0, EffectEnv::default())
++        };
++        let tri = run(2);
++        // Inside: red + blue (magenta); just outside the edge: yellow (red and green above blue).
++        let inside = glow_at(&tri, w, size, -25.0);
++        assert!(inside[2] > 0.9 && inside[1] > 0.35, "inside {inside:?}");
++        let edge = glow_at(&tri, w, size, 0.5);
++        assert!(edge[0] > edge[2] && edge[1] > edge[2], "edge {edge:?}");
++        // Sawtooth B to A: yellow inside (red + yellow).
++        let saw = glow_at(&run(0), w, size, -25.0);
++        assert!(saw[1] > 0.9 && saw[2] < 0.5, "sawtooth inside {saw:?}");
+     }
+ 
+     /// After Effects 2026: Radial Blur keeps the layer's edges. Zoom 20 on a flat grey 960 × 540
+diff --git a/crates/gpu/src/effects.rs b/crates/gpu/src/effects.rs
+index cfdce47d..9c80230d 100644
+--- a/crates/gpu/src/effects.rs
++++ b/crates/gpu/src/effects.rs
+@@ -396,8 +396,12 @@ fn glow(e: &mut Enc, ctx: &EffectCtx, mut b: GBuf) -> Option<GBuf> {
+     let blurred = gaussian_blur(e, &bright, s * kx, s * ky, false);
+     let mut p = Params::default();
+     p.u[0][0] = ctx.params.e("operation").min(2);
+-    p.u[0][1] = (ctx.params.e("based") == 0) as u32;
+-    p.f[0][0] = intensity;
++    // Intensity, and for A & B Colors the gradient after the blur (glow_shade in kernels.wgsl).
++    p.u[0][2] = ctx.params.e("colorLooping");
++    p.u[0][3] = (ctx.params.e("colors") == 1) as u32;
++    p.f[0] = [intensity, ctx.params.f("colorLoops") as f32, (ctx.params.f("colorPhase") / 360.0) as f32, ctx.params.f("abMidpoint") as f32 / 100.0];
++    p.f[1] = ctx.params.color("colorA");
++    p.f[2] = ctx.params.color("colorB");
+     let out = e.scratch(b.img.width, b.img.height);
+     e.pixels("glow_combine", &p, &b.img, Some(&blurred), &out, None);
+     b.img = out;
+diff --git a/crates/gpu/src/fx_stylize.rs b/crates/gpu/src/fx_stylize.rs
+index 34d43430..981e2445 100644
+--- a/crates/gpu/src/fx_stylize.rs
++++ b/crates/gpu/src/fx_stylize.rs
+@@ -953,8 +953,12 @@ pub(crate) fn glow(e: &mut Enc, ctx: &EffectCtx, mut b: GBuf) -> Option<GBuf> {
+     let operation = ctx.params.e("operation");
+     let glow_op = effectcraft_effects::glow_operation(ctx);
+     let mut p = Params::default();
+-    p.u[0][1] = (ctx.params.e("based") == 0) as u32;
+-    p.f[0][0] = intensity;
++    // Intensity, and for A & B Colors the gradient after the blur (glow_shade in kernels.wgsl).
++    p.u[0][2] = ctx.params.e("colorLooping");
++    p.u[0][3] = (ctx.params.e("colors") == 1) as u32;
++    p.f[0] = [intensity, ctx.params.f("colorLoops") as f32, (ctx.params.f("colorPhase") / 360.0) as f32, ctx.params.f("abMidpoint") as f32 / 100.0];
++    p.f[1] = ctx.params.color("colorA");
++    p.f[2] = ctx.params.color("colorB");
+     let out = e.scratch(b.img.width, b.img.height);
+     if operation == 0 && glow_op != BlendMode::Add {
+         p.u[0][0] = ops::mode_id(glow_op);
+diff --git a/crates/gpu/src/shaders/fx_stylize.wgsl b/crates/gpu/src/shaders/fx_stylize.wgsl
+index c9eb9a50..0c7c685e 100644
+--- a/crates/gpu/src/shaders/fx_stylize.wgsl
++++ b/crates/gpu/src/shaders/fx_stylize.wgsl
+@@ -965,8 +965,7 @@ fn fxs_glow_map(@builtin(global_invocation_id) gid: vec3<u32>) {
+ }
+ 
+ // On Top with another Glow Operation: blend_pixel(mode, original, glow · intensity, 0).
+-// aux = the blurred glow; u[0].x = blend mode id; u[0].y = based on alpha (intensity also
+-// scales the glow's alpha); f[0].x = intensity
++// aux = the blurred glow; u[0].x = blend mode id; the rest as glow_combine (glow_shade).
+ @compute @workgroup_size(16, 16)
+ fn fxs_glow_op(@builtin(global_invocation_id) gid: vec3<u32>) {
+     let p = vec2<i32>(gid.xy);
+@@ -974,10 +973,7 @@ fn fxs_glow_op(@builtin(global_invocation_id) gid: vec3<u32>) {
+         return;
+     }
+     let gs = textureLoad(aux, p, 0);
+-    var g = vec4<f32>(gs.xyz * P.f[0].x, gs.w);
+-    if (P.u[0].y != 0u) {
+-        g.w = gs.w * P.f[0].x;
+-    }
++    let g = glow_shade(gs);
+     var o = blend_pixel(P.u[0].x, textureLoad(src, p, 0), g, 0.0);
+     o.w = clamp(o.w, 0.0, 1.0);
+     textureStore(out, p, o);
+diff --git a/crates/gpu/src/shaders/kernels.wgsl b/crates/gpu/src/shaders/kernels.wgsl
+index 3e3cc3d7..ec2b1022 100644
+--- a/crates/gpu/src/shaders/kernels.wgsl
++++ b/crates/gpu/src/shaders/kernels.wgsl
+@@ -402,11 +402,14 @@ fn glow_bright(@builtin(global_invocation_id) gid: vec3<u32>) {
+         ga = k * a;
+     }
+     if (P.u[0].x != 0u) {
+-        let t = glow_ab_t(l);
+-        let ca = P.f[1].xyz;
+-        let cb = P.f[2].xyz;
+-        let c = ca + (cb - ca) * t;
+-        textureStore(out, p, vec4<f32>(c * k * a, ga));
++        // A & B Colors: only the strength, saturating like the original colours' bright pass;
++        // glow_combine takes the gradient after the blur (effects::misc::glow).
++        let st = clamp(8.0 * (l - thr + 0.0611), 0.0, 1.0);
++        var gb = a;
++        if (P.u[0].y != 0u) {
++            gb = st * a;
++        }
++        textureStore(out, p, vec4<f32>(st * a, 0.0, 0.0, gb));
+     } else if (P.u[0].y != 0u) {
+         textureStore(out, p, vec4<f32>(px.xyz * k, ga));
+     } else {
+@@ -418,9 +421,21 @@ fn glow_bright(@builtin(global_invocation_id) gid: vec3<u32>) {
+     }
+ }
+ 
+-// Glow composite: original `src` with the blurred glow `aux`. u[0].x = 0 on top, 1 behind,
+-// 2 none (glow only); u[0].y = based on alpha (intensity also scales the glow's alpha);
+-// f[0].x = intensity.
++// The blurred glow `gs` with A & B Colors (u[0].w): the gradient at the blurred strength t
++// (in red), from B at t = 0, weighted by t; f[0].yzw / u[0].z as glow_ab_t, f[1] = A, f[2] = B.
++// Then Intensity: the colour scaled up to white, the alpha kept (effects::misc::glow_intensity).
++fn glow_shade(gs: vec4<f32>) -> vec4<f32> {
++    var g = gs;
++    if (P.u[0].w != 0u) {
++        let t = clamp(gs.x, 0.0, 1.0);
++        let f = glow_ab_t(t);
++        g = vec4<f32>((P.f[2].xyz + (P.f[1].xyz - P.f[2].xyz) * f) * t, gs.w);
++    }
++    return vec4<f32>(min(g.xyz * P.f[0].x, vec3<f32>(max(g.w, 0.0))), g.w);
++}
++
++// Glow composite: original `src` with the blurred glow `aux` (glow_shade). u[0].x = 0 on top,
++// 1 behind, 2 none (glow only).
+ @compute @workgroup_size(16, 16)
+ fn glow_combine(@builtin(global_invocation_id) gid: vec3<u32>) {
+     let dims = out_dims();
+@@ -430,10 +445,7 @@ fn glow_combine(@builtin(global_invocation_id) gid: vec3<u32>) {
+     }
+     var o = textureLoad(src, p, 0);
+     let gs = textureLoad(aux, p, 0);
+-    var g = vec4<f32>(gs.xyz * P.f[0].x, gs.w);
+-    if (P.u[0].y != 0u) {
+-        g.w = gs.w * P.f[0].x;
+-    }
++    let g = glow_shade(gs);
+     if (P.u[0].x == 2u) {
+         o = g;
+     } else if (P.u[0].x == 1u) {
+-- 
+2.50.1 (Apple Git-155)
+

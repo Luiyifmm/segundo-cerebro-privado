@@ -1,7 +1,7 @@
 From 28955b1d82c643f7e9d285694e0ffa3d26b63e99 Mon Sep 17 00:00:00 2001
 From: Luis <luis@local>
 Date: Mon, 30 Nov 2026 21:13:40 -0500
-Subject: [PATCH 01/16] Fase 0: base propia (mapa, fases, compilar.sh) y receta
+Subject: [PATCH 01/32] Fase 0: base propia (mapa, fases, compilar.sh) y receta
  reel v0
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

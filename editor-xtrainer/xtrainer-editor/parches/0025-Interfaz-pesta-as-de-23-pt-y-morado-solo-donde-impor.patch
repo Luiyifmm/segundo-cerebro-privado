@@ -1,0 +1,205 @@
+From aa758168dfe0f47a0353424df46fa4772990417d Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 08:50:37 -0500
+Subject: [PATCH 25/32] =?UTF-8?q?Interfaz:=20pesta=C3=B1as=20de=2023=20pt?=
+ =?UTF-8?q?=20y=20morado=20solo=20donde=20importa?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- tab_h 32 -> 23 y size.panel_header = tab_h vía RootEnv.sizes.
+- Tokens nuevos track_badge y panel_focus: las insignias de pista y el contorno del panel
+  activo pasan a tonos apagados; el morado fuerte queda en la pista de destino y el cabezal.
+- Código de tiempo en lila suave; botón «Abrir proyecto de demostración» plano.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/dock_ui.rs                 |  2 +-
+ crates/ui-egui/src/framework.rs               | 14 ++++++++++++--
+ crates/ui-egui/src/panels/timeline.rs         |  6 ++++--
+ crates/ui-egui/src/panels/timeline/headers.rs | 16 ++++++++++++----
+ crates/ui-egui/src/theme.rs                   | 19 ++++++++++++++++---
+ 5 files changed, 45 insertions(+), 12 deletions(-)
+
+diff --git a/crates/ui-egui/src/dock_ui.rs b/crates/ui-egui/src/dock_ui.rs
+index 585e3f0..c4cec2b 100644
+--- a/crates/ui-egui/src/dock_ui.rs
++++ b/crates/ui-egui/src/dock_ui.rs
+@@ -713,7 +713,7 @@ impl DockPanels<PanelKind> for FilmPanels<'_> {
+         ui.allocate_rect(rect, Sense::hover());
+         // Painted after the body so child backgrounds cannot hide the focus outline (#1075).
+         if self.app.ui.focused == *panel {
+-            ui.painter().rect_stroke(rect, 0.0, Stroke::new(1.0, t.focus), StrokeKind::Inside);
++            ui.painter().rect_stroke(rect, 0.0, Stroke::new(1.0, t.panel_focus), StrokeKind::Inside);
+         }
+     }
+ 
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index 5d69ee9..b96de5d 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -14,7 +14,7 @@ use craft_host::target::Backend;
+ use craft_host::target::ShellInfo;
+ use craft_host::{AppInfo, Host};
+ use craft_keymap::Overrides;
+-use craft_theme::Mode;
++use craft_theme::{AppSizes, Mode, SizeValue};
+ use craft_ui::InstallSpec;
+ use craft_ui::fonts::{I18nScripts, UiFonts};
+ use craft_ui::runtime::commands::{CommandInput, CommandSet as _, NavCommand};
+@@ -73,6 +73,15 @@ pub fn install_headless_with(ctx: &Context, system: Arc<dyn WindowSystem>) {
+     }
+ }
+ 
++/// XTrainer Editor's overrides of the compact size set: panel tab strips [`crate::theme::Tokens::tab_h`] high (the dark
++/// theme's; every theme keeps it). Built once, so the root's sizes keep one identity for the runtime's token cache.
++static SIZES: LazyLock<Arc<AppSizes>> = LazyLock::new(|| {
++    let mut sizes = AppSizes::default();
++    let tab_h = crate::theme::Tokens::for_kind(crate::theme::ThemeKind::Dark).tab_h;
++    sizes.all.insert("size.panel_header".into(), SizeValue::Number(tab_h));
++    Arc::new(sizes)
++});
++
+ /// From `raw_input_hook`, before each frame: the app's theme mode and interface scale, its host and the bindings it
+ /// keeps for itself. The interface scale is egui's zoom factor as the app last set it (Settings ▸ Appearance ▸ UI
+ /// Scale, View ▸ Reset Interface Zoom, [`zoom_keys`]); the runtime writes it back unchanged. With
+@@ -80,7 +89,8 @@ pub fn install_headless_with(ctx: &Context, system: Arc<dyn WindowSystem>) {
+ /// the app's `raw_input_hook` drops the main window's.
+ pub fn before_input(ctx: &Context, app: &FilmcraftApp) {
+     let mode = if app.ui.dark { Mode::Dark } else { Mode::Light };
+-    let root = RootEnv::new().mode(mode).scale(Scale::new(ctx.zoom_factor()));
++    let mut root = RootEnv::new().mode(mode).scale(Scale::new(ctx.zoom_factor()));
++    root.sizes = Arc::clone(&SIZES);
+     let window_input = if app.control_input_only { WindowInput::Dropped } else { WindowInput::Live };
+     embed::before_input(ctx, |_output| {
+         FrameInput::new(root).commands(CommandInput::new().overrides(Arc::clone(&OVERRIDES))).host(Arc::clone(&HOST)).window_input(window_input)
+diff --git a/crates/ui-egui/src/panels/timeline.rs b/crates/ui-egui/src/panels/timeline.rs
+index 13b90a6..116c71d 100644
+--- a/crates/ui-egui/src/panels/timeline.rs
++++ b/crates/ui-egui/src/panels/timeline.rs
+@@ -841,8 +841,10 @@ fn empty_state(app: &mut FilmcraftApp, ui: &mut egui::Ui, rect: Rect) {
+     let b = Rect::from_center_size(rect.center() + vec2(0.0, 20.0), vec2(170.0, 26.0));
+     let resp = ui.interact(b, egui::Id::unique("tl-open-demo"), Sense::click());
+     app.auto.add("timeline.openDemo", b, "Open Demo Project");
+-    ui.painter().rect_filled(b, 13.0, if resp.hovered() { t.accent_hover } else { t.accent });
+-    ui.painter().text(b.center(), Align2::CENTER_CENTER, tl!("Open Demo Project"), Tokens::semibold(12.0), Color32::WHITE);
++    // A flat grey button with a thin accent border: the accent stays for the playhead and targets.
++    ui.painter().rect_filled(b, t.radius_sm, if resp.hovered() { t.button_hover } else { t.hover });
++    ui.painter().rect_stroke(b, t.radius_sm, Stroke::new(1.0, if resp.hovered() { t.accent_hover } else { t.accent }), StrokeKind::Inside);
++    ui.painter().text(b.center(), Align2::CENTER_CENTER, tl!("Open Demo Project"), Tokens::semibold(12.0), t.tab_text_active);
+     if resp.clicked() {
+         let _ = app.session.execute("file.openDemoProject", json!({}));
+     }
+diff --git a/crates/ui-egui/src/panels/timeline/headers.rs b/crates/ui-egui/src/panels/timeline/headers.rs
+index 4cc5973..83ca766 100644
+--- a/crates/ui-egui/src/panels/timeline/headers.rs
++++ b/crates/ui-egui/src/panels/timeline/headers.rs
+@@ -5,24 +5,28 @@ use super::{
+     label_color, pos2, vec2,
+ };
+ 
+-/// A Premiere track-header button (patch / target): highlight-blue fill when on, full track height.
++/// A Premiere track-header button (patch / target): filled with `fill` when on, full track height.
+ struct PatchButton<'a> {
+     rect: Rect,
+     clip: Rect,
+     label: &'a str,
+     active: bool,
++    /// The fill while on: the strong accent for the source patch, a muted tone for targeting.
++    fill: Color32,
++    /// The label's colour while on.
++    ink: Color32,
+     show_inactive: bool,
+     id: egui::Id,
+     tokens: &'a Tokens,
+ }
+ 
+ fn patch_button(ui: &mut egui::Ui, button: PatchButton<'_>) -> egui::Response {
+-    let PatchButton { rect: r, clip, label, active: on, show_inactive: show_off, id, tokens: t } = button;
++    let PatchButton { rect: r, clip, label, active: on, fill, ink, show_inactive: show_off, id, tokens: t } = button;
+     let resp = ui.interact(r.intersect(clip), id, Sense::click());
+     let p = ui.painter().with_clip_rect(clip);
+     if on {
+-        p.rect_filled(r, 2.0, t.track_target);
+-        p.text(r.center(), Align2::CENTER_CENTER, label, Tokens::semibold(10.0), Color32::from_rgb(0xeb, 0xeb, 0xeb));
++        p.rect_filled(r, 2.0, fill);
++        p.text(r.center(), Align2::CENTER_CENTER, label, Tokens::semibold(10.0), ink);
+     } else if show_off {
+         if resp.hovered() {
+             p.rect_filled(r, 2.0, t.hover);
+@@ -110,6 +114,8 @@ pub(super) fn draw_headers(app: &mut FilmcraftApp, ui: &mut egui::Ui, seq: &Sequ
+                 clip: visible,
+                 label: &label,
+                 active: patched,
++                fill: t.track_target,
++                ink: Color32::from_rgb(0xeb, 0xeb, 0xeb),
+                 show_inactive: false,
+                 id: egui::Id::unique(("patch", r.track.0)),
+                 tokens: t,
+@@ -150,6 +156,8 @@ pub(super) fn draw_headers(app: &mut FilmcraftApp, ui: &mut egui::Ui, seq: &Sequ
+                 clip: visible,
+                 label: &label,
+                 active: targeted,
++                fill: t.track_badge,
++                ink: t.tab_text_active,
+                 show_inactive: true,
+                 id: egui::Id::unique(("target", r.track.0)),
+                 tokens: t,
+diff --git a/crates/ui-egui/src/theme.rs b/crates/ui-egui/src/theme.rs
+index 38b25b8..49232cf 100644
+--- a/crates/ui-egui/src/theme.rs
++++ b/crates/ui-egui/src/theme.rs
+@@ -133,8 +133,14 @@ pub struct Tokens {
+     pub tl_ruler_tick: Color32,
+     pub tl_ruler_text: Color32,
+     pub playhead: Color32,
+-    /// Fill of a track header's source-patch / track-targeting button while it is on.
++    /// Fill of a track header's source-patch button (the active destination track) while it is on:
++    /// the strong accent.
+     pub track_target: Color32,
++    /// Fill of a track header's track-targeting button while it is on: a muted tone, so the strong
++    /// accent stays on the destination track and the playhead.
++    pub track_badge: Color32,
++    /// The outline of the panel that has the keyboard: a quiet tone, not the accent.
++    pub panel_focus: Color32,
+     pub in_out_shade: Color32,
+     pub clip_selected_border: Color32,
+     pub render_red: Color32,
+@@ -229,18 +235,22 @@ impl Tokens {
+             tl_ruler_text: Color32::from_rgb(0xb0, 0xb0, 0xb0),
+             playhead: Color32::from_rgb(0x98, 0x58, 0xec),
+             track_target: Color32::from_rgb(0x69, 0x26, 0xc1),
++            track_badge: Color32::from_rgb(0x4a, 0x43, 0x58),
++            panel_focus: Color32::from_rgb(0x8a, 0x80, 0xa6),
+             in_out_shade: Color32::from_rgb(0x3f, 0x3f, 0x3f),
+             clip_selected_border: Color32::from_rgb(0xeb, 0xeb, 0xeb),
+             render_red: Color32::from_rgb(0xe3, 0x48, 0x50),
+             render_yellow: Color32::from_rgb(0xf0, 0xf0, 0x4f),
+             render_green: Color32::from_rgb(0x2d, 0x9d, 0x78),
+             monitor_bg: Color32::from_rgb(0x1d, 0x1d, 0x1d),
+-            timecode: Color32::from_rgb(0x8e, 0x40, 0xf3),
++            // XTrainer Editor: a light lavender, not the strong purple (the accent is for the playhead
++            // and the destination track).
++            timecode: Color32::from_rgb(0xc4, 0xb5, 0xec),
+             danger: Color32::from_rgb(0xdc, 0x51, 0x3d),
+             radius: 0.0,
+             radius_sm: 4.0,
+             gap: 4.0,
+-            tab_h: 32.0,
++            tab_h: 23.0,
+         };
+         match kind {
+             ThemeKind::Dark => dark,
+@@ -329,6 +339,9 @@ impl Tokens {
+                 tl_header_bg: Color32::from_rgb(214, 214, 214),
+                 tl_ruler_bg: Color32::from_rgb(226, 226, 226),
+                 tl_ruler_text: Color32::from_rgb(80, 80, 80),
++                timecode: Color32::from_rgb(0x4a, 0x3a, 0x6e),
++                track_badge: Color32::from_rgb(0xbd, 0xb3, 0xd3),
++                panel_focus: Color32::from_rgb(0x6e, 0x64, 0x88),
+                 ..dark
+             },
+         }
+-- 
+2.50.1 (Apple Git-155)
+

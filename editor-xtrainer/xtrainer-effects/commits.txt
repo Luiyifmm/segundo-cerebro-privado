@@ -1,3 +1,21 @@
+4f8c6f8e 2026-12-03 LEEME: traspaso del 03-12
+a4621b15 2026-12-03 Gris uniforme: el borde de los paneles también toma el color de la app
+04c99af7 2026-12-03 Formato
+5670f1ea 2026-12-03 Gris uniforme: las franjas de pestañas y el marco de los paneles toman el color de la app
+1b386a2c 2026-12-03 LEEME: fase 2 (plantillas vivas) hecha desde el editor
+571181cc 2026-12-03 Visor vacío: los dos botones miden lo que su texto traducido
+78983f3b 2026-12-03 Estados vacíos con estructura y Efectos y ajustes preestablecidos a la vista
+44e65ca5 2026-12-03 Interfaz: pestañas de 23 pt, acento cian escaso, botones planos y filas de 18 pt
+0241e23f 2026-12-03 Traducciones al español y fuera la píldora de Discord de la barra
+99fb9f05 2026-12-03 Arregla lo que rompió el cambio de nombre (22cff307)
+22cff307 2026-12-02 XTrainer Effects: nombre visible (EffectCraft -> XTrainer Effects), logo X cian provisional y marca en la cabecera
+fbae451c 2026-12-02 Resplandor: el color del halo es la fuerza sobre el umbral, no el valor (grises medidos en AE 27.0)
+23f835e7 2026-12-02 Especificación del Resplandor: grises (fuerza sin multiplicar por el valor), alfa del halo independiente del color
+7b1d4a8b 2026-12-02 Resplandor: color del halo lineal en la intensidad (remedido en AE 27.0)
+62b539a9 2026-12-02 Especificación del Resplandor: intensidad remedida (lineal, recorte a 1) y alcance corregido (≈0,8 × radio)
+2dd89553 2026-12-02 Resplandor según la especificación: σ del halo, intensidad que satura y colores A/B tras el desenfoque
+228a3354 2026-12-02 Especificación del Resplandor: colores A/B (funciones, bucles, fase), operaciones y modos de composición observados
+e0b8d17e 2026-12-02 Especificación de comportamiento del Resplandor (medida en renders de AE) y comparador con AE
 c2b38a1b 2026-12-02 LEEME: medidas 02-12 (55/71) y pendientes
 930f9b27 2026-12-02 XTrainer: importa Vibrance, Posterize Time, «Más opciones» del texto y estrechamiento de trazo (55/71 MOGRT sin pérdidas)
 1d509b7e 2026-12-02 XTrainer: mogrt_a_mov.py (MOGRT → .mov con alfa y textos) y LEEME con fases y medidas

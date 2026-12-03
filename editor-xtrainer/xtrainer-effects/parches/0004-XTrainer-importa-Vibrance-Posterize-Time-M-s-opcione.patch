@@ -1,10 +1,10 @@
 From 930f9b27264819fbd76ae93c42c9a67a2cb40042 Mon Sep 17 00:00:00 2001
 From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
 Date: Wed, 2 Dec 2026 10:35:30 -0500
-Subject: [PATCH 4/5] =?UTF-8?q?XTrainer:=20importa=20Vibrance,=20Posterize?=
- =?UTF-8?q?=20Time,=20=C2=ABM=C3=A1s=20opciones=C2=BB=20del=20texto=20y=20?=
- =?UTF-8?q?estrechamiento=20de=20trazo=20(55/71=20MOGRT=20sin=20p=C3=A9rdi?=
- =?UTF-8?q?das)?=
+Subject: [PATCH 04/23] =?UTF-8?q?XTrainer:=20importa=20Vibrance,=20Posteri?=
+ =?UTF-8?q?ze=20Time,=20=C2=ABM=C3=A1s=20opciones=C2=BB=20del=20texto=20y?=
+ =?UTF-8?q?=20estrechamiento=20de=20trazo=20(55/71=20MOGRT=20sin=20p=C3=A9?=
+ =?UTF-8?q?rdidas)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

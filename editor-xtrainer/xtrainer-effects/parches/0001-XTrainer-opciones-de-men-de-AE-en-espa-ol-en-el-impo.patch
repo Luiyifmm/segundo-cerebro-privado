@@ -1,9 +1,9 @@
 From 68e7e96396ce04dc41bbea215b22b3892f8cb116 Mon Sep 17 00:00:00 2001
 From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
 Date: Tue, 1 Dec 2026 23:55:01 -0500
-Subject: [PATCH 1/5] =?UTF-8?q?XTrainer:=20opciones=20de=20men=C3=BA=20de?=
- =?UTF-8?q?=20AE=20en=20espa=C3=B1ol=20en=20el=20importador=20.aep,=20fuen?=
- =?UTF-8?q?tes=20por=20Familia-Estilo,=20medidor=20de=20MOGRT?=
+Subject: [PATCH 01/23] =?UTF-8?q?XTrainer:=20opciones=20de=20men=C3=BA=20d?=
+ =?UTF-8?q?e=20AE=20en=20espa=C3=B1ol=20en=20el=20importador=20.aep,=20fue?=
+ =?UTF-8?q?ntes=20por=20Familia-Estilo,=20medidor=20de=20MOGRT?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit

@@ -1,0 +1,67 @@
+From 99fb9f0542c2d225f0eed755ed405a7f456ae667 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 08:34:02 -0500
+Subject: [PATCH 14/23] =?UTF-8?q?Arregla=20lo=20que=20rompi=C3=B3=20el=20c?=
+ =?UTF-8?q?ambio=20de=20nombre=20(22cff307)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- import_photocraft: vuelve a craft_doc::Kind::EffectCraft (no compilaba).
+- Carpeta de ajustes preestablecidos: Documents/EffectCraft/Presets es una ruta de datos, no un texto visible.
+- Prueba de orden del panel Proyecto: el ejemplo vuelve a 'EffectCraft Intro' para mantener el orden que comprueba.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/engine/src/tests/import_photocraft.rs | 2 +-
+ crates/ui-egui/src/panels/effects_presets.rs | 2 +-
+ crates/ui-egui/src/panels/project.rs         | 4 ++--
+ 3 files changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/crates/engine/src/tests/import_photocraft.rs b/crates/engine/src/tests/import_photocraft.rs
+index 477afdd6..b135774c 100644
+--- a/crates/engine/src/tests/import_photocraft.rs
++++ b/crates/engine/src/tests/import_photocraft.rs
+@@ -114,7 +114,7 @@ fn photocraft_composition_keeps_layer_names_visibility_opacity_and_blend() {
+     assert_eq!(image.data[0], [0.0, 0.0, 1.0, 1.0]);
+     let saved = s.project.to_json();
+     let limits = craft_doc::Limits::default();
+-    assert_eq!(craft_doc::info(saved.as_bytes(), &limits).unwrap().kind, craft_doc::Kind::XTrainer Effects);
++    assert_eq!(craft_doc::info(saved.as_bytes(), &limits).unwrap().kind, craft_doc::Kind::EffectCraft);
+     let written = craft_doc::outline(saved.as_bytes(), &limits).unwrap();
+     assert!(written.pages.iter().any(|p| p.layers.iter().any(|l| l.name == "Hidden")));
+     assert!(craft_doc::renditions(saved.as_bytes(), &limits).unwrap().is_empty());
+diff --git a/crates/ui-egui/src/panels/effects_presets.rs b/crates/ui-egui/src/panels/effects_presets.rs
+index abd58cce..9d4981a5 100644
+--- a/crates/ui-egui/src/panels/effects_presets.rs
++++ b/crates/ui-egui/src/panels/effects_presets.rs
+@@ -45,7 +45,7 @@ fn presets_dir_for(profile: Option<&std::path::Path>, env_presets: Option<std::p
+     if let Some(dir) = env_presets {
+         return Some(dir);
+     }
+-    home.map(|h| h.join("Documents").join("XTrainer Effects").join("Presets"))
++    home.map(|h| h.join("Documents").join("EffectCraft").join("Presets"))
+ }
+ 
+ /// The `.ecpreset` files in `dir`, sorted by name.
+diff --git a/crates/ui-egui/src/panels/project.rs b/crates/ui-egui/src/panels/project.rs
+index 62d861d7..d22ec7d0 100644
+--- a/crates/ui-egui/src/panels/project.rs
++++ b/crates/ui-egui/src/panels/project.rs
+@@ -1787,11 +1787,11 @@ mod tests {
+         let l = effectcraft_engine::color::Label::Yellow;
+         p.add_item("Solids", l, None, ItemKind::Folder);
+         p.add_item("Precomps", l, None, ItemKind::Folder);
+-        p.add_item("XTrainer Effects Intro", l, None, ItemKind::Folder);
++        p.add_item("EffectCraft Intro", l, None, ItemKind::Folder);
+         let mut kids = p.children(None);
+         sort_items(&mut kids, "name", false);
+         let names: Vec<&str> = kids.iter().map(|i| i.name.as_str()).collect();
+-        assert_eq!(names, ["XTrainer Effects Intro", "Precomps", "Solids"]);
++        assert_eq!(names, ["EffectCraft Intro", "Precomps", "Solids"]);
+         sort_items(&mut kids, "name", true);
+         assert_eq!(kids[0].name, "Solids");
+     }
+-- 
+2.50.1 (Apple Git-155)
+

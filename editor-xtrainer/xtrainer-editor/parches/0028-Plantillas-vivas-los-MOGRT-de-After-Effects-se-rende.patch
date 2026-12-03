@@ -1,0 +1,1047 @@
+From 5c971101f555d928c0eb1fdb920704ee7aff3eab Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 11:25:14 -0500
+Subject: [PATCH 28/32] Plantillas vivas: los MOGRT de After Effects se
+ renderizan con effectcraft-cli
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Comandos graphics.mogrt.check, .apply, .regenerate y .link. Copia el
+paquete a una caché propia (el .mogrt original solo se lee), lo importa
+con el CLI de Efectos, aplica textos, colores y números, renderiza un
+ProRes 4444 con alfa con progreso y cancelación, y coloca el .mov en el
+cursor sobre una pista libre. Cada plantilla tiene un estado honesto:
+lista, con diferencias (fuentes que faltan, controles fijos) o no se
+puede usar. Los nombres repetidos de controles llevan su grupo.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/engine/src/commands.rs    |   1 +
+ crates/engine/src/lib.rs         |   5 +
+ crates/engine/src/mogrt.rs       |  70 ++-
+ crates/engine/src/mogrt/tests.rs |  29 ++
+ crates/engine/src/mogrt_live.rs  | 801 +++++++++++++++++++++++++++++++
+ 5 files changed, 899 insertions(+), 7 deletions(-)
+ create mode 100644 crates/engine/src/mogrt_live.rs
+
+diff --git a/crates/engine/src/commands.rs b/crates/engine/src/commands.rs
+index a6a17f3..00e6ca5 100644
+--- a/crates/engine/src/commands.rs
++++ b/crates/engine/src/commands.rs
+@@ -4268,6 +4268,7 @@ fn build() -> Vec<CommandSpec> {
+     v.extend(crate::graphics::commands());
+     v.extend(crate::graphic_templates::commands());
+     v.extend(crate::mogrt::commands());
++    v.extend(crate::mogrt_live::commands());
+     v.extend(crate::shortcuts::commands());
+     v.extend(crate::relink::commands());
+     v.extend(crate::proxies::commands());
+diff --git a/crates/engine/src/lib.rs b/crates/engine/src/lib.rs
+index 0d7c843..e14ebec 100644
+--- a/crates/engine/src/lib.rs
++++ b/crates/engine/src/lib.rs
+@@ -35,6 +35,7 @@ mod media_queue;
+ pub mod media_watch;
+ pub mod mixer;
+ pub mod mogrt;
++pub mod mogrt_live;
+ pub mod multicam;
+ pub mod narration;
+ mod palette;
+@@ -575,6 +576,8 @@ pub struct Session {
+     pub mask_jobs: Vec<masks::PendingTrack>,
+     /// Scene Edit Detection jobs whose results are applied when they finish.
+     pub scene_jobs: Vec<scene_detect::PendingScene>,
++    /// Live MOGRT renders waiting to be placed ([`mogrt_live::poll`]).
++    pub mogrt_jobs: Vec<mogrt_live::PendingLive>,
+     /// Effect presets (built-in + the user's, persisted in the data directory).
+     pub presets: presets::PresetLibrary,
+     /// Export presets (built-in + the user's, persisted in the data directory) and favourites.
+@@ -684,6 +687,7 @@ impl Session {
+             media_jobs: Vec::new(),
+             mask_jobs: Vec::new(),
+             scene_jobs: Vec::new(),
++            mogrt_jobs: Vec::new(),
+             presets: Default::default(),
+             export_presets: Default::default(),
+             export_queue: Default::default(),
+@@ -782,6 +786,7 @@ impl Session {
+         proxies::poll(self);
+         masks::poll(self);
+         scene_detect::poll(self);
++        mogrt_live::poll(self);
+         export_tools::pump_queue(self, false);
+         panels::log_jobs(self);
+         let Some(p) = self.persistence.as_mut() else { return };
+diff --git a/crates/engine/src/mogrt.rs b/crates/engine/src/mogrt.rs
+index 808fa70..62e2385 100644
+--- a/crates/engine/src/mogrt.rs
++++ b/crates/engine/src/mogrt.rs
+@@ -28,6 +28,10 @@ pub struct MogrtControl {
+     /// `text` | `color` | `slider` | `checkbox` | `point` | `other` (Adobe's numeric type kept in `type_id`).
+     pub kind: &'static str,
+     pub type_id: i64,
++    /// The template's own value: a string for text, `[r, g, b, a]` (0–1) for a colour, a number
++    /// for a slider; `Null` when the package does not say. Live templates ([`crate::mogrt_live`])
++    /// find the property a control drives by this value.
++    pub default: Value,
+ }
+ 
+ /// One installed MOGRT.
+@@ -61,7 +65,7 @@ fn le32(b: &[u8], i: usize) -> Option<usize> {
+ }
+ 
+ /// The names and (method, compressed size, local header offset) of every entry.
+-fn zip_directory<R: Read + Seek>(f: &mut R) -> Option<HashMap<String, (usize, usize, usize)>> {
++pub(crate) fn zip_directory<R: Read + Seek>(f: &mut R) -> Option<HashMap<String, (usize, usize, usize)>> {
+     let len = f.seek(SeekFrom::End(0)).ok()? as usize;
+     let tail = len.min(66 * 1024 + 22);
+     f.seek(SeekFrom::Start((len - tail) as u64)).ok()?;
+@@ -90,7 +94,7 @@ fn zip_directory<R: Read + Seek>(f: &mut R) -> Option<HashMap<String, (usize, us
+     Some(out)
+ }
+ 
+-fn zip_entry<R: Read + Seek>(f: &mut R, (method, csize, lho): (usize, usize, usize)) -> Option<Vec<u8>> {
++pub(crate) fn zip_entry<R: Read + Seek>(f: &mut R, (method, csize, lho): (usize, usize, usize)) -> Option<Vec<u8>> {
+     if csize > MAX_ENTRY {
+         return None;
+     }
+@@ -159,7 +163,19 @@ pub fn parse_definition(b: &[u8]) -> Option<(Option<String>, &'static str, Vec<M
+     };
+     let mut controls = Vec::new();
+     let mut fonts = Vec::new();
+-    fn walk(cs: &[Value], controls: &mut Vec<MogrtControl>, fonts: &mut Vec<String>) {
++    // (control, the group it is in) — groups are listed as controls of their own (type 10)
++    // (control, the group it is in, its id) — groups are listed as controls of their own
++    // (type 10): either holding their controls (`groupControls`) or naming their ids (`value`)
++    let mut groups: Vec<Option<String>> = Vec::new();
++    let mut ids: Vec<String> = Vec::new();
++    fn walk(
++        cs: &[Value],
++        group: Option<&str>,
++        controls: &mut Vec<MogrtControl>,
++        groups: &mut Vec<Option<String>>,
++        ids: &mut Vec<String>,
++        fonts: &mut Vec<String>,
++    ) {
+         for c in cs {
+             let type_id = c.get("type").and_then(Value::as_i64).unwrap_or(-1);
+             if let Some(f) = c.pointer("/fonteditinfo/fontEditValue").and_then(Value::as_str)
+@@ -168,15 +184,53 @@ pub fn parse_definition(b: &[u8]) -> Option<(Option<String>, &'static str, Vec<M
+                 fonts.push(f.to_string());
+             }
+             if let Some(name) = c.get("uiName").and_then(localized) {
+-                controls.push(MogrtControl { name, kind: control_kind(type_id), type_id });
++                let default = match (type_id, c.get("value")) {
++                    (6, Some(v)) => localized(v).map(Value::String).unwrap_or(Value::Null),
++                    (_, Some(v)) if v.is_number() || v.is_array() || v.is_boolean() => v.clone(),
++                    _ => Value::Null,
++                };
++                controls.push(MogrtControl { name, kind: control_kind(type_id), type_id, default });
++                groups.push(group.map(str::to_string));
++                ids.push(c.get("id").and_then(Value::as_str).unwrap_or("").to_string());
+             }
+             if let Some(sub) = c.get("groupControls").and_then(Value::as_array) {
+-                walk(sub, controls, fonts);
++                let g = c.get("uiName").and_then(localized);
++                walk(sub, g.as_deref().or(group), controls, groups, ids, fonts);
+             }
+         }
+     }
+     if let Some(cs) = d.get("clientControls").and_then(Value::as_array) {
+-        walk(cs, &mut controls, &mut fonts);
++        walk(cs, None, &mut controls, &mut groups, &mut ids, &mut fonts);
++    }
++    let by_id: HashMap<&str, &str> = controls
++        .iter()
++        .filter(|c| c.type_id == 10)
++        .flat_map(|g| g.default.as_array().into_iter().flatten().filter_map(Value::as_str).map(move |id| (id, g.name.as_str())))
++        .collect();
++    let by_id: Vec<Option<String>> = ids.iter().map(|id| by_id.get(id.as_str()).map(|g| g.to_string())).collect();
++    for (g, from_id) in groups.iter_mut().zip(by_id) {
++        if g.is_none() {
++            *g = from_id;
++        }
++    }
++    // Controls are addressed by name: a name used twice (two "Color" controls in two groups)
++    // takes its group's name ("Title 1 › Color"), then a number. Groups keep theirs.
++    let is_group = |c: &MogrtControl| c.type_id == 10;
++    let repeated: Vec<bool> = (0..controls.len())
++        .map(|i| !is_group(&controls[i]) && controls.iter().enumerate().any(|(j, o)| j != i && !is_group(o) && o.name == controls[i].name))
++        .collect();
++    for (i, rep) in repeated.into_iter().enumerate() {
++        if rep && let Some(g) = &groups[i] {
++            controls[i].name = format!("{g} › {}", controls[i].name);
++        }
++    }
++    for i in 0..controls.len() {
++        let mut n = 2;
++        let base = controls[i].name.clone();
++        while !is_group(&controls[i]) && controls[..i].iter().any(|o| !is_group(o) && o.name == controls[i].name) {
++            controls[i].name = format!("{base} ({n})");
++            n += 1;
++        }
+     }
+     Some((name, app, controls, fonts))
+ }
+@@ -340,9 +394,11 @@ pub fn thumbnail(path: &str, w: u32) -> Option<Arc<(u32, u32, Vec<u8>)>> {
+ pub fn entry_json(e: &MogrtEntry) -> Value {
+     json!({
+         "name": e.name, "path": e.path, "folder": e.folder, "app": e.app, "favorite": e.favorite,
+-        "controls": e.controls.iter().map(|c| json!({"name": c.name, "kind": c.kind, "type": c.type_id})).collect::<Vec<_>>(),
++        "controls": e.controls.iter().map(|c| json!({"name": c.name, "kind": c.kind, "type": c.type_id, "default": c.default})).collect::<Vec<_>>(),
+         "fonts": e.fonts, "thumbnail": e.has_thumbnail, "converted": e.converted,
+         "status": if e.converted.is_some() { "converted" } else { "not converted" },
++        // the live-template check (`graphics.mogrt.check`), when it has run
++        "live": crate::mogrt_live::cached_status(Path::new(&e.path)).map(|s| s.to_json()),
+     })
+ }
+ 
+diff --git a/crates/engine/src/mogrt/tests.rs b/crates/engine/src/mogrt/tests.rs
+index 592f5f3..6aa2181 100644
+--- a/crates/engine/src/mogrt/tests.rs
++++ b/crates/engine/src/mogrt/tests.rs
+@@ -121,3 +121,32 @@ fn a_user_template_with_the_same_name_marks_the_mogrt_converted() {
+     assert_eq!(liq["status"], "converted", "{liq}");
+     let _ = std::fs::remove_dir_all(&d);
+ }
++
++#[test]
++fn repeated_control_names_take_their_group_and_keep_defaults() {
++    let def = r#"{"authorApp":"aefx","capsuleName":"Dos",
++ "clientControls":[
++  {"type":10,"uiName":{"strDB":[{"localeString":"en_US","str":"Line 1"}]},"groupControls":[
++    {"type":6,"uiName":{"strDB":[{"localeString":"en_US","str":"Line 1"}]},"value":{"strDB":[{"localeString":"en_US","str":"Hello"}]}},
++    {"type":4,"uiName":{"strDB":[{"localeString":"en_US","str":"Color"}]},"value":[1,0,0,1]}]},
++  {"type":10,"uiName":{"strDB":[{"localeString":"en_US","str":"Line 2"}]},"groupControls":[
++    {"type":4,"uiName":{"strDB":[{"localeString":"en_US","str":"Color"}]},"value":[0,0,1,1]}]}]}"#;
++    let (_, _, controls, _) = parse_definition(def.as_bytes()).unwrap();
++    let names: Vec<&str> = controls.iter().filter(|c| c.type_id != 10).map(|c| c.name.as_str()).collect();
++    assert_eq!(names, ["Line 1", "Line 1 › Color", "Line 2 › Color"], "every editable control has its own name");
++    assert_eq!(controls.iter().find(|c| c.kind == "text").unwrap().default, serde_json::json!("Hello"));
++    assert_eq!(controls.iter().find(|c| c.name == "Line 2 › Color").unwrap().default, serde_json::json!([0, 0, 1, 1]));
++}
++
++#[test]
++fn groups_that_name_their_controls_by_id_also_prefix_repeated_names() {
++    let def = r#"{"authorApp":"aefx","capsuleName":"Ids",
++ "clientControls":[
++  {"type":10,"id":"g1","uiName":{"strDB":[{"localeString":"en_US","str":"A"}]},"value":["c1"]},
++  {"type":4,"id":"c1","uiName":{"strDB":[{"localeString":"en_US","str":"Color"}]},"value":[1,1,1,1]},
++  {"type":10,"id":"g2","uiName":{"strDB":[{"localeString":"en_US","str":"B"}]},"value":["c2"]},
++  {"type":4,"id":"c2","uiName":{"strDB":[{"localeString":"en_US","str":"Color"}]},"value":[1,1,1,1]}]}"#;
++    let (_, _, controls, _) = parse_definition(def.as_bytes()).unwrap();
++    let names: Vec<&str> = controls.iter().filter(|c| c.type_id != 10).map(|c| c.name.as_str()).collect();
++    assert_eq!(names, ["A › Color", "B › Color"]);
++}
+diff --git a/crates/engine/src/mogrt_live.rs b/crates/engine/src/mogrt_live.rs
+new file mode 100644
+index 0000000..9000827
+--- /dev/null
++++ b/crates/engine/src/mogrt_live.rs
+@@ -0,0 +1,801 @@
++//! Live MOGRTs (XTrainer): an After Effects MOGRT rendered by XTrainer Effects with the user's
++//! texts, colours and sliders, imported as a ProRes 4444 movie with alpha and placed above the
++//! clips at the playhead.
++//!
++//! - **Check** (`graphics.mogrt.check`): the package's `project.aegraphic` is extracted to our
++//!   own cache (the `.mogrt` itself is only read), XTrainer Effects imports its `.aep` and the
++//!   result is an honest status: `ready`, `differences` (what the import loses, which fonts are
++//!   missing) or `unsupported` (and why). The status is kept in the cache, so the My MOGRTs tab
++//!   shows it without running anything.
++//! - **Apply** (`graphics.mogrt.apply`) / **Regenerate** (`graphics.mogrt.regenerate`): a
++//!   background job (progress, `jobs.cancel`) runs `effectcraft-cli` as a separate process: a
++//!   script sets each control's new value on the property that holds the control's default
++//!   value, then the comp is rendered. Apply imports the movie and places it on a free track
++//!   above the clips at the playhead (nothing is overwritten); Regenerate replaces the footage of
++//!   the clip's item, so every use of it updates. A sidecar JSON next to the movie remembers the
++//!   MOGRT and the values, so the graphic can be edited again.
++//!
++//! The command-line program is found at `$XTRAINER_EFFECTS_CLI`, else in the XTrainer Effects
++//! build next to this repository (`~/Videos-Remotion/x-effects/target/release/effectcraft-cli`).
++
++use std::io::Read;
++use std::path::{Path, PathBuf};
++use std::process::{Command, Stdio};
++use std::sync::atomic::Ordering;
++use std::sync::{Arc, Mutex};
++
++use serde_json::{Value, json};
++
++use crate::commands::{CommandSpec, always, bad, bool_p, str_p, u64_p};
++use crate::mogrt::{MogrtControl, parse_definition, read_entries};
++use crate::{EngineError, Result, Session};
++
++const SIDE_EXT: &str = "xtrainer-mogrt.json";
++/// Largest file extracted from a package (the `.aep` and the media it brings).
++const MAX_FILE: usize = 512 << 20;
++
++fn home() -> Option<PathBuf> {
++    std::env::var_os("HOME").map(PathBuf::from)
++}
++
++/// The XTrainer Effects command-line program, if it exists.
++pub fn effects_cli() -> Option<PathBuf> {
++    if let Some(p) = std::env::var_os("XTRAINER_EFFECTS_CLI").map(PathBuf::from) {
++        return p.is_file().then_some(p);
++    }
++    home().map(|h| h.join("Videos-Remotion/x-effects/target/release/effectcraft-cli")).filter(|p| p.is_file())
++}
++
++/// Our own cache (`$XTRAINER_MOGRT_CACHE`, else `~/Library/Caches/XTrainer Editor/mogrt`).
++fn cache_root() -> Option<PathBuf> {
++    std::env::var_os("XTRAINER_MOGRT_CACHE").map(PathBuf::from).or_else(|| home().map(|h| h.join("Library/Caches/XTrainer Editor/mogrt")))
++}
++
++fn fnv(s: &str) -> u64 {
++    s.bytes().fold(0xcbf2_9ce4_8422_2325u64, |h, b| (h ^ b as u64).wrapping_mul(0x0100_0000_01b3))
++}
++
++/// The cache folder of one version of a package (path, size and modification time).
++fn cache_dir(mogrt: &Path) -> Option<PathBuf> {
++    let md = std::fs::metadata(mogrt).ok()?;
++    let mtime = md.modified().ok().and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok()).map(|d| d.as_secs()).unwrap_or(0);
++    // the leading number changes when what a check records changes, so old records are redone
++    let key = format!("2|{}|{}|{}", mogrt.display(), md.len(), mtime);
++    let stem =
++        mogrt.file_stem().map(|s| s.to_string_lossy().chars().filter(|c| c.is_alphanumeric() || *c == ' ').take(40).collect::<String>()).unwrap_or_default();
++    Some(cache_root()?.join(format!("{}-{:016x}", stem.trim(), fnv(&key))))
++}
++
++/// A package entry name that stays inside the extraction folder.
++fn safe_name(name: &str) -> Option<PathBuf> {
++    let p = Path::new(name);
++    let mut out = PathBuf::new();
++    for c in p.components() {
++        match c {
++            std::path::Component::Normal(x) => out.push(x),
++            std::path::Component::CurDir => {}
++            _ => return None,
++        }
++    }
++    (!out.as_os_str().is_empty() && !name.ends_with('/')).then_some(out)
++}
++
++/// Extract every file of the package's `project.aegraphic` into `dir`; returns the `.aep`.
++fn extract(mogrt: &Path, dir: &Path) -> std::result::Result<PathBuf, String> {
++    let inner =
++        read_entries(mogrt, &["project.aegraphic"]).remove("project.aegraphic").ok_or("the package has no After Effects project (project.aegraphic)")?;
++    let mut cur = std::io::Cursor::new(inner);
++    let entries = crate::mogrt::zip_directory(&mut cur).ok_or("project.aegraphic is not a readable ZIP archive")?;
++    let mut aep = None;
++    for (name, e) in entries {
++        let Some(rel) = safe_name(&name) else { continue };
++        if e.1 > MAX_FILE {
++            return Err(format!("{name} is larger than {} MB", MAX_FILE >> 20));
++        }
++        let bytes = crate::mogrt::zip_entry(&mut cur, e).ok_or_else(|| format!("can't read {name} in project.aegraphic"))?;
++        let out = dir.join(&rel);
++        if let Some(parent) = out.parent() {
++            std::fs::create_dir_all(parent).map_err(|e| e.to_string())?;
++        }
++        std::fs::write(&out, bytes).map_err(|e| format!("can't write {}: {e}", out.display()))?;
++        if rel.extension().is_some_and(|x| x.eq_ignore_ascii_case("aep")) && rel.components().count() == 1 {
++            aep = Some(out);
++        }
++    }
++    aep.ok_or_else(|| "project.aegraphic holds no .aep file".to_string())
++}
++
++/// Run the command-line program; `Err` carries the end of its error output.
++fn run_cli(cli: &Path, args: &[&str]) -> std::result::Result<String, String> {
++    let out = Command::new(cli).args(args).stdin(Stdio::null()).output().map_err(|e| format!("can't start {}: {e}", cli.display()))?;
++    if !out.status.success() {
++        let err = String::from_utf8_lossy(&out.stderr);
++        let tail: String = err.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
++        return Err(format!("XTrainer Effects failed: {}", tail.trim()));
++    }
++    Ok(String::from_utf8_lossy(&out.stdout).to_string())
++}
++
++/// What a MOGRT can do in the editor.
++#[derive(Clone, Debug, PartialEq)]
++pub struct LiveStatus {
++    /// `ready` | `differences` | `unsupported`.
++    pub state: &'static str,
++    /// Why it can't be used (unsupported), or what is lost (differences).
++    pub reasons: Vec<String>,
++    pub missing_fonts: Vec<String>,
++    /// Controls that keep the template's value (types other than text, colour and slider).
++    pub fixed_controls: Vec<String>,
++    /// The imported project, ready to render (ready and differences).
++    pub project: Option<PathBuf>,
++}
++
++impl LiveStatus {
++    fn unsupported(why: impl Into<String>) -> Self {
++        Self { state: "unsupported", reasons: vec![why.into()], missing_fonts: Vec::new(), fixed_controls: Vec::new(), project: None }
++    }
++
++    pub fn to_json(&self) -> Value {
++        json!({"state": self.state, "reasons": self.reasons, "missingFonts": self.missing_fonts, "fixedControls": self.fixed_controls})
++    }
++
++    fn from_json(v: &Value, dir: &Path) -> Option<Self> {
++        let strs = |k: &str| v.get(k).and_then(Value::as_array).map(|a| a.iter().filter_map(Value::as_str).map(str::to_string).collect()).unwrap_or_default();
++        let state = match v.get("state")?.as_str()? {
++            "ready" => "ready",
++            "differences" => "differences",
++            _ => "unsupported",
++        };
++        let project = dir.join("base.ecproj");
++        Some(Self {
++            state,
++            reasons: strs("reasons"),
++            missing_fonts: strs("missingFonts"),
++            fixed_controls: strs("fixedControls"),
++            project: (state != "unsupported" && project.is_file()).then_some(project),
++        })
++    }
++}
++
++/// The status found by an earlier check, without running anything.
++pub fn cached_status(mogrt: &Path) -> Option<LiveStatus> {
++    let dir = cache_dir(mogrt)?;
++    let v: Value = serde_json::from_slice(&std::fs::read(dir.join("status.json")).ok()?).ok()?;
++    LiveStatus::from_json(&v, &dir)
++}
++
++/// Whether the script can set a control: text, colour, and any control with a single number
++/// (sliders, and the angle controls Adobe numbers like points).
++pub fn editable(c: &MogrtControl) -> bool {
++    match c.kind {
++        "text" => c.default.is_string(),
++        "color" => c.default.as_array().is_some_and(|a| a.len() >= 3),
++        _ => c.default.is_number(),
++    }
++}
++
++/// Check a MOGRT (extract, import with XTrainer Effects, measure what is lost). Cached.
++pub fn check(mogrt: &Path) -> LiveStatus {
++    if let Some(s) = cached_status(mogrt) {
++        return s;
++    }
++    let st = check_uncached(mogrt);
++    if let Some(dir) = cache_dir(mogrt)
++        && std::fs::create_dir_all(&dir).is_ok()
++    {
++        // a missing program is not a property of the package: don't remember it
++        if !(st.state == "unsupported" && effects_cli().is_none()) {
++            let _ = std::fs::write(dir.join("status.json"), st.to_json().to_string());
++        }
++    }
++    st
++}
++
++fn check_uncached(mogrt: &Path) -> LiveStatus {
++    let Some(def) = read_entries(mogrt, &["definition.json"]).remove("definition.json") else {
++        return LiveStatus::unsupported("the package has no definition.json (not a MOGRT, or damaged)");
++    };
++    let Some((_, app, controls, _)) = parse_definition(&def) else { return LiveStatus::unsupported("definition.json can't be read") };
++    if app != "ae" {
++        return LiveStatus::unsupported("made in Premiere Pro: it holds no After Effects project to render");
++    }
++    let Some(cli) = effects_cli() else {
++        return LiveStatus::unsupported("XTrainer Effects (effectcraft-cli) is not built: set XTRAINER_EFFECTS_CLI or build x-effects");
++    };
++    let Some(dir) = cache_dir(mogrt) else { return LiveStatus::unsupported("no cache folder (HOME is not set)") };
++    let src = dir.join("src");
++    let _ = std::fs::remove_dir_all(&src);
++    let aep = match extract(mogrt, &src) {
++        Ok(a) => a,
++        Err(e) => return LiveStatus::unsupported(e),
++    };
++    let base = dir.join("base.ecproj");
++    let params = json!({"path": aep.to_string_lossy(), "allowLosses": true}).to_string();
++    let out = match run_cli(&cli, &["--empty", "exec", "file.importAep", "--params", &params, "--save-as", &base.to_string_lossy(), "--json"]) {
++        Ok(o) => o,
++        Err(e) => return LiveStatus::unsupported(e),
++    };
++    let res: Value = serde_json::from_str(out.trim()).unwrap_or(Value::Null);
++    let report = res.pointer("/result/report").cloned().unwrap_or(Value::Null);
++    let mut reasons: Vec<String> = report
++        .get("losses")
++        .and_then(Value::as_array)
++        .into_iter()
++        .flatten()
++        .filter(|l| l.get("category").and_then(Value::as_str) != Some("markers"))
++        .flat_map(|l| l.get("details").and_then(Value::as_array).cloned().unwrap_or_default())
++        .filter_map(|d| d.as_str().map(str::to_string))
++        .collect();
++    for f in report.get("missingFootage").and_then(Value::as_array).into_iter().flatten() {
++        reasons.push(format!("missing footage: {}", f.as_str().map(str::to_string).unwrap_or_else(|| f.to_string())));
++    }
++    let missing_fonts: Vec<String> =
++        report.get("missingFonts").and_then(Value::as_array).into_iter().flatten().filter_map(|f| f.as_str().map(str::to_string)).collect();
++    // groups (type 10) only hold other controls
++    let fixed_controls = controls.iter().filter(|c| c.type_id != 10 && !editable(c)).map(|c| c.name.clone()).collect();
++    LiveStatus {
++        state: if reasons.is_empty() && missing_fonts.is_empty() { "ready" } else { "differences" },
++        reasons,
++        missing_fonts,
++        fixed_controls,
++        project: base.is_file().then_some(base),
++    }
++}
++
++// ------------------------------------------------------------------------------------------------
++// Values and the script that sets them
++// ------------------------------------------------------------------------------------------------
++
++/// A colour from `"#rrggbb"`, `[r, g, b]` / `[r, g, b, a]` (0–1) or `{"r","g","b"}`.
++fn color_value(v: &Value) -> Option<[f64; 4]> {
++    if let Some(s) = v.as_str() {
++        let h = s.trim().trim_start_matches('#');
++        if h.len() != 6 {
++            return None;
++        }
++        let c = |i: usize| u8::from_str_radix(&h[i..i + 2], 16).ok().map(|x| x as f64 / 255.0);
++        return Some([c(0)?, c(2)?, c(4)?, 1.0]);
++    }
++    if let Some(a) = v.as_array() {
++        let f: Vec<f64> = a.iter().filter_map(Value::as_f64).collect();
++        return (f.len() >= 3).then(|| [f[0], f[1], f[2], f.get(3).copied().unwrap_or(1.0)]);
++    }
++    let g = |k| v.get(k).and_then(Value::as_f64);
++    Some([g("r")?, g("g")?, g("b")?, g("a").unwrap_or(1.0)])
++}
++
++/// The controls to set: (name, kind, default, new value) for every editable control the user
++/// changed. Unknown names and values of the wrong type are errors.
++fn plan(controls: &[MogrtControl], values: &Value, cmd: &str) -> Result<Vec<Value>> {
++    let Some(map) = values.as_object() else { return Ok(Vec::new()) };
++    let mut out = Vec::new();
++    for (k, v) in map {
++        // a group can share its name with its text: the control that takes a value wins
++        let named = |exact: bool| {
++            let m = |c: &&MogrtControl| if exact { &c.name == k } else { c.name.eq_ignore_ascii_case(k) };
++            controls.iter().filter(m).find(|c| editable(c)).or_else(|| controls.iter().find(m))
++        };
++        let c = named(true).or_else(|| named(false)).ok_or_else(|| {
++            let names: Vec<&str> = controls.iter().map(|c| c.name.as_str()).collect();
++            bad(cmd, format!("no control named `{k}` (controls: {})", names.join(", ")))
++        })?;
++        if !editable(c) {
++            return Err(bad(cmd, format!("`{}` can't be changed yet (only text, colour and number controls)", c.name)));
++        }
++        let value = match c.kind {
++            "text" => Value::String(v.as_str().ok_or_else(|| bad(cmd, format!("`{}` takes text", c.name)))?.to_string()),
++            "color" => json!(color_value(v).ok_or_else(|| bad(cmd, format!("`{}` takes a colour (\"#rrggbb\" or [r,g,b])", c.name)))?),
++            _ => json!(v.as_f64().ok_or_else(|| bad(cmd, format!("`{}` takes a number", c.name)))?),
++        };
++        let kind = if matches!(c.kind, "text" | "color") { c.kind } else { "slider" };
++        out.push(json!({"name": c.name, "kind": kind, "default": c.default, "value": value}));
++    }
++    Ok(out)
++}
++
++/// The JavaScript run by XTrainer Effects: each control's value goes to the property that holds
++/// its default value (a text layer with the default text; the one colour or number property with
++/// the default value, preferring expression controls). Ambiguous or missing targets are reported,
++/// never guessed, except a text whose default no layer shows, which takes the next text layer.
++fn script(plan: &[Value]) -> String {
++    let controls = Value::Array(plan.to_vec()).to_string();
++    format!("var CONTROLS = {controls};\n{}", SCRIPT_BODY)
++}
++
++const SCRIPT_BODY: &str = r#"
++var props = [], texts = [];
++var CTL = {"ADBE Color Control": 1, "ADBE Slider Control": 1, "ADBE Point Control": 1, "ADBE Checkbox Control": 1};
++function walk(g, inCtl, depth) {
++  if (depth > 12) return;
++  var n = 0; try { n = g.numProperties; } catch (e) { return; }
++  for (var i = 1; i <= n; i++) {
++    var p = g.property(i); if (!p) continue;
++    var ctl = inCtl || CTL[p.matchName] == 1;
++    if (p.propertyType == PropertyType.PROPERTY) {
++      var t = p.propertyValueType;
++      if (t == PropertyValueType.TEXT_DOCUMENT) texts.push(p);
++      else if (t == PropertyValueType.COLOR || t == PropertyValueType.OneD) props.push({p: p, t: t, ctl: ctl});
++    } else walk(p, ctl, depth + 1);
++  }
++}
++for (var c = 1; c <= app.project.numItems; c++) {
++  var it = app.project.item(c); if (!(it instanceof CompItem)) continue;
++  for (var i = 1; i <= it.numLayers; i++) walk(it.layer(i), false, 0);
++}
++function norm(s) { return String(s).replace(/\r\n?|\u0003/g, "\n").replace(/\s+$/, ""); }
++function same(a, b) {
++  if (typeof b == "number") return typeof a == "number" && Math.abs(a - b) <= 1e-6 * Math.max(1, Math.abs(b));
++  if (!a || a.length < 3) return false;
++  for (var k = 0; k < 3; k++) if (Math.abs(a[k] - b[k]) > 0.002) return false;
++  return true;
++}
++var report = [], usedText = [];
++for (var k = 0; k < CONTROLS.length; k++) {
++  var c = CONTROLS[k], r = {name: c.name, kind: c.kind, applied: 0, how: ""};
++  if (c.kind == "text") {
++    var hits = [];
++    for (var j = 0; j < texts.length; j++) if (norm(texts[j].value.text) == norm(c["default"])) hits.push(j);
++    if (hits.length) r.how = "default";
++    else for (var j = 0; j < texts.length; j++) if (usedText.indexOf(j) < 0) { hits.push(j); r.how = "order"; break; }
++    if (!hits.length) r.how = "missing";
++    for (var h = 0; h < hits.length; h++) { var d = texts[hits[h]].value; d.text = c.value; texts[hits[h]].setValue(d); usedText.push(hits[h]); r.applied++; }
++  } else {
++    var want = c.kind == "color" ? PropertyValueType.COLOR : PropertyValueType.OneD, all = [], ctl = [];
++    for (var j = 0; j < props.length; j++) {
++      var q = props[j]; if (q.t != want) continue;
++      var v; try { v = q.p.value; } catch (e) { continue; }
++      if (same(v, c["default"])) { all.push(q); if (q.ctl) ctl.push(q); }
++    }
++    var pick = ctl.length == 1 ? ctl : all.length == 1 ? all : [];
++    r.how = pick.length ? "default" : (all.length ? "ambiguous" : "missing");
++    r.candidates = all.length;
++    for (var h = 0; h < pick.length; h++) { pick[h].p.setValue(c.value); r.applied++; }
++  }
++  report.push(r);
++}
++JSON.stringify(report)
++"#;
++
++// ------------------------------------------------------------------------------------------------
++// Jobs
++// ------------------------------------------------------------------------------------------------
++
++/// What a finished render does on the UI thread.
++#[derive(Clone, Debug)]
++enum Then {
++    /// Import and place above the clips at `time`.
++    Place { time: filmcraft_time::Tick },
++    /// Replace the footage of this project item.
++    Replace { item: filmcraft_project::ItemId },
++}
++
++/// A render job waiting to be applied ([`poll`]).
++pub struct PendingLive {
++    pub job: u64,
++    then: Then,
++    out: Arc<Mutex<Option<(PathBuf, Value)>>>,
++    epoch: u64,
++}
++
++fn lock<T>(m: &Mutex<T>) -> std::sync::MutexGuard<'_, T> {
++    m.lock().unwrap_or_else(|e| e.into_inner())
++}
++
++/// Where rendered graphics go: next to the saved project, else in the user's Movies folder.
++fn output_dir(s: &Session) -> Option<PathBuf> {
++    let dir = match s.path.as_deref().and_then(|p| Path::new(p).parent().map(Path::to_path_buf)) {
++        Some(d) => d.join("MOGRT renderizados"),
++        None => home()?.join("Movies/XTrainer Editor/MOGRT renderizados"),
++    };
++    std::fs::create_dir_all(&dir).ok()?;
++    Some(dir)
++}
++
++fn unique_out(dir: &Path, name: &str) -> PathBuf {
++    let clean: String = name.chars().map(|c| if c.is_alphanumeric() || " -_".contains(c) { c } else { '_' }).collect();
++    let clean = clean.trim().to_string();
++    (1..10_000).map(|n| dir.join(format!("{clean} {n:03}.mov"))).find(|p| !p.exists()).unwrap_or_else(|| dir.join(format!("{clean}.mov")))
++}
++
++/// Whether two paths name the same file (macOS can spell one name in two Unicode forms).
++pub fn same_file(a: &str, b: &str) -> bool {
++    if a == b {
++        return true;
++    }
++    #[cfg(unix)]
++    {
++        use std::os::unix::fs::MetadataExt;
++        if let (Ok(x), Ok(y)) = (std::fs::metadata(a), std::fs::metadata(b)) {
++            return x.dev() == y.dev() && x.ino() == y.ino();
++        }
++    }
++    false
++}
++
++/// The sidecar of a rendered movie, if it is one.
++pub fn sidecar(movie: &Path) -> Option<Value> {
++    serde_json::from_slice(&std::fs::read(movie.with_extension(SIDE_EXT)).ok()?).ok()
++}
++
++/// The MOGRT behind a clip's media, with the values it was rendered with.
++pub fn clip_link(s: &Session, clip: filmcraft_project::ClipId) -> Option<(filmcraft_project::ItemId, Value)> {
++    let seq = s.active_sequence()?;
++    let (_, it) = seq.find_item(clip)?;
++    let path = match &s.project.item(it.item)?.kind {
++        filmcraft_project::ItemKind::Media(m) => match &m.media {
++            filmcraft_project::MediaRef::File { path } => path.clone(),
++            _ => return None,
++        },
++        _ => return None,
++    };
++    Some((it.item, sidecar(Path::new(&path))?))
++}
++
++/// Start a render of `mogrt` with `values`; returns the job id.
++fn start(s: &mut Session, cmd: &str, mogrt: PathBuf, values: &Value, then: Then, wait: bool) -> Result<Value> {
++    if !mogrt.is_file() {
++        return Err(bad(cmd, format!("no MOGRT at {}", mogrt.display())));
++    }
++    let def = read_entries(&mogrt, &["definition.json"]).remove("definition.json").ok_or_else(|| bad(cmd, "the package has no definition.json"))?;
++    let (name, _, controls, _) = parse_definition(&def).ok_or_else(|| bad(cmd, "definition.json can't be read"))?;
++    let name = name.unwrap_or_else(|| mogrt.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default());
++    let plan = plan(&controls, values, cmd)?;
++    let cli = effects_cli().ok_or_else(|| bad(cmd, "XTrainer Effects (effectcraft-cli) is not built: set XTRAINER_EFFECTS_CLI or build x-effects"))?;
++    let dir = output_dir(s).ok_or_else(|| bad(cmd, "can't create the folder for rendered graphics"))?;
++    let out_path = unique_out(&dir, &name);
++    let id = s.jobs.iter().map(|j| j.id).max().unwrap_or(0) + 1;
++    let job = crate::Job { id, label: format!("MOGRT: {name}"), progress: Default::default(), result: Default::default() };
++    job.progress.total.store(1, Ordering::Relaxed);
++    let out: Arc<Mutex<Option<(PathBuf, Value)>>> = Arc::default();
++    let (prog, res, slot) = (job.progress.clone(), job.result.clone(), out.clone());
++    let all_values = values.clone();
++    let run = move || {
++        let t0 = web_time::Instant::now();
++        let r = render(&cli, &mogrt, &name, &plan, &all_values, &out_path, &prog);
++        let r = r.map(|side| {
++            *lock(&slot) = Some((out_path.clone(), side));
++            filmcraft_export::Report { path: out_path.to_string_lossy().to_string(), seconds: t0.elapsed().as_secs_f64(), ..Default::default() }
++        });
++        if let Err(e) = &r {
++            *lock(&prog.error) = Some(e.clone());
++            *lock(&prog.status) = e.clone();
++        }
++        *lock(&res) = Some(r);
++        prog.finished.store(true, Ordering::Relaxed);
++    };
++    let run = crate::export_tools::guard_job(job.progress.clone(), job.result.clone(), run);
++    s.jobs.push(job);
++    s.mogrt_jobs.push(PendingLive { job: id, then, out, epoch: s.document_epoch });
++    let mut reply = json!({"job": id});
++    if wait || cfg!(target_arch = "wasm32") {
++        run();
++        let placed = poll_one(s, id);
++        if let Some(Err(e)) = s.jobs.iter().find(|j| j.id == id).and_then(|j| lock(&j.result).clone()) {
++            return Err(EngineError::Other(e));
++        }
++        if let Some(p) = placed {
++            reply["result"] = p;
++        }
++    } else {
++        std::thread::Builder::new().name("xtrainer-mogrt".into()).spawn(run).map_err(|e| EngineError::Other(e.to_string()))?;
++    }
++    Ok(reply)
++}
++
++/// The job body: check, set the values, render with progress. Returns the sidecar.
++fn render(
++    cli: &Path,
++    mogrt: &Path,
++    name: &str,
++    plan: &[Value],
++    values: &Value,
++    out: &Path,
++    prog: &filmcraft_export::Progress,
++) -> std::result::Result<Value, String> {
++    *lock(&prog.status) = "Preparing the template…".into();
++    let st = check(mogrt);
++    let base = match (&st.state, &st.project) {
++        (&"unsupported", _) | (_, None) => return Err(format!("{name} can't be used: {}", st.reasons.join("; "))),
++        (_, Some(p)) => p.clone(),
++    };
++    if prog.cancel.load(Ordering::Relaxed) {
++        return Err("stopped".into());
++    }
++    let work = base.with_file_name(format!("job-{}-{}.ecproj", std::process::id(), fnv(&out.to_string_lossy())));
++    std::fs::copy(&base, &work).map_err(|e| format!("can't copy the template project: {e}"))?;
++    let applied = if plan.is_empty() {
++        Value::Array(Vec::new())
++    } else {
++        let js = work.with_extension("js");
++        std::fs::write(&js, script(plan)).map_err(|e| e.to_string())?;
++        *lock(&prog.status) = "Setting the texts and colours…".into();
++        let o = run_cli(cli, &["--project", &work.to_string_lossy(), "--save", "script", &js.to_string_lossy()])?;
++        let _ = std::fs::remove_file(&js);
++        // the script's value is printed as a JSON string on the first line
++        let line = o.lines().next().unwrap_or("");
++        serde_json::from_str::<String>(line).ok().and_then(|s| serde_json::from_str(&s).ok()).unwrap_or(Value::Null)
++    };
++    *lock(&prog.status) = "Rendering…".into();
++    let tmp = out.with_extension("partial.mov");
++    let mut child = Command::new(cli)
++        .args(["--project", &work.to_string_lossy(), "render", "--out", &tmp.to_string_lossy()])
++        .args(["--format", "prores", "--prores", "4444", "--channels", "rgba", "--audio", "off", "--progress"])
++        .stdin(Stdio::null())
++        .stdout(Stdio::null())
++        .stderr(Stdio::piped())
++        .spawn()
++        .map_err(|e| format!("can't start {}: {e}", cli.display()))?;
++    let mut err_text = String::new();
++    if let Some(mut stderr) = child.stderr.take() {
++        let mut buf = [0u8; 4096];
++        let mut line = String::new();
++        loop {
++            if prog.cancel.load(Ordering::Relaxed) {
++                let _ = child.kill();
++                let _ = child.wait();
++                let _ = std::fs::remove_file(&tmp);
++                let _ = std::fs::remove_file(&work);
++                return Err("stopped".into());
++            }
++            let n = match stderr.read(&mut buf) {
++                Ok(0) | Err(_) => break,
++                Ok(n) => n,
++            };
++            for ch in String::from_utf8_lossy(&buf[..n]).chars() {
++                if ch != '\n' {
++                    line.push(ch);
++                    continue;
++                }
++                let f: Vec<&str> = line.split_whitespace().collect();
++                if f.first() == Some(&"progress")
++                    && let (Some(d), Some(t)) = (f.get(1).and_then(|x| x.parse::<u64>().ok()), f.get(2).and_then(|x| x.parse::<u64>().ok()))
++                {
++                    prog.total.store(t.max(1), Ordering::Relaxed);
++                    prog.done.store(d, Ordering::Relaxed);
++                    *lock(&prog.status) = format!("Rendering {name}: frame {d} of {t}");
++                } else if err_text.len() < 4000 {
++                    err_text.push_str(&line);
++                    err_text.push('\n');
++                }
++                line.clear();
++            }
++        }
++    }
++    let status = child.wait().map_err(|e| e.to_string())?;
++    let _ = std::fs::remove_file(&work);
++    if !status.success() {
++        let _ = std::fs::remove_file(&tmp);
++        let tail: String = err_text.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
++        return Err(format!("XTrainer Effects could not render {name}: {}", tail.trim()));
++    }
++    std::fs::rename(&tmp, out).map_err(|e| e.to_string())?;
++    prog.done.store(prog.total.load(Ordering::Relaxed), Ordering::Relaxed);
++    let side = json!({
++        "format": "xtrainer-mogrt", "version": 1, "mogrt": mogrt.to_string_lossy(), "name": name,
++        "values": values, "applied": applied, "status": st.to_json(),
++    });
++    let _ = std::fs::write(out.with_extension(SIDE_EXT), serde_json::to_string_pretty(&side).unwrap_or_default());
++    Ok(side)
++}
++
++/// Controls the script could not place (to tell the user).
++fn not_applied(side: &Value) -> Vec<String> {
++    side.get("applied")
++        .and_then(Value::as_array)
++        .into_iter()
++        .flatten()
++        .filter(|r| r.get("applied").and_then(Value::as_u64).unwrap_or(0) == 0)
++        .map(|r| {
++            let n = r.get("name").and_then(Value::as_str).unwrap_or("?");
++            match r.get("how").and_then(Value::as_str) {
++                Some("ambiguous") => format!("{n} (several properties hold its value)"),
++                _ => format!("{n} (no property holds its value)"),
++            }
++        })
++        .collect()
++}
++
++/// Apply one finished job; returns what it did (None while it runs).
++fn poll_one(s: &mut Session, job: u64) -> Option<Value> {
++    let i = s.mogrt_jobs.iter().position(|p| p.job == job)?;
++    let j = s.jobs.iter().find(|j| j.id == job);
++    let finished = j.is_none_or(|j| j.progress.finished.load(Ordering::Relaxed));
++    if !finished {
++        return None;
++    }
++    let cancelled = j.is_some_and(|j| j.progress.cancel.load(Ordering::Relaxed));
++    let failed = j.and_then(|j| lock(&j.result).clone()).and_then(|r| r.err());
++    let pj = s.mogrt_jobs.remove(i);
++    if cancelled {
++        return Some(json!({"stopped": true}));
++    }
++    if let Some(e) = failed {
++        s.error_toast("graphics.mogrt", e.clone());
++        return Some(json!({"error": e}));
++    }
++    let (path, side) = lock(&pj.out).take()?;
++    if pj.epoch != s.document_epoch {
++        s.error_toast("graphics.mogrt", format!("The project was replaced; the graphic was rendered to {} but not placed", path.display()));
++        return Some(json!({"path": path.to_string_lossy()}));
++    }
++    let path_s = path.to_string_lossy().to_string();
++    let r = match pj.then {
++        Then::Place { time } => s.execute("graphics.newFromFile", json!({"path": path_s, "time": time.0})),
++        Then::Replace { item } => s.execute("media.replaceFootage", json!({"item": item.0, "path": path_s})),
++    };
++    let missed = not_applied(&side);
++    match r {
++        Ok(mut v) => {
++            let name = side.get("name").and_then(Value::as_str).unwrap_or("MOGRT");
++            if missed.is_empty() {
++                s.toast(format!("{name}: graphic ready"));
++            } else {
++                s.error_toast("graphics.mogrt", format!("{name}: these controls kept the template's value: {}", missed.join(", ")));
++            }
++            if let Some(o) = v.as_object_mut() {
++                o.insert("path".into(), json!(path_s));
++                o.insert("notApplied".into(), json!(missed));
++                o.insert("applied".into(), side.get("applied").cloned().unwrap_or(Value::Null));
++            }
++            Some(v)
++        }
++        Err(e) => {
++            s.error_toast("graphics.mogrt", format!("The graphic was rendered to {path_s} but could not be placed: {e}"));
++            Some(json!({"error": e.to_string(), "path": path_s}))
++        }
++    }
++}
++
++/// Apply finished renders (called once per UI frame from [`Session::poll_persistence`]).
++pub fn poll(s: &mut Session) {
++    let ids: Vec<u64> = s.mogrt_jobs.iter().map(|p| p.job).collect();
++    for id in ids {
++        poll_one(s, id);
++    }
++}
++
++// ------------------------------------------------------------------------------------------------
++// Commands
++// ------------------------------------------------------------------------------------------------
++
++fn path_p(p: &Value, cmd: &str) -> Result<PathBuf> {
++    str_p(p, "path").map(PathBuf::from).ok_or_else(|| bad(cmd, "need `path` (a .mogrt file, see graphics.mogrt.list)"))
++}
++
++fn check_cmd(s: &mut Session, p: &Value) -> Result<Value> {
++    // many at once: the favourites, or every installed MOGRT
++    if str_p(p, "path").is_none() && (bool_p(p, "favorites").unwrap_or(false) || bool_p(p, "all").unwrap_or(false)) {
++        let only_favs = !bool_p(p, "all").unwrap_or(false);
++        let lib = crate::mogrt::library(s, None);
++        let mut counts = std::collections::BTreeMap::<&str, u64>::new();
++        let mut items = Vec::new();
++        for e in lib.iter().filter(|e| !only_favs || e.favorite) {
++            let st = check(Path::new(&e.path));
++            *counts.entry(st.state).or_default() += 1;
++            let mut j = st.to_json();
++            j["name"] = json!(e.name);
++            j["path"] = json!(e.path);
++            items.push(j);
++        }
++        return Ok(json!({"counts": counts, "items": items}));
++    }
++    let path = path_p(p, "graphics.mogrt.check")?;
++    if !path.is_file() {
++        return Err(bad("graphics.mogrt.check", format!("no MOGRT at {}", path.display())));
++    }
++    Ok(check(&path).to_json())
++}
++
++fn apply_cmd(s: &mut Session, p: &Value) -> Result<Value> {
++    if s.active_sequence().is_none() {
++        return Err(EngineError::NoSequence);
++    }
++    let path = path_p(p, "graphics.mogrt.apply")?;
++    let time = crate::commands::time_p(s, p, "").unwrap_or_else(|| s.playhead());
++    let values = p.get("values").cloned().unwrap_or(Value::Null);
++    start(s, "graphics.mogrt.apply", path, &values, Then::Place { time }, bool_p(p, "wait").unwrap_or(false))
++}
++
++fn regenerate_cmd(s: &mut Session, p: &Value) -> Result<Value> {
++    let cmd = "graphics.mogrt.regenerate";
++    let clip = u64_p(p, "clip")
++        .map(filmcraft_project::ClipId)
++        .or_else(|| s.state.selection.first().copied())
++        .ok_or_else(|| bad(cmd, "need `clip` (or a selected clip)"))?;
++    let (item, side) = clip_link(s, clip).ok_or_else(|| bad(cmd, "the clip is not a graphic rendered from a MOGRT"))?;
++    let mogrt = side.get("mogrt").and_then(Value::as_str).map(PathBuf::from).ok_or_else(|| bad(cmd, "the graphic's record names no MOGRT"))?;
++    // new values over the ones it was rendered with
++    let mut values = side.get("values").cloned().filter(Value::is_object).unwrap_or_else(|| json!({}));
++    if let (Some(o), Some(n)) = (values.as_object_mut(), p.get("values").and_then(Value::as_object)) {
++        for (k, v) in n {
++            o.insert(k.clone(), v.clone());
++        }
++    }
++    start(s, cmd, mogrt, &values, Then::Replace { item }, bool_p(p, "wait").unwrap_or(false))
++}
++
++fn link_cmd(s: &mut Session, p: &Value) -> Result<Value> {
++    let clip = u64_p(p, "clip").map(filmcraft_project::ClipId).or_else(|| s.state.selection.first().copied());
++    Ok(clip
++        .and_then(|c| clip_link(s, c))
++        .map(|(item, side)| json!({"item": item.0, "mogrt": side["mogrt"], "name": side["name"], "values": side["values"]}))
++        .unwrap_or(Value::Null))
++}
++
++pub fn commands() -> Vec<CommandSpec> {
++    let q = |id, label, params, run, journal| CommandSpec {
++        id,
++        label,
++        menu: &[],
++        shortcut: None,
++        params,
++        enabled: always,
++        run,
++        journal,
++        named: crate::commands::NamedKeys::NONE,
++    };
++    vec![
++        q(
++            "graphics.mogrt.check",
++            "Check MOGRT",
++            r#"{"path":str} → {"state":"ready|differences|unsupported","reasons":[str],"missingFonts":[str],"fixedControls":[str]} (cached); or {"favorites":true} / {"all":true} → {"counts","items"}"#,
++            check_cmd,
++            false,
++        ),
++        q(
++            "graphics.mogrt.apply",
++            "Apply MOGRT",
++            r##"{"path":str,"values":{control name: text|"#rrggbb"|[r,g,b]|number}?,"time":ticks?,"wait":bool=false} (renders with XTrainer Effects in the background, then places the movie above the clips at the playhead; jobs.cancel stops it)"##,
++            apply_cmd,
++            true,
++        ),
++        q(
++            "graphics.mogrt.regenerate",
++            "Regenerate MOGRT Graphic",
++            r#"{"clip":id?,"values":{control name: value}?,"wait":bool=false} (renders again with the new values and replaces the clip's footage)"#,
++            regenerate_cmd,
++            true,
++        ),
++        q("graphics.mogrt.link", "MOGRT of Clip", r#"{"clip":id?} → {"item","mogrt","name","values"} or null"#, link_cmd, false),
++    ]
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn package_names_cannot_leave_the_extraction_folder() {
++        assert!(safe_name("../x.aep").is_none());
++        assert!(safe_name("/etc/passwd").is_none());
++        assert!(safe_name("a/../../b").is_none());
++        assert!(safe_name("folder/").is_none());
++        assert_eq!(safe_name("(Footage)/img.png"), Some(PathBuf::from("(Footage)/img.png")));
++    }
++
++    #[test]
++    fn values_are_checked_against_the_controls() {
++        let c = |name: &str, kind: &'static str, default: Value| MogrtControl { name: name.into(), kind, type_id: 0, default };
++        let controls =
++            [c("Title", "text", json!("Hello")), c("Tint", "color", json!([0, 0.5, 1, 1])), c("Size", "slider", json!(10)), c("Flip", "checkbox", json!(true))];
++        let p = plan(&controls, &json!({"title": "Hola", "Tint": "#ff0000", "Size": 20}), "t").unwrap();
++        assert_eq!(p.len(), 3);
++        let tint = p.iter().find(|x| x["name"] == "Tint").unwrap();
++        assert_eq!(tint["value"], json!([1.0, 0.0, 0.0, 1.0]));
++        assert!(plan(&controls, &json!({"Nope": 1}), "t").is_err(), "unknown control");
++        assert!(plan(&controls, &json!({"Size": "big"}), "t").is_err(), "wrong type");
++        assert!(plan(&controls, &json!({"Flip": false}), "t").is_err(), "a control the script can't set is refused, not ignored");
++    }
++
++    #[test]
++    fn a_premiere_or_damaged_package_is_unsupported_with_a_reason() {
++        let dir = std::env::temp_dir().join(format!("xtr-mogrt-{}", std::process::id()));
++        std::fs::create_dir_all(&dir).unwrap();
++        let f = dir.join("broken.mogrt");
++        std::fs::write(&f, b"not a zip").unwrap();
++        let st = check_uncached(&f);
++        assert_eq!(st.state, "unsupported");
++        assert!(!st.reasons.is_empty());
++        let _ = std::fs::remove_dir_all(&dir);
++    }
++}
+-- 
+2.50.1 (Apple Git-155)
+

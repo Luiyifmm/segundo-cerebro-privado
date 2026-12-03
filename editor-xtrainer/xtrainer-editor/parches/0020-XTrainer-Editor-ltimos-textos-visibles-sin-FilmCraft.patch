@@ -1,0 +1,233 @@
+From d0c29dcb57267796126011f08a867835afe6d0b2 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 22:48:51 -0500
+Subject: [PATCH 20/32] =?UTF-8?q?XTrainer=20Editor:=20=C3=BAltimos=20texto?=
+ =?UTF-8?q?s=20visibles=20sin=20FilmCraft,=20app=20de=20macOS=20con=20nomb?=
+ =?UTF-8?q?re=20e=20icono=20(app=5Fmac.sh)=20y=20especificaci=C3=B3n=20de?=
+ =?UTF-8?q?=20interfaz=20profesional?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ apps/filmcraft/src/app_nap.rs        |  2 +-
+ apps/filmcraft/src/control_server.rs |  2 +-
+ apps/filmcraft/src/graphics.rs       |  6 +--
+ crates/ui-egui/src/framework.rs      |  2 +-
+ docs-propio/interfaz-profesional.md  | 76 ++++++++++++++++++++++++++++
+ propio/abrir.sh                      |  5 +-
+ propio/app_mac.sh                    | 41 +++++++++++++++
+ 7 files changed, 127 insertions(+), 7 deletions(-)
+ create mode 100644 docs-propio/interfaz-profesional.md
+ create mode 100755 propio/app_mac.sh
+
+diff --git a/apps/filmcraft/src/app_nap.rs b/apps/filmcraft/src/app_nap.rs
+index 5aaa5f1..303b0fb 100644
+--- a/apps/filmcraft/src/app_nap.rs
++++ b/apps/filmcraft/src/app_nap.rs
+@@ -16,7 +16,7 @@ pub fn disable() -> bool {
+     {
+         use objc2_foundation::{NSActivityOptions, NSProcessInfo, NSString};
+         let options = NSActivityOptions::UserInitiatedAllowingIdleSystemSleep | NSActivityOptions::LatencyCritical;
+-        let reason = NSString::from_str("FilmCraft plays and renders video in the background");
++        let reason = NSString::from_str("XTrainer Editor plays and renders video in the background");
+         let token = NSProcessInfo::processInfo().beginActivityWithOptions_reason(options, &reason);
+         // The activity lasts while the token is alive: keep it for the life of the process.
+         std::mem::forget(token);
+diff --git a/apps/filmcraft/src/control_server.rs b/apps/filmcraft/src/control_server.rs
+index 9b11afc..0ab533e 100644
+--- a/apps/filmcraft/src/control_server.rs
++++ b/apps/filmcraft/src/control_server.rs
+@@ -159,7 +159,7 @@ fn serve_with_timeout(
+         // Until the app can drain the queue, a request would outlive its 60 s reply wait and
+         // still run after startup: reject it instead, so a client retry is the only copy (#3436).
+         if !ready.load(Ordering::Relaxed) {
+-            return Some(json!({"ok": false, "error": "FilmCraft is still starting; send the request again"}));
++            return Some(json!({"ok": false, "error": "XTrainer Editor is still starting; send the request again"}));
+         }
+         let (req, rrx) = ControlRequest::new(method, params);
+         tx.send(req).ok()?;
+diff --git a/apps/filmcraft/src/graphics.rs b/apps/filmcraft/src/graphics.rs
+index 6858924..c857494 100644
+--- a/apps/filmcraft/src/graphics.rs
++++ b/apps/filmcraft/src/graphics.rs
+@@ -156,7 +156,7 @@ fn failure_message_for(error: &str, failed: &[(Mode, String)], log: Option<&Path
+             None => text.to_string(),
+         }
+     };
+-    let mut msg = format!("FilmCraft could not start its window: {}\n", shorten(error));
++    let mut msg = format!("XTrainer Editor could not start its window: {}\n", shorten(error));
+     if !failed.is_empty() {
+         msg.push_str("\nGraphics modes tried:\n");
+         for (mode, err) in failed {
+@@ -166,9 +166,9 @@ fn failure_message_for(error: &str, failed: &[(Mode, String)], log: Option<&Path
+     msg.push_str("\nUpdating the graphics driver usually fixes this.");
+     if ladder.len() > 1 {
+         let names: Vec<String> = ladder.iter().map(|m| format!("--graphics {}", m.name())).collect();
+-        msg.push_str(&format!(" To choose a graphics mode yourself, start FilmCraft with {}.", names.join(", ")));
++        msg.push_str(&format!(" To choose a graphics mode yourself, start XTrainer Editor with {}.", names.join(", ")));
+     }
+-    msg.push_str(&format!("\n\nFilmCraft {} ({} {})", env!("CARGO_PKG_VERSION"), std::env::consts::OS, std::env::consts::ARCH));
++    msg.push_str(&format!("\n\nXTrainer Editor {} ({} {})", env!("CARGO_PKG_VERSION"), std::env::consts::OS, std::env::consts::ARCH));
+     if let Some(log) = log {
+         msg.push_str(&format!("\nDetails are in {}", log.display()));
+     }
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index f129a44..5d69ee9 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -35,7 +35,7 @@ use crate::FilmcraftApp;
+ /// The app's name and version for the runtime's dialogs and the dock's words. FilmCraft's own catalogs are not
+ /// craft-i18n's, so the host carries none and the framework's words are English.
+ static HOST: LazyLock<Arc<Host>> =
+-    LazyLock::new(|| Arc::new(Host::builder(AppInfo { id: "filmcraft", name: "FilmCraft", version: env!("CARGO_PKG_VERSION") }).build()));
++    LazyLock::new(|| Arc::new(Host::builder(AppInfo { id: "filmcraft", name: "XTrainer Editor", version: env!("CARGO_PKG_VERSION") }).build()));
+ 
+ /// F6 and Shift+F6 stay keys of the app's own shortcut table (the keyboard editor offers them), so the runtime's
+ /// pane moves are unbound. One `Arc` for the app's life: the runtime rebuilds its keymap when the `Arc` changes.
+diff --git a/docs-propio/interfaz-profesional.md b/docs-propio/interfaz-profesional.md
+new file mode 100644
+index 0000000..9054543
+--- /dev/null
++++ b/docs-propio/interfaz-profesional.md
+@@ -0,0 +1,76 @@
++# Interfaz profesional · especificación (XTrainer Editor y XTrainer Effects)
++
++Escrita el 03-12-2026 **mirando capturas** de After Effects 27 y Premiere Pro 27 en el Mac de Luis (ventanas de 1710 × 1073 pt).
++- Capturas: `~/Videos-Remotion/editor-propio-pruebas/interfaz/capturas/{ae,premiere,xtrainer-editor,xtrainer-effects}.png` (Retina, 2×).
++- Sala limpia: aquí se describen **principios y medidas** (densidad, jerarquía, color, estados), no se copian iconos, gráficos, textos ni el aspecto exacto de Adobe.
++- Quien implemente **no** necesita ni debe mirar las capturas de Adobe: le basta este documento y las de nuestras apps.
++- Identidad propia: XTrainer Editor = acento morado `#7b2fdf`; XTrainer Effects = acento cian `#1fa3d6` (logo provisional).
++
++## Qué hace que se vea profesional (observado)
++1. **El color de acento es escaso.** El acento solo aparece en el cursor de reproducción, el código de tiempo activo, la herramienta activa (un cuadrado pequeño), el subrayado o texto de la pestaña activa y la selección. Nada de botones grandes rellenos de color.
++2. **Densidad alta y uniforme.**
++
++   | Elemento | Medida |
++   |---|---|
++   | Fila de pestañas de panel | ≈ 22–24 pt |
++   | Filas de listas (proyecto, capas, efectos) | ≈ 17–19 pt |
++   | Texto de la interfaz | ≈ 11–12 pt |
++   | Títulos de columna | ≈ 10–11 pt, gris medio |
++
++   Márgenes interiores pequeños (≈ 4–6 pt).
++3. **Las pestañas no llevan «×» siempre.** La pestaña activa va en texto blanco (o subrayada) y el menú del panel (≡) está junto a su nombre. La «×» de cerrar aparece solo en la pestaña activa o al pasar el ratón. Las inactivas, en gris medio.
++4. **Paneles separados por ranuras finas** (≈ 2 pt, más oscuras que el panel), con esquinas apenas redondeadas. El fondo del panel es un gris oscuro neutro (≈ #232323) y la ranura casi negra (≈ #121212). Sin bordes de color.
++5. **Ningún panel se ve vacío.**
++   - La línea de tiempo vacía ya enseña su encabezado de columnas (ojo, audio, bloqueo, etiqueta, #, nombre, modo…) y la regla de tiempo.
++   - El panel de efectos enseña su árbol de categorías.
++   - El de proyecto, sus columnas.
++   - Los textos de estado vacío son cortos, en gris y en el idioma de la interfaz.
++6. **Los botones de acción son planos:** rectángulos grises con texto, sin forma de píldora ni sombra. El botón principal, como mucho, con un borde o texto de acento.
++7. **Iconos monocromos de 16 pt** en gris claro, a una sola tinta y con el mismo grosor de línea. La herramienta activa se marca con un fondo cuadrado de acento.
++8. **Todo en un solo idioma.** No hay textos en inglés sueltos en una interfaz en español.
++9. **Nada de marketing en la interfaz de trabajo:** ni botones de comunidad, ni banners, ni «llegará en una versión posterior».
++10. **Barra inferior de estado discreta** (≈ 18 pt): texto de 10–11 pt en gris, a la izquierda.
++11. **Indicadores de pista** (V1/A1) en bloques pequeños de color apagado. El acento intenso solo en la pista de destino activa.
++
++## Diferencias medidas en nuestras apps (capturas del 03-12)
++### XTrainer Effects
++- Botón **«Discord»** morado en la barra superior → quitarlo (o pasarlo al menú Ayuda).
++- Textos en inglés con la interfaz en español:
++  - «Select an item to see its details»;
++  - «Search project»;
++  - «All»;
++  - «New Composition From Footage»;
++  - «(no composition)».
++- **«×» en todas las pestañas** (Proyecto, Controles de efectos, Composición, Capa, Previsualización, Propiedades, Alinear, Cronología, Cola de procesamiento) → solo en la activa o al pasar el ratón.
++- Los **botones en píldora azul** («Nueva composición») → planos y compactos.
++- **Acento azul de fábrica** (`#2f6bdf` aprox.) → cian de la marca `#1fa3d6`. Mismo papel, con un brillo y una saturación equivalentes para que el contraste no cambie.
++- **Disposición por defecto:**
++  - falta un panel de **Efectos y ajustes preestablecidos** visible desde el principio, a la derecha, con el árbol de categorías;
++  - la Cronología vacía enseña «(no composition)» en lugar del encabezado de columnas.
++- La fila de pestañas mide ≈ 27 pt → ≈ 23 pt.
++
++### XTrainer Editor
++- El proyecto de demostración se llama «**FilmCraft – Demo Project**» y sale en la barra de título → «XTrainer – Proyecto de demostración». El nombre está en el motor y en una prueba.
++- Paneles de relleno («Bibliotecas: llegará en una versión posterior») → quitarlos de la disposición por defecto o esconderlos.
++- Pestañas recortadas («Proyec», «Naveg», «Inform», «Histori», «Me») → paneles más anchos en la disposición por defecto, o pestañas que se desplazan.
++- **Morado de acento demasiado presente:**
++  - código de tiempo grande;
++  - bloques V1/V2/A1/A2 rellenos de morado intenso;
++  - borde morado del panel de Gráficos esenciales.
++
++  → El morado intenso, solo en la pista de destino activa y en el cursor de reproducción. Los indicadores de pista, en un tono apagado.
++- La vista Proyecto en iconos debería enseñar **miniaturas** con duración (sin comprobar si ya existe).
++
++## Prioridades (de más a menos efecto visual)
++1. Un solo idioma en toda la interfaz (traducciones de los textos sueltos).
++2. Quitar marketing y relleno: Discord, «llegará en una versión posterior», nombre «FilmCraft» del proyecto de demostración.
++3. Pestañas sin «×» fija y filas de pestañas de ≈ 23 pt.
++4. Acento escaso:
++   - botones planos;
++   - el cian en Effects;
++   - el morado del editor solo en lo activo.
++5. Estados vacíos con estructura (encabezados de columnas y regla) y panel de efectos visible por defecto en Effects.
++6. Densidad: filas de 18 pt y texto de 11–12 pt en listas.
++
++## Cómo comprobarlo
++Captura de cada app en la misma vista (`screencapture -l <id de ventana>`, ids con `propio/ventanas`) y comparación con las capturas de antes, punto por punto de esta lista.
+diff --git a/propio/abrir.sh b/propio/abrir.sh
+index 878770b..1eeb785 100755
+--- a/propio/abrir.sh
++++ b/propio/abrir.sh
+@@ -1,4 +1,7 @@
+ #!/bin/zsh
+ # Abre el editor propio con canal de control (token fuera del código). Uso: propio/abrir.sh [proyecto.fcproj]
++# Usa la app «XTrainer Editor.app» (nombre e icono propios; propio/app_mac.sh) si existe.
+ export FILMCRAFT_CONTROL_TOKEN="$(cat ~/.config/editor-propio/token)"
+-nohup ${0:A:h}/../target/release/filmcraft --control 9886 "$@" > /tmp/editor-propio.log 2>&1 &
++B=~/Applications/"XTrainer Editor.app"/Contents/MacOS/"XTrainer Editor"
++[[ -x "$B" ]] || B=${0:A:h}/../target/release/filmcraft
++nohup "$B" --control 9886 "$@" > /tmp/editor-propio.log 2>&1 &
+diff --git a/propio/app_mac.sh b/propio/app_mac.sh
+new file mode 100755
+index 0000000..aeef2fa
+--- /dev/null
++++ b/propio/app_mac.sh
+@@ -0,0 +1,41 @@
++#!/bin/zsh
++# app_mac.sh — crea o actualiza ~/Applications/«XTrainer Editor.app» y «XTrainer Effects.app»
++# (nombre e icono propios en el Dock, la barra de menús y Spotlight). Volver a ejecutarlo tras cada compilación:
++# copia el binario de target/release dentro de la app.
++# Uso: propio/app_mac.sh [editor|effects|todo]
++set -e
++R=~/Videos-Remotion
++crear() { # nombre id binario icono-1024
++  local app=~/Applications/"$1.app" tmp=$(mktemp -d)
++  [[ -x "$3" ]] || { echo "falta $3 (compilar antes)"; return 1; }
++  mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
++  cp -f "$3" "$app/Contents/MacOS/$1"
++  mkdir "$tmp/i.iconset"
++  for s in 16 32 128 256 512; do
++    sips -z $s $s "$4" --out "$tmp/i.iconset/icon_${s}x${s}.png" >/dev/null
++    sips -z $((s*2)) $((s*2)) "$4" --out "$tmp/i.iconset/icon_${s}x${s}@2x.png" >/dev/null
++  done
++  iconutil -c icns "$tmp/i.iconset" -o "$app/Contents/Resources/icono.icns"; rm -rf "$tmp"
++  cat > "$app/Contents/Info.plist" <<PL
++<?xml version="1.0" encoding="UTF-8"?>
++<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
++<plist version="1.0"><dict>
++  <key>CFBundleName</key><string>$1</string>
++  <key>CFBundleDisplayName</key><string>$1</string>
++  <key>CFBundleExecutable</key><string>$1</string>
++  <key>CFBundleIdentifier</key><string>$2</string>
++  <key>CFBundleIconFile</key><string>icono</string>
++  <key>CFBundlePackageType</key><string>APPL</string>
++  <key>CFBundleShortVersionString</key><string>1.0</string>
++  <key>LSMinimumSystemVersion</key><string>13.0</string>
++  <key>NSHighResolutionCapable</key><true/>
++  <key>NSMicrophoneUsageDescription</key><string>$1 usa el micrófono para grabar voz en off.</string>
++</dict></plist>
++PL
++  codesign --force -s - "$app" 2>/dev/null || true
++  touch "$app"; /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$app" 2>/dev/null || true
++  echo "listo: $app"
++}
++q=${1:-todo}
++[[ $q == editor || $q == todo ]] && crear "XTrainer Editor" com.xtrainer.editor $R/editor-propio/target/release/filmcraft $R/editor-propio/assets/app-icon/xtrainer/mac-1024.png
++[[ $q == effects || $q == todo ]] && crear "XTrainer Effects" com.xtrainer.effects $R/x-effects/target/release/effectcraft $R/x-effects/assets/app-icon/xtrainer/mac-1024.png
+-- 
+2.50.1 (Apple Git-155)
+

@@ -1,0 +1,162 @@
+From fbae451c582473e00eea1f6ca9863c0c0d2f8c26 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 22:09:34 -0500
+Subject: [PATCH 12/23] Resplandor: el color del halo es la fuerza sobre el
+ umbral, no el valor (grises medidos en AE 27.0)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Por canal: color del resplandor = mín(1, máx(0, 8 × (v − umbral + 0,0625))), sin multiplicar por v (especificación §2b, 23f835e7): un gris de 0,7 brilla blanco como el blanco; 0,6 da 0,5 y 0,65 da 0,9. El ajuste del umbral pasa de 0,0611 a 0,0625.
+- «Original encima» con suma: el resultado se recorta a blanco (0,6 + 0,5 → 1). CPU y GPU.
+- El alfa del halo sigue saliendo del alfa de la capa desenfocado (halo negro bajo el umbral), ya cubierto por glow_halo_matches_after_effects.
+- Prueba nueva: un gris de 0,7 brilla como el blanco; 0,6 la mitad; centro 0,6 + 0,25 con intensidad 0,5. En glow_brightness_matches_after_effects, los grises de 0,8 a 1 ya no brillan cada vez más: ahora la condición es «no menos».
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/effects/src/misc.rs          | 50 +++++++++++++++++++++--------
+ crates/gpu/src/shaders/kernels.wgsl | 14 ++++----
+ 2 files changed, 45 insertions(+), 19 deletions(-)
+
+diff --git a/crates/effects/src/misc.rs b/crates/effects/src/misc.rs
+index 7ec93da8..df6a6cf8 100644
+--- a/crates/effects/src/misc.rs
++++ b/crates/effects/src/misc.rs
+@@ -157,11 +157,10 @@ pub fn glow_sigma(radius: f64) -> f64 {
+     (radius / 2.56 - 0.2).max(0.5)
+ }
+ 
+-/// Glow's source strength for a value `v` against the threshold: `8 × (v − threshold + 0.0611)`
+-/// clamped to 0..1, so it is 0 below the threshold and saturates just above it (spec
+-/// `resplandor.md` §3). The gain and offset come from earlier After Effects 2026 fits; the
+-/// strength gates the source, it does not brighten it: a white source glows white (1), and
+-/// Intensity scales that linearly (§2, remeasured in After Effects 27.0).
++/// Glow's source for a value `v` against the threshold: `8 × (v − threshold + 0.0625)` clamped
++/// to 0..1 (spec `resplandor.md` §2b, After Effects 27.0 greys: 0.6 glows 0.5, 0.65 glows 0.9,
++/// 0.7 and above glow white like white). It is the glow's colour per channel, not a factor of
++/// `v`; Intensity then scales it linearly up to 1 (§2).
+ pub fn glow_bright_channel(v: f32, thr: f32) -> f32 {
+     (GLOW_GAIN * (v - thr + GLOW_KNEE)).clamp(0.0, 1.0)
+ }
+@@ -169,7 +168,7 @@ pub fn glow_bright_channel(v: f32, thr: f32) -> f32 {
+ /// [`glow_bright_channel`]'s gain and threshold offset. `kernels.wgsl` repeats both as literals;
+ /// the GPU test `glow_constants_match_the_cpu` checks that they are these.
+ pub const GLOW_GAIN: f32 = 8.0;
+-pub const GLOW_KNEE: f32 = 0.0611;
++pub const GLOW_KNEE: f32 = 0.0625;
+ 
+ /// Glow Operation options (blend modes the glow is applied with).
+ pub const GLOW_OPERATIONS: [&str; 17] = [
+@@ -251,9 +250,9 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+         } else if alpha_based {
+             *px = [px[0] * k, px[1] * k, px[2] * k, ga];
+         } else {
+-            // Original colours: each channel of the straight colour, gated by its own strength
+-            // against the threshold (an orange solid glows red only).
+-            let c = [px[0] / a, px[1] / a, px[2] / a].map(|v| v * glow_bright_channel(v, thr) * a);
++            // Original colours: each channel's own strength against the threshold is its glow
++            // colour (an orange solid glows red only); the coverage stays the layer's alpha.
++            let c = [px[0] / a, px[1] / a, px[2] / a].map(|v| glow_bright_channel(v, thr) * a);
+             *px = [c[0], c[1], c[2], ga];
+         }
+     });
+@@ -283,12 +282,13 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+             2 => *o = [g[0], g[1], g[2], g[3]],
+             // On Top with another Glow Operation: that blend mode.
+             _ if glow_op != effectcraft_color::BlendMode::Add => *o = effectcraft_color::blend_pixel(glow_op, *o, g, 0.0),
+-            // On Top: add (screen-like add on premultiplied colour; alpha grows by the glow's alpha).
++            // On Top: add on premultiplied colour, alpha grown by the glow's alpha, the colour
++            // clipped at white (spec §2b: 0.6 + 0.5 → 1).
+             _ => {
++                o[3] = (o[3] + g[3] * (1.0 - o[3])).min(1.0);
+                 for c in 0..3 {
+-                    o[c] += g[c];
++                    o[c] = (o[c] + g[c]).min(o[3]);
+                 }
+-                o[3] = (o[3] + g[3] * (1.0 - o[3])).min(1.0);
+             }
+         }
+         o[3] = o[3].clamp(0.0, 1.0);
+@@ -1281,7 +1281,7 @@ mod tests {
+         for g in [0.65, 0.8, 0.9, 1.0] {
+             let p = run([g; 3]);
+             assert!((p[3] - 0.353).abs() < 3.0 / 255.0, "grey {g}: alpha {}", p[3]);
+-            assert!(p[1] > last, "grey {g}: {} not above {last}", p[1]);
++            assert!(p[1] >= last && p[1] > 0.0, "grey {g}: {} below {last}", p[1]);
+             last = p[1];
+         }
+         let orange = run([1.0, 0.5, 0.0]);
+@@ -1350,6 +1350,30 @@ mod tests {
+         }
+     }
+ 
++    /// Spec `resplandor.md` §2b (After Effects 27.0, grey squares, default threshold): the halo's
++    /// colour is how far the grey passes the threshold, not the grey: 0.7 glows white like white,
++    /// 0.6 glows half as bright as 0.7 and 0.65 in between; inside, the original plus the glow
++    /// clips at white, and 0.6 at Intensity 0.5 reads 0.6 + 0.25.
++    #[test]
++    fn glow_grey_above_the_threshold_glows_like_white() {
++        let (w, size) = (200, 80);
++        let run = |v: f32, i: f64| {
++            let o = run_fx("ec.stylize.glow", &[("radius", num(25.0)), ("intensity", num(i))], glow_square(w, size, [v; 3]), 0.0, EffectEnv::default());
++            (glow_at(&o, w, size, 5.0), glow_at(&o, w, size, -40.0))
++        };
++        let colour = |p: [f32; 4]| p[1] / p[3];
++        let (white, _) = run(1.0, 1.0);
++        let (grey7, centre7) = run(0.7, 1.0);
++        assert!((colour(grey7) - colour(white)).abs() < 1e-4 && (grey7[3] - white[3]).abs() < 1e-5, "{grey7:?} vs {white:?}");
++        assert!(centre7[1] <= centre7[3] + 1e-6, "inside clips at white: {centre7:?}");
++        let (grey6, _) = run(0.6, 1.0);
++        let (grey65, _) = run(0.65, 1.0);
++        assert!((colour(grey6) - 0.5 * colour(white)).abs() < 0.02, "0.6: {}", colour(grey6));
++        assert!(colour(grey6) < colour(grey65) && colour(grey65) < colour(white), "0.65: {}", colour(grey65));
++        let (_, centre6) = run(0.6, 0.5);
++        assert!(centre6[1] > 0.6 + 0.2 && centre6[1] < 0.6 + 0.3, "0.6 at Intensity 0.5 inside: {centre6:?}");
++    }
++
+     /// Spec `resplandor.md` §3: below the threshold a ramp is untouched; above it the glow drives
+     /// it to white.
+     #[test]
+diff --git a/crates/gpu/src/shaders/kernels.wgsl b/crates/gpu/src/shaders/kernels.wgsl
+index 6471ca0d..accf1420 100644
+--- a/crates/gpu/src/shaders/kernels.wgsl
++++ b/crates/gpu/src/shaders/kernels.wgsl
+@@ -404,7 +404,7 @@ fn glow_bright(@builtin(global_invocation_id) gid: vec3<u32>) {
+     if (P.u[0].x != 0u) {
+         // A & B Colors: only the strength, saturating like the original colours' bright pass;
+         // glow_combine takes the gradient after the blur (effects::misc::glow).
+-        let st = clamp(8.0 * (l - thr + 0.0611), 0.0, 1.0);
++        let st = clamp(8.0 * (l - thr + 0.0625), 0.0, 1.0);
+         var gb = a;
+         if (P.u[0].y != 0u) {
+             gb = st * a;
+@@ -413,11 +413,11 @@ fn glow_bright(@builtin(global_invocation_id) gid: vec3<u32>) {
+     } else if (P.u[0].y != 0u) {
+         textureStore(out, p, vec4<f32>(px.xyz * k, ga));
+     } else {
+-        // Original colours, per channel: the colour gated by its strength against the threshold
+-        // (effects::misc::glow_bright_channel): gain 8.0 is effects::GLOW_GAIN, 0.0611 is
++        // Original colours, per channel: the strength against the threshold is the glow colour
++        // (effects::misc::glow_bright_channel): gain 8.0 is effects::GLOW_GAIN, 0.0625 is
+         // effects::GLOW_KNEE (checked by the test glow_constants_match_the_cpu).
+-        let st = min(max(8.0 * (px.xyz / a - vec3<f32>(thr - 0.0611)), vec3<f32>(0.0)), vec3<f32>(1.0));
+-        textureStore(out, p, vec4<f32>(px.xyz * st, ga));
++        let st = min(max(8.0 * (px.xyz / a - vec3<f32>(thr - 0.0625)), vec3<f32>(0.0)), vec3<f32>(1.0));
++        textureStore(out, p, vec4<f32>(st * a, ga));
+     }
+ }
+ 
+@@ -452,7 +452,9 @@ fn glow_combine(@builtin(global_invocation_id) gid: vec3<u32>) {
+         let k = 1.0 - o.w;
+         o = o + g * k;
+     } else {
+-        o = vec4<f32>(o.xyz + g.xyz, min(o.w + g.w * (1.0 - o.w), 1.0));
++        // Add, the colour clipped at white (effects::misc::glow).
++        let ow = min(o.w + g.w * (1.0 - o.w), 1.0);
++        o = vec4<f32>(min(o.xyz + g.xyz, vec3<f32>(ow)), ow);
+     }
+     o.w = clamp(o.w, 0.0, 1.0);
+     textureStore(out, p, o);
+-- 
+2.50.1 (Apple Git-155)
+

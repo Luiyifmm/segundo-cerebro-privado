@@ -1,0 +1,83 @@
+From f1b3cf98e464b97081e1a04dfe0df51ff8a7c4bc Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 12:03:53 -0500
+Subject: [PATCH 31/32] =?UTF-8?q?Gris=20uniforme:=20las=20franjas=20de=20p?=
+ =?UTF-8?q?esta=C3=B1as=20y=20el=20marco=20de=20los=20paneles=20toman=20el?=
+ =?UTF-8?q?=20color=20de=20la=20app=20(compila;=20sin=20medir=20en=20captu?=
+ =?UTF-8?q?ra)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/framework.rs | 39 +++++++++++++++++++++++++++++++--
+ 1 file changed, 37 insertions(+), 2 deletions(-)
+
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index b96de5d..ed049b7 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -14,7 +14,7 @@ use craft_host::target::Backend;
+ use craft_host::target::ShellInfo;
+ use craft_host::{AppInfo, Host};
+ use craft_keymap::Overrides;
+-use craft_theme::{AppSizes, Mode, SizeValue};
++use craft_theme::{AppSizes, ColorToken, Mode, SizeValue, ThemeDef, ThemeId};
+ use craft_ui::InstallSpec;
+ use craft_ui::fonts::{I18nScripts, UiFonts};
+ use craft_ui::runtime::commands::{CommandInput, CommandSet as _, NavCommand};
+@@ -82,6 +82,41 @@ static SIZES: LazyLock<Arc<AppSizes>> = LazyLock::new(|| {
+     Arc::new(sizes)
+ });
+ 
++/// The suite theme with the docking surfaces (tab strips, panel bodies, chrome, panel borders) pinned to the app's own
++/// [`crate::theme::Tokens`]: one dark base everywhere, with no mid-grey strips or frames around the panels
++/// (docs-propio/interfaz-profesional.md, second round, A). Built once per palette, so the root keeps one theme
++/// identity for the runtime's token cache.
++fn dock_theme(t: &crate::theme::Tokens) -> Arc<ThemeDef> {
++    type Key = [[u8; 4]; 4];
++    static CACHE: std::sync::Mutex<Vec<(Key, Arc<ThemeDef>)>> = std::sync::Mutex::new(Vec::new());
++    let key: Key = [t.panel_bg.to_array(), t.tab_bg.to_array(), t.header_bg.to_array(), t.app_bg.to_array()];
++    let mut cache = CACHE.lock().unwrap_or_else(|e| e.into_inner());
++    if let Some((_, def)) = cache.iter().find(|(k, _)| *k == key) {
++        return def.clone();
++    }
++    let builtins = craft_theme::builtins();
++    let mut def = builtins.iter().find(|d| d.id == ThemeId::suite_default()).unwrap_or(&builtins[0]).clone();
++    let hex = |c: [u8; 4]| format!("{:02x}{:02x}{:02x}", c[0], c[1], c[2]);
++    if let Ok(id) = ThemeId::parse(&format!("xtrainer.editor-{}{}{}{}", hex(key[0]), hex(key[1]), hex(key[2]), hex(key[3]))) {
++        def.id = id;
++    }
++    def.name = "XTrainer Editor".into();
++    for pins in [&mut def.pins.dark, &mut def.pins.light] {
++        for (token, c) in [
++            (ColorToken::SurfaceBackground, t.tab_bg),
++            (ColorToken::SurfacePanel, t.panel_bg),
++            (ColorToken::SurfaceChrome, t.header_bg),
++            (ColorToken::LineBorder, t.app_bg),
++        ] {
++            pins.colors.insert(token, craft_theme::Rgba::from(c));
++            pins.refs.remove(&token);
++        }
++    }
++    let def = Arc::new(def);
++    cache.push((key, def.clone()));
++    def
++}
++
+ /// From `raw_input_hook`, before each frame: the app's theme mode and interface scale, its host and the bindings it
+ /// keeps for itself. The interface scale is egui's zoom factor as the app last set it (Settings ▸ Appearance ▸ UI
+ /// Scale, View ▸ Reset Interface Zoom, [`zoom_keys`]); the runtime writes it back unchanged. With
+@@ -89,7 +124,7 @@ static SIZES: LazyLock<Arc<AppSizes>> = LazyLock::new(|| {
+ /// the app's `raw_input_hook` drops the main window's.
+ pub fn before_input(ctx: &Context, app: &FilmcraftApp) {
+     let mode = if app.ui.dark { Mode::Dark } else { Mode::Light };
+-    let mut root = RootEnv::new().mode(mode).scale(Scale::new(ctx.zoom_factor()));
++    let mut root = RootEnv::new().mode(mode).scale(Scale::new(ctx.zoom_factor())).library_theme(dock_theme(&app.tokens));
+     root.sizes = Arc::clone(&SIZES);
+     let window_input = if app.control_input_only { WindowInput::Dropped } else { WindowInput::Live };
+     embed::before_input(ctx, |_output| {
+-- 
+2.50.1 (Apple Git-155)
+

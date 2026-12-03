@@ -1,0 +1,88 @@
+From 5670f1ead61cee221c8b49c0b2031f91838ad6ca Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 11:56:38 -0500
+Subject: [PATCH 20/23] =?UTF-8?q?Gris=20uniforme:=20las=20franjas=20de=20p?=
+ =?UTF-8?q?esta=C3=B1as=20y=20el=20marco=20de=20los=20paneles=20toman=20el?=
+ =?UTF-8?q?=20color=20de=20la=20app?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+El tema del acoplador (craft) pintaba las franjas de pestañas en #424242 y el
+cuerpo y el marco en #535353. Un tema de biblioteca propio fija esas
+superficies a los tokens de la app. Medido en la captura de la app vacía:
+#424242 + #535353 pasan de 5,22 % a 0,89 % de los píxeles.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/framework.rs | 40 +++++++++++++++++++++++++++++++--
+ 1 file changed, 38 insertions(+), 2 deletions(-)
+
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index 41dfdd6f..919ef565 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -14,7 +14,7 @@ use std::sync::{Arc, OnceLock};
+ use craft_host::target::ShellInfo;
+ use craft_host::{AppInfo, Host};
+ use craft_keymap::Overrides;
+-use craft_theme::{AppSizes, SizeValue};
++use craft_theme::{AppSizes, ColorToken, SizeValue, ThemeDef, ThemeId};
+ use craft_ui::fonts::{I18nScripts, SystemFonts, UiFonts};
+ use craft_ui::runtime::commands::{CommandInput, CommandSet as _, NavCommand, QuitCommand};
+ use craft_ui::runtime::env::{RootEnv, Scale};
+@@ -100,6 +100,38 @@ fn app_sizes() -> Arc<AppSizes> {
+         .clone()
+ }
+ 
++/// The suite theme with the docking surfaces (tab strips, panel bodies, chrome) pinned to this app's own
++/// [`crate::theme::Tokens`]: one dark base everywhere, with no mid-grey strips or frames around the panels. Built once
++/// per palette, so the root keeps one theme identity for the runtime's token cache.
++fn dock_theme(t: &crate::theme::Tokens) -> Arc<ThemeDef> {
++    type Key = [[u8; 4]; 3];
++    static CACHE: std::sync::Mutex<Vec<(Key, Arc<ThemeDef>)>> = std::sync::Mutex::new(Vec::new());
++    let key: Key = [t.panel_bg.to_array(), t.header_bg.to_array(), t.app_bg.to_array()];
++    let mut cache = CACHE.lock().unwrap_or_else(|e| e.into_inner());
++    if let Some((_, def)) = cache.iter().find(|(k, _)| *k == key) {
++        return def.clone();
++    }
++    let base = craft_theme::builtins().iter().find(|d| d.id == ThemeId::suite_default()).or_else(|| craft_theme::builtins().first());
++    let Some(mut def) = base.cloned() else { return Arc::new(ThemeDef::clone(&craft_theme::builtins()[0])) };
++    if let Ok(id) = ThemeId::parse(&format!("xtrainer.effects-{:02x}{:02x}{:02x}", key[0][0], key[1][0], key[2][0])) {
++        def.id = id;
++    }
++    def.name = "XTrainer Effects".into();
++    for pins in [&mut def.pins.dark, &mut def.pins.light] {
++        for (token, c) in [
++            (ColorToken::SurfaceBackground, t.panel_bg),
++            (ColorToken::SurfacePanel, t.panel_bg),
++            (ColorToken::SurfaceChrome, t.header_bg),
++        ] {
++            pins.colors.insert(token, craft_theme::Rgba::from(c));
++            pins.refs.remove(&token);
++        }
++    }
++    let def = Arc::new(def);
++    cache.push((key, def.clone()));
++    def
++}
++
+ impl EffectcraftApp {
+     /// The framework's part of `App::raw_input_hook`, once per frame before the first pass: takes what the runtime
+     /// gathered since the last frame and gives the coming passes the root values (theme mode and interface scale).
+@@ -117,7 +149,11 @@ impl EffectcraftApp {
+         self.forwarded.clips.extend(clipboard_events(&output));
+         let mode = if self.tokens.kind.is_light() { craft_theme::Mode::Light } else { craft_theme::Mode::Dark };
+         let scale = self.session.prefs.appearance.ui_scale as f32 / 100.0;
+-        let mut root = RootEnv::new().mode(mode).scale(Scale::new(scale)).accent(Some(craft_theme::Rgba::from(self.tokens.accent)));
++        let mut root = RootEnv::new()
++            .mode(mode)
++            .scale(Scale::new(scale))
++            .library_theme(dock_theme(&self.tokens))
++            .accent(Some(craft_theme::Rgba::from(self.tokens.accent)));
+         root.sizes = app_sizes();
+         // The close × of a panel tab is a small muted glyph that lights up under the pointer, so idle tabs read as
+         // plain labels.
+-- 
+2.50.1 (Apple Git-155)
+

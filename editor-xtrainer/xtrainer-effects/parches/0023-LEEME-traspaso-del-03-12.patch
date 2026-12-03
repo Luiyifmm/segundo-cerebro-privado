@@ -1,0 +1,22 @@
+From 4f8c6f8e50e7f56781ec38b1d7ec520ea97884cc Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 12:04:12 -0500
+Subject: [PATCH 23/23] LEEME: traspaso del 03-12
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+---
+ propio/LEEME.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/propio/LEEME.md b/propio/LEEME.md
+index 3440c3e6..fa0c17a1 100644
+--- a/propio/LEEME.md
++++ b/propio/LEEME.md
+@@ -29,3 +29,4 @@ Reglas de upstream en `AGENTS.md` (sala limpia: los `.aep` de Luis se abren como
+ ## Traspaso (≤ 10 líneas por sesión)
+ - 02-12: fork creado y compilado; 3 arreglos propios en el importador/expresiones (español) con tests; medidor y `mogrt_a_mov.py`. Siguiente: fase 2 (plantillas vivas) o tapar Vibrance/Posterize/«Más opciones». Sin probar: la app con interfaz.
+ - 02-12 (2): Vibrance, Posterize Time, «Más opciones» y estrechamiento de trazo importados; 55/71 limpios; 509 tests del importador en verde. Siguiente: render de referencia en AE para Elegante/Escrito y repaso con hojas de las 55 limpias.
++- 03-12: nombre e icono XTrainer Effects, interfaz profesional (español, cian, pestañas 23 pt, gris uniforme), Resplandor según `propio/especificaciones/resplandor.md`, plantillas vivas desde el editor. Siguiente: desfase de posición del texto importado, CC Light Sweep, fuentes que faltan.
+-- 
+2.50.1 (Apple Git-155)
+

@@ -1,0 +1,44 @@
+From a4621b159a0708110e94ebf61355dbc85521cb61 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 12:04:01 -0500
+Subject: [PATCH 22/23] =?UTF-8?q?Gris=20uniforme:=20el=20borde=20de=20los?=
+ =?UTF-8?q?=20paneles=20tambi=C3=A9n=20toma=20el=20color=20de=20la=20app?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/framework.rs | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index 23291e54..8463a6eb 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -100,7 +100,7 @@ fn app_sizes() -> Arc<AppSizes> {
+         .clone()
+ }
+ 
+-/// The suite theme with the docking surfaces (tab strips, panel bodies, chrome) pinned to this app's own
++/// The suite theme with the docking surfaces (tab strips, panel bodies, chrome, panel borders) pinned to this app's own
+ /// [`crate::theme::Tokens`]: one dark base everywhere, with no mid-grey strips or frames around the panels. Built once
+ /// per palette, so the root keeps one theme identity for the runtime's token cache.
+ fn dock_theme(t: &crate::theme::Tokens) -> Arc<ThemeDef> {
+@@ -118,7 +118,12 @@ fn dock_theme(t: &crate::theme::Tokens) -> Arc<ThemeDef> {
+     }
+     def.name = "XTrainer Effects".into();
+     for pins in [&mut def.pins.dark, &mut def.pins.light] {
+-        for (token, c) in [(ColorToken::SurfaceBackground, t.panel_bg), (ColorToken::SurfacePanel, t.panel_bg), (ColorToken::SurfaceChrome, t.header_bg)] {
++        for (token, c) in [
++            (ColorToken::SurfaceBackground, t.panel_bg),
++            (ColorToken::SurfacePanel, t.panel_bg),
++            (ColorToken::SurfaceChrome, t.header_bg),
++            (ColorToken::LineBorder, t.app_bg),
++        ] {
+             pins.colors.insert(token, craft_theme::Rgba::from(c));
+             pins.refs.remove(&token);
+         }
+-- 
+2.50.1 (Apple Git-155)
+

@@ -1,0 +1,44 @@
+From 571181cc045ea9749c9749ba7046dd8e1a7e0f17 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 09:08:59 -0500
+Subject: [PATCH 18/23] =?UTF-8?q?Visor=20vac=C3=ADo:=20los=20dos=20botones?=
+ =?UTF-8?q?=20miden=20lo=20que=20su=20texto=20traducido?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+«Nueva composición a partir de material» no cabía en 220 pt. Ambos botones comparten un ancho
+que encaja la etiqueta más larga (mínimo 220).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/panels/viewer/frame.rs | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+diff --git a/crates/ui-egui/src/panels/viewer/frame.rs b/crates/ui-egui/src/panels/viewer/frame.rs
+index cf3cfaef..1a22396d 100644
+--- a/crates/ui-egui/src/panels/viewer/frame.rs
++++ b/crates/ui-egui/src/panels/viewer/frame.rs
+@@ -8,12 +8,17 @@ pub(super) fn empty_state(app: &mut EffectcraftApp, ui: &mut egui::Ui, rect: Rec
+     p.rect_filled(rect, 0.0, t.pasteboard);
+     let c = rect.center();
+     p.text(c - vec2(0.0, 40.0), Align2::CENTER_CENTER, crate::i18n::tr("Composition"), Tokens::semibold(16.0), t.text);
+-    let b1 = Rect::from_center_size(c + vec2(0.0, 0.0), vec2(220.0, 24.0));
++    // Both buttons share one width that fits the longer (translated) label with even padding.
++    let w = [crate::i18n::tr("New Composition"), crate::i18n::tr("New Composition From Footage")]
++        .iter()
++        .map(|s| p.layout_no_wrap(s.to_string(), Tokens::medium(12.0), t.text).size().x + 32.0)
++        .fold(220.0_f32, f32::max);
++    let b1 = Rect::from_center_size(c + vec2(0.0, 0.0), vec2(w, 24.0));
+     if widgets::text_button(ui, b1, crate::i18n::tr("New Composition"), true, &t, egui::Id::unique("empty-newcomp")).clicked() {
+         crate::panels::dialogs::open_new_comp(app);
+     }
+     app.auto.add("viewer.empty.newComp", b1, "New Composition");
+-    let b2 = Rect::from_center_size(c + vec2(0.0, 32.0), vec2(220.0, 24.0));
++    let b2 = Rect::from_center_size(c + vec2(0.0, 32.0), vec2(w, 24.0));
+     if widgets::text_button(ui, b2, crate::i18n::tr("New Composition From Footage"), false, &t, egui::Id::unique("empty-fromfootage")).clicked() {
+         let _ = crate::menus::invoke(app, &ui.ctx().clone(), "file.import", json!({"newComp": true}));
+     }
+-- 
+2.50.1 (Apple Git-155)
+

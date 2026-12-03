@@ -1,0 +1,3115 @@
+From 22cff307ac46341ea7d00507cc13abaffe7dda11 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 22:48:52 -0500
+Subject: [PATCH 13/23] XTrainer Effects: nombre visible (EffectCraft ->
+ XTrainer Effects), logo X cian provisional y marca en la cabecera
+
+Tests de engine/ui-egui pendientes de pasar tras el renombrado.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ apps/effectcraft/build.rs                     |   6 +-
+ apps/effectcraft/src/build_flavor.rs          |   6 +-
+ apps/effectcraft/src/crash_report.rs          |  13 +-
+ apps/effectcraft/src/file_dialogs.rs          |  13 +-
+ apps/effectcraft/src/launch_guard.rs          |   2 +-
+ apps/effectcraft/src/main.rs                  |  30 +-
+ assets/app-icon/effectcraft-1024.png          | Bin 355764 -> 853979 bytes
+ assets/app-icon/effectcraft-macos-512.png     | Bin 116708 -> 174879 bytes
+ assets/app-icon/effectcraft.icns              | Bin 698295 -> 1089210 bytes
+ .../apps/ai.storyteller.effectcraft.png       | Bin 17306 -> 20908 bytes
+ .../16x16/apps/ai.storyteller.effectcraft.png | Bin 733 -> 1407 bytes
+ .../24x24/apps/ai.storyteller.effectcraft.png | Bin 1256 -> 2031 bytes
+ .../apps/ai.storyteller.effectcraft.png       | Bin 57151 -> 65966 bytes
+ .../32x32/apps/ai.storyteller.effectcraft.png | Bin 1890 -> 2723 bytes
+ .../48x48/apps/ai.storyteller.effectcraft.png | Bin 3549 -> 4712 bytes
+ .../apps/ai.storyteller.effectcraft.png       | Bin 150412 -> 242550 bytes
+ .../64x64/apps/ai.storyteller.effectcraft.png | Bin 5579 -> 7077 bytes
+ assets/app-icon/xtrainer/README.md            |   7 +
+ assets/app-icon/xtrainer/full-1024.png        | Bin 0 -> 853979 bytes
+ assets/app-icon/xtrainer/logo.swift           |  41 +++
+ assets/app-icon/xtrainer/mac-1024.png         | Bin 0 -> 618119 bytes
+ assets/app-icon/xtrainer/marca-256.png        | Bin 0 -> 65966 bytes
+ crates/engine/src/cmd/animation.rs            |   2 +-
+ crates/engine/src/cmd/app_more.rs             |   2 +-
+ crates/engine/src/cmd/blender.rs              |   2 +-
+ crates/engine/src/cmd/enabled.rs              |   4 +-
+ crates/engine/src/cmd/essential.rs            |   8 +-
+ crates/engine/src/cmd/file.rs                 |   6 +-
+ crates/engine/src/cmd/frontend.rs             |   6 +-
+ crates/engine/src/cmd/help.rs                 |   6 +-
+ crates/engine/src/cmd/import_project.rs       |   6 +-
+ crates/engine/src/cmd/mask_interp.rs          |   2 +-
+ crates/engine/src/cmd/scripts.rs              |   2 +-
+ crates/engine/src/cmd/vpe.rs                  |   2 +-
+ crates/engine/src/home/demo.rs                |   6 +-
+ crates/engine/src/home/links.rs               |   2 +-
+ crates/engine/src/interchange/xml_project.rs  |   2 +-
+ crates/engine/src/menus.rs                    |  18 +-
+ crates/engine/src/menus/tests.rs              |   2 +-
+ crates/engine/src/replay.rs                   |   2 +-
+ crates/engine/src/settings/prefs/dialog.rs    |   6 +-
+ crates/engine/src/system/library.rs           |  16 +-
+ crates/engine/src/system/logging.rs           |   2 +-
+ crates/engine/src/tests/aep_import.rs         |   2 +-
+ crates/engine/src/tests/import_photocraft.rs  |   2 +-
+ crates/engine/src/tests/keyframe_text.rs      |   2 +-
+ crates/engine/src/tests/limits.rs             |   2 +-
+ crates/engine/src/tests/menu_cmds.rs          |   2 +-
+ crates/text/src/lib.rs                        |  17 +-
+ crates/ui-egui/src/channel.rs                 |   8 +-
+ crates/ui-egui/src/framework.rs               |   2 +-
+ crates/ui-egui/src/header.rs                  |  11 +-
+ crates/ui-egui/src/i18n.rs                    | 208 +++++++-------
+ crates/ui-egui/src/i18n/ui.rs                 | 264 +++++++++---------
+ crates/ui-egui/src/lifecycle_tests.rs         |   2 +-
+ crates/ui-egui/src/menus/frontend.rs          |   4 +-
+ crates/ui-egui/src/native_menu.rs             |  10 +-
+ crates/ui-egui/src/panels/dialogs.rs          |   4 +-
+ .../src/panels/effect_controls/panel.rs       |   2 +-
+ crates/ui-egui/src/panels/effects_presets.rs  |   2 +-
+ crates/ui-egui/src/panels/home.rs             |  12 +-
+ crates/ui-egui/src/panels/learn.rs            |   2 +-
+ crates/ui-egui/src/panels/project.rs          |   4 +-
+ crates/ui-egui/src/panels/settings.rs         |  26 +-
+ crates/ui-egui/src/panels/unsaved.rs          |   6 +-
+ crates/ui-egui/src/panels/viewer_text.rs      |   4 +-
+ crates/ui-egui/tests/it/ui_timeline_shapes.rs |   4 +-
+ crates/ui-egui/tests/it/ui_visual_review.rs   |   2 +-
+ crates/ui-egui/tests/it/ui_window_title.rs    |   4 +-
+ propio/abrir.sh                               |   5 +
+ 70 files changed, 454 insertions(+), 381 deletions(-)
+ create mode 100644 assets/app-icon/xtrainer/README.md
+ create mode 100644 assets/app-icon/xtrainer/full-1024.png
+ create mode 100644 assets/app-icon/xtrainer/logo.swift
+ create mode 100644 assets/app-icon/xtrainer/mac-1024.png
+ create mode 100644 assets/app-icon/xtrainer/marca-256.png
+ create mode 100755 propio/abrir.sh
+
+diff --git a/apps/effectcraft/build.rs b/apps/effectcraft/build.rs
+index c66cb075..a0f1ba52 100644
+--- a/apps/effectcraft/build.rs
++++ b/apps/effectcraft/build.rs
+@@ -67,9 +67,9 @@ fn main() {
+     }
+     let mut res = winresource::WindowsResource::new();
+     res.set_icon(build_channel::windows_icon_path(nightly))
+-        .set("ProductName", if nightly { "EffectCraft Nightly" } else { "EffectCraft" })
+-        .set("FileDescription", if nightly { "EffectCraft Nightly motion graphics" } else { "EffectCraft motion graphics and visual effects" })
+-        .set("LegalCopyright", "Copyright (c) 2026 The EffectCraft contributors. MIT OR Apache-2.0.")
++        .set("ProductName", if nightly { "XTrainer Effects Nightly" } else { "XTrainer Effects" })
++        .set("FileDescription", if nightly { "XTrainer Effects Nightly motion graphics" } else { "XTrainer Effects motion graphics and visual effects" })
++        .set("LegalCopyright", "Copyright (c) 2026 The XTrainer Effects contributors. MIT OR Apache-2.0.")
+         .set("OriginalFilename", "effectcraft.exe")
+         .set("InternalName", "effectcraft");
+     if nightly {
+diff --git a/apps/effectcraft/src/build_flavor.rs b/apps/effectcraft/src/build_flavor.rs
+index 3364538a..086e03aa 100644
+--- a/apps/effectcraft/src/build_flavor.rs
++++ b/apps/effectcraft/src/build_flavor.rs
+@@ -18,7 +18,7 @@ pub fn version(flavor: BuildFlavor, stable: &str) -> String {
+ /// The line the version query prints: `EffectCraft <version>`, with ` (nightly-v1)` for a nightly
+ /// build. The Launcher's smoke test and the macOS verifier compare it exactly.
+ pub fn version_line(flavor: BuildFlavor, version: &str) -> String {
+-    format!("EffectCraft {}", self::version(flavor, version))
++    format!("XTrainer Effects {}", self::version(flavor, version))
+ }
+ 
+ #[cfg(test)]
+@@ -40,8 +40,8 @@ mod tests {
+         // The exact line the Launcher, the shared smoke test and the macOS verifier expect.
+         assert_eq!(
+             version_line(BuildFlavor::NightlyV1, "0.25.1-nightly.20261124.41.1.gabcdef012345"),
+-            "EffectCraft 0.25.1-nightly.20261124.41.1.gabcdef012345 (nightly-v1)"
++            "XTrainer Effects 0.25.1-nightly.20261124.41.1.gabcdef012345 (nightly-v1)"
+         );
+-        assert_eq!(version_line(BuildFlavor::Stable, "0.25.1"), "EffectCraft 0.25.1");
++        assert_eq!(version_line(BuildFlavor::Stable, "0.25.1"), "XTrainer Effects 0.25.1");
+     }
+ }
+diff --git a/apps/effectcraft/src/crash_report.rs b/apps/effectcraft/src/crash_report.rs
+index 622226ae..b9ef7bdd 100644
+--- a/apps/effectcraft/src/crash_report.rs
++++ b/apps/effectcraft/src/crash_report.rs
+@@ -209,7 +209,7 @@ pub fn maybe_run(args: &[OsString], show: impl FnOnce(&str)) -> bool {
+         _ => None,
+     };
+     let Some((id, log, reports, interactive, pid)) = parsed else {
+-        eprintln!("EffectCraft crash reporter: invalid internal arguments");
++        eprintln!("XTrainer Effects crash reporter: invalid internal arguments");
+         return true;
+     };
+     // Keep the exact file open while the GUI is alive: a later rotation must not substitute
+@@ -369,7 +369,7 @@ fn write_report(
+     let mut report = OpenOptions::new().write(true).create_new(true).open(&path)?;
+     writeln!(
+         report,
+-        "EffectCraft unexpected-exit diagnostic\nVersion: {}\nPlatform: {} / {}\nSession: {id}",
++        "XTrainer Effects unexpected-exit diagnostic\nVersion: {}\nPlatform: {} / {}\nSession: {id}",
+         env!("CARGO_PKG_VERSION"),
+         std::env::consts::OS,
+         std::env::consts::ARCH
+@@ -398,10 +398,13 @@ fn description(saved: &io::Result<PathBuf>, confirmed_exit: bool) -> String {
+         Ok(path) => format!("A diagnostic report was saved to:\n{}", path.display()),
+         Err(error) => format!("A diagnostic report could not be saved: {error}"),
+     };
+-    let incident =
+-        if confirmed_exit { "EffectCraft stopped unexpectedly." } else { "EffectCraft lost its diagnostic control channel; process exit is not confirmed." };
++    let incident = if confirmed_exit {
++        "XTrainer Effects stopped unexpectedly."
++    } else {
++        "XTrainer Effects lost its diagnostic control channel; process exit is not confirmed."
++    };
+     format!(
+-        "{incident}\n\n{diagnostic}\n\nThe exact cause is unknown. If EffectCraft has closed, reopen it to check for an existing auto-save. Changes since the last auto-save may be lost.\n\nNo report has been sent anywhere."
++        "{incident}\n\n{diagnostic}\n\nThe exact cause is unknown. If XTrainer Effects has closed, reopen it to check for an existing auto-save. Changes since the last auto-save may be lost.\n\nNo report has been sent anywhere."
+     )
+ }
+ 
+diff --git a/apps/effectcraft/src/file_dialogs.rs b/apps/effectcraft/src/file_dialogs.rs
+index c8da5635..49edf7ff 100644
+--- a/apps/effectcraft/src/file_dialogs.rs
++++ b/apps/effectcraft/src/file_dialogs.rs
+@@ -124,11 +124,12 @@ pub fn install_pickers(app: &mut EffectcraftApp, ctx: &egui::Context) -> Receive
+     }));
+     let errors = tx.clone();
+     app.hooks.pick_save = Some(Box::new(move |name: &str| {
+-        blocking(&errors, "Save", || rfd::FileDialog::new().add_filter("EffectCraft Project", &["ecproj"]).set_file_name(name).save_file()).map(path_string)
++        blocking(&errors, "Save", || rfd::FileDialog::new().add_filter("XTrainer Effects Project", &["ecproj"]).set_file_name(name).save_file())
++            .map(path_string)
+     }));
+     let errors = tx.clone();
+     app.hooks.pick_open_project = Some(Box::new(move || {
+-        blocking(&errors, "Open", || rfd::FileDialog::new().add_filter("EffectCraft Project", &["ecproj", "ecprojx"]).pick_file()).map(path_string)
++        blocking(&errors, "Open", || rfd::FileDialog::new().add_filter("XTrainer Effects Project", &["ecproj", "ecprojx"]).pick_file()).map(path_string)
+     }));
+     let errors = tx.clone();
+     app.hooks.pick_folder = Some(Box::new(move || blocking(&errors, "Choose Folder", || rfd::FileDialog::new().pick_folder()).map(path_string)));
+@@ -321,13 +322,13 @@ fn pick_blocking(dialog: FileDialog) -> Vec<String> {
+             let d = if exts.is_empty() { rfd::FileDialog::new() } else { rfd::FileDialog::new().add_filter("Media", &exts) };
+             if many { all(d.pick_files()) } else { one(d.pick_file()) }
+         }
+-        FileDialog::OpenProject => one(rfd::FileDialog::new().add_filter("EffectCraft Project", &["ecproj", "ecprojx"]).pick_file()),
++        FileDialog::OpenProject => one(rfd::FileDialog::new().add_filter("XTrainer Effects Project", &["ecproj", "ecprojx"]).pick_file()),
+         FileDialog::Folder => one(rfd::FileDialog::new().pick_folder()),
+         FileDialog::Save { default, ext, project } => {
+             let at = std::path::Path::new(&default);
+             let name = at.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
+             let mut d = if project {
+-                rfd::FileDialog::new().add_filter("EffectCraft Project", &["ecproj"])
++                rfd::FileDialog::new().add_filter("XTrainer Effects Project", &["ecproj"])
+             } else if ext.is_empty() {
+                 rfd::FileDialog::new()
+             } else {
+@@ -403,7 +404,7 @@ fn open(dialog: FileDialog, frame: &eframe::Frame) -> Answer {
+             Box::pin(async move { path(f.await) })
+         }
+         FileDialog::OpenProject => {
+-            let f = parented(frame).add_filter("EffectCraft Project", &["ecproj", "ecprojx"]).pick_file();
++            let f = parented(frame).add_filter("XTrainer Effects Project", &["ecproj", "ecprojx"]).pick_file();
+             Box::pin(async move { path(f.await) })
+         }
+         FileDialog::Folder => {
+@@ -414,7 +415,7 @@ fn open(dialog: FileDialog, frame: &eframe::Frame) -> Answer {
+             let at = std::path::Path::new(&default);
+             let name = at.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
+             let mut d = if project {
+-                parented(frame).add_filter("EffectCraft Project", &["ecproj"])
++                parented(frame).add_filter("XTrainer Effects Project", &["ecproj"])
+             } else if ext.is_empty() {
+                 parented(frame)
+             } else {
+diff --git a/apps/effectcraft/src/launch_guard.rs b/apps/effectcraft/src/launch_guard.rs
+index 85d1fdd5..87bf4e9c 100644
+--- a/apps/effectcraft/src/launch_guard.rs
++++ b/apps/effectcraft/src/launch_guard.rs
+@@ -133,7 +133,7 @@ impl Launch {
+                 Err(e) => log::warn!("the last launch stopped as its window opened; saving Window Graphics failed: {e}"),
+             }
+             notice = Some(
+-                "EffectCraft's last launch stopped as its window opened, so it now draws with OpenGL \
++                "XTrainer Effects's last launch stopped as its window opened, so it now draws with OpenGL \
+                  (Settings ▸ Startup & Repair ▸ Window Graphics). Updating the graphics driver may let it use \
+                  Automatic again."
+                     .to_string(),
+diff --git a/apps/effectcraft/src/main.rs b/apps/effectcraft/src/main.rs
+index 3e5289f3..e43b235f 100644
+--- a/apps/effectcraft/src/main.rs
++++ b/apps/effectcraft/src/main.rs
+@@ -98,16 +98,16 @@ fn refusal_dialog(flavor: build_flavor::BuildFlavor, desktop_session: bool, maco
+ /// Say why a Nightly launch was refused, through a native dialog where a person is looking at one
+ /// and a modal renders without the app's run loop (Windows, X11/Wayland; macOS gets the console line).
+ fn report_launch_profile_error(error: &str) {
+-    eprintln!("EffectCraft launch profile: {error}");
++    eprintln!("XTrainer Effects launch profile: {error}");
+     let desktop_session = cfg!(windows)
+         || cfg!(target_os = "macos")
+         || (cfg!(target_os = "linux") && ["DISPLAY", "WAYLAND_DISPLAY"].into_iter().any(|key| std::env::var_os(key).is_some_and(|v| !v.is_empty())));
+     if refusal_dialog(build_flavor::COMPILED, desktop_session, cfg!(target_os = "macos")) {
+         if let Err(error) = initialize_nightly_process_identity() {
+-            eprintln!("EffectCraft launch profile: {error}");
++            eprintln!("XTrainer Effects launch profile: {error}");
+             return;
+         }
+-        file_dialogs::report_error("EffectCraft Nightly", error);
++        file_dialogs::report_error("XTrainer Effects Nightly", error);
+     }
+ }
+ 
+@@ -316,7 +316,7 @@ fn main() -> eframe::Result {
+     // answered before the launch-profile bootstrap so it never initializes a Nightly profile root.
+     let raw: Vec<std::ffi::OsString> = std::env::args_os().skip(1).collect();
+     if crash_report::maybe_run(&raw, |description| {
+-        file_dialogs::message("EffectCraft diagnostic report", description.to_owned());
++        file_dialogs::message("XTrainer Effects diagnostic report", description.to_owned());
+     }) {
+         return Ok(());
+     }
+@@ -537,10 +537,12 @@ fn run_desktop(reporter: &crash_report::Shutdown, arguments: &[std::ffi::OsStrin
+             app.set_gpu_failure_bridge(gpu_failures);
+             app.ui.start_screen = show_home;
+             let interruption = if previous_nightly_unclean {
+-                Some("The previous EffectCraft Nightly session did not finish normally. You can report a problem from About. No diagnostics have been sent.")
++                Some(
++                    "The previous XTrainer Effects Nightly session did not finish normally. You can report a problem from About. No diagnostics have been sent.",
++                )
+             } else if session_health_warning {
+                 Some(
+-                    "EffectCraft Nightly could not record session health in its private profile. You can still edit, but abnormal-exit detection is unavailable.",
++                    "XTrainer Effects Nightly could not record session health in its private profile. You can still edit, but abnormal-exit detection is unavailable.",
+                 )
+             } else {
+                 None
+@@ -568,13 +570,13 @@ fn run_desktop(reporter: &crash_report::Shutdown, arguments: &[std::ffi::OsStrin
+             if control_port.is_none() {
+                 app.hooks.device_lost = Some(Box::new(|saved: Option<Result<String, String>>| {
+                     let saved = match saved {
+-                        Some(Ok(path)) => format!("\n\nYour unsaved changes were saved to:\n{path}\n\nReopen EffectCraft to recover them."),
++                        Some(Ok(path)) => format!("\n\nYour unsaved changes were saved to:\n{path}\n\nReopen XTrainer Effects to recover them."),
+                         Some(Err(e)) => format!("\n\nYour unsaved changes could not be saved ({e})."),
+                         None => String::new(),
+                     };
+                     file_dialogs::message(
+-                        "EffectCraft: graphics device lost",
+-                        format!("The graphics driver stopped responding, so EffectCraft has to close.{saved}"),
++                        "XTrainer Effects: graphics device lost",
++                        format!("The graphics driver stopped responding, so XTrainer Effects has to close.{saved}"),
+                     );
+                 }));
+             }
+@@ -658,7 +660,7 @@ fn wgpu_options(backends: Option<eframe::wgpu::Backends>) -> eframe::WgpuConfigu
+ /// so memory the compositor frees on the shared device goes back to the driver.
+ fn device_descriptor(adapter: eframe::wgpu::Limits) -> eframe::wgpu::DeviceDescriptor<'static> {
+     eframe::wgpu::DeviceDescriptor {
+-        label: Some("EffectCraft device"),
++        label: Some("XTrainer Effects device"),
+         required_limits: device_limits(adapter),
+         memory_hints: eframe::wgpu::MemoryHints::MemoryUsage,
+         ..Default::default()
+@@ -677,7 +679,7 @@ fn device_limits(adapter: eframe::wgpu::Limits) -> eframe::wgpu::Limits {
+ fn startup_failed(e: &eframe::Error, gl_next: bool) {
+     let next = if gl_next { "The next launch will try OpenGL instead. " } else { "" };
+     let message = format!(
+-        "EffectCraft couldn't start its window: {e}\n\n{next}Updating the graphics driver often helps. If it keeps happening, please report it at https://github.com/storytold/effectcraft/issues with this message."
++        "XTrainer Effects couldn't start its window: {e}\n\n{next}Updating the graphics driver often helps. If it keeps happening, please report it at https://github.com/storytold/effectcraft/issues with this message."
+     );
+     // Standard error and the session log; standard error alone when RUST_LOG turned errors off.
+     if log::log_enabled!(log::Level::Error) {
+@@ -685,7 +687,7 @@ fn startup_failed(e: &eframe::Error, gl_next: bool) {
+     } else {
+         eprintln!("effectcraft: {message}");
+     }
+-    file_dialogs::message("EffectCraft", message);
++    file_dialogs::message("XTrainer Effects", message);
+ }
+ 
+ /// The desktop app: the egui app plus, on macOS, the system menu bar.
+@@ -800,7 +802,7 @@ fn disable_app_nap() {
+     {
+         use objc2_foundation::{NSActivityOptions, NSProcessInfo, NSString};
+         let info = NSProcessInfo::processInfo();
+-        let reason = NSString::from_str("EffectCraft control channel");
++        let reason = NSString::from_str("XTrainer Effects control channel");
+         let opts = NSActivityOptions::UserInitiatedAllowingIdleSystemSleep | NSActivityOptions::LatencyCritical;
+         // Leaked on purpose: the activity lasts for the life of the process.
+         std::mem::forget(info.beginActivityWithOptions_reason(opts, &reason));
+@@ -927,7 +929,7 @@ mod tests {
+         let d = super::device_descriptor(big);
+         assert!(matches!(d.memory_hints, eframe::wgpu::MemoryHints::MemoryUsage));
+         assert_eq!(d.required_limits.max_texture_dimension_2d, 16384);
+-        assert_eq!(d.label, Some("EffectCraft device"));
++        assert_eq!(d.label, Some("XTrainer Effects device"));
+     }
+ 
+     /// A positional .ecprojx is a project file, not an unsupported media import (#528).
+diff --git a/assets/app-icon/effectcraft-1024.png b/assets/app-icon/effectcraft-1024.png
+index 8635334a..a86a36ff 100644
+Binary files a/assets/app-icon/effectcraft-1024.png and b/assets/app-icon/effectcraft-1024.png differ
+diff --git a/assets/app-icon/effectcraft-macos-512.png b/assets/app-icon/effectcraft-macos-512.png
+index 8f34aeb6..65a61777 100644
+Binary files a/assets/app-icon/effectcraft-macos-512.png and b/assets/app-icon/effectcraft-macos-512.png differ
+diff --git a/assets/app-icon/effectcraft.icns b/assets/app-icon/effectcraft.icns
+index 919d6876..33d82e38 100644
+Binary files a/assets/app-icon/effectcraft.icns and b/assets/app-icon/effectcraft.icns differ
+diff --git a/assets/app-icon/hicolor/128x128/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/128x128/apps/ai.storyteller.effectcraft.png
+index e41b16be..b8a07d91 100644
+Binary files a/assets/app-icon/hicolor/128x128/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/128x128/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/16x16/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/16x16/apps/ai.storyteller.effectcraft.png
+index 639ebefe..ef1fb3d6 100644
+Binary files a/assets/app-icon/hicolor/16x16/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/16x16/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/24x24/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/24x24/apps/ai.storyteller.effectcraft.png
+index 74d211bf..de20fa35 100644
+Binary files a/assets/app-icon/hicolor/24x24/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/24x24/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png
+index 291feff6..1fb721f1 100644
+Binary files a/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/32x32/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/32x32/apps/ai.storyteller.effectcraft.png
+index e477dc25..73dff383 100644
+Binary files a/assets/app-icon/hicolor/32x32/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/32x32/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/48x48/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/48x48/apps/ai.storyteller.effectcraft.png
+index be56e1aa..88fdabe2 100644
+Binary files a/assets/app-icon/hicolor/48x48/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/48x48/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/512x512/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/512x512/apps/ai.storyteller.effectcraft.png
+index 6c233775..97a1288b 100644
+Binary files a/assets/app-icon/hicolor/512x512/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/512x512/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png b/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png
+index 2b3b2e97..5f785814 100644
+Binary files a/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png and b/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png differ
+diff --git a/assets/app-icon/xtrainer/README.md b/assets/app-icon/xtrainer/README.md
+new file mode 100644
+index 00000000..4d636516
+--- /dev/null
++++ b/assets/app-icon/xtrainer/README.md
+@@ -0,0 +1,7 @@
++# Logo de XTrainer Effects (provisional)
++
++La misma X de XTrainer Editor, en cian, para distinguir los dos programas en el Dock.
++- Cian `#1fa3d6`, glow `#4cc9ff`, núcleo `#ccf2ff` → `#5fd0ff` → `#1fa3d6`, fondo `#090b10`.
++- Fuente: `logo.swift` (CoreGraphics). `./logo salida.png 1024 1` (1 = rejilla de macOS con margen).
++- Sustituye a `../effectcraft-1024.png`, `../effectcraft-macos-512.png`, `../effectcraft.icns` y los hicolor (los nombres de archivo se mantienen para no tocar la compilación).
++- Obra propia de Luis (generada por código), 02-12-2026.
+diff --git a/assets/app-icon/xtrainer/full-1024.png b/assets/app-icon/xtrainer/full-1024.png
+new file mode 100644
+index 00000000..a86a36ff
+Binary files /dev/null and b/assets/app-icon/xtrainer/full-1024.png differ
+diff --git a/assets/app-icon/xtrainer/logo.swift b/assets/app-icon/xtrainer/logo.swift
+new file mode 100644
+index 00000000..7f004088
+--- /dev/null
++++ b/assets/app-icon/xtrainer/logo.swift
+@@ -0,0 +1,41 @@
++import Foundation
++import CoreGraphics
++import ImageIO
++import UniformTypeIdentifiers
++
++// XTrainer Effects: X cian con glow sobre baldosa oscura.
++// uso: logo <salida.png> <px> <macos 0|1>
++let a = CommandLine.arguments
++let out = a[1], N = CGFloat(Double(a[2])!), mac = a[3] == "1"
++let cs = CGColorSpace(name: CGColorSpace.sRGB)!
++let ctx = CGContext(data: nil, width: Int(N), height: Int(N), bitsPerComponent: 8, bytesPerRow: 0, space: cs, bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
++let tile = mac ? N * 824 / 1024 : N
++let o = (N - tile) / 2
++let rect = CGRect(x: o, y: o, width: tile, height: tile)
++let path = CGPath(roundedRect: rect, cornerWidth: tile * 0.225, cornerHeight: tile * 0.225, transform: nil)
++func rgb(_ h: UInt32, _ al: CGFloat = 1) -> CGColor { CGColor(srgbRed: CGFloat((h >> 16) & 255) / 255, green: CGFloat((h >> 8) & 255) / 255, blue: CGFloat(h & 255) / 255, alpha: al) }
++// fondo: degradado radial muy oscuro con un halo cian al centro
++ctx.saveGState(); ctx.addPath(path); ctx.clip()
++ctx.setFillColor(rgb(0x090b10)); ctx.fill(rect)
++let g = CGGradient(colorsSpace: cs, colors: [rgb(0x1fa3d6, 0.38), rgb(0x1fa3d6, 0.0)] as CFArray, locations: [0, 1])!
++let c = CGPoint(x: N / 2, y: N / 2)
++ctx.drawRadialGradient(g, startCenter: c, startRadius: 0, endCenter: c, endRadius: tile * 0.62, options: [])
++// la X: dos trazos redondeados; glow en capas (sombra de color) y núcleo claro
++let k = tile * 0.235, w = tile * 0.13
++let x = CGMutablePath()
++x.move(to: CGPoint(x: c.x - k, y: c.y - k)); x.addLine(to: CGPoint(x: c.x + k, y: c.y + k))
++x.move(to: CGPoint(x: c.x + k, y: c.y - k)); x.addLine(to: CGPoint(x: c.x - k, y: c.y + k))
++ctx.setLineCap(.round)
++for (blur, al) in [(tile * 0.16, 0.9), (tile * 0.07, 1.0)] {
++  ctx.saveGState(); ctx.setShadow(offset: .zero, blur: blur, color: rgb(0x4cc9ff, al))
++  ctx.addPath(x); ctx.setLineWidth(w); ctx.setStrokeColor(rgb(0x2bb0e8)); ctx.strokePath(); ctx.restoreGState()
++}
++// núcleo: degradado celeste → cian dentro del trazo
++ctx.saveGState(); ctx.addPath(x.copy(strokingWithWidth: w, lineCap: .round, lineJoin: .round, miterLimit: 10)); ctx.clip()
++let g2 = CGGradient(colorsSpace: cs, colors: [rgb(0xccf2ff), rgb(0x5fd0ff), rgb(0x1fa3d6)] as CFArray, locations: [0, 0.5, 1])!
++ctx.drawLinearGradient(g2, start: CGPoint(x: c.x, y: c.y + k + w), end: CGPoint(x: c.x, y: c.y - k - w), options: [])
++ctx.restoreGState()
++ctx.restoreGState()
++let img = ctx.makeImage()!
++let d = CGImageDestinationCreateWithURL(URL(fileURLWithPath: out) as CFURL, UTType.png.identifier as CFString, 1, nil)!
++CGImageDestinationAddImage(d, img, nil); CGImageDestinationFinalize(d)
+diff --git a/assets/app-icon/xtrainer/mac-1024.png b/assets/app-icon/xtrainer/mac-1024.png
+new file mode 100644
+index 00000000..b772ce28
+Binary files /dev/null and b/assets/app-icon/xtrainer/mac-1024.png differ
+diff --git a/assets/app-icon/xtrainer/marca-256.png b/assets/app-icon/xtrainer/marca-256.png
+new file mode 100644
+index 00000000..1fb721f1
+Binary files /dev/null and b/assets/app-icon/xtrainer/marca-256.png differ
+diff --git a/crates/engine/src/cmd/animation.rs b/crates/engine/src/cmd/animation.rs
+index 33518c9e..405cc0ea 100644
+--- a/crates/engine/src/cmd/animation.rs
++++ b/crates/engine/src/cmd/animation.rs
+@@ -191,7 +191,7 @@ fn apply_preset(s: &mut Session, p: &Value) -> Result<Value> {
+         _ => return Err(bad("anim.applyPreset", "missing `path` (or inline `preset`)")),
+     };
+     if doc.get(PRESET_TAG).is_none() {
+-        return Err(bad("anim.applyPreset", "not an EffectCraft animation preset"));
++        return Err(bad("anim.applyPreset", "not an XTrainer Effects animation preset"));
+     }
+     let animators = preset_animators(&doc)?;
+     let (cid, ids) = layers_p(s, p)?;
+diff --git a/crates/engine/src/cmd/app_more.rs b/crates/engine/src/cmd/app_more.rs
+index faec3187..9ddb2969 100644
+--- a/crates/engine/src/cmd/app_more.rs
++++ b/crates/engine/src/cmd/app_more.rs
+@@ -440,7 +440,7 @@ pub fn system_report(s: &Session) -> Value {
+         issues.push("Export is not available in this build.".to_string());
+     }
+     json!({
+-        "app": format!("EffectCraft {}", env!("CARGO_PKG_VERSION")),
++        "app": format!("XTrainer Effects {}", env!("CARGO_PKG_VERSION")),
+         "os": crate::sysinfo::os_version(),
+         "arch": std::env::consts::ARCH,
+         "cpu": crate::sysinfo::cpu_name(),
+diff --git a/crates/engine/src/cmd/blender.rs b/crates/engine/src/cmd/blender.rs
+index e6c67810..b63ce1ac 100644
+--- a/crates/engine/src/cmd/blender.rs
++++ b/crates/engine/src/cmd/blender.rs
+@@ -211,7 +211,7 @@ fn scene_warnings(camera: Option<&Layer>, solve: &CameraSolve, footage: &Footage
+         warnings
+             .push("No linked tracker camera: focus uses the default scene depth, DOF is off; optical focus cannot be recovered from feature tracks.".into());
+     } else {
+-        warnings.push("Focus/iris settings are sampled from the linked camera; pose and lens come from the tracker solve. Blender's physical DOF is an approximation of EffectCraft's blur model.".into());
++        warnings.push("Focus/iris settings are sampled from the linked camera; pose and lens come from the tracker solve. Blender's physical DOF is an approximation of XTrainer Effects's blur model.".into());
+     }
+     if solve.distortion.is_some_and(|d| !d.is_none()) {
+         warnings.push("Radial distortion is preserved as metadata (Brown k1/k2, half-diagonal normalization), not applied to Blender's pinhole camera. Use an undistorted plate for exact alignment.".into());
+diff --git a/crates/engine/src/cmd/enabled.rs b/crates/engine/src/cmd/enabled.rs
+index fb28b60c..dc18ff95 100644
+--- a/crates/engine/src/cmd/enabled.rs
++++ b/crates/engine/src/cmd/enabled.rs
+@@ -28,11 +28,11 @@ pub(crate) fn has_project_selection(s: &Session) -> std::result::Result<(), Stri
+ /// none are left, kept for future stubs).
+ #[allow(dead_code)]
+ pub(crate) fn not_yet(_: &Session) -> std::result::Result<(), String> {
+-    Err("not available yet in EffectCraft".into())
++    Err("not available yet in XTrainer Effects".into())
+ }
+ 
+ /// `run` of a not-yet-available command.
+ #[allow(dead_code)]
+ pub(crate) fn not_yet_run(_: &mut Session, _: &Value) -> Result<Value> {
+-    Err(EngineError::Other("not available yet in EffectCraft".into()))
++    Err(EngineError::Other("not available yet in XTrainer Effects".into()))
+ }
+diff --git a/crates/engine/src/cmd/essential.rs b/crates/engine/src/cmd/essential.rs
+index 2bf0ebf6..fc5275ef 100644
+--- a/crates/engine/src/cmd/essential.rs
++++ b/crates/engine/src/cmd/essential.rs
+@@ -878,13 +878,13 @@ fn export_template(s: &mut Session, p: &Value) -> Result<Value> {
+ pub fn read_template(bytes: &[u8]) -> std::result::Result<(Value, Project, Vec<(String, Vec<u8>)>), String> {
+     let entries = effectcraft_lottie::zip::read_stored(bytes);
+     let get = |n: &str| entries.iter().find(|(k, _)| k == n).map(|(_, v)| v.clone());
+-    let manifest: Value =
+-        serde_json::from_slice(&get("manifest.json").ok_or("not an EffectCraft template (no manifest.json)")?).map_err(|e| format!("manifest.json: {e}"))?;
++    let manifest: Value = serde_json::from_slice(&get("manifest.json").ok_or("not an XTrainer Effects template (no manifest.json)")?)
++        .map_err(|e| format!("manifest.json: {e}"))?;
+     if manifest.get("format").and_then(Value::as_str) != Some(TEMPLATE_FORMAT) {
+-        return Err("not an EffectCraft template".into());
++        return Err("not an XTrainer Effects template".into());
+     }
+     if manifest.get("version").and_then(Value::as_u64).unwrap_or(0) > TEMPLATE_VERSION as u64 {
+-        return Err("the template was made by a newer EffectCraft".into());
++        return Err("the template was made by a newer XTrainer Effects".into());
+     }
+     let text = String::from_utf8(get("project.ecproj").ok_or("template has no project.ecproj")?).map_err(|e| e.to_string())?;
+     let mut project = Project::from_json(&text).map_err(|e| e.to_string())?;
+diff --git a/crates/engine/src/cmd/file.rs b/crates/engine/src/cmd/file.rs
+index fb69bd72..d9d01a6d 100644
+--- a/crates/engine/src/cmd/file.rs
++++ b/crates/engine/src/cmd/file.rs
+@@ -64,7 +64,7 @@ pub(crate) fn open(s: &mut Session, p: &Value) -> Result<Value> {
+     // XML copies (File ▸ Save a Copy As XML…) open like the JSON project.
+     let text = if crate::xml_project::is_xml(&text) { crate::xml_project::from_xml(&text).map_err(EngineError::Other)? } else { text };
+     let (mut proj, repaired) =
+-        Project::from_json_repaired(&text).map_err(|e| EngineError::Other(format!("{path} is not a project EffectCraft can open: {e}")))?;
++        Project::from_json_repaired(&text).map_err(|e| EngineError::Other(format!("{path} is not a project XTrainer Effects can open: {e}")))?;
+     // Footage saved with a relative path (imported by the CLI or an agent as `clip.mp4`, or
+     // written by hand) is found next to the project file, as After Effects looks for footage
+     // relative to the project (#652).
+@@ -80,7 +80,7 @@ pub(crate) fn open(s: &mut Session, p: &Value) -> Result<Value> {
+         let more = repaired.len().saturating_sub(3);
+         let shown = repaired.iter().take(3).cloned().collect::<Vec<_>>().join("; ");
+         let more = if more > 0 { format!(" and {more} more") } else { String::new() };
+-        s.toast(format!("This project had values outside EffectCraft's limits, corrected when it opened: {shown}{more}."));
++        s.toast(format!("This project had values outside XTrainer Effects's limits, corrected when it opened: {shown}{more}."));
+     }
+     if let Some((_, first, why)) = refused.first() {
+         let n = refused.len();
+@@ -90,7 +90,7 @@ pub(crate) fn open(s: &mut Session, p: &Value) -> Result<Value> {
+     let saved_by = effectcraft_project::saved_by(&text);
+     if let Some(v) = saved_by.as_deref().filter(|v| effectcraft_project::is_newer_version(v, effectcraft_project::APP_VERSION)) {
+         s.toast(format!(
+-            "This project was saved by EffectCraft {v}, newer than this version ({}). Settings this version doesn't know are lost if you save it.",
++            "This project was saved by XTrainer Effects {v}, newer than this version ({}). Settings this version doesn't know are lost if you save it.",
+             effectcraft_project::APP_VERSION
+         ));
+     }
+diff --git a/crates/engine/src/cmd/frontend.rs b/crates/engine/src/cmd/frontend.rs
+index 765476a9..1867922f 100644
+--- a/crates/engine/src/cmd/frontend.rs
++++ b/crates/engine/src/cmd/frontend.rs
+@@ -17,7 +17,7 @@ macro_rules! fe {
+ pub fn specs() -> Vec<CommandSpec> {
+     vec![
+         // Application.
+-        fe!("app.about", "About EffectCraft...", [], None, "{}", always),
++        fe!("app.about", "About XTrainer Effects...", [], None, "{}", always),
+         fe!("layer.style.options", "Layer Style Options...", ["Layer", "Layer Styles"], None, "{layer?, style?: blendingOptions|dropShadow|…}", has_layers),
+         fe!(
+             "app.settings",
+@@ -28,11 +28,11 @@ pub fn specs() -> Vec<CommandSpec> {
+             always
+         ),
+         fe!("app.gpuInfo", "GPU Information...", [], None, "{}", always),
+-        fe!("app.hide", "Hide EffectCraft", [], None, "{}", always),
++        fe!("app.hide", "Hide XTrainer Effects", [], None, "{}", always),
+         // macOS: the native menu's Hide Others / Show All (the desktop app hides the other apps).
+         fe!("app.hideOthers", "Hide Others", [], None, "{}", always),
+         fe!("app.showAll", "Show All", [], None, "{}", always),
+-        fe!("app.quit", "Quit EffectCraft", [], Some("Cmd+Q"), "{}", always),
++        fe!("app.quit", "Quit XTrainer Effects", [], Some("Cmd+Q"), "{}", always),
+         fe!("app.commandPalette", "Quick Apply...", ["Edit"], Some("Cmd+Shift+Space"), "{query?}", always),
+         fe!("app.keyboardShortcuts", "Keyboard Shortcuts", ["Edit"], Some("Cmd+Alt+'"), "{}", always),
+         fe!("app.templates", "Templates", [], None, "{kind: renderSettings|outputModule}", always),
+diff --git a/crates/engine/src/cmd/help.rs b/crates/engine/src/cmd/help.rs
+index 996817ce..7fa0b98a 100644
+--- a/crates/engine/src/cmd/help.rs
++++ b/crates/engine/src/cmd/help.rs
+@@ -31,11 +31,11 @@ fn docs(s: &mut Session, p: &Value) -> Result<Value> {
+ 
+ pub fn specs() -> Vec<CommandSpec> {
+     vec![
+-        cmd!("help.docs", "EffectCraft Help...", [], Some("F1"), "{page?: help|scripting|expressions|effects|agents}", always, docs),
++        cmd!("help.docs", "XTrainer Effects Help...", [], Some("F1"), "{page?: help|scripting|expressions|effects|agents}", always, docs),
+         cmd!("help.discord", "Join the ArtCraft Discord...", ["Help"], None, "{}", always, |s, _| open(s, links::DISCORD.into())),
+         cmd!("help.website", "ArtCraft Website", ["Help"], None, "{}", always, |s, _| open(s, links::WEBSITE.into())),
+-        cmd!("help.appPage", "EffectCraft Home Page", ["Help"], None, "{}", always, |s, _| open(s, links::APP_PAGE.into())),
+-        cmd!("help.github", "EffectCraft on GitHub", ["Help"], None, "{}", always, |s, _| open(s, links::GITHUB.into())),
++        cmd!("help.appPage", "XTrainer Effects Home Page", ["Help"], None, "{}", always, |s, _| open(s, links::APP_PAGE.into())),
++        cmd!("help.github", "XTrainer Effects on GitHub", ["Help"], None, "{}", always, |s, _| open(s, links::GITHUB.into())),
+         cmd!("help.onlineTutorials", "Online Tutorials...", ["Help"], None, "{}", always, |s, _| open(s, links::APP_PAGE.into())),
+         cmd!("help.inAppTutorials", "In-App Tutorials...", ["Help"], None, "{} → the Home screen's Learn tab", always, |s, p| super::frontend(
+             s,
+diff --git a/crates/engine/src/cmd/import_project.rs b/crates/engine/src/cmd/import_project.rs
+index 00a521a4..7d2319d2 100644
+--- a/crates/engine/src/cmd/import_project.rs
++++ b/crates/engine/src/cmd/import_project.rs
+@@ -23,7 +23,7 @@ fn read_project(s: &Session, path: &str) -> Result<(Project, Option<String>)> {
+     let bytes = s.services.read_file(path).map_err(|e| EngineError::Other(format!("cannot read {path}: {e}")))?;
+     let text = String::from_utf8(bytes).map_err(|_| bad(C, format!("{path} is not a text project file")))?;
+     let text = if crate::xml_project::is_xml(&text) { crate::xml_project::from_xml(&text).map_err(EngineError::Other)? } else { text };
+-    let project = Project::from_json(&text).map_err(|e| bad(C, format!("{path} is not a project EffectCraft can open: {e}")))?;
++    let project = Project::from_json(&text).map_err(|e| bad(C, format!("{path} is not a project XTrainer Effects can open: {e}")))?;
+     Ok((project, effectcraft_project::saved_by(&text)))
+ }
+ 
+@@ -109,7 +109,7 @@ fn import_project(s: &mut Session, p: &Value) -> Result<Value> {
+         warnings.push(format!("channel selection can't be animated: kept the first value of {}", lost.join(", ")));
+     }
+     if let Some(v) = saved_by.as_deref().filter(|v| effectcraft_project::is_newer_version(v, effectcraft_project::APP_VERSION)) {
+-        warnings.push(format!("saved by EffectCraft {v}, newer than this version ({})", effectcraft_project::APP_VERSION));
++        warnings.push(format!("saved by XTrainer Effects {v}, newer than this version ({})", effectcraft_project::APP_VERSION));
+     }
+     if !missing.is_empty() {
+         warnings.push(format!("{} footage file{} missing", missing.len(), if missing.len() == 1 { " is" } else { "s are" }));
+@@ -129,7 +129,7 @@ fn import_project(s: &mut Session, p: &Value) -> Result<Value> {
+ pub fn specs() -> Vec<CommandSpec> {
+     vec![cmd!(
+         "file.importProject",
+-        "EffectCraft Project...",
++        "XTrainer Effects Project...",
+         ["File", "Import"],
+         None,
+         "{path (.ecproj or .ecprojx)} — merges the project into a folder named after the file; returns {folder, items, comps, rootComps, primaryComp (the only root comp, else null), missingMedia, warnings}",
+diff --git a/crates/engine/src/cmd/mask_interp.rs b/crates/engine/src/cmd/mask_interp.rs
+index 176c9e00..c71a7f09 100644
+--- a/crates/engine/src/cmd/mask_interp.rs
++++ b/crates/engine/src/cmd/mask_interp.rs
+@@ -292,7 +292,7 @@ fn extract_face(s: &mut Session, p: &Value) -> Result<Value> {
+     s.state.keyframe_text = None;
+     s.state.clip_is_keys = true;
+     // The same data as text (tab-separated, one row per frame) for other applications.
+-    let mut text = String::from("EffectCraft Face Measurements\n\nFrame\tTime");
++    let mut text = String::from("XTrainer Effects Face Measurements\n\nFrame\tTime");
+     for (_, name) in MEASUREMENTS {
+         text.push('\t');
+         text.push_str(name);
+diff --git a/crates/engine/src/cmd/scripts.rs b/crates/engine/src/cmd/scripts.rs
+index 510efd12..8dd8a88b 100644
+--- a/crates/engine/src/cmd/scripts.rs
++++ b/crates/engine/src/cmd/scripts.rs
+@@ -511,7 +511,7 @@ pub fn specs() -> Vec<CommandSpec> {
+             "Restore ScriptUI Panels",
+             [],
+             None,
+-            "{} → reopens the ScriptUI panels open when EffectCraft last quit (frontends call it at launch) → {opened: [name], failed: [{name, error}]}",
++            "{} → reopens the ScriptUI panels open when XTrainer Effects last quit (frontends call it at launch) → {opened: [name], failed: [{name, error}]}",
+             always,
+             restore_panels
+         ),
+diff --git a/crates/engine/src/cmd/vpe.rs b/crates/engine/src/cmd/vpe.rs
+index c4a348be..cbb2eb1e 100644
+--- a/crates/engine/src/cmd/vpe.rs
++++ b/crates/engine/src/cmd/vpe.rs
+@@ -10,7 +10,7 @@ use crate::{Result, Session, cmd};
+ 
+ /// Why the entry is disabled (shown as its tooltip).
+ pub const WHY: &str =
+-    "Vanishing Point Exchange (.vpe) files can't be imported: the format has no public specification, and EffectCraft only implements documented formats";
++    "Vanishing Point Exchange (.vpe) files can't be imported: the format has no public specification, and XTrainer Effects only implements documented formats";
+ 
+ fn import(_: &mut Session, _: &Value) -> Result<Value> {
+     Err(bad("file.importVanishingPoint", WHY))
+diff --git a/crates/engine/src/home/demo.rs b/crates/engine/src/home/demo.rs
+index ec1c353b..527334bd 100644
+--- a/crates/engine/src/home/demo.rs
++++ b/crates/engine/src/home/demo.rs
+@@ -11,7 +11,7 @@ use effectcraft_project::build::{self, Ids};
+ use effectcraft_project::{Comp, ItemId, ItemKind, Layer, LayerSource, Project, PropGroup, Solid};
+ use effectcraft_time::{FrameRate, Tick};
+ 
+-pub const MAIN_COMP: &str = "EffectCraft Intro";
++pub const MAIN_COMP: &str = "XTrainer Effects Intro";
+ pub const SHOWCASE_3D: &str = "3D Showcase";
+ 
+ /// Seconds → the nearest frame of the demo's 29.97 fps comps (AE keeps times frame-aligned).
+@@ -116,8 +116,8 @@ fn lower_third(p: &mut Project) -> Comp {
+     let mut title = text_layer(
+         p,
+         &c,
+-        "Built with EffectCraft",
+-        TextDoc { text: "Built with EffectCraft".into(), size: 40.0, style: "SemiBold".into(), justify: Justify::Center, ..Default::default() },
++        "Built with XTrainer Effects",
++        TextDoc { text: "Built with XTrainer Effects".into(), size: 40.0, style: "SemiBold".into(), justify: Justify::Center, ..Default::default() },
+         [440.0, 914.0],
+     );
+     anim(&mut title, "transform/opacity", keys(&[(0.4, Value::Scalar(0.0)), (0.9, Value::Scalar(100.0))]));
+diff --git a/crates/engine/src/home/links.rs b/crates/engine/src/home/links.rs
+index 0a0ad482..20947a0d 100644
+--- a/crates/engine/src/home/links.rs
++++ b/crates/engine/src/home/links.rs
+@@ -1,7 +1,7 @@
+ //! Community and project links (shown in Help ▸, the About dialog, the start screen and the
+ //! header's Discord button).
+ 
+-pub const APP_NAME: &str = "EffectCraft";
++pub const APP_NAME: &str = "XTrainer Effects";
+ pub const APP_SLUG: &str = "effectcraft";
+ pub const DISCORD: &str = "https://discord.gg/artcraft";
+ pub const WEBSITE: &str = "https://getartcraft.com";
+diff --git a/crates/engine/src/interchange/xml_project.rs b/crates/engine/src/interchange/xml_project.rs
+index 34ed07ca..9d16019f 100644
+--- a/crates/engine/src/interchange/xml_project.rs
++++ b/crates/engine/src/interchange/xml_project.rs
+@@ -249,7 +249,7 @@ pub fn from_xml(text: &str) -> Result<String, String> {
+     let mut p = P { s: text.trim_start_matches('\u{feff}'), i: 0 };
+     let (root, _, _) = p.open()?;
+     if root != ROOT {
+-        return Err(format!("not an EffectCraft XML project (root <{root}>)"));
++        return Err(format!("not an XTrainer Effects XML project (root <{root}>)"));
+     }
+     let v = p.value(0)?;
+     p.close(ROOT)?;
+diff --git a/crates/engine/src/menus.rs b/crates/engine/src/menus.rs
+index 1301940e..ea618439 100644
+--- a/crates/engine/src/menus.rs
++++ b/crates/engine/src/menus.rs
+@@ -532,8 +532,8 @@ fn effect_categories() -> Vec<MenuNode> {
+ 
+ /// The After Effects menu layout. Labels use "..." like AE's macOS menus.
+ pub const TREE: &str = r#"
+-[mac] EffectCraft
+-  About EffectCraft... | app.about
++[mac] XTrainer Effects
++  About XTrainer Effects... | app.about
+   ---
+   Settings...
+     General... | app.settings {"page":"general"} | Cmd+Alt+;
+@@ -554,11 +554,11 @@ pub const TREE: &str = r#"
+     3D... | app.settings {"page":"3d"}
+     Scripting & Expressions... | app.settings {"page":"scripting"}
+   ---
+-  Hide EffectCraft | app.hide
++  Hide XTrainer Effects | app.hide
+   Hide Others | app.hideOthers
+   Show All | app.showAll
+   ---
+-  Quit EffectCraft | app.quit
++  Quit XTrainer Effects | app.quit
+ File
+   New
+     New Project | file.newProject
+@@ -586,7 +586,7 @@ File
+     Multiple Files... | file.importMultiple
+     Adobe After Effects Project... | file.importAep
+     Adobe Premiere Pro Project... | file.importTimeline
+-    EffectCraft Project... | file.importProject
++    XTrainer Effects Project... | file.importProject
+     Vanishing Point (.vpe)... | file.importVanishingPoint
+     Placeholder... | file.importPlaceholder
+     Solid... | file.importSolid
+@@ -1301,7 +1301,7 @@ Window
+   VR Comp Editor | window.panel {"panel":"vrCompEditor"}
+   @dynamic:scriptPanels
+ Help
+-  EffectCraft Help... | help.docs {"page":"help"} | F1
++  XTrainer Effects Help... | help.docs {"page":"help"} | F1
+   Scripting Help... | help.docs {"page":"scripting"}
+   Expression Reference... | help.docs {"page":"expressions"}
+   Effect Reference... | help.docs {"page":"effects"}
+@@ -1319,11 +1319,11 @@ Help
+   Provide Feedback... | help.reportIssue
+   ---
+   ArtCraft Website | help.website
+-  EffectCraft Home Page | help.appPage
+-  EffectCraft on GitHub | help.github
++  XTrainer Effects Home Page | help.appPage
++  XTrainer Effects on GitHub | help.github
+   Open Demo Project | file.openDemoProject
+   [!mac] ---
+-  [!mac] About EffectCraft... | app.about
++  [!mac] About XTrainer Effects... | app.about
+ "#;
+ 
+ #[cfg(test)]
+diff --git a/crates/engine/src/menus/tests.rs b/crates/engine/src/menus/tests.rs
+index 74061097..ffe3bf14 100644
+--- a/crates/engine/src/menus/tests.rs
++++ b/crates/engine/src/menus/tests.rs
+@@ -46,7 +46,7 @@ fn builtin_menu_labels_do_not_reintroduce_vendor_feature_names() {
+ fn top_level_order_matches_after_effects() {
+     let mac: Vec<String> =
+         parse(TREE, true).unwrap().iter().filter_map(|n| if let MenuNode::Submenu { label, .. } = n { Some(label.clone()) } else { None }).collect();
+-    assert_eq!(mac, ["EffectCraft", "File", "Edit", "Composition", "Layer", "Effect", "Animation", "View", "Window", "Help"]);
++    assert_eq!(mac, ["XTrainer Effects", "File", "Edit", "Composition", "Layer", "Effect", "Animation", "View", "Window", "Help"]);
+     let other: Vec<String> =
+         parse(TREE, false).unwrap().iter().filter_map(|n| if let MenuNode::Submenu { label, .. } = n { Some(label.clone()) } else { None }).collect();
+     assert_eq!(other, ["File", "Edit", "Composition", "Layer", "Effect", "Animation", "View", "Window", "Help"]);
+diff --git a/crates/engine/src/replay.rs b/crates/engine/src/replay.rs
+index 5cca3691..647c546e 100644
+--- a/crates/engine/src/replay.rs
++++ b/crates/engine/src/replay.rs
+@@ -194,7 +194,7 @@ pub fn export(s: &Session, crash: Option<Value>) -> String {
+     let mut head = Map::new();
+     head.insert("start".into(), json!("new"));
+     head.insert("version".into(), json!(VERSION));
+-    head.insert("app".into(), json!(format!("EffectCraft {}", env!("CARGO_PKG_VERSION"))));
++    head.insert("app".into(), json!(format!("XTrainer Effects {}", env!("CARGO_PKG_VERSION"))));
+     head.insert("os".into(), json!(std::env::consts::OS));
+     head.insert("exported".into(), json!(unix_secs()));
+     if let Some(c) = crash {
+diff --git a/crates/engine/src/settings/prefs/dialog.rs b/crates/engine/src/settings/prefs/dialog.rs
+index 3c82ea95..c9ed1615 100644
+--- a/crates/engine/src/settings/prefs/dialog.rs
++++ b/crates/engine/src/settings/prefs/dialog.rs
+@@ -103,7 +103,7 @@ pub fn pages() -> Vec<Page> {
+                 s("general.expressionPickWhipCompact", "Expression Pick Whip Writes Compact English", B, true),
+                 s("general.createSplitLayersAbove", "Create Split Layers Above Original Layer", B, true),
+                 s("general.useSystemColorPicker", "Use System Color Picker", B, false),
+-                Note("EffectCraft always uses its own colour picker (the same on every platform and the web)."),
++                Note("XTrainer Effects always uses its own colour picker (the same on every platform and the web)."),
+             ],
+         },
+         Page {
+@@ -115,7 +115,7 @@ pub fn pages() -> Vec<Page> {
+                 s("startup.offerCrashRecovery", "Offer to Open the Latest Auto-Save After a Crash", B, true),
+                 s("startup.windowGraphics", "Window Graphics", Kind::Choice(WINDOW_GRAPHICS), true),
+                 Note(
+-                    "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
++                    "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
+                 ),
+                 Section("Repair"),
+                 Button { label: "Reset Settings", command: "prefs.reset", params: "{}" },
+@@ -444,7 +444,7 @@ pub fn pages_json() -> Value {
+                     Item::Labels => json!({"labels": "labels.N.name / labels.N.color (N = 0..15)"}),
+                     Item::AudioDevices { key } => json!({"type": "device", "key": key, "label": "Default Output"}),
+                     Item::Note(t) => json!({"note": t}),
+-                    Item::MemoryUse => json!({"memoryUse": "help.systemInfo → caches.budget / caches.inUse (what EffectCraft's caches may use, and use now)"}),
++                    Item::MemoryUse => json!({"memoryUse": "help.systemInfo → caches.budget / caches.inUse (what XTrainer Effects's caches may use, and use now)"}),
+                     Item::BrowserStorage => json!({"browserStorage": "storage.info / storage.persist / storage.clear (web app)"}),
+                     Item::PluginLibrary => json!({"pluginLibrary": "library.list / library.refresh / library.install / library.update / library.uninstall"}),
+                     Item::Models(task) => {
+diff --git a/crates/engine/src/system/library.rs b/crates/engine/src/system/library.rs
+index 204594f9..bd1dfdad 100644
+--- a/crates/engine/src/system/library.rs
++++ b/crates/engine/src/system/library.rs
+@@ -337,7 +337,7 @@ pub fn parse_catalog(bytes: &[u8]) -> std::result::Result<(Catalog, Vec<String>)
+     }
+     let raw: Catalog = serde_json::from_slice(bytes).map_err(|e| format!("the catalog isn't valid: {e}"))?;
+     if raw.schema != CATALOG_SCHEMA {
+-        return Err(format!("the catalog uses format {} and this EffectCraft reads format {CATALOG_SCHEMA}: update EffectCraft", raw.schema));
++        return Err(format!("the catalog uses format {} and this XTrainer Effects reads format {CATALOG_SCHEMA}: update XTrainer Effects", raw.schema));
+     }
+     let mut warnings = vec![];
+     let mut seen = BTreeSet::new();
+@@ -645,7 +645,7 @@ fn install_job(
+         }
+     });
+     Ok(if restart {
+-        format!("{} {} installed: restart EffectCraft to use it", pkg.name, rel.version)
++        format!("{} {} installed: restart XTrainer Effects to use it", pkg.name, rel.version)
+     } else {
+         format!("{} {} installed", pkg.name, rel.version)
+     })
+@@ -873,15 +873,15 @@ fn pick(s: &Session, c: &str, p: &Value) -> Result<(String, Package, Release)> {
+     let pkg = cat.packages.iter().find(|x| x.id == id).cloned().ok_or_else(|| bad(c, format!("the catalog has no package `{id}`")))?;
+     let rel = match str_p(p, "version") {
+         Some(v) => pkg.versions.iter().find(|r| r.version == v).cloned().ok_or_else(|| bad(c, format!("{} has no version {v}", pkg.name)))?,
+-        None => {
+-            latest_compatible(&pkg).cloned().ok_or_else(|| bad(c, format!("{} has no release for this EffectCraft (plug-in API or app version)", pkg.name)))?
+-        }
++        None => latest_compatible(&pkg)
++            .cloned()
++            .ok_or_else(|| bad(c, format!("{} has no release for this XTrainer Effects (plug-in API or app version)", pkg.name)))?,
+     };
+     if !runs_here(&rel) {
+         return Err(bad(
+             c,
+             format!(
+-                "{} {} needs WebAssembly ABI {} and EffectCraft {} or later; this is EffectCraft {} with WebAssembly ABI {} to {}",
++                "{} {} needs WebAssembly ABI {} and XTrainer Effects {} or later; this is XTrainer Effects {} with WebAssembly ABI {} to {}",
+                 pkg.name,
+                 rel.version,
+                 rel.api,
+@@ -1074,7 +1074,7 @@ fn uninstall(s: &mut Session, p: &Value) -> Result<Value> {
+             st.restart.insert(id.to_string());
+         }
+     });
+-    s.toast(if restart { format!("Removed {id}: its effects stay until you restart EffectCraft") } else { format!("Removed {id}") });
++    s.toast(if restart { format!("Removed {id}: its effects stay until you restart XTrainer Effects") } else { format!("Removed {id}") });
+     Ok(json!({"removed": true, "restartNeeded": restart}))
+ }
+ 
+@@ -1343,7 +1343,7 @@ mod tests {
+         assert_eq!(c.packages[0].versions.len(), 1);
+         assert_eq!(c.packages[0].versions[0].sha256, good, "checksums are kept in lower case");
+         assert_eq!(warnings.len(), 5, "{warnings:?}");
+-        assert!(parse_catalog(br#"{"schema": 2, "packages": []}"#).unwrap_err().contains("update EffectCraft"));
++        assert!(parse_catalog(br#"{"schema": 2, "packages": []}"#).unwrap_err().contains("update XTrainer Effects"));
+         assert!(parse_catalog(b"not json").is_err());
+         assert!(parse_catalog(&vec![b' '; (MAX_CATALOG + 1) as usize]).unwrap_err().contains("larger"));
+     }
+diff --git a/crates/engine/src/system/logging.rs b/crates/engine/src/system/logging.rs
+index da9d0f4f..81b3057d 100644
+--- a/crates/engine/src/system/logging.rs
++++ b/crates/engine/src/system/logging.rs
+@@ -202,7 +202,7 @@ pub fn log_dir(config_dir: Option<&Path>) -> PathBuf {
+ 
+ /// Help ▸ Enable Logging's file inside `config_dir` (the settings folder), or the temporary folder.
+ pub fn log_path(config_dir: Option<&Path>) -> PathBuf {
+-    log_dir(config_dir).join("EffectCraft Log.txt")
++    log_dir(config_dir).join("XTrainer Effects Log.txt")
+ }
+ 
+ fn numbered(dir: &Path, n: usize) -> PathBuf {
+diff --git a/crates/engine/src/tests/aep_import.rs b/crates/engine/src/tests/aep_import.rs
+index c62987dd..018002bd 100644
+--- a/crates/engine/src/tests/aep_import.rs
++++ b/crates/engine/src/tests/aep_import.rs
+@@ -178,7 +178,7 @@ fn the_import_menu_groups_the_project_imports() {
+             "Multiple Files...",
+             "Adobe After Effects Project...",
+             "Adobe Premiere Pro Project...",
+-            "EffectCraft Project...",
++            "XTrainer Effects Project...",
+             "Vanishing Point (.vpe)...",
+             "Placeholder...",
+             "Solid...",
+diff --git a/crates/engine/src/tests/import_photocraft.rs b/crates/engine/src/tests/import_photocraft.rs
+index b135774c..477afdd6 100644
+--- a/crates/engine/src/tests/import_photocraft.rs
++++ b/crates/engine/src/tests/import_photocraft.rs
+@@ -114,7 +114,7 @@ fn photocraft_composition_keeps_layer_names_visibility_opacity_and_blend() {
+     assert_eq!(image.data[0], [0.0, 0.0, 1.0, 1.0]);
+     let saved = s.project.to_json();
+     let limits = craft_doc::Limits::default();
+-    assert_eq!(craft_doc::info(saved.as_bytes(), &limits).unwrap().kind, craft_doc::Kind::EffectCraft);
++    assert_eq!(craft_doc::info(saved.as_bytes(), &limits).unwrap().kind, craft_doc::Kind::XTrainer Effects);
+     let written = craft_doc::outline(saved.as_bytes(), &limits).unwrap();
+     assert!(written.pages.iter().any(|p| p.layers.iter().any(|l| l.name == "Hidden")));
+     assert!(craft_doc::renditions(saved.as_bytes(), &limits).unwrap().is_empty());
+diff --git a/crates/engine/src/tests/keyframe_text.rs b/crates/engine/src/tests/keyframe_text.rs
+index a299899e..83b72756 100644
+--- a/crates/engine/src/tests/keyframe_text.rs
++++ b/crates/engine/src/tests/keyframe_text.rs
+@@ -412,7 +412,7 @@ fn keys_from_two_layers_have_no_text() {
+     s.state.selected_keys = [a, b].map(|l| KeyRef { layer: l, prop: uid(&s, l, "transform/opacity"), time: Tick::ZERO }).to_vec();
+     s.execute("keys.copy", json!({})).unwrap();
+     assert_eq!(s.state.keyframe_text, None, "After Effects copies one layer's keys as text");
+-    assert_eq!(s.state.key_clipboard.len(), 2, "EffectCraft's own clipboard has both");
++    assert_eq!(s.state.key_clipboard.len(), 2, "XTrainer Effects's own clipboard has both");
+     // A copied layer leaves no text behind.
+     s.state.selected_keys = vec![KeyRef { layer: a, prop: uid(&s, a, "transform/opacity"), time: Tick::ZERO }];
+     s.execute("keys.copy", json!({})).unwrap();
+diff --git a/crates/engine/src/tests/limits.rs b/crates/engine/src/tests/limits.rs
+index 9c156c4f..052032de 100644
+--- a/crates/engine/src/tests/limits.rs
++++ b/crates/engine/src/tests/limits.rs
+@@ -53,7 +53,7 @@ fn a_hostile_project_opens_within_the_limits_and_says_what_changed() {
+         let r = s.execute("file.open", json!({"path": path})).unwrap();
+         let repaired = r["repaired"].as_array().unwrap();
+         assert!(repaired.iter().any(|n| n.as_str().unwrap().contains("4000000000 × 0 px → 30000 × 1 px")), "{path}: {repaired:?}");
+-        let toast = s.drain_events().into_iter().any(|e| matches!(e, Event::Toast { message, .. } if message.contains("outside EffectCraft's limits")));
++        let toast = s.drain_events().into_iter().any(|e| matches!(e, Event::Toast { message, .. } if message.contains("outside XTrainer Effects's limits")));
+         assert!(toast, "{path}");
+         let (cid, c) = s.project.comps().next().map(|(id, c)| (*id, c.clone())).unwrap();
+         assert_eq!((c.width, c.height), (limits::MAX_SIZE, 1));
+diff --git a/crates/engine/src/tests/menu_cmds.rs b/crates/engine/src/tests/menu_cmds.rs
+index ed281b2a..c3db0a5f 100644
+--- a/crates/engine/src/tests/menu_cmds.rs
++++ b/crates/engine/src/tests/menu_cmds.rs
+@@ -1353,7 +1353,7 @@ fn project_files_keep_their_format_warn_about_newer_versions_and_never_save_unre
+     let junk = tmp("Junk.ecproj");
+     std::fs::write(&junk, "{ not json").unwrap();
+     let e = s.execute("file.open", json!({"path": junk})).unwrap_err().to_string();
+-    assert!(e.contains("is not a project EffectCraft can open"), "{e}");
++    assert!(e.contains("is not a project XTrainer Effects can open"), "{e}");
+ }
+ 
+ #[test]
+diff --git a/crates/text/src/lib.rs b/crates/text/src/lib.rs
+index 8cc8e326..5def0c4b 100644
+--- a/crates/text/src/lib.rs
++++ b/crates/text/src/lib.rs
+@@ -197,7 +197,10 @@ pub fn paragraph_style(p: &ParaStyle, width: Option<f32>) -> ParagraphStyle {
+         // starting with Arabic or Hebrew still runs left to right, as in After Effects).
+         rtl: Some(p.direction == Direction::Rtl),
+         indent_start: p.indent_left as f32,
+-        indent_end: p.indent_right as f32,
++        // Point text (no wrap width) has no box edge to keep clear of: After Effects lays a
++        // centred point line out at its alignment point whatever the end indent (XTrainer, a
++        // saved template with a 492 px end indent, rendered by After Effects 27.0).
++        indent_end: if width.is_some() { p.indent_right as f32 } else { 0.0 },
+         indent_first: p.indent_first as f32,
+         space_before: p.space_before as f32,
+         space_after: p.space_after as f32,
+@@ -544,6 +547,18 @@ pub fn char_glyph(doc: &TextDoc, ch: char) -> (BezPath, f64) {
+ mod tests {
+     use super::*;
+ 
++    /// A centred point line stays on its alignment point whatever the end indent (After Effects
++    /// 27.0 render of a saved template with a 492 px end indent).
++    #[test]
++    fn point_text_ignores_the_end_indent() {
++        let mut doc = TextDoc::plain("Texto Elegante");
++        doc.justify = Justify::Center;
++        let plain = layout_doc(&doc);
++        doc.indent_right = 492.0;
++        let indented = layout_doc(&doc);
++        assert_eq!(indented.bounds, plain.bounds);
++    }
++
+     /// #1063 (item 8): After Effects scripts use CR for Source Text line breaks.
+     #[test]
+     fn carriage_returns_create_lines_without_rewriting_source_text() {
+diff --git a/crates/ui-egui/src/channel.rs b/crates/ui-egui/src/channel.rs
+index 90ce504c..a2185e8c 100644
+--- a/crates/ui-egui/src/channel.rs
++++ b/crates/ui-egui/src/channel.rs
+@@ -48,8 +48,8 @@ pub fn app_id() -> &'static str {
+ /// The product name this launch shows: the window title, About and the version line.
+ pub const fn name_for(identity: LaunchIdentity) -> &'static str {
+     match identity {
+-        LaunchIdentity::Stable => "EffectCraft",
+-        LaunchIdentity::NightlyV1 => "EffectCraft Nightly",
++        LaunchIdentity::Stable => "XTrainer Effects",
++        LaunchIdentity::NightlyV1 => "XTrainer Effects Nightly",
+     }
+ }
+ 
+@@ -127,8 +127,8 @@ mod tests {
+         assert_ne!(super::id_for(super::LaunchIdentity::NightlyV1), super::APP_ID);
+         assert!(super::stable_services_for(super::LaunchIdentity::Stable));
+         assert!(!super::stable_services_for(super::LaunchIdentity::NightlyV1));
+-        assert_eq!(super::name_for(super::LaunchIdentity::Stable), "EffectCraft");
+-        assert_eq!(super::name_for(super::LaunchIdentity::NightlyV1), "EffectCraft Nightly");
++        assert_eq!(super::name_for(super::LaunchIdentity::Stable), "XTrainer Effects");
++        assert_eq!(super::name_for(super::LaunchIdentity::NightlyV1), "XTrainer Effects Nightly");
+     }
+ 
+     #[test]
+diff --git a/crates/ui-egui/src/framework.rs b/crates/ui-egui/src/framework.rs
+index 5057ac08..42477b3c 100644
+--- a/crates/ui-egui/src/framework.rs
++++ b/crates/ui-egui/src/framework.rs
+@@ -63,7 +63,7 @@ pub fn install_headless(ctx: &egui::Context) {
+ /// Who EffectCraft is to the framework's dialogs (the update dialogs show its name and icon).
+ pub(crate) fn host() -> Arc<Host> {
+     Arc::new(
+-        Host::builder(AppInfo { id: "effectcraft", name: "EffectCraft", version: env!("CARGO_PKG_VERSION") })
++        Host::builder(AppInfo { id: "effectcraft", name: "XTrainer Effects", version: env!("CARGO_PKG_VERSION") })
+             .icon_png(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/ai.storyteller.effectcraft.png"))
+             .build(),
+     )
+diff --git a/crates/ui-egui/src/header.rs b/crates/ui-egui/src/header.rs
+index 205c6b11..db8eb55c 100644
+--- a/crates/ui-egui/src/header.rs
++++ b/crates/ui-egui/src/header.rs
+@@ -40,9 +40,9 @@ fn brand_and_home(app: &mut EffectcraftApp, ui: &mut egui::Ui, p: &egui::Painter
+     let brand = Rect::from_min_size(pos2(x, cy - 12.0), vec2(24.0, 24.0));
+     paint_logo(p, brand);
+     let bresp = ui.interact(brand, egui::Id::unique("brand"), Sense::click());
+-    app.auto.add_response("header.about", &bresp, "About EffectCraft");
++    app.auto.add_response("header.about", &bresp, "About XTrainer Effects");
+     widgets::focus_outline(ui, &bresp, &t);
+-    if bresp.on_hover_text(tr("About EffectCraft")).clicked() {
++    if bresp.on_hover_text(tr("About XTrainer Effects")).clicked() {
+         app.dialog = Some(Dialog::About);
+     }
+     x += 32.0;
+@@ -313,7 +313,7 @@ fn community_buttons(app: &mut EffectcraftApp, ui: &mut egui::Ui, p: &egui::Pain
+     }
+     rx = discord.min.x - 6.0;
+     for (id, icon, tip, cmd) in
+-        [("hdr-github", Icon::Code, "EffectCraft on GitHub", "help.github"), ("hdr-web", Icon::Globe, "EffectCraft on getartcraft.com", "help.appPage")]
++        [("hdr-github", Icon::Code, "XTrainer Effects on GitHub", "help.github"), ("hdr-web", Icon::Globe, "XTrainer Effects website", "help.appPage")]
+     {
+         let r = Rect::from_min_max(pos2(rx - 26.0, cy - 13.0), pos2(rx, cy + 13.0));
+         if widgets::icon_button(ui, r, icon, false, &t, egui::Id::unique(id)).on_hover_text(tip).clicked() {
+@@ -901,9 +901,8 @@ fn run_workspace_command(app: &mut EffectcraftApp, ui: &egui::Ui, id: &str) {
+     }
+ }
+ 
+-/// The ArtCraft mark as supplied in `docs/brand` (the README's and getartcraft.com's logo; used
+-/// unmodified, see `docs/brand/LICENSE-brand.txt`).
+-static ARTCRAFT_MARK: &[u8] = include_bytes!("../../../docs/brand/artcraft-mark.png");
++/// The XTrainer Effects mark (the cyan X, `assets/app-icon/xtrainer/`).
++static ARTCRAFT_MARK: &[u8] = include_bytes!("../../../assets/app-icon/xtrainer/marca-256.png");
+ 
+ /// The ArtCraft mark in `r` (decoded once into a mipmapped texture, so it stays crisp from the
+ /// 24 px Tools bar to the About dialog). Nothing is drawn if it can't be decoded.
+diff --git a/crates/ui-egui/src/i18n.rs b/crates/ui-egui/src/i18n.rs
+index e9f5abe3..9e2c6346 100644
+--- a/crates/ui-egui/src/i18n.rs
++++ b/crates/ui-egui/src/i18n.rs
+@@ -523,8 +523,8 @@ pub(crate) fn submenu(app: &EffectcraftApp, source: &str, shown: String) -> Stri
+ /// Chinese After Effects documentation and the catalogs the sibling Craft apps ship; see the
+ /// pull request for the rows taken from #321.
+ const SIMPLIFIED_CHINESE: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "关于 EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "关于 XTrainer Effects..."),
+     ("", "Settings...", "设置..."),
+     ("app.settings", "General...", "常规..."),
+     ("app.settings", "Startup & Repair...", "启动和修复..."),
+@@ -543,10 +543,10 @@ const SIMPLIFIED_CHINESE: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "视频..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "脚本和表达式..."),
+-    ("app.hide", "Hide EffectCraft", "隐藏 EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "隐藏 XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "隐藏其他"),
+     ("app.showAll", "Show All", "全部显示"),
+-    ("app.quit", "Quit EffectCraft", "退出 EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "退出 XTrainer Effects"),
+     ("", "File", "文件"),
+     ("", "New", "新建"),
+     ("file.newProject", "New Project", "新建项目"),
+@@ -571,7 +571,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Adobe Premiere Pro 项目..."),
+     ("file.importAep", "Adobe After Effects Project...", "Adobe After Effects 项目..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Adobe After Effects 项目..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraft 项目..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effects 项目..."),
+     ("file.importPlaceholder", "Placeholder...", "占位符..."),
+     ("file.importSolid", "Solid...", "纯色..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -1142,7 +1142,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "从路径创建空对象"),
+     ("window.panel", "VR Comp Editor", "VR 合成编辑器"),
+     ("", "Help", "帮助"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraft 帮助..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effects 帮助..."),
+     ("help.docs", "Scripting Help...", "脚本帮助..."),
+     ("help.docs", "Expression Reference...", "表达式引用..."),
+     ("help.docs", "Effect Reference...", "效果参考..."),
+@@ -1156,15 +1156,15 @@ const SIMPLIFIED_CHINESE: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "加入 ArtCraft 的 Discord 社区..."),
+     ("help.reportIssue", "Provide Feedback...", "提供反馈..."),
+     ("help.website", "ArtCraft Website", "ArtCraft 网站"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCraft 主页"),
+-    ("help.github", "EffectCraft on GitHub", "GitHub 上的 EffectCraft"),
++    ("help.appPage", "XTrainer Effects Home Page", "XTrainer Effects 主页"),
++    ("help.github", "XTrainer Effects on GitHub", "GitHub 上的 XTrainer Effects"),
+     ("file.openDemoProject", "Open Demo Project", "打开示例项目"),
+ ];
+ 
+ /// Swedish (`sv`), written from the English source.
+ const SWEDISH: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "Om EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "Om XTrainer Effects..."),
+     ("", "Settings...", "Inställningar..."),
+     ("app.settings", "General...", "Allmänt..."),
+     ("app.settings", "Startup & Repair...", "Start och reparation..."),
+@@ -1183,10 +1183,10 @@ const SWEDISH: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Video..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Skript och uttryck..."),
+-    ("app.hide", "Hide EffectCraft", "Dölj EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Dölj XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Göm övriga"),
+     ("app.showAll", "Show All", "Visa alla"),
+-    ("app.quit", "Quit EffectCraft", "Avsluta EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Avsluta XTrainer Effects"),
+     ("", "File", "Arkiv"),
+     ("", "New", "Nytt"),
+     ("file.newProject", "New Project", "Nytt projekt"),
+@@ -1211,7 +1211,7 @@ const SWEDISH: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Adobe Premiere Pro-projekt..."),
+     ("file.importAep", "Adobe After Effects Project...", "Adobe After Effects-projekt..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Adobe After Effects-projekt..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraft-projekt..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effects-projekt..."),
+     ("file.importPlaceholder", "Placeholder...", "Platshållare..."),
+     ("file.importSolid", "Solid...", "Enfärgad..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -1778,7 +1778,7 @@ const SWEDISH: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Skapa nullobjekt från banor"),
+     ("window.panel", "VR Comp Editor", "VR-kompositionsredigerare"),
+     ("", "Help", "Hjälp"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraft-hjälp..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effects-hjälp..."),
+     ("help.docs", "Scripting Help...", "Hjälp för skript..."),
+     ("help.docs", "Expression Reference...", "Uttrycksreferens..."),
+     ("help.docs", "Effect Reference...", "Effektreferens..."),
+@@ -1792,8 +1792,8 @@ const SWEDISH: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Gå med i ArtCraft på Discord..."),
+     ("help.reportIssue", "Provide Feedback...", "Ge återkoppling..."),
+     ("help.website", "ArtCraft Website", "ArtCrafts webbplats"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCrafts startsida"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft på GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "EffectCrafts startsida"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects på GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Öppna demoprojekt"),
+     ("", "Recent Script Files", "Senaste skriptfiler"),
+     ("layer.newPrimitive", "3D Primitive...", "3D-primitiv..."),
+@@ -1805,8 +1805,8 @@ const SWEDISH: &[(&str, &str, &str)] = &[
+ /// entry per fixed menu row of the engine's menu tree, mirroring `SIMPLIFIED_CHINESE` in the
+ /// vocabulary the sibling Craft apps' zh-hant catalogs use.
+ const TRADITIONAL_CHINESE: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "關於 EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "關於 XTrainer Effects..."),
+     ("", "Settings...", "設定..."),
+     ("app.settings", "General...", "一般..."),
+     ("app.settings", "Startup & Repair...", "啟動和修復..."),
+@@ -1825,10 +1825,10 @@ const TRADITIONAL_CHINESE: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "視訊..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "指令碼和運算式..."),
+-    ("app.hide", "Hide EffectCraft", "隱藏 EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "隱藏 XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "隱藏其他"),
+     ("app.showAll", "Show All", "全部顯示"),
+-    ("app.quit", "Quit EffectCraft", "結束 EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "結束 XTrainer Effects"),
+     ("", "File", "檔案"),
+     ("", "New", "新增"),
+     ("file.newProject", "New Project", "新增專案"),
+@@ -1853,7 +1853,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Adobe Premiere Pro 專案..."),
+     ("file.importAep", "Adobe After Effects Project...", "Adobe After Effects 專案..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Adobe After Effects 專案..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraft 專案..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effects 專案..."),
+     ("file.importPlaceholder", "Placeholder...", "預留位置..."),
+     ("file.importSolid", "Solid...", "純色..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -2424,7 +2424,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "從路徑建立空物件"),
+     ("window.panel", "VR Comp Editor", "VR 合成編輯器"),
+     ("", "Help", "說明"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraft 說明..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effects 說明..."),
+     ("help.docs", "Scripting Help...", "指令碼說明..."),
+     ("help.docs", "Expression Reference...", "運算式參考..."),
+     ("help.docs", "Effect Reference...", "效果參考..."),
+@@ -2438,14 +2438,14 @@ const TRADITIONAL_CHINESE: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "加入 ArtCraft 的 Discord 社群..."),
+     ("help.reportIssue", "Provide Feedback...", "提供意見..."),
+     ("help.website", "ArtCraft Website", "ArtCraft 網站"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCraft 首頁"),
+-    ("help.github", "EffectCraft on GitHub", "GitHub 上的 EffectCraft"),
++    ("help.appPage", "XTrainer Effects Home Page", "XTrainer Effects 首頁"),
++    ("help.github", "XTrainer Effects on GitHub", "GitHub 上的 XTrainer Effects"),
+     ("file.openDemoProject", "Open Demo Project", "開啟範例專案"),
+ ];
+ 
+ const JAPANESE: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "EffectCraftについて..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "XTrainer Effectsについて..."),
+     ("", "Settings...", "設定..."),
+     ("app.settings", "General...", "一般..."),
+     ("app.settings", "Startup & Repair...", "起動と修復..."),
+@@ -2464,10 +2464,10 @@ const JAPANESE: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "ビデオ..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "スクリプトとエクスプレッション..."),
+-    ("app.hide", "Hide EffectCraft", "EffectCraftを隠す"),
++    ("app.hide", "Hide XTrainer Effects", "XTrainer Effectsを隠す"),
+     ("app.hideOthers", "Hide Others", "ほかを隠す"),
+     ("app.showAll", "Show All", "すべてを表示"),
+-    ("app.quit", "Quit EffectCraft", "EffectCraftを終了"),
++    ("app.quit", "Quit XTrainer Effects", "XTrainer Effectsを終了"),
+     ("", "File", "ファイル"),
+     ("", "New", "新規"),
+     ("file.newProject", "New Project", "新規プロジェクト"),
+@@ -2495,7 +2495,7 @@ const JAPANESE: &[(&str, &str, &str)] = &[
+     ("file.importPlaceholder", "Placeholder...", "プレースホルダー..."),
+     ("file.importSolid", "Solid...", "平面..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraftプロジェクト..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effectsプロジェクト..."),
+     ("file.importVanishingPoint", "Vanishing Point (.vpe)...", "Vanishing Point (.vpe)..."),
+     ("essential.importTemplate", "Essential Graphics Template...", "エッセンシャルグラフィックステンプレート..."),
+     ("", "Import Recent Footage", "最近使用したフッテージを読み込み"),
+@@ -3063,7 +3063,7 @@ const JAPANESE: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "パスからヌルを作成"),
+     ("window.panel", "VR Comp Editor", "VRコンポジションエディター"),
+     ("", "Help", "ヘルプ"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraftヘルプ..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effectsヘルプ..."),
+     ("help.docs", "Scripting Help...", "スクリプトヘルプ..."),
+     ("help.docs", "Expression Reference...", "エクスプレッションリファレンス..."),
+     ("help.docs", "Effect Reference...", "エフェクトリファレンス..."),
+@@ -3077,8 +3077,8 @@ const JAPANESE: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "ArtCraft Discordに参加..."),
+     ("help.reportIssue", "Provide Feedback...", "フィードバックを送信..."),
+     ("help.website", "ArtCraft Website", "ArtCraftウェブサイト"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCraftホームページ"),
+-    ("help.github", "EffectCraft on GitHub", "GitHubのEffectCraft"),
++    ("help.appPage", "XTrainer Effects Home Page", "XTrainer Effectsホームページ"),
++    ("help.github", "XTrainer Effects on GitHub", "GitHubのXTrainer Effects"),
+     ("file.openDemoProject", "Open Demo Project", "デモプロジェクトを開く"),
+ ];
+ 
+@@ -3086,8 +3086,8 @@ const JAPANESE: &[(&str, &str, &str)] = &[
+ /// Ukrainian motion-graphics vocabulary. Product names and technical identifiers stay verbatim.
+ /// The (command, source) keys match the other catalogs; no proprietary localization was used.
+ const UKRAINIAN: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "Про EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "Про XTrainer Effects..."),
+     ("", "Settings...", "Налаштування..."),
+     ("app.settings", "General...", "Загальні..."),
+     ("app.settings", "Startup & Repair...", "Запуск і відновлення..."),
+@@ -3106,10 +3106,10 @@ const UKRAINIAN: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Відео..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Скрипти та вирази..."),
+-    ("app.hide", "Hide EffectCraft", "Приховати EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Приховати XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Приховати решту"),
+     ("app.showAll", "Show All", "Показати все"),
+-    ("app.quit", "Quit EffectCraft", "Вийти з EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Вийти з XTrainer Effects"),
+     ("", "File", "Файл"),
+     ("", "New", "Створити"),
+     ("file.newProject", "New Project", "Новий проєкт"),
+@@ -3134,7 +3134,7 @@ const UKRAINIAN: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Проєкт Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Проєкт Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Проєкт Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Проєкт EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Проєкт XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Заповнювач..."),
+     ("file.importSolid", "Solid...", "Суцільний колір..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -3705,7 +3705,7 @@ const UKRAINIAN: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Створення нульових об’єктів із контурів"),
+     ("window.panel", "VR Comp Editor", "Редактор композицій VR"),
+     ("", "Help", "Довідка"),
+-    ("help.docs", "EffectCraft Help...", "Довідка EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Довідка XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Довідка зі скриптів..."),
+     ("help.docs", "Expression Reference...", "Довідник виразів..."),
+     ("help.docs", "Effect Reference...", "Довідник ефектів..."),
+@@ -3719,8 +3719,8 @@ const UKRAINIAN: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Приєднатися до Discord ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Надіслати відгук..."),
+     ("help.website", "ArtCraft Website", "Вебсайт ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Домашня сторінка EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft на GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Домашня сторінка XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects на GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Відкрити демонстраційний проєкт"),
+ ];
+ 
+@@ -3729,8 +3729,8 @@ const UKRAINIAN: &[(&str, &str, &str)] = &[
+ /// Wording follows Adobe's Spanish After Effects documentation (helpx.adobe.com/es) where it
+ /// names the feature, and macOS Spanish for the app menu.
+ const SPANISH: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "Acerca de EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "Acerca de XTrainer Effects..."),
+     ("", "Settings...", "Ajustes..."),
+     ("app.settings", "General...", "General..."),
+     ("app.settings", "Startup & Repair...", "Inicio y reparación..."),
+@@ -3749,10 +3749,10 @@ const SPANISH: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Vídeo..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Scripts y expresiones..."),
+-    ("app.hide", "Hide EffectCraft", "Ocultar EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Ocultar XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Ocultar otros"),
+     ("app.showAll", "Show All", "Mostrar todo"),
+-    ("app.quit", "Quit EffectCraft", "Salir de EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Salir de XTrainer Effects"),
+     ("", "File", "Archivo"),
+     ("", "New", "Nuevo"),
+     ("file.newProject", "New Project", "Nuevo proyecto"),
+@@ -3777,7 +3777,7 @@ const SPANISH: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Proyecto de Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Proyecto de Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Proyecto de Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Proyecto de EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Proyecto de XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Marcador de posición..."),
+     ("file.importSolid", "Solid...", "Sólido..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -4348,7 +4348,7 @@ const SPANISH: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Crear nulos a partir de trazados"),
+     ("window.panel", "VR Comp Editor", "Editor de composición de RV"),
+     ("", "Help", "Ayuda"),
+-    ("help.docs", "EffectCraft Help...", "Ayuda de EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Ayuda de XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Ayuda de scripts..."),
+     ("help.docs", "Expression Reference...", "Referencia de expresiones..."),
+     ("help.docs", "Effect Reference...", "Referencia de efectos..."),
+@@ -4362,16 +4362,16 @@ const SPANISH: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Unirse al Discord de ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Enviar comentarios..."),
+     ("help.website", "ArtCraft Website", "Sitio web de ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Página de inicio de EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft en GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Página de inicio de XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects en GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Abrir proyecto de demostración"),
+ ];
+ 
+ /// Brazilian Portuguese: the same (command, English label) keys as `JAPANESE`, one entry
+ /// per fixed menu row of the engine's menu tree.
+ const PORTUGUESE: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "Sobre o EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "Sobre o XTrainer Effects..."),
+     ("", "Settings...", "Configurações..."),
+     ("app.settings", "General...", "Geral..."),
+     ("app.settings", "Startup & Repair...", "Inicialização e reparo..."),
+@@ -4390,10 +4390,10 @@ const PORTUGUESE: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Vídeo..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Scripts e expressões..."),
+-    ("app.hide", "Hide EffectCraft", "Ocultar EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Ocultar XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Ocultar outros"),
+     ("app.showAll", "Show All", "Mostrar tudo"),
+-    ("app.quit", "Quit EffectCraft", "Sair do EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Sair do XTrainer Effects"),
+     ("", "File", "Arquivo"),
+     ("", "New", "Novo"),
+     ("file.newProject", "New Project", "Novo projeto"),
+@@ -4418,7 +4418,7 @@ const PORTUGUESE: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Projeto do Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Projeto do Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Projeto do Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Projeto do EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Projeto do XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Espaço reservado..."),
+     ("file.importSolid", "Solid...", "Sólido..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -4989,7 +4989,7 @@ const PORTUGUESE: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Criar nulls a partir de caminhos"),
+     ("window.panel", "VR Comp Editor", "Editor de composição VR"),
+     ("", "Help", "Ajuda"),
+-    ("help.docs", "EffectCraft Help...", "Ajuda do EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Ajuda do XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Ajuda de scripting..."),
+     ("help.docs", "Expression Reference...", "Referência de expressões..."),
+     ("help.docs", "Effect Reference...", "Referência de efeitos..."),
+@@ -5003,8 +5003,8 @@ const PORTUGUESE: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Entrar no Discord do ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Enviar comentários..."),
+     ("help.website", "ArtCraft Website", "Site do ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Página inicial do EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft no GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Página inicial do XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects no GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Abrir projeto de demonstração"),
+ ];
+ 
+@@ -5019,8 +5019,8 @@ const RUSSIAN: &[(&str, &str, &str)] = &[
+     ("", "Side", "Боковая грань"),
+     ("", "Back", "Задняя грань"),
+     ("layer.addTextAnimator", "Color", "Цвет"),
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "О EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "О XTrainer Effects..."),
+     ("", "Settings...", "Настройки..."),
+     ("app.settings", "General...", "Общие..."),
+     ("app.settings", "Startup & Repair...", "Запуск и восстановление..."),
+@@ -5039,10 +5039,10 @@ const RUSSIAN: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Видео..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Скрипты и выражения..."),
+-    ("app.hide", "Hide EffectCraft", "Скрыть EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Скрыть XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Скрыть остальные"),
+     ("app.showAll", "Show All", "Показать все"),
+-    ("app.quit", "Quit EffectCraft", "Выйти из EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Выйти из XTrainer Effects"),
+     ("", "File", "Файл"),
+     ("", "New", "Создать"),
+     ("file.newProject", "New Project", "Новый проект"),
+@@ -5067,7 +5067,7 @@ const RUSSIAN: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Проект Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Проект Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Проект Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Проект EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Проект XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Заполнитель..."),
+     ("file.importSolid", "Solid...", "Сплошной цвет..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -5632,7 +5632,7 @@ const RUSSIAN: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Создание нулевых объектов из контуров"),
+     ("window.panel", "VR Comp Editor", "Редактор VR-композиций"),
+     ("", "Help", "Справка"),
+-    ("help.docs", "EffectCraft Help...", "Справка EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Справка XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Справка по скриптам..."),
+     ("help.docs", "Expression Reference...", "Справочник по выражениям..."),
+     ("help.docs", "Effect Reference...", "Справочник по эффектам..."),
+@@ -5646,8 +5646,8 @@ const RUSSIAN: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Присоединяйтесь к Discord ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Оставить отзыв..."),
+     ("help.website", "ArtCraft Website", "Сайт ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Главная страница EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft на GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Главная страница XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects на GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Открыть демонстрационный проект"),
+ ];
+ 
+@@ -5660,8 +5660,8 @@ const FRENCH: &[(&str, &str, &str)] = &[
+     ("", "Side", "Côté"),
+     ("", "Back", "Arrière"),
+     ("layer.addTextAnimator", "Color", "Couleur"),
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "À propos d’EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "À propos d’XTrainer Effects..."),
+     ("", "Settings...", "Préférences..."),
+     ("app.settings", "General...", "Général..."),
+     ("app.settings", "Startup & Repair...", "Démarrage et réparation..."),
+@@ -5680,10 +5680,10 @@ const FRENCH: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Vidéo..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Scripts et expressions..."),
+-    ("app.hide", "Hide EffectCraft", "Masquer EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Masquer XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Masquer les autres"),
+     ("app.showAll", "Show All", "Tout afficher"),
+-    ("app.quit", "Quit EffectCraft", "Quitter EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Quitter XTrainer Effects"),
+     ("", "File", "Fichier"),
+     ("", "New", "Nouveau"),
+     ("file.newProject", "New Project", "Nouveau projet"),
+@@ -5708,7 +5708,7 @@ const FRENCH: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Projet Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Projet Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Projet Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Projet EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Projet XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Espace réservé..."),
+     ("file.importSolid", "Solid...", "Solide..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -6273,7 +6273,7 @@ const FRENCH: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Créer des nuls à partir des tracés"),
+     ("window.panel", "VR Comp Editor", "Éditeur de composition VR"),
+     ("", "Help", "Aide"),
+-    ("help.docs", "EffectCraft Help...", "Aide EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Aide XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Aide sur les scripts..."),
+     ("help.docs", "Expression Reference...", "Référence des expressions..."),
+     ("help.docs", "Effect Reference...", "Référence des effets..."),
+@@ -6287,8 +6287,8 @@ const FRENCH: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Rejoindre le Discord ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Envoyer des commentaires..."),
+     ("help.website", "ArtCraft Website", "Site web ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Page d’accueil EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft sur GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Page d’accueil XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects sur GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Ouvrir le projet de démonstration"),
+ ];
+ 
+@@ -6301,8 +6301,8 @@ const GERMAN: &[(&str, &str, &str)] = &[
+     ("", "Side", "Seite"),
+     ("", "Back", "Rückseite"),
+     ("layer.addTextAnimator", "Color", "Farbe"),
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "Über EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "Über XTrainer Effects..."),
+     ("", "Settings...", "Voreinstellungen..."),
+     ("app.settings", "General...", "Allgemein..."),
+     ("app.settings", "Startup & Repair...", "Start und Reparatur..."),
+@@ -6321,10 +6321,10 @@ const GERMAN: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Video..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Skripting und Ausdrücke..."),
+-    ("app.hide", "Hide EffectCraft", "EffectCraft ausblenden"),
++    ("app.hide", "Hide XTrainer Effects", "XTrainer Effects ausblenden"),
+     ("app.hideOthers", "Hide Others", "Andere ausblenden"),
+     ("app.showAll", "Show All", "Alle einblenden"),
+-    ("app.quit", "Quit EffectCraft", "EffectCraft beenden"),
++    ("app.quit", "Quit XTrainer Effects", "XTrainer Effects beenden"),
+     ("", "File", "Datei"),
+     ("", "New", "Neu"),
+     ("file.newProject", "New Project", "Neues Projekt"),
+@@ -6349,7 +6349,7 @@ const GERMAN: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Adobe Premiere Pro-Projekt..."),
+     ("file.importAep", "Adobe After Effects Project...", "Adobe After Effects-Projekt..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Adobe After Effects-Projekt..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraft-Projekt..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effects-Projekt..."),
+     ("file.importPlaceholder", "Placeholder...", "Platzhalter..."),
+     ("file.importSolid", "Solid...", "Farbfläche..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -6914,7 +6914,7 @@ const GERMAN: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Null-Objekte aus Pfaden erstellen"),
+     ("window.panel", "VR Comp Editor", "VR-Kompositionseditor"),
+     ("", "Help", "Hilfe"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraft-Hilfe..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effects-Hilfe..."),
+     ("help.docs", "Scripting Help...", "Hilfe zu Skripts..."),
+     ("help.docs", "Expression Reference...", "Ausdrucksreferenz..."),
+     ("help.docs", "Effect Reference...", "Effektreferenz..."),
+@@ -6928,8 +6928,8 @@ const GERMAN: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "ArtCraft-Discord beitreten..."),
+     ("help.reportIssue", "Provide Feedback...", "Feedback senden..."),
+     ("help.website", "ArtCraft Website", "ArtCraft-Website"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCraft-Startseite"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft auf GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "XTrainer Effects-Startseite"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects auf GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Demoprojekt öffnen"),
+ ];
+ 
+@@ -6942,8 +6942,8 @@ const POLISH: &[(&str, &str, &str)] = &[
+     ("", "Side", "Bok"),
+     ("", "Back", "Tył"),
+     ("layer.addTextAnimator", "Color", "Kolor"),
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "O programie EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "O programie XTrainer Effects..."),
+     ("", "Settings...", "Ustawienia..."),
+     ("app.settings", "General...", "Ogólne..."),
+     ("app.settings", "Startup & Repair...", "Uruchamianie i naprawa..."),
+@@ -6962,10 +6962,10 @@ const POLISH: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Wideo..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Skrypty i wyrażenia..."),
+-    ("app.hide", "Hide EffectCraft", "Ukryj EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Ukryj XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Ukryj pozostałe"),
+     ("app.showAll", "Show All", "Pokaż wszystko"),
+-    ("app.quit", "Quit EffectCraft", "Zakończ EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Zakończ XTrainer Effects"),
+     ("", "File", "Plik"),
+     ("", "New", "Nowy"),
+     ("file.newProject", "New Project", "Nowy projekt"),
+@@ -6990,7 +6990,7 @@ const POLISH: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Projekt Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Projekt Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Projekt Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Projekt EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Projekt XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Element zastępczy..."),
+     ("file.importSolid", "Solid...", "Plansza..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -7552,7 +7552,7 @@ const POLISH: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Utwórz obiekty zerowe ze ścieżek"),
+     ("window.panel", "VR Comp Editor", "Edytor kompozycji VR"),
+     ("", "Help", "Pomoc"),
+-    ("help.docs", "EffectCraft Help...", "Pomoc EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Pomoc XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Pomoc dotycząca skryptów..."),
+     ("help.docs", "Expression Reference...", "Dokumentacja wyrażeń..."),
+     ("help.docs", "Effect Reference...", "Dokumentacja efektów..."),
+@@ -7566,8 +7566,8 @@ const POLISH: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Dołącz do Discorda ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Prześlij opinię..."),
+     ("help.website", "ArtCraft Website", "Witryna ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Strona główna EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft w serwisie GitHub"),
++    ("help.appPage", "XTrainer Effects Home Page", "Strona główna XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects w serwisie GitHub"),
+     ("file.openDemoProject", "Open Demo Project", "Otwórz projekt demonstracyjny"),
+     ("", "Recent Script Files", "Ostatnie pliki skryptów"),
+     ("layer.newPrimitive", "3D Primitive...", "Bryła podstawowa 3D..."),
+@@ -7580,8 +7580,8 @@ const CZECH: &[(&str, &str, &str)] = &[
+     ("", "Side", "Boční strana"),
+     ("", "Back", "Zadní strana"),
+     ("layer.addTextAnimator", "Color", "Barva"),
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "O aplikaci EffectCraft..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "O aplikaci XTrainer Effects..."),
+     ("", "Settings...", "Nastavení..."),
+     ("app.settings", "General...", "Obecné..."),
+     ("app.settings", "Startup & Repair...", "Spuštění a oprava..."),
+@@ -7600,10 +7600,10 @@ const CZECH: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "Video..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "Skripty a výrazy..."),
+-    ("app.hide", "Hide EffectCraft", "Skrýt EffectCraft"),
++    ("app.hide", "Hide XTrainer Effects", "Skrýt XTrainer Effects"),
+     ("app.hideOthers", "Hide Others", "Skrýt ostatní"),
+     ("app.showAll", "Show All", "Zobrazit vše"),
+-    ("app.quit", "Quit EffectCraft", "Ukončit EffectCraft"),
++    ("app.quit", "Quit XTrainer Effects", "Ukončit XTrainer Effects"),
+     ("", "File", "Soubor"),
+     ("", "New", "Nový"),
+     ("file.newProject", "New Project", "Nový projekt"),
+@@ -7628,7 +7628,7 @@ const CZECH: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Projekt Adobe Premiere Pro..."),
+     ("file.importAep", "Adobe After Effects Project...", "Projekt Adobe After Effects..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Projekt Adobe After Effects..."),
+-    ("file.importProject", "EffectCraft Project...", "Projekt EffectCraft..."),
++    ("file.importProject", "XTrainer Effects Project...", "Projekt XTrainer Effects..."),
+     ("file.importPlaceholder", "Placeholder...", "Zástupný záznam..."),
+     ("file.importSolid", "Solid...", "Plná vrstva..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -8194,7 +8194,7 @@ const CZECH: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "Vytvořit prázdné objekty z cest"),
+     ("window.panel", "VR Comp Editor", "Editor kompozice VR"),
+     ("", "Help", "Nápověda"),
+-    ("help.docs", "EffectCraft Help...", "Nápověda k EffectCraft..."),
++    ("help.docs", "XTrainer Effects Help...", "Nápověda k XTrainer Effects..."),
+     ("help.docs", "Scripting Help...", "Nápověda ke skriptování..."),
+     ("help.docs", "Expression Reference...", "Referenční příručka výrazů..."),
+     ("help.docs", "Effect Reference...", "Referenční příručka efektů..."),
+@@ -8208,8 +8208,8 @@ const CZECH: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "Připojit se na Discord ArtCraft..."),
+     ("help.reportIssue", "Provide Feedback...", "Poskytnout zpětnou vazbu..."),
+     ("help.website", "ArtCraft Website", "Web ArtCraft"),
+-    ("help.appPage", "EffectCraft Home Page", "Domovská stránka EffectCraft"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft na GitHubu"),
++    ("help.appPage", "XTrainer Effects Home Page", "Domovská stránka XTrainer Effects"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects na GitHubu"),
+     ("file.openDemoProject", "Open Demo Project", "Otevřít ukázkový projekt"),
+ ];
+ 
+@@ -8218,8 +8218,8 @@ const CZECH: &[(&str, &str, &str)] = &[
+ /// the other Craft apps' Georgian catalogs (შრე, საკვანძო კადრი, კომპოზიცია, ნიღაბი); commands are
+ /// verbal nouns (შენახვა, გახსნა) and Georgian has no capital letters.
+ const GEORGIAN: &[(&str, &str, &str)] = &[
+-    ("", "EffectCraft", "EffectCraft"),
+-    ("app.about", "About EffectCraft...", "EffectCraft-ის შესახებ..."),
++    ("", "XTrainer Effects", "XTrainer Effects"),
++    ("app.about", "About XTrainer Effects...", "XTrainer Effects-ის შესახებ..."),
+     ("", "Settings...", "პარამეტრები..."),
+     ("app.settings", "General...", "ზოგადი..."),
+     ("app.settings", "Startup & Repair...", "გაშვება და აღდგენა..."),
+@@ -8238,10 +8238,10 @@ const GEORGIAN: &[(&str, &str, &str)] = &[
+     ("app.settings", "Video...", "ვიდეო..."),
+     ("app.settings", "3D...", "3D..."),
+     ("app.settings", "Scripting & Expressions...", "სკრიპტები და ექსპრესიები..."),
+-    ("app.hide", "Hide EffectCraft", "EffectCraft-ის დამალვა"),
++    ("app.hide", "Hide XTrainer Effects", "XTrainer Effects-ის დამალვა"),
+     ("app.hideOthers", "Hide Others", "სხვების დამალვა"),
+     ("app.showAll", "Show All", "ყველას ჩვენება"),
+-    ("app.quit", "Quit EffectCraft", "EffectCraft-იდან გასვლა"),
++    ("app.quit", "Quit XTrainer Effects", "XTrainer Effects-იდან გასვლა"),
+     ("", "File", "ფაილი"),
+     ("", "New", "ახალი"),
+     ("file.newProject", "New Project", "ახალი პროექტი"),
+@@ -8266,7 +8266,7 @@ const GEORGIAN: &[(&str, &str, &str)] = &[
+     ("file.importTimeline", "Adobe Premiere Pro Project...", "Adobe Premiere Pro-ს პროექტი..."),
+     ("file.importAep", "Adobe After Effects Project...", "Adobe After Effects-ის პროექტი..."),
+     ("file.exportAep", "Adobe After Effects Project...", "Adobe After Effects-ის პროექტი..."),
+-    ("file.importProject", "EffectCraft Project...", "EffectCraft-ის პროექტი..."),
++    ("file.importProject", "XTrainer Effects Project...", "XTrainer Effects-ის პროექტი..."),
+     ("file.importPlaceholder", "Placeholder...", "ჩანაცვლების ობიექტი..."),
+     ("file.importSolid", "Solid...", "სოლიდი..."),
+     ("file.importLottie", "Lottie...", "Lottie..."),
+@@ -8836,7 +8836,7 @@ const GEORGIAN: &[(&str, &str, &str)] = &[
+     ("window.panel", "Create Nulls From Paths", "ნულოვანი ობიექტების შექმნა ტრაექტორიებიდან"),
+     ("window.panel", "VR Comp Editor", "VR კომპოზიციის რედაქტორი"),
+     ("", "Help", "დახმარება"),
+-    ("help.docs", "EffectCraft Help...", "EffectCraft-ის დახმარება..."),
++    ("help.docs", "XTrainer Effects Help...", "XTrainer Effects-ის დახმარება..."),
+     ("help.docs", "Scripting Help...", "სკრიპტების დახმარება..."),
+     ("help.docs", "Expression Reference...", "ექსპრესიების ცნობარი..."),
+     ("help.docs", "Effect Reference...", "ეფექტების ცნობარი..."),
+@@ -8850,8 +8850,8 @@ const GEORGIAN: &[(&str, &str, &str)] = &[
+     ("help.discord", "Join the ArtCraft Discord...", "შემოუერთდით ArtCraft-ის Discord-ს..."),
+     ("help.reportIssue", "Provide Feedback...", "გამოხმაურების გაგზავნა..."),
+     ("help.website", "ArtCraft Website", "ArtCraft-ის ვებსაიტი"),
+-    ("help.appPage", "EffectCraft Home Page", "EffectCraft-ის საწყისი გვერდი"),
+-    ("help.github", "EffectCraft on GitHub", "EffectCraft GitHub-ზე"),
++    ("help.appPage", "XTrainer Effects Home Page", "XTrainer Effects-ის საწყისი გვერდი"),
++    ("help.github", "XTrainer Effects on GitHub", "XTrainer Effects GitHub-ზე"),
+     ("file.openDemoProject", "Open Demo Project", "სადემონსტრაციო პროექტის გახსნა"),
+ ];
+ 
+diff --git a/crates/ui-egui/src/i18n/ui.rs b/crates/ui-egui/src/i18n/ui.rs
+index 5d3b5f9f..99d4aac9 100644
+--- a/crates/ui-egui/src/i18n/ui.rs
++++ b/crates/ui-egui/src/i18n/ui.rs
+@@ -196,7 +196,7 @@ const JAPANESE: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "モーショングラフィックスとビジュアルエフェクト向けの、クリーンルーム方式で開発されたオープンソースのコンポジットソフトウェアです。macOS、Windows、Linuxでネイティブに動作し、ブラウザーでも使えます。ArtCraftクリエイティブアプリファミリーの一員です。",
+     ),
+-    ("About EffectCraft", "EffectCraftについて"),
++    ("About XTrainer Effects", "XTrainer Effectsについて"),
+     ("About...", "情報..."),
+     ("Active", "使用中"),
+     ("Active Camera", "アクティブカメラ"),
+@@ -331,7 +331,7 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Duration:", "デュレーション:"),
+     ("Edit Gradient…", "グラデーションを編集…"),
+     ("Edit Target: {}", "編集対象：{}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraftは前回正常に終了しませんでした。"),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effectsは前回正常に終了しませんでした。"),
+     ("Effects", "エフェクト"),
+     ("Effects & Presets options", "エフェクト＆プリセットのオプション"),
+     ("Copy Presets Folder Path", "プリセットフォルダーのパスをコピー"),
+@@ -656,7 +656,7 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Variable Font Axes: {}", "バリアブルフォント軸: {}"),
+     ("Video Codec: {}", "ビデオコーデック：{}"),
+     ("View:", "表示:"),
+-    ("Welcome to EffectCraft", "EffectCraftへようこそ"),
++    ("Welcome to XTrainer Effects", "XTrainer Effectsへようこそ"),
+     ("Width:", "幅:"),
+     ("You can undo this.", "この操作は取り消せます。"),
+     ("You can't undo this.", "この操作は取り消せません。"),
+@@ -726,8 +726,8 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("New Project", "新規プロジェクト"),
+     ("Open Project…", "プロジェクトを開く…"),
+     ("Templates", "テンプレート"),
+-    ("EffectCraft home page", "EffectCraftのホームページ"),
+-    ("EffectCraft on GitHub", "GitHubのEffectCraft"),
++    ("XTrainer Effects home page", "XTrainer Effectsのホームページ"),
++    ("XTrainer Effects on GitHub", "GitHubのXTrainer Effects"),
+     ("Motion graphics and visual effects · version {}", "モーショングラフィックスとビジュアルエフェクト · バージョン{}"),
+     ("New Composition", "新規コンポジション"),
+     ("Open Demo Project", "デモプロジェクトを開く"),
+@@ -749,7 +749,7 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("{} hours ago", "{}時間前"),
+     ("{} day ago", "{}日前"),
+     ("{} days ago", "{}日前"),
+-    ("EffectCraft project", "EffectCraftプロジェクト"),
++    ("XTrainer Effects project", "XTrainer Effectsプロジェクト"),
+     ("After Effects project", "After Effectsプロジェクト"),
+     ("Lottie animation", "Lottieアニメーション"),
+     ("Project", "プロジェクト"),
+@@ -769,8 +769,8 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "元のレイヤーの上に分割したレイヤーを作成"),
+     ("Use System Color Picker", "システムのカラーピッカーを使用"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraftは常に独自のカラーピッカーを使用します（すべてのプラットフォームとWeb版で同じです）。",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effectsは常に独自のカラーピッカーを使用します（すべてのプラットフォームとWeb版で同じです）。",
+     ),
+     ("Startup & Repair", "起動と修復"),
+     ("Show Home Screen When Launching", "起動時にホーム画面を表示"),
+@@ -779,8 +779,8 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Window Graphics", "ウィンドウグラフィックス"),
+     ("Automatic", "自動"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "ウィンドウグラフィックスは次回の起動から適用されます。ウィンドウを開くときにグラフィックスドライバーがEffectCraftを停止させた場合、次回の起動ではOpenGLに切り替わります。",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "ウィンドウグラフィックスは次回の起動から適用されます。ウィンドウを開くときにグラフィックスドライバーがXTrainer Effectsを停止させた場合、次回の起動ではOpenGLに切り替わります。",
+     ),
+     ("Repair", "修復"),
+     ("Reset Settings", "設定をリセット"),
+@@ -900,8 +900,8 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "フォルダーまたはドライブ（; で区切る）"),
+     ("Memory & CPU", "メモリとCPU"),
+     ("RAM Reserved for Other Applications", "他のアプリケーション用に確保するRAM"),
+-    ("EffectCraft may use: {} of {}", "EffectCraftが使用できるメモリ：{}／{}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraftが使用できるメモリ：{}（搭載RAMは不明）"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effectsが使用できるメモリ：{}／{}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effectsが使用できるメモリ：{}（搭載RAMは不明）"),
+     ("Reduce Cache Size When System Is Low on Memory", "システムのメモリが不足しているときにキャッシュサイズを減らす"),
+     ("GPU Frames Rendered at Once", "一度にレンダリングするGPUフレーム数"),
+     ("Video", "ビデオ"),
+@@ -947,7 +947,7 @@ const JAPANESE: &[(&str, &str)] = &[
+     ),
+     ("Match System", "システムに合わせる"),
+     ("Default", "デフォルト"),
+-    ("Stored, but not used by EffectCraft yet", "保存されますが、EffectCraftではまだ使用されません"),
++    ("Stored, but not used by XTrainer Effects yet", "保存されますが、XTrainer Effectsではまだ使用されません"),
+     ("Total Offset", "合計オフセット"),
+     ("Per Layer", "レイヤーごと"),
+     ("Track", "トラック"),
+@@ -1312,7 +1312,7 @@ const JAPANESE: &[(&str, &str)] = &[
+     ("Reset Transform", "トランスフォームをリセット"),
+     ("Text Animation", "テキストアニメーション"),
+     ("Text Animation Presets", "テキストアニメーションのプリセット"),
+-    ("EffectCraft on getartcraft.com", "getartcraft.com の EffectCraft"),
++    ("XTrainer Effects on getartcraft.com", "getartcraft.com の XTrainer Effects"),
+     ("Small Screen", "小さい画面"),
+     ("Tool Creates Shape", "ツールでシェイプを作成"),
+     ("Tool Creates Mask", "ツールでマスクを作成"),
+@@ -1355,7 +1355,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "一款从零编写、开源的动态图形与视觉效果合成软件：原生支持 macOS、Windows 和 Linux，也可在浏览器中运行。属于 ArtCraft 创意应用家族。",
+     ),
+-    ("About EffectCraft", "关于 EffectCraft"),
++    ("About XTrainer Effects", "关于 XTrainer Effects"),
+     ("About...", "关于..."),
+     ("Active", "使用中"),
+     ("Active Camera", "活动摄像机"),
+@@ -1483,7 +1483,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Duration:", "持续时间："),
+     ("Edit Gradient…", "编辑渐变…"),
+     ("Edit Target: {}", "编辑目标：{}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft 上次未正常退出。"),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects 上次未正常退出。"),
+     ("Effects", "效果"),
+     ("Effects & Presets options", "效果和预设选项"),
+     ("Copy Presets Folder Path", "复制预设文件夹路径"),
+@@ -1797,7 +1797,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Variable Font Axes", "可变字体轴"),
+     ("Video Codec: {}", "视频编解码器：{}"),
+     ("View:", "视图："),
+-    ("Welcome to EffectCraft", "欢迎使用 EffectCraft"),
++    ("Welcome to XTrainer Effects", "欢迎使用 XTrainer Effects"),
+     ("Width:", "宽度："),
+     ("You can undo this.", "您可以撤销此操作。"),
+     ("You can't undo this.", "此操作无法撤销。"),
+@@ -1875,8 +1875,8 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("New Project", "新建项目"),
+     ("Open Project…", "打开项目…"),
+     ("Templates", "模板"),
+-    ("EffectCraft home page", "EffectCraft 主页"),
+-    ("EffectCraft on GitHub", "GitHub 上的 EffectCraft"),
++    ("XTrainer Effects home page", "XTrainer Effects 主页"),
++    ("XTrainer Effects on GitHub", "GitHub 上的 XTrainer Effects"),
+     ("Motion graphics and visual effects · version {}", "动态图形和视觉效果 · 版本 {}"),
+     ("New Composition", "新建合成"),
+     ("Open Demo Project", "打开示例项目"),
+@@ -1898,7 +1898,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("{} hours ago", "{} 小时前"),
+     ("{} day ago", "{} 天前"),
+     ("{} days ago", "{} 天前"),
+-    ("EffectCraft project", "EffectCraft 项目"),
++    ("XTrainer Effects project", "XTrainer Effects 项目"),
+     ("After Effects project", "After Effects 项目"),
+     ("Lottie animation", "Lottie 动画"),
+     ("Project", "项目"),
+@@ -1919,8 +1919,8 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "在原始图层上方创建拆分图层"),
+     ("Use System Color Picker", "使用系统拾色器"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft 始终使用自己的拾色器（在所有平台和网页版中都相同）。",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects 始终使用自己的拾色器（在所有平台和网页版中都相同）。",
+     ),
+     ("Startup & Repair", "启动和修复"),
+     ("Show Home Screen When Launching", "启动时显示主屏幕"),
+@@ -1929,8 +1929,8 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Window Graphics", "窗口图形"),
+     ("Automatic", "自动"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "窗口图形从下次启动起生效。如果图形驱动程序在窗口打开时导致 EffectCraft 停止运行，下次启动将切换为 OpenGL。",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "窗口图形从下次启动起生效。如果图形驱动程序在窗口打开时导致 XTrainer Effects 停止运行，下次启动将切换为 OpenGL。",
+     ),
+     ("Repair", "修复"),
+     ("Reset Settings", "重置设置"),
+@@ -2050,8 +2050,8 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "文件夹或驱动器，以 ; 分隔"),
+     ("Memory & CPU", "内存和 CPU"),
+     ("RAM Reserved for Other Applications", "为其他应用程序保留的内存"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft 可使用：{}，共 {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft 可使用：{}（已安装内存未知）"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects 可使用：{}，共 {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects 可使用：{}（已安装内存未知）"),
+     ("Reduce Cache Size When System Is Low on Memory", "系统内存不足时减少缓存大小"),
+     ("GPU Frames Rendered at Once", "GPU 同时渲染的帧数"),
+     ("Video", "视频"),
+@@ -2097,7 +2097,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ),
+     ("Match System", "跟随系统"),
+     ("Default", "默认"),
+-    ("Stored, but not used by EffectCraft yet", "已保存，但 EffectCraft 尚未使用"),
++    ("Stored, but not used by XTrainer Effects yet", "已保存，但 XTrainer Effects 尚未使用"),
+     ("Total Offset", "总偏移"),
+     ("Per Layer", "每个图层"),
+     ("Track", "跟踪"),
+@@ -2458,7 +2458,7 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
+     ("Reset Transform", "重置变换"),
+     ("Text Animation", "文本动画"),
+     ("Text Animation Presets", "文本动画预设"),
+-    ("EffectCraft on getartcraft.com", "getartcraft.com 上的 EffectCraft"),
++    ("XTrainer Effects on getartcraft.com", "getartcraft.com 上的 XTrainer Effects"),
+     ("Small Screen", "小屏幕"),
+     ("Tool Creates Shape", "工具创建形状"),
+     ("Tool Creates Mask", "工具创建遮罩"),
+@@ -2484,7 +2484,7 @@ const SWEDISH: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "En clean room-utvecklad kompositör med öppen källkod för rörlig grafik och visuella effekter: inbyggd på macOS, Windows och Linux samt i webbläsaren. Del av ArtCraft-familjen av kreativa program.",
+     ),
+-    ("About EffectCraft", "Om EffectCraft"),
++    ("About XTrainer Effects", "Om XTrainer Effects"),
+     ("About...", "Om..."),
+     ("Active", "Aktiv"),
+     ("Active Camera", "Aktiv kamera"),
+@@ -2616,7 +2616,7 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Duration:", "Längd:"),
+     ("Edit Gradient…", "Redigera gradient…"),
+     ("Edit Target: {}", "Redigeringsmål: {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft avslutades inte normalt förra gången."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects avslutades inte normalt förra gången."),
+     ("Effects & Presets options", "Alternativ för Effekter och förinställningar"),
+     ("Copy Presets Folder Path", "Kopiera sökväg till förinställningsmappen"),
+     ("Effects: {}", "Effekter: {}"),
+@@ -2931,7 +2931,7 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Axlar för variabla typsnitt"),
+     ("Video Codec: {}", "Videokodek: {}"),
+     ("View:", "Vy:"),
+-    ("Welcome to EffectCraft", "Välkommen till EffectCraft"),
++    ("Welcome to XTrainer Effects", "Välkommen till XTrainer Effects"),
+     ("Width:", "Bredd:"),
+     ("You can undo this.", "Du kan ångra detta."),
+     ("You can't undo this.", "Du kan inte ångra detta."),
+@@ -3001,8 +3001,8 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("New Project", "Nytt projekt"),
+     ("Open Project…", "Öppna projekt…"),
+     ("Templates", "Mallar"),
+-    ("EffectCraft home page", "EffectCrafts webbplats"),
+-    ("EffectCraft on GitHub", "EffectCraft på GitHub"),
++    ("XTrainer Effects home page", "EffectCrafts webbplats"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects på GitHub"),
+     ("Motion graphics and visual effects · version {}", "Rörlig grafik och visuella effekter · version {}"),
+     ("New Composition", "Ny komposition"),
+     ("Open Demo Project", "Öppna demoprojekt"),
+@@ -3024,7 +3024,7 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("{} hours ago", "för {} timmar sedan"),
+     ("{} day ago", "för {} dag sedan"),
+     ("{} days ago", "för {} dagar sedan"),
+-    ("EffectCraft project", "EffectCraft-projekt"),
++    ("XTrainer Effects project", "XTrainer Effects-projekt"),
+     ("After Effects project", "After Effects-projekt"),
+     ("Lottie animation", "Lottie-animering"),
+     ("Project", "Projekt"),
+@@ -3044,8 +3044,8 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "Skapa delade lager ovanför originallagret"),
+     ("Use System Color Picker", "Använd systemets färgväljare"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft använder alltid sin egen färgväljare (densamma på alla plattformar och på webben).",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects använder alltid sin egen färgväljare (densamma på alla plattformar och på webben).",
+     ),
+     ("Startup & Repair", "Start och reparation"),
+     ("Show Home Screen When Launching", "Visa startskärmen vid start"),
+@@ -3054,8 +3054,8 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Window Graphics", "Fönstergrafik"),
+     ("Automatic", "Automatisk"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "Fönstergrafik tillämpas från nästa start. Om grafikdrivrutinen stoppar EffectCraft när fönstret öppnas byter nästa start till OpenGL.",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "Fönstergrafik tillämpas från nästa start. Om grafikdrivrutinen stoppar XTrainer Effects när fönstret öppnas byter nästa start till OpenGL.",
+     ),
+     ("Repair", "Reparera"),
+     ("Reset Settings", "Återställ inställningar"),
+@@ -3175,8 +3175,8 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "Mappar eller enheter, åtskilda med ;"),
+     ("Memory & CPU", "Minne och processor"),
+     ("RAM Reserved for Other Applications", "RAM reserverat för andra program"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft får använda: {} av {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft får använda: {} (installerat RAM okänt)"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects får använda: {} av {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects får använda: {} (installerat RAM okänt)"),
+     ("Reduce Cache Size When System Is Low on Memory", "Minska cachestorleken när systemet har ont om minne"),
+     ("GPU Frames Rendered at Once", "GPU-bildrutor som renderas samtidigt"),
+     ("Video", "Video"),
+@@ -3222,7 +3222,7 @@ const SWEDISH: &[(&str, &str)] = &[
+     ),
+     ("Match System", "Enligt systemet"),
+     ("Default", "Standard"),
+-    ("Stored, but not used by EffectCraft yet", "Lagras, men används inte av EffectCraft än"),
++    ("Stored, but not used by XTrainer Effects yet", "Lagras, men används inte av XTrainer Effects än"),
+     ("Total Offset", "Total förskjutning"),
+     ("Per Layer", "Per lager"),
+     ("Track", "Spåra"),
+@@ -3646,7 +3646,7 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Reset Transform", "Återställ transformering"),
+     ("Text Animation", "Textanimering"),
+     ("Text Animation Presets", "Förinställningar för textanimering"),
+-    ("EffectCraft on getartcraft.com", "EffectCraft på getartcraft.com"),
++    ("XTrainer Effects on getartcraft.com", "XTrainer Effects på getartcraft.com"),
+     ("Small Screen", "Liten skärm"),
+     ("Tool Creates Shape", "Verktyget skapar form"),
+     ("Tool Creates Mask", "Verktyget skapar mask"),
+@@ -3655,8 +3655,8 @@ const SWEDISH: &[(&str, &str)] = &[
+     ("Record Options...", "Inspelningsalternativ..."),
+     ("Export Scene to Blender...", "Exportera scen till Blender..."),
+     (
+-        "Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.",
+-        "Praktiska självstudier som körs i EffectCraft. Gör varje steg själv eller tryck på Visa mig.",
++        "Hands-on tutorials that run inside XTrainer Effects. Do each step yourself, or press Show me.",
++        "Praktiska självstudier som körs i XTrainer Effects. Gör varje steg själv eller tryck på Visa mig.",
+     ),
+     (
+         "JavaScript with the After Effects scripting object model — try app.project.numItems",
+@@ -3776,7 +3776,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "一款從零編寫、開源的動態圖形與視覺效果合成軟件：原生支援 macOS、Windows 和 Linux，也可在瀏覽器中執行。屬於 ArtCraft 創意應用家族。",
+     ),
+-    ("About EffectCraft", "關於 EffectCraft"),
++    ("About XTrainer Effects", "關於 XTrainer Effects"),
+     ("About...", "關於..."),
+     ("Active", "使用中"),
+     ("Active Camera", "活動攝影機"),
+@@ -3904,7 +3904,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Duration:", "持續時間："),
+     ("Edit Gradient…", "編輯漸變…"),
+     ("Edit Target: {}", "編輯目標：{}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft 上次未正常結束。"),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects 上次未正常結束。"),
+     ("Effects", "效果"),
+     ("Effects & Presets options", "效果和預設集選項"),
+     ("Copy Presets Folder Path", "複製預設集資料夾路徑"),
+@@ -4218,7 +4218,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Variable Font Axes", "可變字型軸"),
+     ("Video Codec: {}", "視訊轉碼器：{}"),
+     ("View:", "檢視："),
+-    ("Welcome to EffectCraft", "歡迎使用 EffectCraft"),
++    ("Welcome to XTrainer Effects", "歡迎使用 XTrainer Effects"),
+     ("Width:", "寬度："),
+     ("You can undo this.", "您可以復原此操作。"),
+     ("You can't undo this.", "此操作無法復原。"),
+@@ -4242,8 +4242,8 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("New Project", "新增專案"),
+     ("Open Project…", "開啟專案…"),
+     ("Templates", "範本"),
+-    ("EffectCraft home page", "EffectCraft 首頁"),
+-    ("EffectCraft on GitHub", "GitHub 上的 EffectCraft"),
++    ("XTrainer Effects home page", "XTrainer Effects 首頁"),
++    ("XTrainer Effects on GitHub", "GitHub 上的 XTrainer Effects"),
+     ("Motion graphics and visual effects · version {}", "動態圖形與視覺效果 · 版本 {}"),
+     ("New Composition", "新增合成"),
+     ("Open Demo Project", "開啟範例專案"),
+@@ -4265,7 +4265,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("{} hours ago", "{} 小時前"),
+     ("{} day ago", "{} 天前"),
+     ("{} days ago", "{} 天前"),
+-    ("EffectCraft project", "EffectCraft 專案"),
++    ("XTrainer Effects project", "XTrainer Effects 專案"),
+     ("After Effects project", "After Effects 專案"),
+     ("Lottie animation", "Lottie 動畫"),
+     ("Project", "專案"),
+@@ -4286,8 +4286,8 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "在原始圖層上方建立分割圖層"),
+     ("Use System Color Picker", "使用系統檢色器"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft 一律使用自己的檢色器（在所有平台和網頁版中皆相同）。",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects 一律使用自己的檢色器（在所有平台和網頁版中皆相同）。",
+     ),
+     ("Startup & Repair", "啟動和修復"),
+     ("Show Home Screen When Launching", "啟動時顯示首頁畫面"),
+@@ -4296,8 +4296,8 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Window Graphics", "視窗圖形"),
+     ("Automatic", "自動"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "視窗圖形自下次啟動起生效。如果圖形驅動程式在視窗開啟時導致 EffectCraft 停止執行，下次啟動會切換為 OpenGL。",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "視窗圖形自下次啟動起生效。如果圖形驅動程式在視窗開啟時導致 XTrainer Effects 停止執行，下次啟動會切換為 OpenGL。",
+     ),
+     ("Repair", "修復"),
+     ("Reset Settings", "重設設定"),
+@@ -4417,8 +4417,8 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "資料夾或磁碟機，以 ; 分隔"),
+     ("Memory & CPU", "記憶體和 CPU"),
+     ("RAM Reserved for Other Applications", "為其他應用程式保留的記憶體"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft 可使用：{}，共 {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft 可使用：{}（已安裝記憶體未知）"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects 可使用：{}，共 {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects 可使用：{}（已安裝記憶體未知）"),
+     ("Reduce Cache Size When System Is Low on Memory", "系統記憶體不足時減少快取大小"),
+     ("GPU Frames Rendered at Once", "GPU 同時算圖的影格數"),
+     ("Video", "視訊"),
+@@ -4464,7 +4464,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ),
+     ("Match System", "跟隨系統"),
+     ("Default", "預設"),
+-    ("Stored, but not used by EffectCraft yet", "已儲存，但 EffectCraft 尚未使用"),
++    ("Stored, but not used by XTrainer Effects yet", "已儲存，但 XTrainer Effects 尚未使用"),
+     ("Total Offset", "總偏移"),
+     ("Per Layer", "每個圖層"),
+     ("Track", "追蹤"),
+@@ -4825,7 +4825,7 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
+     ("Reset Transform", "重設變換"),
+     ("Text Animation", "文字動畫"),
+     ("Text Animation Presets", "文字動畫預設集"),
+-    ("EffectCraft on getartcraft.com", "getartcraft.com 上的 EffectCraft"),
++    ("XTrainer Effects on getartcraft.com", "getartcraft.com 上的 XTrainer Effects"),
+     ("Small Screen", "小螢幕"),
+     ("Tool Creates Shape", "工具建立形狀"),
+     ("Tool Creates Mask", "工具建立遮罩"),
+@@ -4855,7 +4855,7 @@ const UKRAINIAN: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Незалежно розроблена програма з відкритим кодом для компонування анімованої графіки та візуальних ефектів: працює на macOS, Windows і Linux, а також у браузері. Належить до родини творчих програм ArtCraft.",
+     ),
+-    ("About EffectCraft", "Про EffectCraft"),
++    ("About XTrainer Effects", "Про XTrainer Effects"),
+     ("About...", "Про програму..."),
+     ("Active", "Активна"),
+     ("Active Camera", "Активна камера"),
+@@ -4991,7 +4991,7 @@ const UKRAINIAN: &[(&str, &str)] = &[
+     ("Duration:", "Тривалість:"),
+     ("Edit Gradient…", "Редагувати градієнт…"),
+     ("Edit Target: {}", "Ціль редагування: {}"),
+-    ("EffectCraft didn't quit normally last time.", "Минулого разу EffectCraft завершив роботу некоректно."),
++    ("XTrainer Effects didn't quit normally last time.", "Минулого разу XTrainer Effects завершив роботу некоректно."),
+     ("Effects", "Ефекти"),
+     ("Effects & Presets options", "Параметри ефектів і наборів"),
+     ("Copy Presets Folder Path", "Копіювати шлях до папки наборів"),
+@@ -5315,7 +5315,7 @@ const UKRAINIAN: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Осі змінного шрифту"),
+     ("Video Codec: {}", "Відеокодек: {}"),
+     ("View:", "Вигляд:"),
+-    ("Welcome to EffectCraft", "Ласкаво просимо до EffectCraft"),
++    ("Welcome to XTrainer Effects", "Ласкаво просимо до XTrainer Effects"),
+     ("Width:", "Ширина:"),
+     ("You can undo this.", "Це можна скасувати."),
+     ("You can't undo this.", "Це не можна скасувати."),
+@@ -5394,8 +5394,8 @@ const UKRAINIAN: &[(&str, &str)] = &[
+     ("New Project", "Новий проєкт"),
+     ("Open Project…", "Відкрити проєкт…"),
+     ("Templates", "Шаблони"),
+-    ("EffectCraft home page", "Домашня сторінка EffectCraft"),
+-    ("EffectCraft on GitHub", "EffectCraft на GitHub"),
++    ("XTrainer Effects home page", "Домашня сторінка XTrainer Effects"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects на GitHub"),
+     ("Motion graphics and visual effects · version {}", "Анімована графіка та візуальні ефекти · версія {}"),
+     ("New Composition", "Нова композиція"),
+     ("Open Demo Project", "Відкрити демонстраційний проєкт"),
+@@ -5419,7 +5419,7 @@ const UKRAINIAN: &[(&str, &str)] = &[
+     ("{} hours ago", "{} год тому"),
+     ("{} day ago", "{} дн. тому"),
+     ("{} days ago", "{} дн. тому"),
+-    ("EffectCraft project", "Проєкт EffectCraft"),
++    ("XTrainer Effects project", "Проєкт XTrainer Effects"),
+     ("After Effects project", "Проєкт After Effects"),
+     ("Lottie animation", "Анімація Lottie"),
+     ("Project", "Проєкт"),
+@@ -5444,7 +5444,7 @@ const PORTUGUESE: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Um compositor de código aberto, desenvolvido em clean-room, para motion graphics e efeitos visuais: nativo no macOS, Windows e Linux, e no navegador. Parte da família de aplicativos criativos ArtCraft.",
+     ),
+-    ("About EffectCraft", "Sobre o EffectCraft"),
++    ("About XTrainer Effects", "Sobre o XTrainer Effects"),
+     ("About...", "Sobre..."),
+     ("Active Camera", "Câmera ativa"),
+     ("Adapt Feature On Every Frame", "Adaptar o recurso em cada quadro"),
+@@ -5569,7 +5569,7 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Duration:", "Duração:"),
+     ("Edit Gradient…", "Editar gradiente…"),
+     ("Edit Target: {}", "Editar destino: {}"),
+-    ("EffectCraft didn't quit normally last time.", "O EffectCraft não foi encerrado normalmente da última vez."),
++    ("XTrainer Effects didn't quit normally last time.", "O XTrainer Effects não foi encerrado normalmente da última vez."),
+     ("Effects", "Efeitos"),
+     ("Effects & Presets options", "Opções de Efeitos e predefinições"),
+     ("Copy Presets Folder Path", "Copiar caminho da pasta de predefinições"),
+@@ -5877,7 +5877,7 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Eixos da fonte variável"),
+     ("Video Codec: {}", "Codec de vídeo: {}"),
+     ("View:", "Exibição:"),
+-    ("Welcome to EffectCraft", "Boas-vindas ao EffectCraft"),
++    ("Welcome to XTrainer Effects", "Boas-vindas ao XTrainer Effects"),
+     ("Width:", "Largura:"),
+     ("You can undo this.", "Você pode desfazer isto."),
+     ("Your changes will be lost if you don't save them.", "Suas alterações serão perdidas se você não as salvar."),
+@@ -5938,11 +5938,11 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Dots", "Pontos"),
+     ("Duration (Seconds)", "Duração (segundos)"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "O EffectCraft sempre usa o próprio seletor de cores (o mesmo em todas as plataformas e na web).",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "O XTrainer Effects sempre usa o próprio seletor de cores (o mesmo em todas as plataformas e na web).",
+     ),
+-    ("EffectCraft may use: {} of {}", "O EffectCraft pode usar: {} de {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "O EffectCraft pode usar: {} (RAM instalada desconhecida)"),
++    ("XTrainer Effects may use: {} of {}", "O XTrainer Effects pode usar: {} de {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "O XTrainer Effects pode usar: {} (RAM instalada desconhecida)"),
+     ("Empty Disk Cache", "Esvaziar cache do disco"),
+     ("Enable Disk Cache", "Ativar cache do disco"),
+     ("Enable JavaScript Debugger", "Ativar depurador JavaScript"),
+@@ -6029,7 +6029,7 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Show Tool Tips", "Mostrar dicas de ferramenta"),
+     ("Startup & Repair", "Inicialização e reparo"),
+     ("Still Footage", "Mídia estática"),
+-    ("Stored, but not used by EffectCraft yet", "Armazenado, mas ainda não usado pelo EffectCraft"),
++    ("Stored, but not used by XTrainer Effects yet", "Armazenado, mas ainda não usado pelo XTrainer Effects"),
+     ("Subdivisions", "Subdivisões"),
+     ("Switches Affect Nested Comps", "Interruptores afetam composições aninhadas"),
+     ("Synchronize Time of All Related Items", "Sincronizar o tempo de todos os itens relacionados"),
+@@ -6042,14 +6042,14 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Warn User When Executing Files", "Avisar o usuário ao executar arquivos"),
+     ("Window Graphics", "Gráficos da janela"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o EffectCraft na abertura da janela, o próximo início muda para OpenGL.",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o XTrainer Effects na abertura da janela, o próximo início muda para OpenGL.",
+     ),
+     ("Wireframe", "Wireframe"),
+     ("Active", "Em uso"),
+     ("NAME", "NOME"),
+     ("Affect all layers that use this solid", "Afetar todas as camadas que usam este sólido"),
+-    ("EffectCraft home page", "Página inicial do EffectCraft"),
++    ("XTrainer Effects home page", "Página inicial do XTrainer Effects"),
+     ("Only this layer uses this solid.", "Somente esta camada usa este sólido."),
+     ("KIND", "TIPO"),
+     ("Blue", "Azul"),
+@@ -6159,8 +6159,8 @@ const PORTUGUESE: &[(&str, &str)] = &[
+     ("Disk Cache", "Cache do disco"),
+     ("Display", "Exibição"),
+     ("Draft", "Rascunho"),
+-    ("EffectCraft on GitHub", "EffectCraft no GitHub"),
+-    ("EffectCraft project", "Projeto do EffectCraft"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects no GitHub"),
++    ("XTrainer Effects project", "Projeto do XTrainer Effects"),
+     ("Extended Viewer", "Visualizador estendido"),
+     ("Fast Draft", "Rascunho rápido"),
+     ("Footage", "Mídia"),
+@@ -6224,7 +6224,7 @@ const POLISH: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Kompozytor grafiki ruchomej i efektów wizualnych, open source i tworzony metodą clean-room: natywny w macOS, Windows i Linuksie oraz w przeglądarce. Część rodziny aplikacji twórczych ArtCraft.",
+     ),
+-    ("About EffectCraft", "O programie EffectCraft"),
++    ("About XTrainer Effects", "O programie XTrainer Effects"),
+     ("About...", "O programie..."),
+     ("Active", "Aktywny"),
+     ("Active Camera", "Aktywna kamera"),
+@@ -6356,7 +6356,7 @@ const POLISH: &[(&str, &str)] = &[
+     ("Duration:", "Czas trwania:"),
+     ("Edit Gradient…", "Edytuj gradient…"),
+     ("Edit Target: {}", "Cel edycji: {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft nie zakończył się poprawnie ostatnim razem."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects nie zakończył się poprawnie ostatnim razem."),
+     ("Effects & Presets options", "Opcje efektów i ustawień"),
+     ("Copy Presets Folder Path", "Kopiuj ścieżkę folderu ustawień"),
+     ("Effects: {}", "Efekty: {}"),
+@@ -6671,7 +6671,7 @@ const POLISH: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Osie czcionki zmiennej"),
+     ("Video Codec: {}", "Kodek wideo: {}"),
+     ("View:", "Widok:"),
+-    ("Welcome to EffectCraft", "Witaj w EffectCraft"),
++    ("Welcome to XTrainer Effects", "Witaj w XTrainer Effects"),
+     ("Width:", "Szerokość:"),
+     ("You can undo this.", "Można to cofnąć."),
+     ("You can't undo this.", "Tego nie można cofnąć."),
+@@ -6741,8 +6741,8 @@ const POLISH: &[(&str, &str)] = &[
+     ("New Project", "Nowy projekt"),
+     ("Open Project…", "Otwórz projekt…"),
+     ("Templates", "Szablony"),
+-    ("EffectCraft home page", "Strona główna EffectCraft"),
+-    ("EffectCraft on GitHub", "EffectCraft w serwisie GitHub"),
++    ("XTrainer Effects home page", "Strona główna XTrainer Effects"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects w serwisie GitHub"),
+     ("Motion graphics and visual effects · version {}", "Grafika ruchoma i efekty wizualne · wersja {}"),
+     ("New Composition", "Nowa kompozycja"),
+     ("Open Demo Project", "Otwórz projekt demonstracyjny"),
+@@ -6764,7 +6764,7 @@ const POLISH: &[(&str, &str)] = &[
+     ("{} hours ago", "{} godz. temu"),
+     ("{} day ago", "{} dzień temu"),
+     ("{} days ago", "{} dni temu"),
+-    ("EffectCraft project", "Projekt EffectCraft"),
++    ("XTrainer Effects project", "Projekt XTrainer Effects"),
+     ("After Effects project", "Projekt After Effects"),
+     ("Lottie animation", "Animacja Lottie"),
+     ("Project", "Projekt"),
+@@ -6784,8 +6784,8 @@ const POLISH: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "Twórz podzielone warstwy nad oryginalną warstwą"),
+     ("Use System Color Picker", "Używaj systemowego próbnika kolorów"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft zawsze używa własnego próbnika kolorów (takiego samego na każdej platformie i w przeglądarce).",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects zawsze używa własnego próbnika kolorów (takiego samego na każdej platformie i w przeglądarce).",
+     ),
+     ("Startup & Repair", "Uruchamianie i naprawa"),
+     ("Show Home Screen When Launching", "Pokazuj ekran startowy przy uruchamianiu"),
+@@ -6794,8 +6794,8 @@ const POLISH: &[(&str, &str)] = &[
+     ("Window Graphics", "Grafika okna"),
+     ("Automatic", "Automatycznie"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "Grafika okna obowiązuje od następnego uruchomienia. Gdy sterownik graficzny zatrzyma EffectCraft przy otwieraniu okna, następne uruchomienie przełączy się na OpenGL.",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "Grafika okna obowiązuje od następnego uruchomienia. Gdy sterownik graficzny zatrzyma XTrainer Effects przy otwieraniu okna, następne uruchomienie przełączy się na OpenGL.",
+     ),
+     ("Repair", "Naprawa"),
+     ("Reset Settings", "Resetuj ustawienia"),
+@@ -6915,8 +6915,8 @@ const POLISH: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "Foldery lub dyski, rozdzielone znakiem ;"),
+     ("Memory & CPU", "Pamięć i procesor"),
+     ("RAM Reserved for Other Applications", "Pamięć RAM zarezerwowana dla innych aplikacji"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft może użyć: {} z {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft może użyć: {} (zainstalowana pamięć RAM nieznana)"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects może użyć: {} z {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects może użyć: {} (zainstalowana pamięć RAM nieznana)"),
+     ("Reduce Cache Size When System Is Low on Memory", "Zmniejsz pamięć podręczną, gdy w systemie brakuje pamięci"),
+     ("Video", "Wideo"),
+     ("Enable Video Preview Output", "Włącz wyjście podglądu wideo"),
+@@ -6961,7 +6961,7 @@ const POLISH: &[(&str, &str)] = &[
+     ),
+     ("Match System", "Zgodnie z systemem"),
+     ("Default", "Domyślny"),
+-    ("Stored, but not used by EffectCraft yet", "Zapisane, ale jeszcze nieużywane przez EffectCraft"),
++    ("Stored, but not used by XTrainer Effects yet", "Zapisane, ale jeszcze nieużywane przez XTrainer Effects"),
+     ("Total Offset", "Całkowite przesunięcie"),
+     ("Per Layer", "Na warstwę"),
+     ("Track", "Ścieżka"),
+@@ -6992,7 +6992,7 @@ const CZECH: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Kompoziční nástroj s otevřeným zdrojovým kódem pro pohyblivou grafiku a vizuální efekty, vyvinutý nezávisle metodou clean-room. Běží nativně na macOS, Windows a Linuxu i v prohlížeči. Patří do rodiny kreativních aplikací ArtCraft.",
+     ),
+-    ("About EffectCraft", "O aplikaci EffectCraft"),
++    ("About XTrainer Effects", "O aplikaci XTrainer Effects"),
+     ("About...", "O aplikaci…"),
+     ("Active", "Aktivní"),
+     ("Active Camera", "Aktivní kamera"),
+@@ -7124,7 +7124,7 @@ const CZECH: &[(&str, &str)] = &[
+     ("Duration:", "Délka trvání:"),
+     ("Edit Gradient…", "Upravit přechod…"),
+     ("Edit Target: {}", "Upravit cíl: {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft nebyl při posledním použití ukončen běžným způsobem."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects nebyl při posledním použití ukončen běžným způsobem."),
+     ("Effects", "Efekty"),
+     ("Effects & Presets options", "Možnosti efektů a přednastavení"),
+     ("Copy Presets Folder Path", "Kopírovat cestu ke složce přednastavení"),
+@@ -7437,7 +7437,7 @@ const CZECH: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Osy variabilního písma"),
+     ("Video Codec: {}", "Video kodek: {}"),
+     ("View:", "Zobrazení:"),
+-    ("Welcome to EffectCraft", "Vítejte v EffectCraft"),
++    ("Welcome to XTrainer Effects", "Vítejte v XTrainer Effects"),
+     ("Width:", "Šířka:"),
+     ("You can undo this.", "Tuto akci lze vrátit zpět."),
+     ("Your changes will be lost if you don't save them.", "Pokud změny neuložíte, budou ztraceny."),
+@@ -7506,8 +7506,8 @@ const CZECH: &[(&str, &str)] = &[
+     ("New Project", "Nový projekt"),
+     ("Open Project…", "Otevřít projekt…"),
+     ("Templates", "Šablony"),
+-    ("EffectCraft home page", "Domovská stránka EffectCraft"),
+-    ("EffectCraft on GitHub", "EffectCraft na GitHubu"),
++    ("XTrainer Effects home page", "Domovská stránka XTrainer Effects"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects na GitHubu"),
+     ("Motion graphics and visual effects · version {}", "Pohyblivá grafika a vizuální efekty · verze {}"),
+     ("New Composition", "Nová kompozice"),
+     ("Open Demo Project", "Otevřít ukázkový projekt"),
+@@ -7529,7 +7529,7 @@ const CZECH: &[(&str, &str)] = &[
+     ("{} hours ago", "Před {} hodinami"),
+     ("{} day ago", "Před {} dnem"),
+     ("{} days ago", "Před {} dny"),
+-    ("EffectCraft project", "Projekt EffectCraft"),
++    ("XTrainer Effects project", "Projekt XTrainer Effects"),
+     ("After Effects project", "Projekt After Effects"),
+     ("Lottie animation", "Animace Lottie"),
+     ("Project", "Projekt"),
+@@ -7567,7 +7567,7 @@ const SPANISH: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Un compositor de código abierto y desarrollado en sala limpia para gráficos en movimiento y efectos visuales: nativo en macOS, Windows y Linux, y en el navegador. Forma parte de la familia de aplicaciones creativas ArtCraft.",
+     ),
+-    ("About EffectCraft", "Acerca de EffectCraft"),
++    ("About XTrainer Effects", "Acerca de XTrainer Effects"),
+     ("About...", "Acerca de..."),
+     ("Active", "Activo"),
+     ("Active Camera", "Cámara activa"),
+@@ -7706,7 +7706,7 @@ const SPANISH: &[(&str, &str)] = &[
+     ("Duration:", "Duración:"),
+     ("Edit Gradient…", "Editar degradado…"),
+     ("Edit Target: {}", "Destino de la edición: {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft no se cerró normalmente la última vez."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects no se cerró normalmente la última vez."),
+     ("Effects", "Efectos"),
+     ("Effects & Presets options", "Opciones de Efectos y ajustes preestablecidos"),
+     ("Effects: {}", "Efectos: {}"),
+@@ -8022,7 +8022,7 @@ const SPANISH: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Ejes de fuente variable"),
+     ("Video Codec: {}", "Códec de vídeo: {}"),
+     ("View:", "Vista:"),
+-    ("Welcome to EffectCraft", "Te damos la bienvenida a EffectCraft"),
++    ("Welcome to XTrainer Effects", "Te damos la bienvenida a XTrainer Effects"),
+     ("Width:", "Ancho:"),
+     ("You can undo this.", "Puedes deshacer esto."),
+     ("Your changes will be lost if you don't save them.", "Tus cambios se perderán si no los guardas."),
+@@ -8091,8 +8091,8 @@ const SPANISH: &[(&str, &str)] = &[
+     ("New Project", "Nuevo proyecto"),
+     ("Open Project…", "Abrir proyecto…"),
+     ("Templates", "Plantillas"),
+-    ("EffectCraft home page", "Página de inicio de EffectCraft"),
+-    ("EffectCraft on GitHub", "EffectCraft en GitHub"),
++    ("XTrainer Effects home page", "Página de inicio de XTrainer Effects"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects en GitHub"),
+     ("Motion graphics and visual effects · version {}", "Gráficos en movimiento y efectos visuales · versión {}"),
+     ("New Composition", "Nueva composición"),
+     ("Open Demo Project", "Abrir proyecto de demostración"),
+@@ -8114,7 +8114,7 @@ const SPANISH: &[(&str, &str)] = &[
+     ("{} hours ago", "Hace {} horas"),
+     ("{} day ago", "Hace {} día"),
+     ("{} days ago", "Hace {} días"),
+-    ("EffectCraft project", "Proyecto de EffectCraft"),
++    ("XTrainer Effects project", "Proyecto de XTrainer Effects"),
+     ("After Effects project", "Proyecto de After Effects"),
+     ("Lottie animation", "Animación de Lottie"),
+     ("Project", "Proyecto"),
+@@ -8139,7 +8139,7 @@ const GEORGIAN: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "სუფთა ოთახის მეთოდით შექმნილი, ღია კოდის კომპოზიტორი მოძრავი გრაფიკისა და ვიზუალური ეფექტებისთვის: ნატიურად მუშაობს macOS-ზე, Windows-სა და Linux-ზე, ასევე ბრაუზერში. ArtCraft-ის შემოქმედებითი აპების ოჯახის ნაწილი.",
+     ),
+-    ("About EffectCraft", "EffectCraft-ის შესახებ"),
++    ("About XTrainer Effects", "XTrainer Effects-ის შესახებ"),
+     ("About...", "პროგრამის შესახებ..."),
+     ("Active", "აქტიური"),
+     ("Active Camera", "აქტიური კამერა"),
+@@ -8272,7 +8272,7 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("Duration:", "ხანგრძლივობა:"),
+     ("Edit Gradient…", "გრადიენტის რედაქტირება…"),
+     ("Edit Target: {}", "რედაქტირების სამიზნე: {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft ბოლოს ნორმალურად არ დახურულა."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects ბოლოს ნორმალურად არ დახურულა."),
+     ("Effects", "ეფექტები"),
+     ("Effects & Presets options", "ეფექტებისა და პრესეტების პარამეტრები"),
+     ("Copy Presets Folder Path", "პრესეტების საქაღალდის მისამართის კოპირება"),
+@@ -8594,7 +8594,7 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("Variable Font Axes", "ცვლადი შრიფტის ღერძები"),
+     ("Video Codec: {}", "ვიდეო კოდეკი: {}"),
+     ("View:", "ხედი:"),
+-    ("Welcome to EffectCraft", "მოგესალმებათ EffectCraft"),
++    ("Welcome to XTrainer Effects", "მოგესალმებათ XTrainer Effects"),
+     ("Width:", "სიგანე:"),
+     ("You can undo this.", "ამის დაბრუნება შეგიძლიათ."),
+     ("You can't undo this.", "ამის დაბრუნება შეუძლებელია."),
+@@ -8664,8 +8664,8 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("New Project", "ახალი პროექტი"),
+     ("Open Project…", "პროექტის გახსნა…"),
+     ("Templates", "შაბლონები"),
+-    ("EffectCraft home page", "EffectCraft-ის საწყისი გვერდი"),
+-    ("EffectCraft on GitHub", "EffectCraft GitHub-ზე"),
++    ("XTrainer Effects home page", "XTrainer Effects-ის საწყისი გვერდი"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects GitHub-ზე"),
+     ("Motion graphics and visual effects · version {}", "მოძრავი გრაფიკა და ვიზუალური ეფექტები · ვერსია {}"),
+     ("New Composition", "ახალი კომპოზიცია"),
+     ("Open Demo Project", "დემო-პროექტის გახსნა"),
+@@ -8687,7 +8687,7 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("{} hours ago", "{} საათის წინ"),
+     ("{} day ago", "{} დღის წინ"),
+     ("{} days ago", "{} დღის წინ"),
+-    ("EffectCraft project", "EffectCraft-ის პროექტი"),
++    ("XTrainer Effects project", "XTrainer Effects-ის პროექტი"),
+     ("After Effects project", "After Effects-ის პროექტი"),
+     ("Lottie animation", "Lottie ანიმაცია"),
+     ("Project", "პროექტი"),
+@@ -8710,8 +8710,8 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "დაყოფილი შრეების შექმნა საწყისი შრის ზემოთ"),
+     ("Use System Color Picker", "სისტემის ფერის ამომრჩევის გამოყენება"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft ყოველთვის საკუთარ ფერის ამომრჩევს იყენებს (ერთნაირს ყველა პლატფორმაზე და ვებში).",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects ყოველთვის საკუთარ ფერის ამომრჩევს იყენებს (ერთნაირს ყველა პლატფორმაზე და ვებში).",
+     ),
+     ("Startup & Repair", "გაშვება და აღდგენა"),
+     ("Show Home Screen When Launching", "საწყისი ეკრანის ჩვენება გაშვებისას"),
+@@ -8720,8 +8720,8 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("Window Graphics", "ფანჯრის გრაფიკა"),
+     ("Automatic", "ავტომატური"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "ფანჯრის გრაფიკა მოქმედებს შემდეგი გაშვებიდან. თუ გრაფიკის დრაივერი EffectCraft-ს ფანჯრის გახსნისას აჩერებს, შემდეგი გაშვება OpenGL-ზე გადაერთვება.",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "ფანჯრის გრაფიკა მოქმედებს შემდეგი გაშვებიდან. თუ გრაფიკის დრაივერი XTrainer Effects-ს ფანჯრის გახსნისას აჩერებს, შემდეგი გაშვება OpenGL-ზე გადაერთვება.",
+     ),
+     ("Repair", "აღდგენა"),
+     ("Reset Settings", "პარამეტრების ჩამოყრა"),
+@@ -8841,8 +8841,8 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "საქაღალდეები ან დისკები, გამოყოფილი ;-ით"),
+     ("Memory & CPU", "მეხსიერება და CPU"),
+     ("RAM Reserved for Other Applications", "სხვა აპლიკაციებისთვის დაჯავშნული RAM"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft-ს შეუძლია გამოიყენოს: {} {}-დან"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft-ს შეუძლია გამოიყენოს: {} (დაყენებული RAM უცნობია)"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects-ს შეუძლია გამოიყენოს: {} {}-დან"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects-ს შეუძლია გამოიყენოს: {} (დაყენებული RAM უცნობია)"),
+     ("Reduce Cache Size When System Is Low on Memory", "ქეშის ზომის შემცირება, როცა სისტემას მეხსიერება აკლია"),
+     ("Video", "ვიდეო"),
+     ("Enable Video Preview Output", "ვიდეოს წინასწარი ნახვის გამოტანის ჩართვა"),
+@@ -8887,7 +8887,7 @@ const GEORGIAN: &[(&str, &str)] = &[
+     ),
+     ("Match System", "სისტემის მიხედვით"),
+     ("Default", "ნაგულისხმევი"),
+-    ("Stored, but not used by EffectCraft yet", "შენახულია, მაგრამ EffectCraft ჯერ არ იყენებს"),
++    ("Stored, but not used by XTrainer Effects yet", "შენახულია, მაგრამ XTrainer Effects ჯერ არ იყენებს"),
+     ("Total Offset", "ჯამური წანაცვლება"),
+     ("Per Layer", "შრიდან შრემდე"),
+     ("Track", "ტრეკინგი"),
+@@ -9120,7 +9120,7 @@ const FRENCH: &[(&str, &str)] = &[
+         "A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.",
+         "Un compositeur open source, développé en salle blanche, pour le motion design et les effets visuels : natif sur macOS, Windows et Linux, ainsi que dans le navigateur. Fait partie de la famille d’applications créatives ArtCraft.",
+     ),
+-    ("About EffectCraft", "À propos d’EffectCraft"),
++    ("About XTrainer Effects", "À propos d’XTrainer Effects"),
+     ("About...", "À propos..."),
+     ("Active", "Actif"),
+     ("Active Camera", "Caméra active"),
+@@ -9259,7 +9259,7 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Duration:", "Durée :"),
+     ("Edit Gradient…", "Modifier le dégradé…"),
+     ("Edit Target: {}", "Cible de modification : {}"),
+-    ("EffectCraft didn't quit normally last time.", "EffectCraft ne s’est pas fermé normalement la dernière fois."),
++    ("XTrainer Effects didn't quit normally last time.", "XTrainer Effects ne s’est pas fermé normalement la dernière fois."),
+     ("Effects", "Effets"),
+     ("Effects & Presets options", "Options d’Effets et programmes"),
+     ("Copy Presets Folder Path", "Copier le chemin du dossier des préréglages"),
+@@ -9588,7 +9588,7 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Variable Font Axes", "Axes de police variable"),
+     ("Video Codec: {}", "Codec vidéo : {}"),
+     ("View:", "Affichage :"),
+-    ("Welcome to EffectCraft", "Bienvenue dans EffectCraft"),
++    ("Welcome to XTrainer Effects", "Bienvenue dans XTrainer Effects"),
+     ("Width:", "Largeur :"),
+     ("You can undo this.", "Vous pouvez annuler cette action."),
+     ("You can't undo this.", "Vous ne pouvez pas annuler cette action."),
+@@ -9658,8 +9658,8 @@ const FRENCH: &[(&str, &str)] = &[
+     ("New Project", "Nouveau projet"),
+     ("Open Project…", "Ouvrir un projet…"),
+     ("Templates", "Modèles"),
+-    ("EffectCraft home page", "Page d’accueil EffectCraft"),
+-    ("EffectCraft on GitHub", "EffectCraft sur GitHub"),
++    ("XTrainer Effects home page", "Page d’accueil XTrainer Effects"),
++    ("XTrainer Effects on GitHub", "XTrainer Effects sur GitHub"),
+     ("Motion graphics and visual effects · version {}", "Motion design et effets visuels · version {}"),
+     ("New Composition", "Nouvelle composition"),
+     ("Open Demo Project", "Ouvrir le projet de démonstration"),
+@@ -9681,7 +9681,7 @@ const FRENCH: &[(&str, &str)] = &[
+     ("{} hours ago", "Il y a {} heures"),
+     ("{} day ago", "Il y a {} jour"),
+     ("{} days ago", "Il y a {} jours"),
+-    ("EffectCraft project", "Projet EffectCraft"),
++    ("XTrainer Effects project", "Projet XTrainer Effects"),
+     ("After Effects project", "Projet After Effects"),
+     ("Lottie animation", "Animation Lottie"),
+     ("Project", "Projet"),
+@@ -9704,8 +9704,8 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Create Split Layers Above Original Layer", "Créer les calques fractionnés au-dessus du calque d’origine"),
+     ("Use System Color Picker", "Utiliser le sélecteur de couleurs du système"),
+     (
+-        "EffectCraft always uses its own colour picker (the same on every platform and the web).",
+-        "EffectCraft utilise toujours son propre sélecteur de couleurs (le même sur toutes les plateformes et sur le web).",
++        "XTrainer Effects always uses its own colour picker (the same on every platform and the web).",
++        "XTrainer Effects utilise toujours son propre sélecteur de couleurs (le même sur toutes les plateformes et sur le web).",
+     ),
+     ("Startup & Repair", "Démarrage et réparation"),
+     ("Show Home Screen When Launching", "Afficher l’écran d’accueil au lancement"),
+@@ -9714,8 +9714,8 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Window Graphics", "Graphismes de la fenêtre"),
+     ("Automatic", "Automatique"),
+     (
+-        "Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.",
+-        "Le réglage Graphismes de la fenêtre s’applique à partir du prochain lancement. Si le pilote graphique arrête EffectCraft à l’ouverture de sa fenêtre, le lancement suivant bascule sur OpenGL.",
++        "Window Graphics applies from the next launch. When the graphics driver stops XTrainer Effects as its window opens, the next launch switches to OpenGL.",
++        "Le réglage Graphismes de la fenêtre s’applique à partir du prochain lancement. Si le pilote graphique arrête XTrainer Effects à l’ouverture de sa fenêtre, le lancement suivant bascule sur OpenGL.",
+     ),
+     ("Repair", "Réparation"),
+     ("Reset Settings", "Réinitialiser les préférences"),
+@@ -9835,8 +9835,8 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Folders or drives, separated by ;", "Dossiers ou lecteurs, séparés par\u{a0};"),
+     ("Memory & CPU", "Mémoire et CPU"),
+     ("RAM Reserved for Other Applications", "Mémoire vive réservée aux autres applications"),
+-    ("EffectCraft may use: {} of {}", "EffectCraft peut utiliser : {} sur {}"),
+-    ("EffectCraft may use: {} (installed RAM unknown)", "EffectCraft peut utiliser : {} (mémoire vive installée inconnue)"),
++    ("XTrainer Effects may use: {} of {}", "XTrainer Effects peut utiliser : {} sur {}"),
++    ("XTrainer Effects may use: {} (installed RAM unknown)", "XTrainer Effects peut utiliser : {} (mémoire vive installée inconnue)"),
+     ("Reduce Cache Size When System Is Low on Memory", "Réduire la taille du cache quand le système manque de mémoire"),
+     ("Video", "Vidéo"),
+     ("Enable Video Preview Output", "Activer la sortie de prévisualisation vidéo"),
+@@ -9884,7 +9884,7 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Per Layer", "Par calque"),
+     ("Track", "Suivre"),
+     ("Default", "Par défaut"),
+-    ("Stored, but not used by EffectCraft yet", "Enregistré, mais pas encore utilisé par EffectCraft"),
++    ("Stored, but not used by XTrainer Effects yet", "Enregistré, mais pas encore utilisé par XTrainer Effects"),
+     ("Search project", "Rechercher dans le projet"),
+     ("Select an item to see its details", "Sélectionnez un élément pour voir ses détails"),
+     ("Media Duration", "Durée du média"),
+@@ -10375,7 +10375,7 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Reset Transform", "Réinitialiser la transformation"),
+     ("Text Animation", "Animation de texte"),
+     ("Text Animation Presets", "Animations de texte prédéfinies"),
+-    ("EffectCraft on getartcraft.com", "EffectCraft sur getartcraft.com"),
++    ("XTrainer Effects on getartcraft.com", "XTrainer Effects sur getartcraft.com"),
+     ("Small Screen", "Petit écran"),
+     ("Tool Creates Shape", "L’outil crée une forme"),
+     ("Tool Creates Mask", "L’outil crée un masque"),
+@@ -10397,8 +10397,8 @@ const FRENCH: &[(&str, &str)] = &[
+     ("Export Scene to Blender...", "Exporter la scène vers Blender..."),
+     ("Preview", "Prévisualisation"),
+     (
+-        "Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.",
+-        "Des tutoriels pratiques qui se déroulent dans EffectCraft. Réalisez chaque étape vous-même, ou appuyez sur Montrez-moi.",
++        "Hands-on tutorials that run inside XTrainer Effects. Do each step yourself, or press Show me.",
++        "Des tutoriels pratiques qui se déroulent dans XTrainer Effects. Réalisez chaque étape vous-même, ou appuyez sur Montrez-moi.",
+     ),
+     ("Remove this object's strokes", "Supprimer les traits de cet objet"),
+     ("Object {}", "Objet {}"),
+@@ -10709,7 +10709,7 @@ mod tests {
+             &[("text_button", 2), ("search_field", 3), ("text_field", 3), ("dropdown", 2), ("dropdown_tip", 2), ("text_fit", 3), ("check_label", 1)];
+         /// Literals that draw as they are: a brand, a value, a separator, a unit, and the kerning
+         /// sample pair the Character panel shows.
+-        const VERBATIM: &[&str] = &["EffectCraft", "32", "dB", "···", "×", "V/A"];
++        const VERBATIM: &[&str] = &["XTrainer Effects", "32", "dB", "···", "×", "V/A"];
+ 
+         /// The top-level arguments of a call, given the text after its `(`. A call split over
+         /// several lines is still one argument list, so this walks past newlines until the
+diff --git a/crates/ui-egui/src/lifecycle_tests.rs b/crates/ui-egui/src/lifecycle_tests.rs
+index 04e64cbe..51ac79a0 100644
+--- a/crates/ui-egui/src/lifecycle_tests.rs
++++ b/crates/ui-egui/src/lifecycle_tests.rs
+@@ -346,7 +346,7 @@ fn restart_to_update_with_the_startup_prompt_open_leaves_the_window_open() {
+     app.updates_rt.updater.offer(craft_update::Release {
+         tag: "v99.0.0".into(),
+         version: craft_update::parse_version("99.0.0"),
+-        name: "EffectCraft 99.0.0".into(),
++        name: "XTrainer Effects 99.0.0".into(),
+         html_url: "https://github.com/storytold/effectcraft/releases/tag/v99.0.0".into(),
+         ..Default::default()
+     });
+diff --git a/crates/ui-egui/src/menus/frontend.rs b/crates/ui-egui/src/menus/frontend.rs
+index 077a4b13..c3b2b9d8 100644
+--- a/crates/ui-egui/src/menus/frontend.rs
++++ b/crates/ui-egui/src/menus/frontend.rs
+@@ -14,7 +14,7 @@ fn clipboard_text(s: &effectcraft_engine::Session) -> String {
+     if let Some(text) = &st.keyframe_text {
+         return text.clone();
+     }
+-    let n = |n: usize, one: &str, many: &str| format!("EffectCraft: {n} {}", if n == 1 { one } else { many });
++    let n = |n: usize, one: &str, many: &str| format!("XTrainer Effects: {n} {}", if n == 1 { one } else { many });
+     if st.clip_is_keys && !st.key_clipboard.is_empty() {
+         n(st.key_clipboard.iter().map(|c| c.keys.len()).sum(), "keyframe", "keyframes")
+     } else if !st.effect_clipboard.is_empty() {
+@@ -24,7 +24,7 @@ fn clipboard_text(s: &effectcraft_engine::Session) -> String {
+     } else if !st.mask_clipboard.is_empty() {
+         n(st.mask_clipboard.len(), "mask", "masks")
+     } else if st.link_clipboard.is_some() {
+-        "EffectCraft: property links".into()
++        "XTrainer Effects: property links".into()
+     } else {
+         n(st.clipboard.len(), "layer", "layers")
+     }
+diff --git a/crates/ui-egui/src/native_menu.rs b/crates/ui-egui/src/native_menu.rs
+index df90b119..1ad45ab1 100644
+--- a/crates/ui-egui/src/native_menu.rs
++++ b/crates/ui-egui/src/native_menu.rs
+@@ -665,7 +665,7 @@ mod tests {
+         }
+         let mut translated = vec![];
+         labels(&build(&app).menus, &mut translated);
+-        assert_eq!(translated, ["Служби", "Приховати EffectCraft", "Приховати решту", "Показати все"]);
++        assert_eq!(translated, ["Служби", "Приховати XTrainer Effects", "Приховати решту", "Показати все"]);
+     }
+ 
+     #[test]
+@@ -686,7 +686,7 @@ mod tests {
+         }
+         let mut translated = vec![];
+         labels(&build(&app).menus, &mut translated);
+-        assert_eq!(translated, ["Tjänster", "Dölj EffectCraft", "Göm övriga", "Visa alla"]);
++        assert_eq!(translated, ["Tjänster", "Dölj XTrainer Effects", "Göm övriga", "Visa alla"]);
+     }
+ 
+     #[test]
+@@ -707,7 +707,7 @@ mod tests {
+         }
+         let mut translated = vec![];
+         labels(&build(&app).menus, &mut translated);
+-        assert_eq!(translated, ["Služby", "Skrýt EffectCraft", "Skrýt ostatní", "Zobrazit vše"]);
++        assert_eq!(translated, ["Služby", "Skrýt XTrainer Effects", "Skrýt ostatní", "Zobrazit vše"]);
+     }
+ 
+     #[test]
+@@ -728,7 +728,7 @@ mod tests {
+         }
+         let mut translated = vec![];
+         labels(&build(&app).menus, &mut translated);
+-        assert_eq!(translated, ["Usługi", "Ukryj EffectCraft", "Ukryj pozostałe", "Pokaż wszystko"]);
++        assert_eq!(translated, ["Usługi", "Ukryj XTrainer Effects", "Ukryj pozostałe", "Pokaż wszystko"]);
+     }
+ 
+     #[test]
+@@ -749,7 +749,7 @@ mod tests {
+         }
+         let mut translated = vec![];
+         labels(&build(&app).menus, &mut translated);
+-        assert_eq!(translated, ["სერვისები", "EffectCraft-ის დამალვა", "სხვების დამალვა", "ყველას ჩვენება"]);
++        assert_eq!(translated, ["სერვისები", "XTrainer Effects-ის დამალვა", "სხვების დამალვა", "ყველას ჩვენება"]);
+     }
+ 
+     #[test]
+diff --git a/crates/ui-egui/src/panels/dialogs.rs b/crates/ui-egui/src/panels/dialogs.rs
+index e3bb98ce..805b989a 100644
+--- a/crates/ui-egui/src/panels/dialogs.rs
++++ b/crates/ui-egui/src/panels/dialogs.rs
+@@ -345,7 +345,7 @@ fn about(app: &mut EffectcraftApp, ctx: &egui::Context, t: &Tokens) {
+     let mut cmd: Option<&str> = None;
+     let tab_id = egui::Id::unique("about_tab");
+     // Wide enough for every Contributors column at its natural width (modals shrink to the window).
+-    modal(ctx, "About EffectCraft", vec2(820.0, 520.0), t, |ui| {
++    modal(ctx, "About XTrainer Effects", vec2(820.0, 520.0), t, |ui| {
+         let mut tab = ui.data_mut(|d| d.get_temp::<usize>(tab_id)).unwrap_or(0);
+         ui.horizontal(|ui| {
+             for (i, (label, id)) in ABOUT_TABS.iter().enumerate() {
+@@ -415,7 +415,7 @@ fn about_main(app: &mut EffectcraftApp, ui: &mut egui::Ui, t: &Tokens, cmd: &mut
+     let links: [(Icon, &str, &str, &'static str); 4] = [
+         (Icon::Chat, "Join the ArtCraft Discord", effectcraft_engine::links::DISCORD, "help.discord"),
+         (Icon::Globe, "ArtCraft website", effectcraft_engine::links::WEBSITE, "help.website"),
+-        (Icon::Sparkle, "EffectCraft home page", effectcraft_engine::links::APP_PAGE, "help.appPage"),
++        (Icon::Sparkle, "XTrainer Effects home page", effectcraft_engine::links::APP_PAGE, "help.appPage"),
+         (Icon::Code, "Source code on GitHub", effectcraft_engine::links::GITHUB, "help.github"),
+     ];
+     for (icon, label, url, c) in links {
+diff --git a/crates/ui-egui/src/panels/effect_controls/panel.rs b/crates/ui-egui/src/panels/effect_controls/panel.rs
+index 1bcca950..c56d58d6 100644
+--- a/crates/ui-egui/src/panels/effect_controls/panel.rs
++++ b/crates/ui-egui/src/panels/effect_controls/panel.rs
+@@ -271,7 +271,7 @@ fn about_button(app: &mut EffectcraftApp, ui: &mut egui::Ui, bp: &egui::Painter,
+         let lines = vec![
+             crate::i18n::effects::name(spec.id, spec.name),
+             format!("Category: {}", crate::i18n::effects::category(spec.category)),
+-            "EffectCraft built-in effect (MIT OR Apache-2.0)".to_string(),
++            "XTrainer Effects built-in effect (MIT OR Apache-2.0)".to_string(),
+         ];
+         let _ = widgets::popup_menu(ui, apop, about.left_bottom(), &lines, None);
+     }
+diff --git a/crates/ui-egui/src/panels/effects_presets.rs b/crates/ui-egui/src/panels/effects_presets.rs
+index 9d4981a5..abd58cce 100644
+--- a/crates/ui-egui/src/panels/effects_presets.rs
++++ b/crates/ui-egui/src/panels/effects_presets.rs
+@@ -45,7 +45,7 @@ fn presets_dir_for(profile: Option<&std::path::Path>, env_presets: Option<std::p
+     if let Some(dir) = env_presets {
+         return Some(dir);
+     }
+-    home.map(|h| h.join("Documents").join("EffectCraft").join("Presets"))
++    home.map(|h| h.join("Documents").join("XTrainer Effects").join("Presets"))
+ }
+ 
+ /// The `.ecpreset` files in `dir`, sorted by name.
+diff --git a/crates/ui-egui/src/panels/home.rs b/crates/ui-egui/src/panels/home.rs
+index f8b88894..888e02a6 100644
+--- a/crates/ui-egui/src/panels/home.rs
++++ b/crates/ui-egui/src/panels/home.rs
+@@ -128,7 +128,7 @@ pub fn format_size(bytes: u64) -> String {
+ /// The Kind column: what a recent file is, by its extension, in the interface language.
+ fn kind_of(path: &str) -> &'static str {
+     tr(match std::path::Path::new(path).extension().and_then(std::ffi::OsStr::to_str).map(str::to_ascii_lowercase).as_deref() {
+-        Some("ecproj") => "EffectCraft project",
++        Some("ecproj") => "XTrainer Effects project",
+         Some("aep" | "aepx") => "After Effects project",
+         Some("json" | "lottie") => "Lottie animation",
+         _ => "Project",
+@@ -297,8 +297,8 @@ fn rail_ui(app: &mut EffectcraftApp, ui: &mut egui::Ui, p: &egui::Painter, rail:
+     let links = [
+         (Icon::Chat, "Join the ArtCraft Discord", "help.discord"),
+         (Icon::Globe, "getartcraft.com", "help.website"),
+-        (Icon::Globe, "EffectCraft home page", "help.appPage"),
+-        (Icon::Code, "EffectCraft on GitHub", "help.github"),
++        (Icon::Globe, "XTrainer Effects home page", "help.appPage"),
++        (Icon::Code, "XTrainer Effects on GitHub", "help.github"),
+     ];
+     let sib = effectcraft_engine::links::SIBLINGS;
+     let sib_rows = sib.len().div_ceil(2) as f32;
+@@ -352,7 +352,7 @@ fn home_page(
+     let t = app.tokens;
+     let (x0, w) = (area.min.x, area.width());
+     let mut y = area.min.y;
+-    p.text(pos2(x0, y + 14.0), Align2::LEFT_CENTER, tr("Welcome to EffectCraft"), Tokens::semibold(26.0), t.tab_text_active);
++    p.text(pos2(x0, y + 14.0), Align2::LEFT_CENTER, tr("Welcome to XTrainer Effects"), Tokens::semibold(26.0), t.tab_text_active);
+     y += 40.0;
+     p.text(
+         pos2(x0, y + 8.0),
+@@ -569,7 +569,7 @@ mod tests {
+         assert_eq!(format_ago(now, now - 30 * 86_400), "2026-08-22");
+         assert_eq!(format_ago(now, now + 100), "Just now");
+         assert_eq!((format_size(900), format_size(13_000), format_size(3_500_000)), ("900 B".into(), "13 KB".into(), "3.3 MB".into()));
+-        assert_eq!((kind_of("/a/B.ecproj"), kind_of("c.AEP"), kind_of("x")), ("EffectCraft project", "After Effects project", "Project"));
++        assert_eq!((kind_of("/a/B.ecproj"), kind_of("c.AEP"), kind_of("x")), ("XTrainer Effects project", "After Effects project", "Project"));
+         // After a week it is the date, whole even for a five-digit year.
+         assert_eq!(format_ago(i64::MAX, 253_402_300_800), "10000-01-01");
+     }
+@@ -581,7 +581,7 @@ mod tests {
+         let now = 1_790_000_000;
+         crate::i18n::set_current("zh-hans");
+         let shown = (format_ago(now, now - 5), format_ago(now, now - 3 * 3_600), format_ago(now, now - 90_000), kind_of("/a/B.ecproj"));
+-        let catalog = (tr("Just now").to_string(), tr_args("{} hours ago", &[&3]), tr("Yesterday").to_string(), tr("EffectCraft project"));
++        let catalog = (tr("Just now").to_string(), tr_args("{} hours ago", &[&3]), tr("Yesterday").to_string(), tr("XTrainer Effects project"));
+         crate::i18n::set_current("en");
+         assert_eq!(shown, catalog);
+         assert_eq!(tr("Filter recent files"), "Filter recent files");
+diff --git a/crates/ui-egui/src/panels/learn.rs b/crates/ui-egui/src/panels/learn.rs
+index fcb98cce..65f3d3cf 100644
+--- a/crates/ui-egui/src/panels/learn.rs
++++ b/crates/ui-egui/src/panels/learn.rs
+@@ -18,7 +18,7 @@ pub fn home_tab(app: &mut EffectcraftApp, ui: &mut egui::Ui, area: Rect) {
+     p.text(
+         pos2(x, y + 26.0),
+         Align2::LEFT_CENTER,
+-        crate::i18n::tr("Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me."),
++        crate::i18n::tr("Hands-on tutorials that run inside XTrainer Effects. Do each step yourself, or press Show me."),
+         Tokens::ui(11.5),
+         t.text_faint,
+     );
+diff --git a/crates/ui-egui/src/panels/project.rs b/crates/ui-egui/src/panels/project.rs
+index d22ec7d0..62d861d7 100644
+--- a/crates/ui-egui/src/panels/project.rs
++++ b/crates/ui-egui/src/panels/project.rs
+@@ -1787,11 +1787,11 @@ mod tests {
+         let l = effectcraft_engine::color::Label::Yellow;
+         p.add_item("Solids", l, None, ItemKind::Folder);
+         p.add_item("Precomps", l, None, ItemKind::Folder);
+-        p.add_item("EffectCraft Intro", l, None, ItemKind::Folder);
++        p.add_item("XTrainer Effects Intro", l, None, ItemKind::Folder);
+         let mut kids = p.children(None);
+         sort_items(&mut kids, "name", false);
+         let names: Vec<&str> = kids.iter().map(|i| i.name.as_str()).collect();
+-        assert_eq!(names, ["EffectCraft Intro", "Precomps", "Solids"]);
++        assert_eq!(names, ["XTrainer Effects Intro", "Precomps", "Solids"]);
+         sort_items(&mut kids, "name", true);
+         assert_eq!(kids[0].name, "Solids");
+     }
+diff --git a/crates/ui-egui/src/panels/settings.rs b/crates/ui-egui/src/panels/settings.rs
+index 7ea01c45..4c68f6e0 100644
+--- a/crates/ui-egui/src/panels/settings.rs
++++ b/crates/ui-egui/src/panels/settings.rs
+@@ -108,7 +108,7 @@ fn page_ui(app: &mut EffectcraftApp, ui: &mut egui::Ui, page: &Page, cur: &Value
+                 let v = get(key);
+                 let id = format!("settings.{key}");
+                 let tip = (!live)
+-                    .then(|| tr("Stored, but not used by EffectCraft yet"))
++                    .then(|| tr("Stored, but not used by XTrainer Effects yet"))
+                     .or_else(|| (key == "disk.networkFootageLocations").then(|| tr(LOCATIONS_HINT)));
+                 let mut resp: Option<egui::Response> = None;
+                 // What the control is set to, for assistive technology.
+@@ -318,8 +318,8 @@ fn memory_use_ui(app: &mut EffectcraftApp, ui: &mut egui::Ui, t: &Tokens) {
+ pub(crate) fn memory_use_line(budget: u64, installed: Option<u64>) -> String {
+     let gb = |b: u64| format!("{:.1} GB", b as f64 / (1u64 << 30) as f64);
+     match installed {
+-        Some(i) => tr_args("EffectCraft may use: {} of {}", &[&gb(budget), &gb(i)]),
+-        None => tr_args("EffectCraft may use: {} (installed RAM unknown)", &[&gb(budget)]),
++        Some(i) => tr_args("XTrainer Effects may use: {} of {}", &[&gb(budget), &gb(i)]),
++        None => tr_args("XTrainer Effects may use: {} (installed RAM unknown)", &[&gb(budget)]),
+     }
+ }
+ 
+@@ -357,9 +357,9 @@ pub(crate) fn disk_cache_limit_lines(max: u64, limit: u64, reserve: Option<u64>,
+     let mut lines = vec![tr_args("Disk cache limit in effect: {} MB", &[&(limit.min(max) >> 20)])];
+     if limit < max {
+         lines.push(match reserve {
+-            Some(r) => tr_args("Limited by free disk space: EffectCraft keeps {} GB of this disk free.", &[&format!("{:.1}", r as f64 / GB)]),
++            Some(r) => tr_args("Limited by free disk space: XTrainer Effects keeps {} GB of this disk free.", &[&format!("{:.1}", r as f64 / GB)]),
+             None => tr_args(
+-                "Limited by free disk space: EffectCraft keeps 5% of the disk free (at least {} GB, at most {} GB).",
++                "Limited by free disk space: XTrainer Effects keeps 5% of the disk free (at least {} GB, at most {} GB).",
+                 &[&(MIN_DISK_RESERVE >> 30), &(MAX_DISK_RESERVE >> 30)],
+             ),
+         });
+@@ -784,10 +784,10 @@ fn library_card_ui(app: &mut EffectcraftApp, ui: &mut egui::Ui, t: &Tokens, p: &
+                 ui.label(RichText::new(v).color(t.text_dim));
+             }
+             let state = match (&installed, restart, update) {
+-                (_, true, _) => tr("Restart EffectCraft to finish").to_string(),
++                (_, true, _) => tr("Restart XTrainer Effects to finish").to_string(),
+                 (Some(v), _, true) => tr_args("Installed {}: update available", &[v]),
+                 (Some(v), _, _) => tr_args("Installed {}", &[v]),
+-                (None, _, _) if newer_app && p["latest"].is_null() => tr("Needs a newer EffectCraft").to_string(),
++                (None, _, _) if newer_app && p["latest"].is_null() => tr("Needs a newer XTrainer Effects").to_string(),
+                 _ => String::new(),
+             };
+             ui.label(RichText::new(state).color(if installed.is_some() { t.accent } else { t.text_dim }));
+@@ -1268,7 +1268,7 @@ pub fn recovery(app: &mut EffectcraftApp, ctx: &egui::Context, t: &Tokens) {
+     };
+     let mut choice: Option<&str> = None;
+     super::dialogs::modal(ctx, "Recover Project", vec2(560.0, 230.0), t, |ui| {
+-        ui.label(tr("EffectCraft didn't quit normally last time."));
++        ui.label(tr("XTrainer Effects didn't quit normally last time."));
+         ui.add_space(6.0);
+         if let Some(p) = &r.project {
+             ui.label(tr_args("Project: {}", &[&p]));
+@@ -1357,8 +1357,8 @@ mod tests {
+     /// (#3298: one budget instead of three cache sizes), machine-readable for agents.
+     #[test]
+     fn the_memory_page_shows_what_the_caches_may_use() {
+-        assert_eq!(memory_use_line((464u64 << 30) / 10, Some(64 << 30)), "EffectCraft may use: 46.4 GB of 64.0 GB");
+-        assert_eq!(memory_use_line(5 << 30, None), "EffectCraft may use: 5.0 GB (installed RAM unknown)");
++        assert_eq!(memory_use_line((464u64 << 30) / 10, Some(64 << 30)), "XTrainer Effects may use: 46.4 GB of 64.0 GB");
++        assert_eq!(memory_use_line(5 << 30, None), "XTrainer Effects may use: 5.0 GB (installed RAM unknown)");
+         let mut app = EffectcraftApp::new(effectcraft_engine::Session::default());
+         app.session.sys_memory = Some(effectcraft_engine::sysinfo::SysMemory { total: 64 << 30, available: 60 << 30 });
+         let page = pages().into_iter().find(|p| p.id == "memory").unwrap();
+@@ -1414,19 +1414,19 @@ mod tests {
+         assert_eq!(shown(&mut app).unwrap(), "limitMb=0 maxMb=20480 reserveMb=10240 spaceLimited=true writes=false");
+         assert_eq!(
+             text(),
+-            "Disk cache limit in effect: 0 MB Limited by free disk space: EffectCraft keeps 10.0 GB of this disk free. No room left: nothing is written to the disk cache until disk space is freed."
++            "Disk cache limit in effect: 0 MB Limited by free disk space: XTrainer Effects keeps 10.0 GB of this disk free. No room left: nothing is written to the disk cache until disk space is freed."
+         );
+         // 12 GB free: 2 GB for the cache.
+         dc.set_disk_space(Some((4096 * GB, 12 * GB)));
+         assert_eq!(shown(&mut app).unwrap(), "limitMb=2048 maxMb=20480 reserveMb=10240 spaceLimited=true writes=true");
+-        assert_eq!(text(), "Disk cache limit in effect: 2048 MB Limited by free disk space: EffectCraft keeps 10.0 GB of this disk free.");
++        assert_eq!(text(), "Disk cache limit in effect: 2048 MB Limited by free disk space: XTrainer Effects keeps 10.0 GB of this disk free.");
+         // A 100 GB disk keeps 5 GB.
+         dc.set_disk_space(Some((100 * GB, 6 * GB)));
+         assert_eq!(shown(&mut app).unwrap(), "limitMb=1024 maxMb=20480 reserveMb=5120 spaceLimited=true writes=true");
+         // Without the disk's size, the rule from the constants.
+         assert_eq!(
+             disk_cache_limit_lines(20 * GB, GB, None, true)[1],
+-            "Limited by free disk space: EffectCraft keeps 5% of the disk free (at least 2 GB, at most 10 GB)."
++            "Limited by free disk space: XTrainer Effects keeps 5% of the disk free (at least 2 GB, at most 10 GB)."
+         );
+         // No disk cache: no line.
+         app.session.disk_cache = None;
+diff --git a/crates/ui-egui/src/panels/unsaved.rs b/crates/ui-egui/src/panels/unsaved.rs
+index 881f8661..d5992187 100644
+--- a/crates/ui-egui/src/panels/unsaved.rs
++++ b/crates/ui-egui/src/panels/unsaved.rs
+@@ -269,9 +269,9 @@ mod tests {
+         modified(&mut app);
+         assert!(window_title(&app).ends_with("Untitled Project.ecproj *"), "{}", window_title(&app));
+         // The channel's own name leads the title, in both its clean and dirty form.
+-        assert_eq!(title_for("EffectCraft Nightly", "Shot.ecproj", false), "EffectCraft Nightly - Shot.ecproj");
+-        assert_eq!(title_for("EffectCraft Nightly", "Shot.ecproj", true), "EffectCraft Nightly - Shot.ecproj *");
+-        assert_eq!(title_for("EffectCraft", "Shot.ecproj", false), "EffectCraft - Shot.ecproj");
++        assert_eq!(title_for("XTrainer Effects Nightly", "Shot.ecproj", false), "XTrainer Effects Nightly - Shot.ecproj");
++        assert_eq!(title_for("XTrainer Effects Nightly", "Shot.ecproj", true), "XTrainer Effects Nightly - Shot.ecproj *");
++        assert_eq!(title_for("XTrainer Effects", "Shot.ecproj", false), "XTrainer Effects - Shot.ecproj");
+         let r = crate::menus::invoke(&mut app, &ctx, "file.newProject", json!({})).unwrap();
+         assert_eq!(r, json!({"dialog": "unsavedChanges"}));
+         assert_eq!(app.dialog, Some(Dialog::UnsavedChanges));
+diff --git a/crates/ui-egui/src/panels/viewer_text.rs b/crates/ui-egui/src/panels/viewer_text.rs
+index 4ee724f6..a071155e 100644
+--- a/crates/ui-egui/src/panels/viewer_text.rs
++++ b/crates/ui-egui/src/panels/viewer_text.rs
+@@ -167,14 +167,14 @@ pub(crate) fn install_hooks(ctx: &egui::Context) {
+         return;
+     }
+     ctx.on_begin_pass(
+-        "EffectCraft IME pass begin",
++        "XTrainer Effects IME pass begin",
+         std::sync::Arc::new(|ui| {
+             let id = mode_id(ui.ctx().viewport_id());
+             ui.ctx().data_mut(|data| data.insert_temp(id, true));
+         }),
+     );
+     ctx.on_end_pass(
+-        "EffectCraft IME pass end",
++        "XTrainer Effects IME pass end",
+         std::sync::Arc::new(|ui| {
+             let id = mode_id(ui.ctx().viewport_id());
+             ui.ctx().data_mut(|data| data.insert_temp(id, false));
+diff --git a/crates/ui-egui/tests/it/ui_timeline_shapes.rs b/crates/ui-egui/tests/it/ui_timeline_shapes.rs
+index 38fc4adc..2c8eb52b 100644
+--- a/crates/ui-egui/tests/it/ui_timeline_shapes.rs
++++ b/crates/ui-egui/tests/it/ui_timeline_shapes.rs
+@@ -326,7 +326,7 @@ fn ctrl_c_and_ctrl_v_copy_a_shape_group_into_another_shape_layer() {
+     h.step();
+     click(&mut h, &format!("timeline.layer.{b}.row"));
+     assert_eq!(h.state().session.state.selected_layers, vec![LayerId(b)]);
+-    h.input_mut().events.push(Event::Paste("EffectCraft: 1 shape item".into()));
++    h.input_mut().events.push(Event::Paste("XTrainer Effects: 1 shape item".into()));
+     h.run_steps(3);
+     assert_eq!(h.state().session.active_comp().unwrap().layers.len(), 2, "no new layer");
+     assert_eq!(contents_names(&h, b), ["Rectangle 1", "Ellipse 1"]);
+@@ -432,7 +432,7 @@ fn ctrl_v_pastes_svg_markup_as_a_shape_layer() {
+     assert_eq!(top.props.sub("contents").unwrap().groups().count(), 2);
+     assert_eq!(h.state().session.state.selected_layers, vec![top.id]);
+     // The app's own clipboard note pastes the copied layer as before.
+-    h.input_mut().events.push(Event::Paste("EffectCraft: 1 layer".into()));
++    h.input_mut().events.push(Event::Paste("XTrainer Effects: 1 layer".into()));
+     h.run_steps(3);
+     let c = h.state().session.active_comp().unwrap();
+     assert_eq!(c.layers.len(), 4);
+diff --git a/crates/ui-egui/tests/it/ui_visual_review.rs b/crates/ui-egui/tests/it/ui_visual_review.rs
+index e395e5ae..cddc52ce 100644
+--- a/crates/ui-egui/tests/it/ui_visual_review.rs
++++ b/crates/ui-egui/tests/it/ui_visual_review.rs
+@@ -14,7 +14,7 @@ fn all_ui_review_captures() {
+     for (label, size) in [("wide", egui::vec2(1600.0, 1000.0)), ("compact", egui::vec2(1024.0, 768.0))] {
+         let mut s = Session::default();
+         s.execute("comp.new", json!({"name":"UI Review","width":640,"height":360,"duration":4})).unwrap();
+-        s.execute("layer.newText", json!({"text":"EffectCraft","name":"Title"})).unwrap();
++        s.execute("layer.newText", json!({"text":"XTrainer Effects","name":"Title"})).unwrap();
+         s.execute("layer.newSolid", json!({"name":"Plate","color":"#406080","width":160,"height":120})).unwrap();
+         s.execute("renderQueue.add", json!({"format":"png","output":"review-[#####].png"})).unwrap();
+         std::sync::Arc::make_mut(&mut s.project).settings.gpu_acceleration = false;
+diff --git a/crates/ui-egui/tests/it/ui_window_title.rs b/crates/ui-egui/tests/it/ui_window_title.rs
+index 6ec12643..79cf1af1 100644
+--- a/crates/ui-egui/tests/it/ui_window_title.rs
++++ b/crates/ui-egui/tests/it/ui_window_title.rs
+@@ -15,10 +15,10 @@ fn the_reported_title_follows_the_open_document() {
+         .build_eframe(|_| EffectcraftApp::new(Session::default()));
+     h.run_steps(3);
+     let clean = h.state().window_title().to_owned();
+-    assert!(clean.starts_with("EffectCraft - ") && !clean.ends_with(" *"), "{clean}");
++    assert!(clean.starts_with("XTrainer Effects - ") && !clean.ends_with(" *"), "{clean}");
+ 
+     h.state_mut().session.execute("comp.new", json!({"name": "Edited", "width": 64, "height": 64, "duration": 1})).unwrap();
+     h.run_steps(3);
+     let dirty = h.state().window_title().to_owned();
+-    assert!(dirty.starts_with("EffectCraft - ") && dirty.ends_with(" *"), "{dirty}");
++    assert!(dirty.starts_with("XTrainer Effects - ") && dirty.ends_with(" *"), "{dirty}");
+ }
+diff --git a/propio/abrir.sh b/propio/abrir.sh
+new file mode 100755
+index 00000000..99a2c7e6
+--- /dev/null
++++ b/propio/abrir.sh
+@@ -0,0 +1,5 @@
++#!/bin/zsh
++# Abre XTrainer Effects. Usa «XTrainer Effects.app» (nombre e icono propios; editor-propio/propio/app_mac.sh) si existe.
++B=~/Applications/"XTrainer Effects.app"/Contents/MacOS/"XTrainer Effects"
++[[ -x "$B" ]] || B=${0:A:h}/../target/release/effectcraft
++nohup "$B" "$@" > /tmp/x-effects.log 2>&1 &
+-- 
+2.50.1 (Apple Git-155)
+

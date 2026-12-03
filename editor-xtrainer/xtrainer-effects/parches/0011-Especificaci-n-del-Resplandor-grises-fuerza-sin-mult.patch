@@ -1,0 +1,43 @@
+From 23f835e71934240c1b8cc1eaedf7d04d5877157f Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Wed, 2 Dec 2026 22:04:36 -0500
+Subject: [PATCH 11/23] =?UTF-8?q?Especificaci=C3=B3n=20del=20Resplandor:?=
+ =?UTF-8?q?=20grises=20(fuerza=20sin=20multiplicar=20por=20el=20valor),=20?=
+ =?UTF-8?q?alfa=20del=20halo=20independiente=20del=20color?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ propio/especificaciones/resplandor.md | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+diff --git a/propio/especificaciones/resplandor.md b/propio/especificaciones/resplandor.md
+index 3e6b1938..4eae0ec7 100644
+--- a/propio/especificaciones/resplandor.md
++++ b/propio/especificaciones/resplandor.md
+@@ -56,6 +56,20 @@ Remedido el 03-12 en AE 27.0 (`intensidad/`): cuadro blanco, radio 50, umbral po
+ - **Regla:** color del halo = mín(1, Intensidad × color de la fuente). Es **lineal**: no hay refuerzo previo (con intensidad 0,25, el blanco da 0,25 y no 0,92). El alfa del halo no depende de la intensidad. Dentro de la forma blanca, el original sigue a 1.
+ - Si una prueba antigua dice otra cosa (p. ej. «el blanco a 0,25 da 0,92»), comprobar en qué píxel y con qué ajustes se midió. Fuera de la forma y sobre transparente, AE 27 da lo de esta tabla.
+ 
++### 2b. Grises: el color del halo no depende del valor, sino de cuánto supera el umbral
++Medido el 03-12 (`grises/`): cuadro gris de nivel v, radio 25, umbral por defecto (153 = 0,6). Color real del halo (rgb ÷ alfa) fuera de la forma, y valor en el centro de la forma:
++
++| v | Intensidad 0,5: halo / centro | Intensidad 1: halo / centro | Intensidad 2: halo / centro |
++|---|---|---|---|
++| 0,5 | 0,00 / 0,50 | 0,00 / 0,50 | 0,00 / 0,50 |
++| 0,6 | 0,25 / 0,85 | 0,50 / 1,00 | 1,00 / 1,00 |
++| 0,65 | 0,45 / 1,00 | 0,90 / 1,00 | 1,00 / 1,00 |
++| 0,7 · 0,8 · 0,9 | 0,50 / 1,00 | 1,00 / 1,00 | 1,00 / 1,00 |
++
++- **Regla (por canal):** fuerza = mín(1, máx(0, 8 × (v − umbral + 0,0625))); **color del halo = mín(1, Intensidad × fuerza)**. **No** se multiplica por v: un gris de 0,7 da un halo blanco, igual que el blanco.
++- **Dentro de la forma:** resultado = mín(1, original + color del halo ponderado por el halo desenfocado). Con v = 0,6 e intensidad 0,5, el centro da 0,6 + 0,25 = 0,85; con intensidad 1, 1,1 → 1.
++- **El alfa del halo sale del alfa de la capa desenfocado**, aunque el color no pase el umbral. Con v = 0,5 (bajo el umbral), el halo tiene alfa 0,29 a 5 px y color 0: un halo **negro** semitransparente. Con intensidad 0 (el caso «sin») sigue habiendo un halo de alfa con el radio por defecto (10): alfa 0,08 a 5 px.
++
+ ### 3. Umbral: corte duro y la zona por encima se lleva a blanco
+ Franja con degradado de negro a blanco, radio 25:
+ - Lo que está **por debajo** del umbral queda exactamente igual que el original (0,01 · 0,09 · 0,17… sin cambios).
+-- 
+2.50.1 (Apple Git-155)
+

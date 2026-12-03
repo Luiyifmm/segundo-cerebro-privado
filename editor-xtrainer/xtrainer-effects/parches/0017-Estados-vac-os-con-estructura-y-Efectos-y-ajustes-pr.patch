@@ -1,0 +1,213 @@
+From 78983f3b0bdb022c3d995a14e369bfa7b8c447ca Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 08:34:03 -0500
+Subject: [PATCH 17/23] =?UTF-8?q?Estados=20vac=C3=ADos=20con=20estructura?=
+ =?UTF-8?q?=20y=20Efectos=20y=20ajustes=20preestablecidos=20a=20la=20vista?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Línea de tiempo vacía: regla, cabeceras de columna y el aviso centrado en las filas.
+- Espacio de trabajo por defecto: la columna derecha pone Efectos y ajustes preestablecidos
+  bajo Propiedades/Alinear/Audio. Los espacios guardados no cambian.
+- raise_panel abre los paneles nuevos junto a Propiedades primero.
+- Pruebas: los nodos repetidos (ahora visibles en dos paneles) se eligen por posición.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crates/ui-egui/src/app/window.rs              |  4 +-
+ crates/ui-egui/src/dock.rs                    | 21 +++++---
+ crates/ui-egui/src/panels/timeline.rs         | 54 ++++++++++++++-----
+ .../tests/it/ui_blank_context_menus.rs        |  3 +-
+ crates/ui-egui/tests/it/ui_menus.rs           |  3 +-
+ 5 files changed, 60 insertions(+), 25 deletions(-)
+
+diff --git a/crates/ui-egui/src/app/window.rs b/crates/ui-egui/src/app/window.rs
+index 4dabd619..15af75ce 100644
+--- a/crates/ui-egui/src/app/window.rs
++++ b/crates/ui-egui/src/app/window.rs
+@@ -97,7 +97,9 @@ impl EffectcraftApp {
+                 PanelKind::Layer | PanelKind::Flowchart | PanelKind::Viewer(_) => Some(PanelKind::Composition),
+                 PanelKind::RenderQueue => Some(PanelKind::Timeline),
+                 PanelKind::EffectControls | PanelKind::History => Some(PanelKind::Project),
+-                _ => Some(PanelKind::EffectsPresets),
++                // The Properties frame (the old Effects & Presets group of the Default workspace, which
++                // XTrainer Effects splits in two), else Effects & Presets.
++                _ => [PanelKind::Properties, PanelKind::EffectsPresets].into_iter().find(|q| self.ui.dock.is_open(*q)),
+             }
+             .filter(|q| self.ui.dock.is_open(*q));
+             let mut workspace = self.ui.dock.clone();
+diff --git a/crates/ui-egui/src/dock.rs b/crates/ui-egui/src/dock.rs
+index 32bc6ba9..0866e22b 100644
+--- a/crates/ui-egui/src/dock.rs
++++ b/crates/ui-egui/src/dock.rs
+@@ -254,8 +254,9 @@ fn workspace_floating(name: &str) -> Vec<Floating<PanelKind>> {
+     }
+ }
+ 
+-/// The height of a frame's tab strip ([`Tokens::tab_h`]).
+-pub const TAB_STRIP: f32 = 28.0;
++/// The height of a frame's tab strip ([`Tokens::tab_h`]); the framework draws it at this height
++/// (`size.panel_header`, `crate::framework`).
++pub const TAB_STRIP: f32 = 23.0;
+ /// The height of Default's Preview frame: its tab strip over a 46-point body that fits the
+ /// playback controls.
+ pub const PREVIEW_FRAME: f32 = TAB_STRIP + 46.0;
+@@ -403,7 +404,8 @@ fn workspace_root(name: &str) -> Node<PanelKind> {
+             tabs(&[Timeline, RenderQueue], 0),
+         ),
+         // Default (as in After Effects): Project/Effect Controls | Composition over the Timeline,
+-        // and a full-height right column: a short Preview frame above the Properties frame.
++        // and a full-height right column: a short Preview frame above the Properties frame, and
++        // (XTrainer Effects) the Effects & Presets frame under it, so its tree shows from the start.
+         _ => hsplit(
+             FixedSecond(300.0),
+             vsplit(
+@@ -411,7 +413,7 @@ fn workspace_root(name: &str) -> Node<PanelKind> {
+                 hsplit(FixedFirst(300.0), tabs(&[Project, EffectControls], 0), tabs(&[Composition, Layer], 0)),
+                 tabs(&[Timeline, RenderQueue], 0),
+             ),
+-            vsplit(FixedFirst(PREVIEW_FRAME), tabs(&[Preview], 0), tabs(&[Properties, Align, Audio, EffectsPresets], 0)),
++            vsplit(FixedFirst(PREVIEW_FRAME), tabs(&[Preview], 0), vsplit(Ratio(0.55), tabs(&[Properties, Align, Audio], 0), tabs(&[EffectsPresets], 0))),
+         ),
+     }
+ }
+@@ -572,17 +574,20 @@ mod tests {
+     }
+ 
+     #[test]
+-    fn default_right_column_is_a_short_preview_frame_over_the_properties_frame() {
++    fn default_right_column_is_a_short_preview_frame_over_the_properties_and_effects_frames() {
+         let default = workspace("Default");
+         let Some(Node::Split { second, size: SplitSize::FixedSecond(300.0), .. }) = &default.root else { panic!("{default:?}") };
+         let Node::Split { axis: Axis::Y, size: SplitSize::FixedFirst(PREVIEW_FRAME), first, second, .. } = second.as_ref() else { panic!("{second:?}") };
+         assert_eq!(**first, tabs(&[Preview], 0));
+-        assert_eq!(**second, tabs(&[Properties, Align, Audio, EffectsPresets], 0));
++        let Node::Split { axis: Axis::Y, first: props, second: effects, .. } = second.as_ref() else { panic!("{second:?}") };
++        assert_eq!(**props, tabs(&[Properties, Align, Audio], 0));
++        assert_eq!(**effects, tabs(&[EffectsPresets], 0));
+         let mut w = Workspace::new(default);
+-        assert!(w.is_visible(Preview) && w.is_visible(Properties) && !w.is_visible(Align));
++        // XTrainer Effects: Effects & Presets shows from the start, beside Properties.
++        assert!(w.is_visible(Preview) && w.is_visible(Properties) && w.is_visible(EffectsPresets) && !w.is_visible(Align));
+         // The Properties frame takes tabs; the Preview frame stays a frame of its own.
+         apply(&mut w, Action::move_beside(Project, Properties, DockPlacement::tab(None)));
+-        assert_eq!(w.group_of(Project), vec![Properties, Align, Audio, EffectsPresets, Project]);
++        assert_eq!(w.group_of(Project), vec![Properties, Align, Audio, Project]);
+         assert_eq!(w.group_of(Preview), vec![Preview]);
+     }
+ 
+diff --git a/crates/ui-egui/src/panels/timeline.rs b/crates/ui-egui/src/panels/timeline.rs
+index 101e05c9..d792f7d6 100644
+--- a/crates/ui-egui/src/panels/timeline.rs
++++ b/crates/ui-egui/src/panels/timeline.rs
+@@ -1891,11 +1891,40 @@ fn layout(app: &mut EffectcraftApp, ui: &egui::Ui, rect: Rect, cid: ItemId, comp
+     }
+ }
+ 
+-/// Without an active composition: a hint, and dropping footage creates the first composition.
++/// The empty Timeline's frame, laid out as [`layout`] lays out a composition's: the header band,
++/// the column headers of the visible columns, the time graph's background and its ruler (ticks
++/// only: there is no frame rate to number them). Returns the layer area, where the hint goes.
++fn empty_structure(p: &egui::Painter, t: &Tokens, rect: Rect, vis: Vis, source_name: bool) -> Rect {
++    let (header_h, ruler_h, colhdr_h, footer_h) = (48.0, 34.0, 22.0, 24.0);
++    let left_w = (vis.fixed() + 190.0).clamp(420.0, (rect.width() * 0.72).max(420.0));
++    let cw = cols(rect.min.x, left_w, vis);
++    let graph_x0 = rect.min.x + left_w + 1.0;
++    let top = rect.min.y;
++    p.rect_filled(Rect::from_min_max(pos2(graph_x0, top), rect.max), 0.0, t.tl_bg);
++    p.line_segment([pos2(graph_x0 - 1.0, top), pos2(graph_x0 - 1.0, rect.max.y)], Stroke::new(1.0, t.app_bg));
++    let ruler = Rect::from_min_max(pos2(graph_x0, top + header_h - ruler_h), pos2(rect.max.x, top + header_h));
++    p.rect_filled(ruler, 0.0, t.tl_ruler_bg);
++    let ticks = p.with_clip_rect(ruler);
++    let mut i = 0;
++    let mut x = ruler.min.x + 6.0;
++    while x < ruler.max.x {
++        let h = if i % 5 == 0 { 9.0 } else { 4.0 };
++        ticks.line_segment([pos2(x, ruler.max.y - h), pos2(x, ruler.max.y)], Stroke::new(1.0, t.tl_ruler_tick));
++        x += 12.0;
++        i += 1;
++    }
++    let ch = Rect::from_min_max(pos2(rect.min.x, top + header_h), pos2(rect.max.x, top + header_h + colhdr_h));
++    paint_column_headers(p, t, ch, graph_x0, vis, &cw, source_name);
++    Rect::from_min_max(pos2(rect.min.x, ch.max.y), pos2(rect.max.x, (rect.max.y - footer_h).max(ch.max.y)))
++}
++
++/// Without an active composition: the panel keeps its structure (column headers, an empty time
++/// ruler) with a short hint in the layer area, and dropping footage creates the first composition.
+ fn empty_timeline(app: &mut EffectcraftApp, ui: &mut egui::Ui, rect: Rect) {
+     let t = app.tokens;
+     let ctx = ui.ctx().clone();
+-    ui.painter().text(rect.center(), Align2::CENTER_CENTER, crate::i18n::tr("(no composition)"), Tokens::ui(12.0), t.text_faint);
++    let rows = empty_structure(ui.painter(), &t, rect, Vis::of(&app.ui.timeline), app.ui.timeline.source_name);
++    ui.painter().text(rows.center(), Align2::CENTER_CENTER, crate::i18n::tr("(no composition)"), Tokens::ui(12.0), t.text_faint);
+     // Dropping footage into an empty Timeline should create its first composition,
+     // just like dropping onto the Project panel's New Composition button (#649).
+     if let Some(crate::panels::DragPayload::Item(dragged)) = egui::DragAndDrop::payload::<crate::panels::DragPayload>(&ctx).as_deref()
+@@ -2680,18 +2709,15 @@ fn ruler_scrub(app: &mut EffectcraftApp, ui: &mut egui::Ui, g: &Tl) {
+ 
+ /// The column headers' background, icons and titles.
+ fn column_header_icons(app: &mut EffectcraftApp, g: &Tl) {
+-    let t = g.t;
+-    let rect = g.rect;
+-    let header_h = g.header_h;
+-    let colhdr_h = g.colhdr_h;
+-    let vis = g.vis;
+-    let graph_x0 = g.graph_x0;
+-    let top = g.top;
+-    let p = g.p.clone();
+-    let cw = &g.cw;
+-    let ch = Rect::from_min_max(pos2(rect.min.x, top + header_h), pos2(rect.max.x, top + header_h + colhdr_h));
++    let ch = Rect::from_min_max(pos2(g.rect.min.x, g.top + g.header_h), pos2(g.rect.max.x, g.top + g.header_h + g.colhdr_h));
++    paint_column_headers(&g.p, &g.t, ch, g.graph_x0, g.vis, &g.cw, app.ui.timeline.source_name);
++}
++
++/// Paints the column header row `ch` (the outline part, left of `graph_x0`) with the visible
++/// columns' icons and names; `source_name` names the name column Source Name.
++fn paint_column_headers(p: &egui::Painter, t: &Tokens, ch: Rect, graph_x0: f32, vis: Vis, cw: &Cols, source_name: bool) {
+     p.rect_filled(Rect::from_min_max(ch.min, pos2(graph_x0 - 1.0, ch.max.y)), 0.0, t.panel_bg);
+-    p.line_segment([pos2(rect.min.x, ch.max.y), pos2(rect.max.x, ch.max.y)], Stroke::new(1.0, t.separator));
++    p.line_segment([pos2(ch.min.x, ch.max.y), pos2(ch.max.x, ch.max.y)], Stroke::new(1.0, t.separator));
+     let hy = ch.center().y;
+     // Column headers scroll with the outline and never spill into the time ruler.
+     let hp = p.with_clip_rect(Rect::from_min_max(ch.min, pos2(graph_x0 - 1.0, ch.max.y)));
+@@ -2712,7 +2738,7 @@ fn column_header_icons(app: &mut EffectcraftApp, g: &Tl) {
+     if vis.num {
+         htext(cw.num + 6.0, "#");
+     }
+-    let name_hdr = if app.ui.timeline.source_name { "Source Name" } else { "Layer Name" };
++    let name_hdr = if source_name { "Source Name" } else { "Layer Name" };
+     htext(cw.name + 22.0, name_hdr);
+     if vis.comment {
+         htext(cw.comment + 6.0, "Comment");
+diff --git a/crates/ui-egui/tests/it/ui_blank_context_menus.rs b/crates/ui-egui/tests/it/ui_blank_context_menus.rs
+index bfa67867..6048f515 100644
+--- a/crates/ui-egui/tests/it/ui_blank_context_menus.rs
++++ b/crates/ui-egui/tests/it/ui_blank_context_menus.rs
+@@ -345,7 +345,8 @@ fn timeline_layer_context_menu_has_the_effects_submenu_and_applies_an_effect() {
+     assert!(blending.bottom() <= effects.top() && effects.bottom() <= arrange.top(), "Effects between Blending Mode and Arrange");
+     h.get_by_label("Effects").click();
+     h.run_steps(3);
+-    h.get_by_label("Blur & Sharpen").click();
++    // The Effects & Presets panel lists the same category; take the submenu's row, right of Effects.
++    h.query_all_by_label("Blur & Sharpen").find(|n| n.rect().left() >= effects.right() - 1.0).expect("the submenu's category").click();
+     h.run_steps(3);
+     h.get_by_label("Gaussian Blur").click();
+     h.run_steps(3);
+diff --git a/crates/ui-egui/tests/it/ui_menus.rs b/crates/ui-egui/tests/it/ui_menus.rs
+index 35cddf7d..a6156fe8 100644
+--- a/crates/ui-egui/tests/it/ui_menus.rs
++++ b/crates/ui-egui/tests/it/ui_menus.rs
+@@ -370,7 +370,8 @@ fn hold_browse_opens_a_submenu_and_the_release_inside_picks_an_entry() {
+     // (Effect ▸ Remove All: "Effect Controls" also names the panel's tab.)
+     assert!(shown(&h, "Remove All"), "the Effect menu opens on the press");
+     // The categories come from the effect registry; the first alphabetically is "3D Channel".
+-    let cat = h.query_by_label_contains("3D Channel").expect("the category row is shown").rect();
++    // The Effects & Presets panel (right of the window) lists the same category: take the menu's row.
++    let cat = h.query_all_by_label_contains("3D Channel").map(|n| n.rect()).min_by(|a, b| a.left().total_cmp(&b.left())).expect("the category row is shown");
+     move_to(&mut h, cat.center());
+     assert!(shown(&h, "Cryptomatte"), "moving onto a category while still holding opened its submenu");
+     let entry = h.query_by_label_contains("Cryptomatte").expect("the submenu is open").rect();
+-- 
+2.50.1 (Apple Git-155)
+

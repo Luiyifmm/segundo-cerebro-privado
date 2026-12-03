@@ -1,0 +1,40 @@
+From 138967a982f2ba0d9865ff98b1b5dd069dfcde01 Mon Sep 17 00:00:00 2001
+From: Luis Carlos Mercado Leon <luiyi@MacBook-Air-de-Luis.local>
+Date: Thu, 3 Dec 2026 09:42:27 -0500
+Subject: [PATCH 27/32] =?UTF-8?q?Especificaci=C3=B3n:=20aspecto=20de=20cli?=
+ =?UTF-8?q?ps=20y=20men=C3=BA=20de=20clic=20derecho=20(captura=20de=20Luis?=
+ =?UTF-8?q?)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+---
+ docs-propio/interfaz-profesional.md | 14 ++++++++++++--
+ 1 file changed, 12 insertions(+), 2 deletions(-)
+
+diff --git a/docs-propio/interfaz-profesional.md b/docs-propio/interfaz-profesional.md
+index 9354c4b..57e2bf0 100644
+--- a/docs-propio/interfaz-profesional.md
++++ b/docs-propio/interfaz-profesional.md
+@@ -99,5 +99,15 @@ Medidas sobre capturas; quien implemente sigue sin mirar capturas de Adobe.
+ - Límite conocido: Vision separa sujetos destacados del primer plano, no cualquier objeto señalado. Si en el clic no hay sujeto, decirlo; no inventar una máscara.
+ - Prueba: sobre una **copia** de un clip con persona, máscara creada y 2 s de seguimiento, con fotogramas de control.
+ 
+-### E. Aspecto de las secuencias (pendiente de referencia)
+-Falta una captura de Premiere con clips en la línea de tiempo y otra del menú de clic derecho. No implementar a ojo.
++### E. Aspecto de los clips y del menú de clic derecho (captura de Luis, 03-12)
++**Clips en la línea de tiempo** (principios observados):
++- Bloque de color plano y apagado, azul medio-oscuro; vídeo y audio vinculados con el mismo tono. Sin degradados.
++- Fila de nombre arriba: texto claro, recortado con «…», marca «fx» pequeña a la derecha. Una línea fina clara separa esa fila del cuerpo (línea de opacidad).
++- Vídeo: una sola miniatura pequeña al principio; el resto del cuerpo, color plano.
++- Audio: onda maciza en un tono claro del mismo azul, desde abajo, con la línea de volumen fina y clara.
++- Transiciones o fundidos en los extremos: tiradores cuadrados pequeños (≈ 10 pt) en las esquinas, no cajas rayadas grandes.
++- Clip seleccionado: contorno claro de ≈ 1,5–2 pt alrededor de todo el clip (vídeo y audio).
++- Pistas: líneas separadoras finas en gris oscuro; la división vídeo/audio, algo más ancha.
++- Objetivo: la misma jerarquía y sobriedad con nuestro dibujo. Las etiquetas de color del usuario siguen funcionando.
++
++**Menú de clic derecho:** es el menú nativo de macOS 26 (translúcido, esquinas muy redondeadas, texto ≈ 13 pt, filas ≈ 24 pt, separadores con margen, desactivados en gris, flecha de submenú, flecha de desplazamiento si no cabe). Confirma la sección C: usar NSMenu, no imitarlo dibujando.
+-- 
+2.50.1 (Apple Git-155)
+
