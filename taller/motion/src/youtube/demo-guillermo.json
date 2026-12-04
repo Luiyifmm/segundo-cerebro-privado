@@ -1,0 +1,71 @@
+{
+ "fps": 25,
+ "duracion": 15,
+ "fondo": "youtube-demo/guillermo.jpg",
+ "eventos": [
+  {
+   "pieza": "g.subCentro",
+   "ini": 0.4,
+   "dur": 2.2,
+   "datos": {
+    "palabras": [
+     [
+      "mucho",
+      0
+     ],
+     [
+      "dinero",
+      0.4
+     ]
+    ],
+    "sale": 1.7
+   }
+  },
+  {
+   "pieza": "g.cifraGrande",
+   "ini": 2.8,
+   "dur": 2.2,
+   "datos": {
+    "texto": "$1,000,000 USD",
+    "sale": 1.9
+   }
+  },
+  {
+   "pieza": "g.pauta",
+   "ini": 5.0,
+   "dur": 3.2,
+   "datos": {
+    "rotulo": "pauta",
+    "numero": "2",
+    "texto": "Nivel de sofisticación del mercado"
+   }
+  },
+  {
+   "pieza": "g.pasos",
+   "ini": 8.2,
+   "dur": 3.4,
+   "datos": {
+    "pasos": [
+     "Disminuir producción",
+     "Subir el precio",
+     "Mover el día de venta"
+    ]
+   }
+  },
+  {
+   "pieza": "g.documento",
+   "ini": 11.6,
+   "dur": 3.4,
+   "datos": {
+    "titulo": "La segunda es saber en qué nivel está tu mercado",
+    "parrafos": [
+     "Como ya te he dicho, el mercado está *saturado* y la forma de comunicar depende del nivel en el que esté.",
+     "*Hay cinco niveles:*",
+     "En el primero *eres el único que ofrece algo* y basta con decir lo que haces.",
+     "En el segundo *ya hay competencia* y empiezas a hacer promesas.",
+     "En el tercero *ya han oído todas las promesas* y no se creen ninguna."
+    ]
+   }
+  }
+ ]
+}

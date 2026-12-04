@@ -1,0 +1,336 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.702,
+   "fin": 2.543,
+   "texto": "Hay una fase en el gimnasio que tienes que",
+   "especial": "tienes",
+   "dur": 1.8810000000000002
+  },
+  {
+   "n": 2,
+   "ini": 2.583,
+   "fin": 4.744,
+   "texto": "saltar y casi seguro estás en ella.",
+   "especial": "ella",
+   "dur": 3.3609999999999998
+  },
+  {
+   "n": 3,
+   "ini": 5.944,
+   "fin": 6.925,
+   "texto": "Cuatro series diez.",
+   "especial": "series diez",
+   "dur": 1.101
+  },
+  {
+   "n": 4,
+   "ini": 7.045,
+   "fin": 9.426,
+   "texto": "Mimos ejercicios, mismas series durante semana",
+   "especial": "semana",
+   "dur": 2.8610000000000007
+  },
+  {
+   "n": 5,
+   "ini": 9.906,
+   "fin": 11.106,
+   "texto": "te preguntas que porque sigues",
+   "especial": "sigues",
+   "dur": 4.382
+  },
+  {
+   "n": 6,
+   "ini": 14.288,
+   "fin": 14.348,
+   "texto": "lo",
+   "especial": "lo",
+   "dur": 0.6799999999999997
+  },
+  {
+   "n": 7,
+   "ini": 14.968,
+   "fin": 17.109,
+   "texto": "chicos que vienen estancados arreglan con dos cosas.",
+   "especial": "dos cosas",
+   "dur": 2.9209999999999994
+  },
+  {
+   "n": 8,
+   "ini": 17.889,
+   "fin": 18.089,
+   "texto": "Uno,",
+   "especial": "Uno",
+   "dur": 0.7810000000000024
+  },
+  {
+   "n": 9,
+   "ini": 18.67,
+   "fin": 19.93,
+   "texto": "las series te tienen que cosas.",
+   "especial": "cosas",
+   "dur": 1.6199999999999974
+  },
+  {
+   "n": 10,
+   "ini": 20.29,
+   "fin": 22.771,
+   "texto": "Si hace 10 repeticiones y podrías haber hecho 15",
+   "especial": "haber hecho",
+   "dur": 2.5809999999999995
+  },
+  {
+   "n": 11,
+   "ini": 22.871,
+   "fin": 23.011,
+   "texto": "más,",
+   "especial": "más",
+   "dur": 0.5609999999999999
+  },
+  {
+   "n": 12,
+   "ini": 23.432,
+   "fin": 24.752,
+   "texto": "esa serie no te cambia cuerpo.",
+   "especial": "cuerpo",
+   "dur": 2.3610000000000007
+  },
+  {
+   "n": 13,
+   "ini": 25.793,
+   "fin": 26.913,
+   "texto": "Tienes que acabar con una",
+   "especial": "acabar",
+   "dur": 1.5
+  },
+  {
+   "n": 14,
+   "ini": 27.293,
+   "fin": 28.854,
+   "texto": "dos repeticiones no poder más.",
+   "especial": "poder más",
+   "dur": 3.9060000000000024
+  },
+  {
+   "n": 15,
+   "ini": 31.199,
+   "fin": 31.78,
+   "texto": "un ejemplo.",
+   "especial": "ejemplo",
+   "dur": 0.9809999999999981
+  },
+  {
+   "n": 16,
+   "ini": 32.18,
+   "fin": 32.26,
+   "texto": "Si",
+   "especial": "Si",
+   "dur": 2.3220000000000027
+  },
+  {
+   "n": 17,
+   "ini": 34.502,
+   "fin": 34.562,
+   "texto": "de",
+   "especial": "de",
+   "dur": 0.4199999999999946
+  },
+  {
+   "n": 18,
+   "ini": 34.922,
+   "fin": 35.803,
+   "texto": "12 repeticiones",
+   "especial": "repeticiones",
+   "dur": 1.902000000000001
+  },
+  {
+   "n": 19,
+   "ini": 36.824,
+   "fin": 38.105,
+   "texto": "llegamos las 12 repeticiones,",
+   "especial": "repeticiones",
+   "dur": 1.301000000000002
+  },
+  {
+   "n": 20,
+   "ini": 38.125,
+   "fin": 39.926,
+   "texto": "lo que tenemos que hacer es volver a empezar.",
+   "especial": "empezar",
+   "dur": 2.182000000000002
+  },
+  {
+   "n": 21,
+   "ini": 40.307,
+   "fin": 40.967,
+   "texto": "un poquito el peso",
+   "especial": "peso",
+   "dur": 1.1809999999999974
+  },
+  {
+   "n": 22,
+   "ini": 41.488,
+   "fin": 42.568,
+   "texto": "y entonces empezamos a trabajar",
+   "especial": "trabajar",
+   "dur": 1.581000000000003
+  },
+  {
+   "n": 23,
+   "ini": 43.069,
+   "fin": 43.589,
+   "texto": "repeticiones.",
+   "especial": "repeticiones",
+   "dur": 1.6409999999999982
+  },
+  {
+   "n": 24,
+   "ini": 44.71,
+   "fin": 46.372,
+   "texto": "Así cada semana tienes una meta clara",
+   "especial": "meta clara",
+   "dur": 2.0420000000000016
+  },
+  {
+   "n": 25,
+   "ini": 46.752,
+   "fin": 47.552,
+   "texto": "te pongo una trampa.",
+   "especial": "trampa",
+   "dur": 1.341000000000001
+  },
+  {
+   "n": 26,
+   "ini": 48.093,
+   "fin": 49.194,
+   "texto": "Si subiendo el peso,",
+   "especial": "peso",
+   "dur": 1.1209999999999951
+  },
+  {
+   "n": 27,
+   "ini": 49.214,
+   "fin": 50.635,
+   "texto": "pero la técnica no está mejorando,",
+   "especial": "mejorando",
+   "dur": 1.4410000000000025
+  },
+  {
+   "n": 28,
+   "ini": 50.655,
+   "fin": 52.036,
+   "texto": "se está manteniendo, se está perdiendo,",
+   "especial": "perdiendo",
+   "dur": 1.801000000000002
+  },
+  {
+   "n": 29,
+   "ini": 52.456,
+   "fin": 53.557,
+   "texto": "ahí no estaría prevenciendo.",
+   "especial": "prevenciendo",
+   "dur": 1.8019999999999996
+  },
+  {
+   "n": 30,
+   "ini": 54.258,
+   "fin": 56.98,
+   "texto": "Y si el peso las repeticiones no suben semalamente,",
+   "especial": "semalamente",
+   "dur": 3.0019999999999953
+  },
+  {
+   "n": 31,
+   "ini": 57.26,
+   "fin": 59.022,
+   "texto": "tu cuerpo no tiene ningún motivo para cambiar.",
+   "especial": "cambiar",
+   "dur": 2.5180000000000007
+  },
+  {
+   "n": 32,
+   "ini": 59.778,
+   "fin": 61.78,
+   "texto": "ir a entrenar no es ir explorar.",
+   "especial": "explorar",
+   "dur": 3.0020000000000024
+  },
+  {
+   "n": 33,
+   "ini": 62.78,
+   "fin": 65.382,
+   "texto": "Y si a meses estancada gimnasio que me cambio",
+   "especial": "cambio",
+   "dur": 2.661999999999992
+  },
+  {
+   "n": 34,
+   "ini": 65.442,
+   "fin": 66.063,
+   "texto": "por mensaje,",
+   "especial": "mensaje",
+   "dur": 1.3410000000000082
+  },
+  {
+   "n": 35,
+   "ini": 66.783,
+   "fin": 68.705,
+   "texto": "dices cómo entrenas y te digo los tres errores",
+   "especial": "errores",
+   "dur": 1.9620000000000033
+  },
+  {
+   "n": 36,
+   "ini": 68.745,
+   "fin": 69.505,
+   "texto": "que estás cometiendo.",
+   "especial": "cometiendo",
+   "dur": 0.7599999999999909
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1C174",
+    "#866227",
+    "#F4EFE6",
+    "#16130D"
+   ]
+  },
+  {
+   "nombre": "Violeta · del plano",
+   "c": [
+    "#7F74F1",
+    "#2F2786",
+    "#E7E6F4",
+    "#0E0D16"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F17483",
+    "#862733",
+    "#F4E6E8",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

@@ -1,0 +1,1176 @@
+{
+ "filas": [
+  {
+   "n": 1,
+   "ini": 0.846,
+   "fin": 2.767,
+   "texto": "Si ya bajado de peso y le recuperado,",
+   "especial": "recuperado",
+   "dur": 2.381
+  },
+  {
+   "n": 2,
+   "ini": 3.227,
+   "fin": 4.268,
+   "texto": "hace falta saber peregrasa.",
+   "especial": "peregrasa",
+   "dur": 1.541
+  },
+  {
+   "n": 3,
+   "ini": 4.768,
+   "fin": 5.828,
+   "texto": "Te falta saber mantenerla.",
+   "especial": "mantenerla",
+   "dur": 1.4610000000000003
+  },
+  {
+   "n": 4,
+   "ini": 6.229,
+   "fin": 8.069,
+   "texto": "Y esto lo veo cada semana mujer.",
+   "especial": "semana mujer",
+   "dur": 1.9400000000000004
+  },
+  {
+   "n": 5,
+   "ini": 8.169,
+   "fin": 9.77,
+   "texto": "esto lo veo cada semana con las mujeres me",
+   "especial": "mujeres",
+   "dur": 1.6209999999999987
+  },
+  {
+   "n": 6,
+   "ini": 9.79,
+   "fin": 10.07,
+   "texto": "escriben.",
+   "especial": "escriben",
+   "dur": 0.7200000000000006
+  },
+  {
+   "n": 7,
+   "ini": 10.51,
+   "fin": 11.911,
+   "texto": "Y esto lo veo cada semana con las mujeres",
+   "especial": "mujeres",
+   "dur": 1.561
+  },
+  {
+   "n": 8,
+   "ini": 12.071,
+   "fin": 12.411,
+   "texto": "me escriben.",
+   "especial": "escriben",
+   "dur": 1.0999999999999996
+  },
+  {
+   "n": 9,
+   "ini": 13.171,
+   "fin": 15.232,
+   "texto": "Y lo veo cada semana con las mujeres me",
+   "especial": "mujeres",
+   "dur": 2.942
+  },
+  {
+   "n": 10,
+   "ini": 16.113,
+   "fin": 16.873,
+   "texto": "Saben cómo bajar,",
+   "especial": "cómo bajar",
+   "dur": 1.2199999999999989
+  },
+  {
+   "n": 11,
+   "ini": 17.333,
+   "fin": 18.454,
+   "texto": "pero nadie les lo que viene",
+   "especial": "viene",
+   "dur": 1.7410000000000032
+  },
+  {
+   "n": 12,
+   "ini": 19.074,
+   "fin": 20.734,
+   "texto": "esto lo veo cada semana con las mujeres me",
+   "especial": "mujeres",
+   "dur": 1.6799999999999997
+  },
+  {
+   "n": 13,
+   "ini": 20.754,
+   "fin": 21.055,
+   "texto": "escriben.",
+   "especial": "escriben",
+   "dur": 0.9009999999999998
+  },
+  {
+   "n": 14,
+   "ini": 21.655,
+   "fin": 22.915,
+   "texto": "Saben perfectamente cómo bajar.",
+   "especial": "cómo bajar",
+   "dur": 1.7010000000000005
+  },
+  {
+   "n": 15,
+   "ini": 23.356,
+   "fin": 24.696,
+   "texto": "Lo que nadie les ha enseñado es lo que",
+   "especial": "enseñado",
+   "dur": 1.3599999999999994
+  },
+  {
+   "n": 16,
+   "ini": 24.716,
+   "fin": 25.216,
+   "texto": "viene después.",
+   "especial": "después",
+   "dur": 0.8999999999999986
+  },
+  {
+   "n": 17,
+   "ini": 25.616,
+   "fin": 26.357,
+   "texto": "Clave número uno.",
+   "especial": "número uno",
+   "dur": 1.0410000000000004
+  },
+  {
+   "n": 18,
+   "ini": 26.657,
+   "fin": 27.317,
+   "texto": "Clave número uno.",
+   "especial": "número uno",
+   "dur": 0.9400000000000013
+  },
+  {
+   "n": 19,
+   "ini": 27.597,
+   "fin": 27.677,
+   "texto": "No",
+   "especial": "No",
+   "dur": 0.8609999999999971
+  },
+  {
+   "n": 20,
+   "ini": 28.458,
+   "fin": 28.958,
+   "texto": "Clave número",
+   "especial": "número",
+   "dur": 1.1600000000000001
+  },
+  {
+   "n": 21,
+   "ini": 29.618,
+   "fin": 30.359,
+   "texto": "no bajes perdiendo",
+   "especial": "perdiendo",
+   "dur": 2.1620000000000026
+  },
+  {
+   "n": 22,
+   "ini": 31.78,
+   "fin": 32.5,
+   "texto": "clave número uno",
+   "especial": "número uno",
+   "dur": 1.4409999999999954
+  },
+  {
+   "n": 23,
+   "ini": 33.221,
+   "fin": 33.681,
+   "texto": "clave número",
+   "especial": "número",
+   "dur": 1.041000000000004
+  },
+  {
+   "n": 24,
+   "ini": 34.262,
+   "fin": 35.043,
+   "texto": "no bajes pasando",
+   "especial": "pasando",
+   "dur": 1.561
+  },
+  {
+   "n": 25,
+   "ini": 35.823,
+   "fin": 36.324,
+   "texto": "clave número",
+   "especial": "número",
+   "dur": 1.081000000000003
+  },
+  {
+   "n": 26,
+   "ini": 36.904,
+   "fin": 37.605,
+   "texto": "no bajes pasando",
+   "especial": "pasando",
+   "dur": 1.2409999999999997
+  },
+  {
+   "n": 27,
+   "ini": 38.145,
+   "fin": 38.646,
+   "texto": "clave número",
+   "especial": "número",
+   "dur": 1.1809999999999974
+  },
+  {
+   "n": 28,
+   "ini": 39.326,
+   "fin": 40.047,
+   "texto": "no bajes pasando",
+   "especial": "pasando",
+   "dur": 1.1210000000000022
+  },
+  {
+   "n": 29,
+   "ini": 40.447,
+   "fin": 40.967,
+   "texto": "clave número",
+   "especial": "número",
+   "dur": 1.100999999999999
+  },
+  {
+   "n": 30,
+   "ini": 41.548,
+   "fin": 42.248,
+   "texto": "no bajes pasando",
+   "especial": "pasando",
+   "dur": 1.061
+  },
+  {
+   "n": 31,
+   "ini": 42.609,
+   "fin": 43.49,
+   "texto": "si para predes tienes",
+   "especial": "tienes",
+   "dur": 1.2409999999999997
+  },
+  {
+   "n": 32,
+   "ini": 43.85,
+   "fin": 44.27,
+   "texto": "poquísimo",
+   "especial": "poquísimo",
+   "dur": 0.8200000000000003
+  },
+  {
+   "n": 33,
+   "ini": 44.67,
+   "fin": 45.851,
+   "texto": "luego cuando sueltes vuelve",
+   "especial": "vuelve",
+   "dur": 1.7220000000000013
+  },
+  {
+   "n": 34,
+   "ini": 46.392,
+   "fin": 47.133,
+   "texto": "clave número uno",
+   "especial": "número uno",
+   "dur": 1.1209999999999951
+  },
+  {
+   "n": 35,
+   "ini": 47.513,
+   "fin": 48.213,
+   "texto": "no bajes pasando",
+   "especial": "pasando",
+   "dur": 1.1210000000000022
+  },
+  {
+   "n": 36,
+   "ini": 48.634,
+   "fin": 48.774,
+   "texto": "para",
+   "especial": "para",
+   "dur": 0.7199999999999989
+  },
+  {
+   "n": 37,
+   "ini": 49.354,
+   "fin": 52.217,
+   "texto": "tienes comer poquísimo en cuanto sueltes un poco vuelve",
+   "especial": "vuelve",
+   "dur": 3.442999999999998
+  },
+  {
+   "n": 38,
+   "ini": 52.797,
+   "fin": 53.298,
+   "texto": "clave número",
+   "especial": "número",
+   "dur": 1.061
+  },
+  {
+   "n": 39,
+   "ini": 53.858,
+   "fin": 56.2,
+   "texto": "no bajes pasando hambre clave número uno no bajes",
+   "especial": "bajes",
+   "dur": 2.402000000000001
+  },
+  {
+   "n": 40,
+   "ini": 56.26,
+   "fin": 56.52,
+   "texto": "pasando",
+   "especial": "pasando",
+   "dur": 2.789999999999999
+  },
+  {
+   "n": 41,
+   "ini": 59.05,
+   "fin": 59.51,
+   "texto": "Clave número",
+   "especial": "número",
+   "dur": 0.8400000000000034
+  },
+  {
+   "n": 42,
+   "ini": 59.89,
+   "fin": 60.831,
+   "texto": "no bajes pasando hombre.",
+   "especial": "hombre",
+   "dur": 1.4609999999999985
+  },
+  {
+   "n": 43,
+   "ini": 61.351,
+   "fin": 63.131,
+   "texto": "Si para pleis rasa comer poquísimo,",
+   "especial": "poquísimo",
+   "dur": 2.1400000000000006
+  },
+  {
+   "n": 44,
+   "ini": 63.491,
+   "fin": 64.432,
+   "texto": "en cuanto soltes un poco,",
+   "especial": "poco",
+   "dur": 1.2409999999999997
+  },
+  {
+   "n": 45,
+   "ini": 64.732,
+   "fin": 65.212,
+   "texto": "vuelve todo.",
+   "especial": "vuelve todo",
+   "dur": 0.7000000000000028
+  },
+  {
+   "n": 46,
+   "ini": 65.432,
+   "fin": 66.172,
+   "texto": "Clave número dos.",
+   "especial": "número dos",
+   "dur": 1.2000000000000028
+  },
+  {
+   "n": 47,
+   "ini": 66.632,
+   "fin": 68.553,
+   "texto": "Clave número dos.",
+   "especial": "número dos",
+   "dur": 3.1809999999999974
+  },
+  {
+   "n": 48,
+   "ini": 69.813,
+   "fin": 71.614,
+   "texto": "Clave número dos, no te prohibas lo que te",
+   "especial": "prohibas",
+   "dur": 3.040999999999997
+  },
+  {
+   "n": 49,
+   "ini": 72.854,
+   "fin": 74.614,
+   "texto": "Clave número dos, no te prohibas lo que te",
+   "especial": "prohibas",
+   "dur": 1.7800000000000011
+  },
+  {
+   "n": 50,
+   "ini": 74.634,
+   "fin": 74.895,
+   "texto": "gusta.",
+   "especial": "gusta",
+   "dur": 0.6610000000000014
+  },
+  {
+   "n": 51,
+   "ini": 75.295,
+   "fin": 77.035,
+   "texto": "Lo prohibido es al final lo acabas con minas",
+   "especial": "minas",
+   "dur": 1.7600000000000051
+  },
+  {
+   "n": 52,
+   "ini": 77.055,
+   "fin": 79.176,
+   "texto": "escondidas viernes.",
+   "especial": "viernes",
+   "dur": 3.5209999999999866
+  },
+  {
+   "n": 53,
+   "ini": 80.576,
+   "fin": 82.117,
+   "texto": "Clave número dos, no te prohibas lo que te",
+   "especial": "prohibas",
+   "dur": 1.581000000000003
+  },
+  {
+   "n": 54,
+   "ini": 82.157,
+   "fin": 82.417,
+   "texto": "gusta.",
+   "especial": "gusta",
+   "dur": 0.8599999999999994
+  },
+  {
+   "n": 55,
+   "ini": 83.017,
+   "fin": 84.757,
+   "texto": "Clave número dos, no te prohibas lo que te",
+   "especial": "prohibas",
+   "dur": 1.7800000000000011
+  },
+  {
+   "n": 56,
+   "ini": 84.797,
+   "fin": 85.498,
+   "texto": "gusta.",
+   "especial": "gusta",
+   "dur": 1.1410000000000053
+  },
+  {
+   "n": 57,
+   "ini": 85.938,
+   "fin": 86.398,
+   "texto": "Clave número",
+   "especial": "número",
+   "dur": 1.8640000000000043
+  },
+  {
+   "n": 58,
+   "ini": 87.802,
+   "fin": 88.903,
+   "texto": "la tercera",
+   "especial": "tercera",
+   "dur": 3.282999999999987
+  },
+  {
+   "n": 59,
+   "ini": 91.085,
+   "fin": 93.447,
+   "texto": "clave, importante.",
+   "especial": "importante",
+   "dur": 2.562000000000012
+  },
+  {
+   "n": 60,
+   "ini": 93.647,
+   "fin": 96.029,
+   "texto": "la tercera clave, la más importante.",
+   "especial": "importante",
+   "dur": 2.7419999999999902
+  },
+  {
+   "n": 61,
+   "ini": 96.389,
+   "fin": 97.75,
+   "texto": "tercera clave, la más importante.",
+   "especial": "importante",
+   "dur": 1.6820000000000022
+  },
+  {
+   "n": 62,
+   "ini": 98.071,
+   "fin": 98.831,
+   "texto": "Y la tercera clave,",
+   "especial": "tercera clave",
+   "dur": 0.9200000000000017
+  },
+  {
+   "n": 63,
+   "ini": 98.991,
+   "fin": 99.672,
+   "texto": "la más importante.",
+   "especial": "importante",
+   "dur": 1.2409999999999997
+  },
+  {
+   "n": 64,
+   "ini": 100.232,
+   "fin": 100.933,
+   "texto": "Y la tercera clave,",
+   "especial": "tercera clave",
+   "dur": 0.8610000000000042
+  },
+  {
+   "n": 65,
+   "ini": 101.093,
+   "fin": 101.734,
+   "texto": "la más importante.",
+   "especial": "importante",
+   "dur": 1.4410000000000025
+  },
+  {
+   "n": 66,
+   "ini": 102.534,
+   "fin": 103.275,
+   "texto": "Y la tercera clave,",
+   "especial": "tercera clave",
+   "dur": 0.9009999999999962
+  },
+  {
+   "n": 67,
+   "ini": 103.435,
+   "fin": 104.116,
+   "texto": "la más importante.",
+   "especial": "importante",
+   "dur": 15.569000000000003
+  },
+  {
+   "n": 68,
+   "ini": 119.004,
+   "fin": 119.264,
+   "texto": "tercera",
+   "especial": "tercera",
+   "dur": 2.421999999999997
+  },
+  {
+   "n": 69,
+   "ini": 121.426,
+   "fin": 122.127,
+   "texto": "la más importante,",
+   "especial": "importante",
+   "dur": 1.2210000000000036
+  },
+  {
+   "n": 70,
+   "ini": 122.647,
+   "fin": 124.208,
+   "texto": "adapta la dieta tu vida y no tu vida",
+   "especial": "tu vida",
+   "dur": 1.5809999999999889
+  },
+  {
+   "n": 71,
+   "ini": 124.228,
+   "fin": 124.649,
+   "texto": "a la dieta.",
+   "especial": "dieta",
+   "dur": 0.7210000000000036
+  },
+  {
+   "n": 72,
+   "ini": 124.949,
+   "fin": 126.15,
+   "texto": "Tus cenas fuera, tu trabajo,",
+   "especial": "trabajo",
+   "dur": 1.4810000000000088
+  },
+  {
+   "n": 73,
+   "ini": 126.43,
+   "fin": 128.012,
+   "texto": "horarios, todo tiene que caber.",
+   "especial": "caber",
+   "dur": 2.4420000000000073
+  },
+  {
+   "n": 74,
+   "ini": 128.872,
+   "fin": 129.593,
+   "texto": "Y la tercera clave,",
+   "especial": "tercera clave",
+   "dur": 0.9409999999999741
+  },
+  {
+   "n": 75,
+   "ini": 129.813,
+   "fin": 130.434,
+   "texto": "la más importante,",
+   "especial": "importante",
+   "dur": 0.981000000000023
+  },
+  {
+   "n": 76,
+   "ini": 130.794,
+   "fin": 131.174,
+   "texto": "la a",
+   "especial": "a",
+   "dur": 1.8819999999999766
+  },
+  {
+   "n": 77,
+   "ini": 132.676,
+   "fin": 132.836,
+   "texto": "cenas",
+   "especial": "cenas",
+   "dur": 12.414000000000016
+  },
+  {
+   "n": 78,
+   "ini": 145.09,
+   "fin": 146.271,
+   "texto": "tus cenas fuera, tu trabajo,",
+   "especial": "trabajo",
+   "dur": 1.2609999999999957
+  },
+  {
+   "n": 79,
+   "ini": 146.351,
+   "fin": 147.751,
+   "texto": "tus horarios tus cenas fuera,",
+   "especial": "cenas fuera",
+   "dur": 2.219999999999999
+  },
+  {
+   "n": 80,
+   "ini": 148.571,
+   "fin": 149.192,
+   "texto": "tus cenas fuera,",
+   "especial": "cenas fuera",
+   "dur": 1.9410000000000025
+  },
+  {
+   "n": 81,
+   "ini": 150.512,
+   "fin": 151.253,
+   "texto": "y la tercera clave",
+   "especial": "tercera clave",
+   "dur": 1.4410000000000025
+  },
+  {
+   "n": 82,
+   "ini": 151.953,
+   "fin": 152.653,
+   "texto": "y la tercera clave",
+   "especial": "tercera clave",
+   "dur": 1.1800000000000068
+  },
+  {
+   "n": 83,
+   "ini": 153.133,
+   "fin": 153.834,
+   "texto": "y la tercera clave",
+   "especial": "tercera clave",
+   "dur": 1.120999999999981
+  },
+  {
+   "n": 84,
+   "ini": 154.254,
+   "fin": 155.294,
+   "texto": "y la tercera clave la",
+   "especial": "tercera clave",
+   "dur": 1.981000000000023
+  },
+  {
+   "n": 85,
+   "ini": 156.235,
+   "fin": 157.715,
+   "texto": "la tercera clave, la más importante",
+   "especial": "importante",
+   "dur": 3.820999999999998
+  },
+  {
+   "n": 86,
+   "ini": 160.056,
+   "fin": 160.577,
+   "texto": "la di...",
+   "especial": "di",
+   "dur": 1.820999999999998
+  },
+  {
+   "n": 87,
+   "ini": 161.877,
+   "fin": 162.537,
+   "texto": "y la tercera clave,",
+   "especial": "tercera clave",
+   "dur": 0.8199999999999932
+  },
+  {
+   "n": 88,
+   "ini": 162.697,
+   "fin": 163.358,
+   "texto": "la más importante",
+   "especial": "importante",
+   "dur": 1.061000000000007
+  },
+  {
+   "n": 89,
+   "ini": 163.758,
+   "fin": 165.399,
+   "texto": "adapta la dieta tu vida y no tu vida",
+   "especial": "tu vida",
+   "dur": 1.7009999999999934
+  },
+  {
+   "n": 90,
+   "ini": 165.459,
+   "fin": 166.699,
+   "texto": "a la dieta tus cenas fuera",
+   "especial": "cenas fuera",
+   "dur": 1.9399999999999977
+  },
+  {
+   "n": 91,
+   "ini": 167.399,
+   "fin": 168.56,
+   "texto": "tus cenas fuera, tu trabajo,",
+   "especial": "trabajo",
+   "dur": 1.4610000000000127
+  },
+  {
+   "n": 92,
+   "ini": 168.86,
+   "fin": 170.321,
+   "texto": "horarios todo tiene que caber",
+   "especial": "caber",
+   "dur": 2.620999999999981
+  },
+  {
+   "n": 93,
+   "ini": 171.481,
+   "fin": 173.102,
+   "texto": "por eso trabajo por eso trabajo",
+   "especial": "trabajo",
+   "dur": 3.1340000000000146
+  },
+  {
+   "n": 94,
+   "ini": 174.615,
+   "fin": 175.295,
+   "texto": "Por eso trabajo",
+   "especial": "trabajo",
+   "dur": 2.0420000000000016
+  },
+  {
+   "n": 95,
+   "ini": 176.657,
+   "fin": 176.737,
+   "texto": "12",
+   "especial": "12",
+   "dur": 0.900999999999982
+  },
+  {
+   "n": 96,
+   "ini": 177.558,
+   "fin": 177.978,
+   "texto": "con mis",
+   "especial": "mis",
+   "dur": 2.7620000000000005
+  },
+  {
+   "n": 97,
+   "ini": 180.32,
+   "fin": 180.821,
+   "texto": "con mis clientas",
+   "especial": "clientas",
+   "dur": 18.870000000000005
+  },
+  {
+   "n": 98,
+   "ini": 199.19,
+   "fin": 200.191,
+   "texto": "Porque bajarse baja rápido,",
+   "especial": "rápido",
+   "dur": 1.0809999999999889
+  },
+  {
+   "n": 99,
+   "ini": 200.271,
+   "fin": 201.632,
+   "texto": "lo difícil aprender mantenerlo.",
+   "especial": "mantenerlo",
+   "dur": 1.521000000000015
+  },
+  {
+   "n": 100,
+   "ini": 201.792,
+   "fin": 203.053,
+   "texto": "Por eso trabajo 12 meses",
+   "especial": "12 meses",
+   "dur": 2.5819999999999936
+  },
+  {
+   "n": 101,
+   "ini": 204.374,
+   "fin": 205.154,
+   "texto": "mis clientas",
+   "especial": "clientas",
+   "dur": 1.281000000000006
+  },
+  {
+   "n": 102,
+   "ini": 205.655,
+   "fin": 206.375,
+   "texto": "seguimiento diario.",
+   "especial": "diario",
+   "dur": 1.4010000000000105
+  },
+  {
+   "n": 103,
+   "ini": 207.056,
+   "fin": 208.877,
+   "texto": "Por eso trabajo 12 meses con mis clientas",
+   "especial": "clientas",
+   "dur": 2.320999999999998
+  },
+  {
+   "n": 104,
+   "ini": 209.377,
+   "fin": 210.618,
+   "texto": "seguimiento diario.",
+   "especial": "diario",
+   "dur": 2.0819999999999936
+  },
+  {
+   "n": 105,
+   "ini": 211.459,
+   "fin": 213.26,
+   "texto": "Por trabajo 12 meses con mis clientas",
+   "especial": "clientas",
+   "dur": 2.3009999999999877
+  },
+  {
+   "n": 106,
+   "ini": 213.76,
+   "fin": 214.461,
+   "texto": "seguimiento diario.",
+   "especial": "diario",
+   "dur": 1.061000000000007
+  },
+  {
+   "n": 107,
+   "ini": 214.821,
+   "fin": 215.882,
+   "texto": "Porque bajarse baja rápido,",
+   "especial": "rápido",
+   "dur": 1.36099999999999
+  },
+  {
+   "n": 108,
+   "ini": 216.182,
+   "fin": 218.323,
+   "texto": "lo que cuesta realmente es aprender mantenerlo.",
+   "especial": "mantenerlo",
+   "dur": 3.0020000000000095
+  },
+  {
+   "n": 109,
+   "ini": 219.184,
+   "fin": 219.925,
+   "texto": "Como una clienta mía",
+   "especial": "clienta mía",
+   "dur": 1.6409999999999911
+  },
+  {
+   "n": 110,
+   "ini": 220.825,
+   "fin": 222.026,
+   "texto": "Como una clienta mía perdió.",
+   "especial": "perdió",
+   "dur": 1.600999999999999
+  },
+  {
+   "n": 111,
+   "ini": 222.426,
+   "fin": 224.288,
+   "texto": "Como una clienta mía que perdió más de kilos",
+   "especial": "kilos",
+   "dur": 2.2620000000000005
+  },
+  {
+   "n": 112,
+   "ini": 224.688,
+   "fin": 224.868,
+   "texto": "lleva",
+   "especial": "lleva",
+   "dur": 0.5600000000000023
+  },
+  {
+   "n": 113,
+   "ini": 225.248,
+   "fin": 226.009,
+   "texto": "meses manteniéndolo.",
+   "especial": "manteniéndolo",
+   "dur": 1.1810000000000116
+  },
+  {
+   "n": 114,
+   "ini": 226.429,
+   "fin": 227.33,
+   "texto": "Como una clienta mía que...",
+   "especial": "clienta mía",
+   "dur": 1.561000000000007
+  },
+  {
+   "n": 115,
+   "ini": 227.99,
+   "fin": 229.29,
+   "texto": "Como una clienta mía ha perdido más",
+   "especial": "perdido más",
+   "dur": 3.2809999999999775
+  },
+  {
+   "n": 116,
+   "ini": 231.271,
+   "fin": 231.291,
+   "texto": "6",
+   "especial": "6",
+   "dur": 0.44000000000002615
+  },
+  {
+   "n": 117,
+   "ini": 231.711,
+   "fin": 231.931,
+   "texto": "kilos",
+   "especial": "kilos",
+   "dur": 0.6199999999999761
+  },
+  {
+   "n": 118,
+   "ini": 232.331,
+   "fin": 233.672,
+   "texto": "lleva 5 meses manteniéndolo.",
+   "especial": "manteniéndolo",
+   "dur": 1.761000000000024
+  },
+  {
+   "n": 119,
+   "ini": 234.092,
+   "fin": 235.872,
+   "texto": "Como una clienta mía ha perdido kilos",
+   "especial": "perdido kilos",
+   "dur": 2.219999999999999
+  },
+  {
+   "n": 120,
+   "ini": 236.312,
+   "fin": 237.833,
+   "texto": "lleva más de meses manteniéndolo.",
+   "especial": "manteniéndolo",
+   "dur": 1.9809999999999945
+  },
+  {
+   "n": 121,
+   "ini": 238.293,
+   "fin": 239.413,
+   "texto": "El rebote.",
+   "especial": "rebote",
+   "dur": 2.7210000000000036
+  },
+  {
+   "n": 122,
+   "ini": 241.014,
+   "fin": 243.354,
+   "texto": "Si lo piensas, el rebote no aparece por hacer",
+   "especial": "hacer",
+   "dur": 2.359999999999985
+  },
+  {
+   "n": 123,
+   "ini": 243.374,
+   "fin": 243.634,
+   "texto": "dieta.",
+   "especial": "dieta",
+   "dur": 0.6400000000000148
+  },
+  {
+   "n": 124,
+   "ini": 244.014,
+   "fin": 245.115,
+   "texto": "Aparece porque no han enseñado.",
+   "especial": "enseñado",
+   "dur": 1.9609999999999843
+  },
+  {
+   "n": 125,
+   "ini": 245.975,
+   "fin": 247.255,
+   "texto": "Si lo piensas,",
+   "especial": "piensas",
+   "dur": 1.7800000000000011
+  },
+  {
+   "n": 126,
+   "ini": 247.755,
+   "fin": 248.796,
+   "texto": "el rebote no aparece por...",
+   "especial": "aparece",
+   "dur": 1.4610000000000127
+  },
+  {
+   "n": 127,
+   "ini": 249.216,
+   "fin": 251.936,
+   "texto": "Si lo piensas,",
+   "especial": "piensas",
+   "dur": 3.3409999999999798
+  },
+  {
+   "n": 128,
+   "ini": 252.557,
+   "fin": 253.917,
+   "texto": "el rebote no aparece por hacer dieta.",
+   "especial": "hacer dieta",
+   "dur": 3.180000000000007
+  },
+  {
+   "n": 129,
+   "ini": 255.737,
+   "fin": 257.258,
+   "texto": "Si lo piensas, el rebote no aparece",
+   "especial": "aparece",
+   "dur": 2.2530000000000143
+  },
+  {
+   "n": 130,
+   "ini": 257.99,
+   "fin": 259.691,
+   "texto": "Si lo piensas, el rebote no aparece por hacer",
+   "especial": "hacer",
+   "dur": 1.7409999999999854
+  },
+  {
+   "n": 131,
+   "ini": 259.731,
+   "fin": 259.972,
+   "texto": "dieta.",
+   "especial": "dieta",
+   "dur": 0.6009999999999991
+  },
+  {
+   "n": 132,
+   "ini": 260.332,
+   "fin": 262.674,
+   "texto": "Aparece por que ha enseñado a vivir después de",
+   "especial": "después",
+   "dur": 2.382000000000005
+  },
+  {
+   "n": 133,
+   "ini": 262.714,
+   "fin": 263.094,
+   "texto": "una dieta.",
+   "especial": "dieta",
+   "dur": 0.660000000000025
+  },
+  {
+   "n": 134,
+   "ini": 263.374,
+   "fin": 265.496,
+   "texto": "Si lo piensas, el rebote no aparece hacer dieta.",
+   "especial": "hacer dieta",
+   "dur": 2.5219999999999914
+  },
+  {
+   "n": 135,
+   "ini": 265.896,
+   "fin": 268.238,
+   "texto": "Aparece por que enseñado a vivir después de la",
+   "especial": "después",
+   "dur": 2.382000000000005
+  },
+  {
+   "n": 136,
+   "ini": 268.278,
+   "fin": 268.538,
+   "texto": "dieta.",
+   "especial": "dieta",
+   "dur": 7.104999999999961
+  },
+  {
+   "n": 137,
+   "ini": 275.383,
+   "fin": 276.544,
+   "texto": "Y si no quieres volver a empezar de",
+   "especial": "empezar",
+   "dur": 1.7420000000000186
+  },
+  {
+   "n": 138,
+   "ini": 277.125,
+   "fin": 277.465,
+   "texto": "Y si tú no",
+   "especial": "no",
+   "dur": 1.3410000000000082
+  },
+  {
+   "n": 139,
+   "ini": 278.466,
+   "fin": 279.927,
+   "texto": "Y si no quieres volver a empezar de otra",
+   "especial": "otra",
+   "dur": 1.5009999999999764
+  },
+  {
+   "n": 140,
+   "ini": 279.967,
+   "fin": 282.469,
+   "texto": "vez, sígueme esta cuenta porque te enseño peregrasa,",
+   "especial": "peregrasa",
+   "dur": 2.722000000000037
+  },
+  {
+   "n": 141,
+   "ini": 282.689,
+   "fin": 283.73,
+   "texto": "pero sobre todo a mantenerla.",
+   "especial": "mantenerla",
+   "dur": 1.0409999999999968
+  }
+ ],
+ "paletas": [
+  {
+   "nombre": "Dorado · del plano",
+   "c": [
+    "#F1B874",
+    "#865B27",
+    "#F4EEE6",
+    "#16120D"
+   ]
+  },
+  {
+   "nombre": "Azul · del plano",
+   "c": [
+    "#749EF1",
+    "#274786",
+    "#E6EBF4",
+    "#0D1016"
+   ]
+  },
+  {
+   "nombre": "Rojo · del plano",
+   "c": [
+    "#F1747F",
+    "#86272F",
+    "#F4E6E7",
+    "#160D0E"
+   ]
+  },
+  {
+   "nombre": "Neutra (crema y negro)",
+   "c": [
+    "#F4EFE4",
+    "#8A8478",
+    "#F6F3EC",
+    "#14130F"
+   ]
+  }
+ ],
+ "letras": [
+  "Sans",
+  "Sans + serif",
+  "Serif",
+  "Sans + caligráfica"
+ ]
+}

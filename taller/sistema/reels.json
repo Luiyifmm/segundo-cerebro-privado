@@ -13639,6 +13639,21 @@
    ],
    "xml": "/Users/luiyi/Videos-Remotion/clientes/natalia/NATALIA_1017_03/NATALIA_1017_03 - primer corte.xml",
    "secuencia": "NATALIA_1017_03 - corte 1"
+  },
+  {
+   "id": "AMIN_1203_01",
+   "cliente": "amin",
+   "origen": "/Users/luiyi/Downloads/IMG_7719.MOV",
+   "titulo": "YouTube · hooks (IMG_7719)",
+   "dir": "/Users/luiyi/Videos-Remotion/clientes/amin/AMIN_1203_01",
+   "fuentes": [
+    "/Users/luiyi/Downloads/IMG_7719.MOV"
+   ],
+   "estado": "pendiente",
+   "creado": "2026-12-03T21:38:52.515Z",
+   "sesiones": [],
+   "mejoras": [],
+   "version": 1
   }
  ]
 }

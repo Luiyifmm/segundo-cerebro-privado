@@ -1,0 +1,661 @@
+{
+ "fps": 30,
+ "frames": 15537,
+ "eventos": [
+  {
+   "pieza": "titular",
+   "ini": 0,
+   "fin": 1.469,
+   "arriba": "Llevas meses",
+   "grande": "PUBLICANDO",
+   "capa": "capas/t01"
+  },
+  {
+   "pieza": "titular",
+   "ini": 1.469,
+   "fin": 2.644,
+   "arriba": "Has probado",
+   "grande": "DE TODO",
+   "capa": "capas/t02"
+  },
+  {
+   "pieza": "frase",
+   "ini": 2.644,
+   "fin": 6.305,
+   "texto": "Has publicado a la *hora que te dicen*"
+  },
+  {
+   "pieza": "titular",
+   "ini": 6.305,
+   "fin": 7.606,
+   "arriba": "y no te ha funcionado",
+   "grande": "NADA",
+   "capa": "capas/t03"
+  },
+  {
+   "pieza": "titular",
+   "ini": 13.794,
+   "fin": 15.555,
+   "arriba": "Lo más importante: buenos",
+   "grande": "GANCHOS",
+   "capa": "capas/t04"
+  },
+  {
+   "pieza": "rotulo",
+   "ini": 16.02,
+   "fin": 17.692,
+   "titulo": "Amin",
+   "sub": "@aminbusinesss"
+  },
+  {
+   "pieza": "cifra",
+   "ini": 17.692,
+   "fin": 23.417,
+   "grande": "Cientos de millones",
+   "sub": "de visitas en orgánico para mis clientes",
+   "tam": 76
+  },
+  {
+   "pieza": "panel",
+   "ini": 26.971,
+   "fin": 34.106,
+   "titulo": "LO QUE VAS A VER",
+   "sub": "4 piezas de un vídeo que retiene",
+   "items": [
+    {
+     "t": "El delay",
+     "en": 1.28
+    },
+    {
+     "t": "La estética visual",
+     "en": 2.66
+    },
+    {
+     "t": "Comunicación clara",
+     "en": 3.62
+    },
+    {
+     "t": "La idea ganadora",
+     "en": 4.33
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     1088
+    ],
+    [
+     4.1,
+     1035
+    ],
+    [
+     6.933,
+     1181
+    ]
+   ]
+  },
+  {
+   "pieza": "seccion",
+   "ini": 34.912,
+   "fin": 37.351,
+   "n": 1,
+   "titulo": "EL DELAY"
+  },
+  {
+   "pieza": "frase",
+   "ini": 40.187,
+   "fin": 45.869,
+   "texto": "Tardan *segundos* en procesarse"
+  },
+  {
+   "pieza": "panel",
+   "ini": 45.869,
+   "fin": 50.719,
+   "titulo": "TUS GANCHOS",
+   "sub": "lo que necesitan ser",
+   "items": [
+    {
+     "t": "Cortos",
+     "en": 1.36
+    },
+    {
+     "t": "Directos",
+     "en": 1.78
+    },
+    {
+     "t": "Sencillos",
+     "en": 2.32
+    },
+    {
+     "t": "Entendibles",
+     "en": 3.08
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     1052
+    ],
+    [
+     4.733,
+     1044
+    ]
+   ]
+  },
+  {
+   "pieza": "delay",
+   "ini": 50.719,
+   "fin": 56.822
+  },
+  {
+   "pieza": "seccion",
+   "ini": 57.261,
+   "fin": 60.815,
+   "n": 2,
+   "titulo": "ESTÉTICA VISUAL"
+  },
+  {
+   "pieza": "frase",
+   "ini": 61.275,
+   "fin": 64.308,
+   "texto": "No hace falta *el sitio más bonito*"
+  },
+  {
+   "pieza": "cifra",
+   "ini": 65.629,
+   "fin": 68.429,
+   "grande": "4.500",
+   "sub": "decoraciones que no necesitas"
+  },
+  {
+   "pieza": "frase",
+   "ini": 69.307,
+   "fin": 73.937,
+   "texto": "Un zulo, una chabola… y *millones de personas*"
+  },
+  {
+   "pieza": "frase",
+   "ini": 88.985,
+   "fin": 93.02,
+   "texto": "Que *acompañe tu mensaje*"
+  },
+  {
+   "pieza": "contraste",
+   "ini": 93.02,
+   "fin": 104.572,
+   "a": {
+    "tema": "CABALLOS",
+    "mal": "y pones flores",
+    "en": 0.58
+   },
+   "b": {
+    "tema": "GIMNASIO",
+    "mal": "y sales en una panadería",
+    "en": 6.26
+   }
+  },
+  {
+   "pieza": "panel",
+   "ini": 110.856,
+   "fin": 132.482,
+   "titulo": "GRABA DONDE TOCA",
+   "sub": "la estética tiene que ver con lo que haces",
+   "items": [
+    {
+     "t": "Fitness → gimnasio",
+     "en": 0
+    },
+    {
+     "t": "Cocina → una cocina",
+     "en": 2.92
+    },
+    {
+     "t": "Electricidad → de electricista",
+     "en": 6.19
+    },
+    {
+     "t": "Vacaciones → la playa",
+     "en": 14.02
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     911
+    ],
+    [
+     1.867,
+     928
+    ],
+    [
+     2.7,
+     930
+    ],
+    [
+     3.7,
+     956
+    ],
+    [
+     5.2,
+     1007
+    ],
+    [
+     5.933,
+     942
+    ],
+    [
+     8.533,
+     933
+    ],
+    [
+     12.0,
+     1030
+    ],
+    [
+     12.567,
+     1021
+    ],
+    [
+     13.8,
+     985
+    ],
+    [
+     15.633,
+     945
+    ],
+    [
+     16.5,
+     964
+    ],
+    [
+     21.533,
+     968
+    ]
+   ]
+  },
+  {
+   "pieza": "palabra",
+   "ini": 132.482,
+   "fin": 136.933,
+   "arriba": "Eso se llama",
+   "grande": "COHERENCIA",
+   "sub": "lo que grabas = lo que haces"
+  },
+  {
+   "pieza": "frase",
+   "ini": 145.934,
+   "fin": 148.497,
+   "texto": "En formato corto, *tu imagen pesa*"
+  },
+  {
+   "pieza": "frase",
+   "ini": 151.741,
+   "fin": 155.832,
+   "texto": "La *primera impresión* que das"
+  },
+  {
+   "pieza": "frase",
+   "ini": 164.745,
+   "fin": 166.406,
+   "texto": "Ponte el móvil *y graba*"
+  },
+  {
+   "pieza": "cifra",
+   "ini": 169.993,
+   "fin": 171.554,
+   "grande": "+50%",
+   "sub": "mejores vídeos"
+  },
+  {
+   "pieza": "cifra",
+   "ini": 171.554,
+   "fin": 173.834,
+   "grande": "90%",
+   "sub": "de tu competencia, por detrás"
+  },
+  {
+   "pieza": "seccion",
+   "ini": 175.396,
+   "fin": 178.596,
+   "n": 3,
+   "titulo": "COMUNICACIÓN CLARA"
+  },
+  {
+   "pieza": "panel",
+   "ini": 194.754,
+   "fin": 208.394,
+   "titulo": "2 RAZONES",
+   "sub": "por las que no sabes qué decir",
+   "items": [
+    {
+     "t": "Te asusta la cámara",
+     "en": 3.06
+    },
+    {
+     "t": "No estás seguro de lo que vas a decir",
+     "en": 6.18
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     936
+    ],
+    [
+     1.567,
+     930
+    ],
+    [
+     10.533,
+     908
+    ],
+    [
+     13.567,
+     924
+    ]
+   ]
+  },
+  {
+   "pieza": "reencuadre",
+   "ini": 233.309,
+   "fin": 238.773,
+   "cambio": 3.26
+  },
+  {
+   "pieza": "frase",
+   "ini": 241.183,
+   "fin": 245.2,
+   "texto": "«Tengo miedo de grabar»"
+  },
+  {
+   "pieza": "frase",
+   "ini": 245.2,
+   "fin": 249.203,
+   "texto": "«Estoy *emocionado* de grabar»"
+  },
+  {
+   "pieza": "frase",
+   "ini": 257.77,
+   "fin": 264.802,
+   "texto": "Si te trabas: *pausa y repite*"
+  },
+  {
+   "pieza": "panel",
+   "ini": 266.804,
+   "fin": 276.595,
+   "titulo": "NO HACE FALTA SER EXPERTO",
+   "sub": "hace falta esto",
+   "items": [
+    {
+     "t": "Honestidad",
+     "en": 5.59
+    },
+    {
+     "t": "Claridad",
+     "en": 6.85
+    },
+    {
+     "t": "Sin engañar",
+     "en": 7.74
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     888
+    ],
+    [
+     1.5,
+     928
+    ],
+    [
+     2.067,
+     899
+    ],
+    [
+     4.267,
+     892
+    ],
+    [
+     7.367,
+     931
+    ],
+    [
+     8.333,
+     984
+    ]
+   ]
+  },
+  {
+   "pieza": "frase",
+   "ini": 302.617,
+   "fin": 307.454,
+   "texto": "Háblale *a un amigo*"
+  },
+  {
+   "pieza": "seccion",
+   "ini": 310.276,
+   "fin": 313.676,
+   "n": 4,
+   "titulo": "LA IDEA GANADORA"
+  },
+  {
+   "pieza": "comparar",
+   "ini": 321.355,
+   "fin": 329.994,
+   "cambio": 4.04
+  },
+  {
+   "pieza": "cifra",
+   "ini": 334.217,
+   "fin": 340.422,
+   "grande": "+150",
+   "sub": "alumnos en la academia"
+  },
+  {
+   "pieza": "cta",
+   "ini": 348.761,
+   "fin": 358.076,
+   "titulo": "Enlace en la descripción",
+   "sub": "mira lo que hacemos"
+  },
+  {
+   "pieza": "panel",
+   "ini": 362.413,
+   "fin": 371.071,
+   "titulo": "TU IDEA GANADORA",
+   "sub": "empieza por aquí",
+   "items": [
+    {
+     "t": "Analiza tu nicho",
+     "en": 0.34
+    },
+    {
+     "t": "Qué ofreces",
+     "en": 2.88
+    },
+    {
+     "t": "A quién puedes ayudar",
+     "en": 4.04
+    },
+    {
+     "t": "De qué trata tu vídeo",
+     "en": 5.24
+    },
+    {
+     "t": "A quién va el mensaje",
+     "en": 6.82
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     974
+    ],
+    [
+     8.333,
+     952
+    ]
+   ]
+  },
+  {
+   "pieza": "nichos",
+   "ini": 393.903,
+   "fin": 412.929,
+   "a": 1.11,
+   "b": 5.2,
+   "c": 14.48
+  },
+  {
+   "pieza": "panel",
+   "ini": 414.289,
+   "fin": 423.678,
+   "titulo": "SE REPLICA EN",
+   "sub": "la misma idea ganadora",
+   "items": [
+    {
+     "t": "Salud",
+     "en": 0
+    },
+    {
+     "t": "Dinero",
+     "en": 1.96
+    },
+    {
+     "t": "Relaciones",
+     "en": 3.22
+    },
+    {
+     "t": "Desarrollo personal",
+     "en": 4.82
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     1032
+    ],
+    [
+     5.667,
+     1109
+    ],
+    [
+     9.167,
+     1034
+    ]
+   ]
+  },
+  {
+   "pieza": "panel",
+   "ini": 424.906,
+   "fin": 440.399,
+   "titulo": "RECAPITULACIÓN",
+   "sub": "",
+   "items": [
+    {
+     "t": "El delay",
+     "en": 5.0
+    },
+    {
+     "t": "La estética visual",
+     "en": 5.71
+    },
+    {
+     "t": "Comunicación clara",
+     "en": 6.34
+    },
+    {
+     "t": "La idea ganadora",
+     "en": 7.22
+    }
+   ],
+   "cx": [
+    [
+     0.0,
+     1256
+    ],
+    [
+     1.4,
+     1211
+    ],
+    [
+     3.067,
+     1082
+    ],
+    [
+     5.333,
+     1082
+    ],
+    [
+     6.033,
+     1175
+    ],
+    [
+     7.6,
+     1140
+    ],
+    [
+     15.4,
+     1109
+    ]
+   ]
+  },
+  {
+   "pieza": "palabra",
+   "ini": 447.112,
+   "fin": 449.994,
+   "arriba": "La información",
+   "grande": "SIN APLICACIÓN",
+   "sub": "no tiene ningún sentido"
+  },
+  {
+   "pieza": "cifra",
+   "ini": 455.307,
+   "fin": 458.196,
+   "grande": "2027",
+   "sub": "grandes cambios si lo aplicas"
+  },
+  {
+   "pieza": "frase",
+   "ini": 460.31,
+   "fin": 463.534,
+   "texto": "Quien empiece ahora *lo agradecerá*"
+  },
+  {
+   "pieza": "frase",
+   "ini": 466.717,
+   "fin": 471.1,
+   "texto": "Quien no actúe *se arrepentirá*"
+  },
+  {
+   "pieza": "titular",
+   "ini": 478.31,
+   "fin": 480.311,
+   "arriba": "El activo más valioso",
+   "grande": "TU MARCA",
+   "capa": "capas/t05"
+  },
+  {
+   "pieza": "titular",
+   "ini": 486.417,
+   "fin": 489.779,
+   "arriba": "Vamos a por",
+   "grande": "TODO O NADA",
+   "tam": 225,
+   "capa": "capas/t06"
+  },
+  {
+   "pieza": "frase",
+   "ini": 489.779,
+   "fin": 493.77,
+   "texto": "¿Te ayudo con tu *marca personal*?"
+  },
+  {
+   "pieza": "cta",
+   "ini": 499.743,
+   "fin": 517.9,
+   "titulo": "Agenda una llamada",
+   "sub": "enlace en la descripción"
+  }
+ ]
+}

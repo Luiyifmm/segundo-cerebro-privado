@@ -1,0 +1,8 @@
+2026-12-02 21:56:54 - whisperx.vads.silero - INFO - Performing voice activity detection using Silero...
+Using cache found in /Users/luiyi/.cache/torch/hub/snakers4_silero-vad_master
+{"salida": "/Users/luiyi/Videos-Remotion/alumnos/motor/job-4d640fbfbe/prep/_trans/bruto.palabras.json", "idioma": "es", "palabras": 141, "sin_tiempo": 0, "texto": "Y te entiendo, nadie quiere ver a sus abogados bailando, pero hay una gran diferencia entre venderte e informar. Venderte es prometer, voy a ganar todos mis casos, y eso no es nunca. E informar es explicar, por ejemplo, tres cosas que si puedes publicar. Una, una pregunta que siempre hace, que algo si me despiden, se puede explicar fácilmente. dos, como es una consulta contigo que trae cuánto dura y tres, la que más confianza va tu cara porque haces esto y lo que nunca debes hacer es dar información de tus clientes porque es información privada hablar más de colegas y sobre todo prometer resultados que no son seguras y ante la duda lo que marque es tu colegio y tu código Entonces, publicar no te quita seriedad. Lo que quita seriedad es prometer y informarte, convierte en referencia.", "s_carga": 2.4, "s_transcripcion": 32.4, "s_alineado": 16.5, "s_total": 51.3}
+bruto.palabras.json contra bruto.mov: 141 palabras
+  voz principal ≈ -23 dB (umbral -41 dB) · ruido ≈ -55 dB
+  principal 138 · voz baja 2 · sin voz 1 · sin tiempo 0 · FIABLES 124 (88 %)
+  Coherente con el audio. Solo las palabras FIABLES sirven para cortar o sincronizar.
+VERIFICADA: /Users/luiyi/Videos-Remotion/alumnos/motor/job-4d640fbfbe/prep/_trans/bruto.verificada.json (código 0: 0 = coherente, 1 = NO corresponde a este audio)

@@ -1,5 +1,7 @@
 # Alumnos Trainer10x · lote 01-12 · ESTADO (01-12-2026, 21:50)
-**Paso:** v2 tras la auditoría de Luis (02-12). 18 de 19 montados; nada subido ni entregado.
+**Paso:** ENTREGADO 02-12 (orden de Luis «entrega los vídeos») en la base NUEVA (`ep-soft-unit…`, la del panel): 17 del lote (v2 donde la hubo) + Biel ×2, Verónica, Paula. 21/21 con final y portada comprobados en R2 (`trainer10x-videos`). Script: `PLANES/lote-0112/entrega.py`, log `entrega.log`.
+**OJO:** el panel firma en el bucket `trainer10x` → TODOS sus enlaces dan 404 (también los antiguos) hasta que Amin ponga `S3_BUCKET=trainer10x-videos` en Vercel. Trabajador `com.luis.alumnos` PAUSADO (token revocado; reactivar con `launchctl load`).
+**Sin entregar:** Pedro (sin vídeo) · Jonatan toma 2 `mx3cghao` (repuesto) · duplicados Lorena `mwv1dnw7`, Jonatan `mx3cb5xp`, Alba `mwuyltm6` · Alejandro.
 **Carpeta:** `3 PROYECTOS/Alumnos Trainer10x/PLANES/lote-0112/` (`_panel.json`, `cola.py` → `cola.log`, `auditoria.json/.html`, `videos/` = enlaces duros). Trabajos: `~/Videos-Remotion/alumnos/motor/t10x-<video_id>/`; MP4 en `motor/salida/<alumno>/`.
 **Auditoría:** `python3 servir.py . 8765 --abrir` en la carpeta del lote → http://localhost:8765/auditoria.html
 

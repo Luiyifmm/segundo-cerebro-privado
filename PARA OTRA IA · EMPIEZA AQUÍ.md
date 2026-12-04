@@ -2,6 +2,8 @@
 
 Escrito por Claude (Opus) el 17-11-2026, después de ~6 semanas editando vídeo con Luis. Objetivo: que otro modelo, sin haber vivido esas conversaciones, trabaje al mismo nivel. Lee esto entero antes de tocar un vídeo.
 
+> **Leer también:** `boveda/TRASPASO PARA OTRA IA · 2026-12-04.md` (cómo comunicarse y actuar, Amin, últimos errores).
+
 ## 1. Quién es Luis y cómo se trabaja con él
 - Editor profesional en **Premiere Pro**. Clientes: **Amin** (@aminbusinesss, el principal) y, por encargo de Amin, los **alumnos de Trainer10x** (entrenadores que graban reels). Víctor Hugo es prospecto: nada a su nombre sin su sí. Eric y Natalia, archivados.
 - Habla en **español, directo y breve**. Cada mensaje en tres partes: **Comunicado** (primero el resultado; separar lo que hiciste de lo que ya estaba) · **Qué necesito de ti** · **Pendiente / no comprobado**. Di siempre lo que no comprobaste.

@@ -30,6 +30,8 @@ actualizado: 2026-11-07
 | [[12 Explicativo de línea (pictogramas)]] | Reel sin rodaje: una metáfora dibujada en línea blanca sobre negro, un acento rojo, karaoke arriba; todo en Remotion, sin vídeo IA. Incluye variantes A2–A5 y la familia B (personajes 3D IA) | 9:16 | ✅ prototipo «vaso de agua» (29-11), sin aprobar | Contenido propio / nuevos clientes; no es estilo de Amin |
 | [[13 Corto 2D de personaje (disciplina)]] | Corto narrado de 2–3 min: negro, personaje propio con cara, un acento, letra a mano y contador «DÍA 64»; historia caída → avances → recaída → frase final | 16:9 (adaptable 9:16) | 🟡 documentado (02-12), kit Señal Verde | Alumnos Trainer10x / canal propio |
 | [[14 Y si… 3D toon (three.js)]] | «¿Y si…?» en 2.ª persona en un mundo 3D toon hecho con código (three.js), barras de cine, series largas | 16:9 cine | 🟡 documentado (02-12), prioridad baja | No es de Amin; canal propio o cliente nuevo |
+| [[15 YouTube · Alex DiLorenzo]] | YouTube educativo: noche dorada, clase con documento, vlog; 8 vídeos medidos y piezas Remotion · skill `youtube-editor` | 16:9 | 🟡 propuesta (03-12) | Alto ritmo; choca con «natural y elegante» salvo aprobación |
+| [[16 YouTube · Guillermo Hernández]] | YouTube de autoridad: plano luminoso, documento partido, tablero; 8 vídeos medidos y piezas Remotion · skill `youtube-editor` | 16:9 | 🟡 propuesta (03-12) | Para ticket alto, según `referencias.md` |
 
 **Piloto 06-11:** las 3 pruebas con Amin están en `7 TRABAJOS EN CURSO/PILOTO HYPERFRAMES (fase 3).md`. Ninguna está aprobada todavía.
 

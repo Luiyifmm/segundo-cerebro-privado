@@ -41,6 +41,7 @@ Al cerrar cada paso: actualizar el ESTADO (≤ 40 líneas) y su bloque Traspaso 
 | Método general de talking head, enseñarme un estilo | skill `talking-head-premium` |
 | Recetas premium con números | skill `edicion-premium` |
 | Gancho, retención, estructura | skill `direccion-viral` |
+| **Vídeo de YouTube (16:9)** o estudiar un canal | skill `youtube-editor` (lee antes las correcciones y referencias de Luis) |
 | Animar | `hyperframes` (HTML → vídeo) · `remotion-best-practices` · `after-effects-editor` |
 | Sonido | `real-sfx` (efectos reales), `earshot` (medir y escuchar) |
 | Color de iPhone / HDR | skill `color-hdr` |

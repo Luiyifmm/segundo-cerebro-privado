@@ -1,0 +1,692 @@
+{
+ "Texto Elegante": {
+  "dif_media": 24.1,
+  "dif_max": 35.9,
+  "peor_fotograma": 0,
+  "fotogramas": 15,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Texto Rebote Dinámico": {
+  "dif_media": 20.8,
+  "dif_max": 39.2,
+  "peor_fotograma": 1,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Cinemático": {
+  "dif_media": 30.6,
+  "dif_max": 53.1,
+  "peor_fotograma": 2,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Texto Escrito": {
+  "dif_media": 30.3,
+  "dif_max": 32.9,
+  "peor_fotograma": 4,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "3D Basic": {
+  "dif_media": 72.7,
+  "dif_max": 72.7,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "3D Metal": {
+  "dif_media": 26.7,
+  "dif_max": 26.7,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Animación Limpia Rápida": {
+  "dif_media": 40.0,
+  "dif_max": 97.2,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Animación Regular": {
+  "dif_media": 32.9,
+  "dif_max": 64.7,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Animación Rápida Con Brillo": {
+  "dif_media": 19.5,
+  "dif_max": 38.3,
+  "peor_fotograma": 1,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Apple Degradado Premium": {
+  "dif_media": 26.0,
+  "dif_max": 26.0,
+  "peor_fotograma": 0,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Apple Escritura Fluida": {
+  "dif_media": 18.1,
+  "dif_max": 25.1,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   3840,
+   2160
+  ]
+ },
+ "Apple Giro Dinámico": {
+  "dif_media": 51.0,
+  "dif_max": 57.9,
+  "peor_fotograma": 3,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Apple Línea Elegante": {
+  "dif_media": 15.6,
+  "dif_max": 17.0,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   3840,
+   2160
+  ]
+ },
+ "Apple Selección Dinámica": {
+  "dif_media": 8.2,
+  "dif_max": 34.5,
+  "peor_fotograma": 1,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Apple Texto Deslizante": {
+  "dif_media": 80.2,
+  "dif_max": 96.9,
+  "peor_fotograma": 6,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Apple Texto Deslizante 2": {
+  "dif_media": 73.6,
+  "dif_max": 90.6,
+  "peor_fotograma": 8,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Apple Texto Rebote Pro": {
+  "dif_media": 49.5,
+  "dif_max": 52.7,
+  "peor_fotograma": 2,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Barrido Rápido de Brillo": {
+  "dif_media": 18.4,
+  "dif_max": 39.0,
+  "peor_fotograma": 1,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Blur Text": {
+  "dif_media": 22.9,
+  "dif_max": 22.9,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Bounce Left": {
+  "dif_media": 10.7,
+  "dif_max": 17.4,
+  "peor_fotograma": 1,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Comentario Destacado": {
+  "dif_media": 44.6,
+  "dif_max": 63.2,
+  "peor_fotograma": 1,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Degradado Premium": {
+  "dif_media": 31.2,
+  "dif_max": 56.4,
+  "peor_fotograma": 14,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Desenfoque Cinemático": {
+  "dif_media": 25.6,
+  "dif_max": 29.5,
+  "peor_fotograma": 3,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Desenfoque Con Brillo": {
+  "dif_media": 16.4,
+  "dif_max": 20.4,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Drawn Revelation": {
+  "dif_media": 37.0,
+  "dif_max": 40.4,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Drug Text": {
+  "dif_media": 55.9,
+  "dif_max": 78.8,
+  "peor_fotograma": 13,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Dúo Cinemático": {
+  "dif_media": 46.4,
+  "dif_max": 77.2,
+  "peor_fotograma": 2,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Efecto Brillo": {
+  "dif_media": 15.1,
+  "dif_max": 15.1,
+  "peor_fotograma": 0,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Efecto Flicker Con Brillo": {
+  "dif_media": 17.2,
+  "dif_max": 33.7,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Entrada Blur Suave con Destello": {
+  "dif_media": 13.3,
+  "dif_max": 16.8,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Entrada Magnética": {
+  "dif_media": 29.1,
+  "dif_max": 52.9,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Error Highlight": {
+  "dif_media": 42.7,
+  "dif_max": 50.1,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Estilo Instagram Pro": {
+  "dif_media": 76.4,
+  "dif_max": 90.1,
+  "peor_fotograma": 3,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Estilo Viral Pro": {
+  "dif_media": 26.9,
+  "dif_max": 29.4,
+  "peor_fotograma": 2,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Focus Revelation": {
+  "dif_media": 32.7,
+  "dif_max": 35.1,
+  "peor_fotograma": 4,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Focus Rising": {
+  "dif_media": 42.6,
+  "dif_max": 45.5,
+  "peor_fotograma": 4,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Focus Rising Draw": {
+  "dif_media": 39.4,
+  "dif_max": 44.6,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Impacto Brutal": {
+  "dif_media": 11.4,
+  "dif_max": 71.2,
+  "peor_fotograma": 0,
+  "fotogramas": 17,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Letras Doradas": {
+  "dif_media": 20.4,
+  "dif_max": 41.2,
+  "peor_fotograma": 1,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Línea Circular": {
+  "dif_media": 26.1,
+  "dif_max": 41.0,
+  "peor_fotograma": 1,
+  "fotogramas": 15,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Mask Text": {
+  "dif_media": 27.3,
+  "dif_max": 27.3,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Metal Slide": {
+  "dif_media": 45.0,
+  "dif_max": 50.1,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Metal Slide Subrayado": {
+  "dif_media": 51.4,
+  "dif_max": 56.3,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Metallic Rise": {
+  "dif_media": 32.1,
+  "dif_max": 33.7,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Neón Intenso": {
+  "dif_media": 19.9,
+  "dif_max": 25.7,
+  "peor_fotograma": 4,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Pop Up Animation": {
+  "dif_media": 58.4,
+  "dif_max": 62.2,
+  "peor_fotograma": 3,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Premium Text": {
+  "dif_media": 24.7,
+  "dif_max": 27.7,
+  "peor_fotograma": 1,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Rebote con Destello": {
+  "dif_media": 18.3,
+  "dif_max": 25.1,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Subtítulos Fáciles": {
+  "dif_media": 13.3,
+  "dif_max": 40.0,
+  "peor_fotograma": 0,
+  "fotogramas": 14,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Tachar Texto": {
+  "dif_media": 9.4,
+  "dif_max": 52.2,
+  "peor_fotograma": 1,
+  "fotogramas": 20,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Tachar Texto Doble": {
+  "dif_media": 6.6,
+  "dif_max": 13.3,
+  "peor_fotograma": 0,
+  "fotogramas": 20,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Text Highlight": {
+  "dif_media": 36.8,
+  "dif_max": 39.1,
+  "peor_fotograma": 5,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Text List 1": {
+  "dif_media": 101.7,
+  "dif_max": 132.7,
+  "peor_fotograma": 4,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto 3D (avanzado)": {
+  "dif_media": 29.2,
+  "dif_max": 95.4,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto 3D (básico)": {
+  "dif_media": 15.4,
+  "dif_max": 32.9,
+  "peor_fotograma": 1,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto 3D vertical (avanzado)": {
+  "dif_media": 29.0,
+  "dif_max": 102.6,
+  "peor_fotograma": 0,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Círculo": {
+  "dif_media": 28.7,
+  "dif_max": 36.1,
+  "peor_fotograma": 2,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Destello Premium": {
+  "dif_media": 16.3,
+  "dif_max": 16.3,
+  "peor_fotograma": 0,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Elegante Animado": {
+  "dif_media": 10.5,
+  "dif_max": 16.0,
+  "peor_fotograma": 1,
+  "fotogramas": 17,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Texto Impacto Supremo": {
+  "dif_media": 28.7,
+  "dif_max": 59.9,
+  "peor_fotograma": 3,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Onda Fluida": {
+  "dif_media": 44.4,
+  "dif_max": 58.9,
+  "peor_fotograma": 8,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Premium Animado": {
+  "dif_media": 13.9,
+  "dif_max": 23.3,
+  "peor_fotograma": 1,
+  "fotogramas": 17,
+  "tam": [
+   3840,
+   2160
+  ]
+ },
+ "Texto Pulso Dinámico": {
+  "dif_media": 21.4,
+  "dif_max": 41.7,
+  "peor_fotograma": 2,
+  "fotogramas": 12,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto Ruptura Explosiva": {
+  "dif_media": 47.8,
+  "dif_max": 71.3,
+  "peor_fotograma": 2,
+  "fotogramas": 11,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Texto Turbulento": {
+  "dif_media": 40.5,
+  "dif_max": 48.7,
+  "peor_fotograma": 10,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto ardiente": {
+  "dif_media": 16.8,
+  "dif_max": 24.3,
+  "peor_fotograma": 2,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Texto con Número": {
+  "dif_media": 38.4,
+  "dif_max": 44.5,
+  "peor_fotograma": 4,
+  "fotogramas": 16,
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "Texto líquido": {
+  "dif_media": 18.9,
+  "dif_max": 34.7,
+  "peor_fotograma": 1,
+  "fotogramas": 23,
+  "tam": [
+   1920,
+   1080
+  ]
+ },
+ "Three Aesthetic Words": {
+  "dif_media": 24.7,
+  "dif_max": 36.3,
+  "peor_fotograma": 1,
+  "fotogramas": 24,
+  "tam": [
+   1920,
+   1080
+  ]
+ }
+}

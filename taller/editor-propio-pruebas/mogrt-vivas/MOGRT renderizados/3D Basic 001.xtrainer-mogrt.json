@@ -1,0 +1,21 @@
+{
+  "applied": [],
+  "format": "xtrainer-mogrt",
+  "mogrt": "/Users/luiyi/Library/Application Support/Adobe/Common/Motion Graphics Templates/3D Basic.mogrt",
+  "name": "3D Basic",
+  "status": {
+    "fixedControls": [
+      "3D",
+      "Inclinar",
+      "Girar",
+      "Text"
+    ],
+    "missingFonts": [],
+    "reasons": [
+      "Comp 4: '3D Basic' has the effect '3D básico' (ADBE Basic 3D), kept without rendering"
+    ],
+    "state": "differences"
+  },
+  "values": {},
+  "version": 1
+}

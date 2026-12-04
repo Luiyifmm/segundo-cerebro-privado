@@ -24,3 +24,5 @@
 - [Editor propio](editor-propio.md) — XTrainer Editor (fork FilmCraft) + XTrainer Effects (fork EffectCraft); sincronizar al segundo cerebro al cerrar
 - [No robar el foco](no-robar-foco-con-pulsaciones.md) — nada de bucles de teclas automáticas; preguntar cómo desatascar una app
 - [Vídeos animados sin rodaje](explicativo-linea-virales-ia.md) — estilo 12 probado, 13/14 documentados, skill video-animado
+- [Editor de YouTube](editor-youtube.md) — skill youtube-editor; leer correcciones/referencias antes de cada vídeo; estilos DiLorenzo y Guillermo en propuesta
+- [Traspaso para otra IA](traspaso-otra-ia.md) — nota 04-12 en la bóveda; leer al retomar AMIN_1203_01

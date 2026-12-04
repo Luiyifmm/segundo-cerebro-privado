@@ -18,4 +18,6 @@ XTrainer Editor = fork de FilmCraft en `~/Videos-Remotion/editor-propio` (rama `
 
 01-12-2026: Luis decidió dejar `segundo-cerebro-privado` PÚBLICO aunque contiene clientes y chats (se le avisó); no volver a preguntar salvo que cambie algo.
 
+Estado al 03-12-2026: fase 2 (plantillas vivas, «Mis MOGRT») hecha; segunda ronda de interfaz a medias en la rama `wip-segunda-ronda` del editor; máscara de objeto sin empezar. Detalle en FASES.md › Traspaso.
+
 Relacionado: [[sistema-amin-trabajador]], [[no-robar-foco-con-pulsaciones]]. Historia del 30-11 (por qué FilmCraft): memoria de ~/EDICION `editor-propio-filmcraft`. Sincronizar todo lo demás: `~/segundo-cerebro-privado/sincronizar-todo.sh`.

@@ -1,0 +1,25 @@
+{
+  "applied": [
+    {
+      "applied": 1,
+      "how": "default",
+      "kind": "text",
+      "name": "Texto"
+    }
+  ],
+  "format": "xtrainer-mogrt",
+  "mogrt": "/Users/luiyi/Library/Application Support/Adobe/Common/Motion Graphics Templates/Apple Texto Rebote Pro.mogrt",
+  "name": "Apple Texto Rebote Pro",
+  "status": {
+    "fixedControls": [
+      "Control de Animación"
+    ],
+    "missingFonts": [],
+    "reasons": [],
+    "state": "ready"
+  },
+  "values": {
+    "Texto": "Hola Luis"
+  },
+  "version": 1
+}

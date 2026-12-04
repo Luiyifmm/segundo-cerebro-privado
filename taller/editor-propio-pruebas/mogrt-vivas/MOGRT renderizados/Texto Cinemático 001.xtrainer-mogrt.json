@@ -1,0 +1,47 @@
+{
+  "applied": [
+    {
+      "applied": 1,
+      "how": "default",
+      "kind": "text",
+      "name": "Texto #1"
+    },
+    {
+      "applied": 0,
+      "candidates": 2,
+      "how": "ambiguous",
+      "kind": "color",
+      "name": "Texto #1 › Color"
+    },
+    {
+      "applied": 1,
+      "how": "default",
+      "kind": "text",
+      "name": "Texto #2"
+    }
+  ],
+  "format": "xtrainer-mogrt",
+  "mogrt": "/Users/luiyi/Library/Application Support/Adobe/Common/Motion Graphics Templates/Texto Cinemático.mogrt",
+  "name": "Texto Cinemático",
+  "status": {
+    "fixedControls": [
+      "Texto #1",
+      "Posición",
+      "Escala",
+      "Texto #2",
+      "Posición",
+      "Escala"
+    ],
+    "missingFonts": [
+      "Inter18pt-Bold"
+    ],
+    "reasons": [],
+    "state": "differences"
+  },
+  "values": {
+    "Texto #1": "Entrena",
+    "Texto #1 › Color": "#1fa3d6",
+    "Texto #2": "con cabeza"
+  },
+  "version": 1
+}

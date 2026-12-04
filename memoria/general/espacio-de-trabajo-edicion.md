@@ -27,3 +27,7 @@ Limpieza del 2026-10-17 (aprobada por el usuario): a la papelera las entregas vi
 
 
 2026-11-06: Eric y Natalia dejaron de ser clientes. Sus carpetas (brutos, exportados, TERMINADO, proyectos de Premiere) siguen en disco SIN TOCAR; su información de marca está archivada en `0 CLAUDE EDITOR/9 ARCHIVO (no se carga)/`.
+
+2026-12-02 (deep cleanup, disk was 100% full → 89 GB free): Trash emptied with the user's OK. Old Premiere autosaves pruned (kept the newest 3 per project; orphan "… Masks" folders are junk Premiere leaves behind when it rotates autosaves). Caches deleted: Adobe/uv/earshot `.cache/decoded`/Remotion/apps, plus the editor-propio `target/debug` build. Pending Amin videos are collected as Finder aliases in `1 CLIENTES/AMIN/★ VÍDEOS PENDIENTES` (with LISTA.md, alias on the Desktop). Moves are logged in `9 OTROS/organizacion-2026-12-02.json`.
+- **Pitfall:** `epic.prproj` (18-11) uses Eric's raws (`ERIC/BRUTOS/2026-11 vlog`): an archived client is not unused. Before trashing any folder, grep the .prproj links.
+- Project links can appear under `/Volumes/Macintosh HD/Users/...` too; search by the tail of the path.

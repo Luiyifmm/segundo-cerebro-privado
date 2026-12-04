@@ -1,0 +1,179 @@
+{
+ "fps": 25,
+ "duracion": 17,
+ "fondo": "youtube-demo/alex.jpg",
+ "eventos": [
+  {
+   "pieza": "alex.mancha",
+   "ini": 0.68,
+   "dur": 0.32
+  },
+  {
+   "pieza": "alex.tituloOro",
+   "ini": 1.0,
+   "dur": 2.8,
+   "datos": {
+    "arriba": "10.000",
+    "abajo": "HORAS"
+   }
+  },
+  {
+   "pieza": "alex.destello",
+   "ini": 3.7,
+   "dur": 0.3
+  },
+  {
+   "pieza": "alex.subEscalera",
+   "ini": 3.9,
+   "dur": 2.9,
+   "datos": {
+    "x": 325,
+    "y": 338,
+    "lineas": [
+     [
+      [
+       "durante",
+       0
+      ],
+      [
+       "los",
+       0.24
+      ]
+     ],
+     [
+      [
+       "ultimos",
+       0.48
+      ],
+      [
+       "3",
+       0.74
+      ],
+      [
+       "años",
+       0.96
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "pieza": "alex.subEscalera",
+   "ini": 5.3,
+   "dur": 1.5,
+   "datos": {
+    "x": 1180,
+    "y": 432,
+    "lineas": [
+     [
+      [
+       "he",
+       0
+      ],
+      [
+       "devotado",
+       0.12
+      ],
+      [
+       "mi",
+       0.34
+      ],
+      [
+       "vida",
+       0.46
+      ]
+     ],
+     [
+      [
+       "a",
+       0.7
+      ],
+      [
+       "esta",
+       0.8
+      ],
+      [
+       "plataforma",
+       0.98
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "pieza": "alex.avisos",
+   "ini": 6.9,
+   "dur": 2.4,
+   "datos": {
+    "x": 240,
+    "y": 330,
+    "avisos": [
+     {
+      "inicial": "A",
+      "titulo": "Aviso de ejemplo",
+      "texto": "Texto de la notificación 1"
+     },
+     {
+      "inicial": "A",
+      "titulo": "Aviso de ejemplo",
+      "texto": "Texto de la notificación 2"
+     },
+     {
+      "inicial": "A",
+      "titulo": "Aviso de ejemplo",
+      "texto": "Texto de la notificación 3"
+     },
+     {
+      "inicial": "A",
+      "titulo": "Aviso de ejemplo",
+      "texto": "Texto de la notificación 4"
+     }
+    ]
+   }
+  },
+  {
+   "pieza": "alex.paginaTrama",
+   "ini": 9.3,
+   "dur": 2.4,
+   "datos": {
+    "palabra": "PREPARAR",
+    "debajo": "una narrativa"
+   }
+  },
+  {
+   "pieza": "alex.monoOscuro",
+   "ini": 11.7,
+   "dur": 3.3,
+   "datos": {
+    "lineas": [
+     "COPIAR LO QUE",
+     "YA *FUNCIONA",
+     "",
+     "Y HACERLO (MEJOR)"
+    ]
+   }
+  },
+  {
+   "pieza": "alex.cifraAmarilla",
+   "ini": 15.0,
+   "dur": 2.0,
+   "datos": {
+    "cifra": "10",
+    "etiqueta": "MESES",
+    "x": 230,
+    "y": 300
+   }
+  },
+  {
+   "pieza": "alex.cifraAmarilla",
+   "ini": 15.5,
+   "dur": 1.5,
+   "datos": {
+    "cifra": "45",
+    "etiqueta": "VIDEOS",
+    "x": 1290,
+    "y": 380
+   }
+  }
+ ]
+}

@@ -1,0 +1,2190 @@
+{
+ "canales": {
+  "alex": {
+   "videos": 8,
+   "vistas": {
+    "mediana": 9469.0,
+    "min": 7507.0,
+    "max": 57819.0
+   },
+   "min": {
+    "mediana": 15.4,
+    "min": 7.4,
+    "max": 24.3
+   },
+   "plano_mediana_s": {
+    "mediana": 3.95,
+    "min": 1.17,
+    "max": 8.4
+   },
+   "plano_p90_s": {
+    "mediana": 20.35,
+    "min": 4.5,
+    "max": 52.0
+   },
+   "plano_mediana_intro_s": {
+    "mediana": 1.84,
+    "min": 0.69,
+    "max": 5.36
+   },
+   "plano_mediana_cuerpo_s": {
+    "mediana": 4.14,
+    "min": 1.33,
+    "max": 8.5
+   },
+   "cortes_por_min": {
+    "mediana": 8.6,
+    "min": 2.7,
+    "max": 28.3
+   },
+   "cortes_intro_por_min": {
+    "mediana": 17.0,
+    "min": 10.0,
+    "max": 53.0
+   },
+   "zoom_golpe_por_min": {
+    "mediana": 1.33,
+    "min": 0.7,
+    "max": 4.86
+   },
+   "zoom_golpe_escala": {
+    "mediana": 1.13,
+    "min": 1.1,
+    "max": 1.2
+   },
+   "zoom_lento_pct_muestras": {
+    "mediana": 20.2,
+    "min": 3.2,
+    "max": 48.1
+   },
+   "tiempo_pct": {
+    "persona": 71.5,
+    "otro_metraje": 10.1,
+    "grafico_color": 0.1,
+    "grafico_claro": 0.9,
+    "grafico_oscuro": 13.5
+   },
+   "tiempo_intro_pct": {
+    "persona": 43.4,
+    "otro_metraje": 32.5,
+    "grafico_color": 0.0,
+    "grafico_claro": 0.0,
+    "grafico_oscuro": 26.7
+   },
+   "racha_persona_s": {
+    "mediana": 6.25,
+    "min": 1.0,
+    "max": 14.5
+   },
+   "racha_grafico_s": {
+    "mediana": 4.0,
+    "min": 1.0,
+    "max": 20.0
+   },
+   "idas_a_grafico_por_min": {
+    "mediana": 3.15,
+    "min": 0.8,
+    "max": 4.7
+   },
+   "cambio_a_corte_seco_pct": {
+    "mediana": 48.45,
+    "min": 20.3,
+    "max": 70.0
+   },
+   "animacion_pct_tiempo": {
+    "mediana": 21.3,
+    "min": 3.2,
+    "max": 60.1
+   },
+   "persona_con_texto_pct": {
+    "mediana": 28.2,
+    "min": 10.4,
+    "max": 76.8
+   },
+   "texto_alto_pct": {
+    "mediana": 5.9,
+    "min": 3.3,
+    "max": 7.8
+   },
+   "texto_cy": {
+    "mediana": 0.45,
+    "min": 0.33,
+    "max": 0.8
+   },
+   "texto_mayus_pct": {
+    "mediana": 5.9,
+    "min": 2.6,
+    "max": 95.7
+   },
+   "texto_palabras": {
+    "mediana": 2.0,
+    "min": 1.0,
+    "max": 3.0
+   },
+   "ppm": {
+    "mediana": 247.0,
+    "min": 189.0,
+    "max": 254.0
+   },
+   "pausas_por_min": {
+    "mediana": 0.05,
+    "min": 0.0,
+    "max": 5.2
+   },
+   "pausa_mediana_s": {
+    "mediana": 0.32,
+    "min": 0.23,
+    "max": 0.46
+   },
+   "pausas_largas_por_min": {
+    "mediana": 0.0,
+    "min": 0.0,
+    "max": 1.55
+   },
+   "lufs": {
+    "mediana": -20.25,
+    "min": -24.8,
+    "max": -14.6
+   },
+   "pico_dbtp": {
+    "mediana": -0.7,
+    "min": -2.9,
+    "max": 2.5
+   },
+   "musica_pct": {
+    "mediana": 100.0,
+    "min": 95.8,
+    "max": 100.0
+   },
+   "voz_sobre_musica_db": {
+    "mediana": 10.9,
+    "min": 7.9,
+    "max": 26.6
+   },
+   "sin_musica_tramos": {
+    "mediana": 0.0,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "sfx_por_min": {
+    "mediana": 8.9,
+    "min": 0.6,
+    "max": 17.3
+   },
+   "sfx_intro": {
+    "mediana": 10.5,
+    "min": 3.0,
+    "max": 34.0
+   },
+   "sfx_tipos_pct": {
+    "textura_ruido": 0.0,
+    "pop_corto": 9.0,
+    "golpe_grave": 52.5,
+    "whoosh_o_subida": 0.0,
+    "click_o_pop": 30.5,
+    "tono_ding": 6.5
+   },
+   "sfx_con_cambio_visual_pct": {
+    "mediana": 14.3,
+    "min": 10.8,
+    "max": 66.7
+   },
+   "cortes_fuertes_con_sfx_pct": {
+    "mediana": 7.3,
+    "min": 0.0,
+    "max": 15.1
+   }
+  },
+  "guillermo": {
+   "videos": 8,
+   "vistas": {
+    "mediana": 17550.0,
+    "min": 4944.0,
+    "max": 128899.0
+   },
+   "min": {
+    "mediana": 15.15,
+    "min": 10.0,
+    "max": 32.2
+   },
+   "plano_mediana_s": {
+    "mediana": 3.83,
+    "min": 1.12,
+    "max": 14.27
+   },
+   "plano_p90_s": {
+    "mediana": 17.5,
+    "min": 9.4,
+    "max": 75.1
+   },
+   "plano_mediana_intro_s": {
+    "mediana": 4.26,
+    "min": 1.24,
+    "max": 20.27
+   },
+   "plano_mediana_cuerpo_s": {
+    "mediana": 4.22,
+    "min": 0.98,
+    "max": 13.93
+   },
+   "cortes_por_min": {
+    "mediana": 9.75,
+    "min": 2.2,
+    "max": 19.4
+   },
+   "cortes_intro_por_min": {
+    "mediana": 12.5,
+    "min": 2.0,
+    "max": 20.0
+   },
+   "zoom_golpe_por_min": {
+    "mediana": 1.04,
+    "min": 0.0,
+    "max": 9.28
+   },
+   "zoom_golpe_escala": {
+    "mediana": 1.09,
+    "min": 1.04,
+    "max": 1.15
+   },
+   "zoom_lento_pct_muestras": {
+    "mediana": 5.1,
+    "min": 3.5,
+    "max": 23.8
+   },
+   "tiempo_pct": {
+    "persona": 63.2,
+    "otro_metraje": 27.8,
+    "grafico_color": 0.3,
+    "grafico_claro": 3.0,
+    "grafico_oscuro": 8.7
+   },
+   "tiempo_intro_pct": {
+    "persona": 36.7,
+    "otro_metraje": 41.6,
+    "grafico_color": 0.0,
+    "grafico_claro": 2.9,
+    "grafico_oscuro": 2.1
+   },
+   "racha_persona_s": {
+    "mediana": 11.0,
+    "min": 7.5,
+    "max": 51.5
+   },
+   "racha_grafico_s": {
+    "mediana": 5.75,
+    "min": 4.5,
+    "max": 993.5
+   },
+   "idas_a_grafico_por_min": {
+    "mediana": 1.6,
+    "min": 0.1,
+    "max": 2.9
+   },
+   "cambio_a_corte_seco_pct": {
+    "mediana": 67.4,
+    "min": 0.0,
+    "max": 80.0
+   },
+   "animacion_pct_tiempo": {
+    "mediana": 8.3,
+    "min": 2.7,
+    "max": 10.1
+   },
+   "persona_con_texto_pct": {
+    "mediana": 4.8,
+    "min": 0.0,
+    "max": 27.2
+   },
+   "texto_alto_pct": {
+    "mediana": 4.4,
+    "min": 3.3,
+    "max": 10.5
+   },
+   "texto_cy": {
+    "mediana": 0.73,
+    "min": 0.21,
+    "max": 0.86
+   },
+   "texto_mayus_pct": {
+    "mediana": 0.7,
+    "min": 0.0,
+    "max": 5.7
+   },
+   "texto_palabras": {
+    "mediana": 2.0,
+    "min": 1.0,
+    "max": 3.0
+   },
+   "ppm": {
+    "mediana": 204.0,
+    "min": 186.0,
+    "max": 214.0
+   },
+   "pausas_por_min": {
+    "mediana": 2.15,
+    "min": 0.0,
+    "max": 8.5
+   },
+   "pausa_mediana_s": {
+    "mediana": 0.23,
+    "min": 0.19,
+    "max": 0.28
+   },
+   "pausas_largas_por_min": {
+    "mediana": 0.0,
+    "min": 0.0,
+    "max": 0.12
+   },
+   "lufs": {
+    "mediana": -18.45,
+    "min": -28.4,
+    "max": -13.4
+   },
+   "pico_dbtp": {
+    "mediana": -2.75,
+    "min": -5.5,
+    "max": 1.3
+   },
+   "musica_pct": {
+    "mediana": 86.9,
+    "min": 5.7,
+    "max": 100.0
+   },
+   "voz_sobre_musica_db": {
+    "mediana": 24.7,
+    "min": 11.7,
+    "max": 35.6
+   },
+   "sin_musica_tramos": {
+    "mediana": 1.0,
+    "min": 0.0,
+    "max": 22.0
+   },
+   "sfx_por_min": {
+    "mediana": 4.95,
+    "min": 1.9,
+    "max": 22.4
+   },
+   "sfx_intro": {
+    "mediana": 14.0,
+    "min": 6.0,
+    "max": 31.0
+   },
+   "sfx_tipos_pct": {
+    "textura_ruido": 1.0,
+    "pop_corto": 28.5,
+    "golpe_grave": 9.0,
+    "whoosh_o_subida": 0.5,
+    "click_o_pop": 36.5,
+    "tono_ding": 17.0
+   },
+   "sfx_con_cambio_visual_pct": {
+    "mediana": 28.3,
+    "min": 4.7,
+    "max": 40.0
+   },
+   "cortes_fuertes_con_sfx_pct": {
+    "mediana": 13.25,
+    "min": 2.0,
+    "max": 23.5
+   }
+  }
+ },
+ "videos": {
+  "1FNSP1c3oeg": {
+   "canal": "alex",
+   "titulo": "exponiendo cómo Arz Urus hace $1M/mes con YouTube",
+   "vistas": 57819,
+   "min": 19.9,
+   "plano_mediana_s": 6.71,
+   "plano_p90_s": 27.9,
+   "plano_mediana_intro_s": 1.93,
+   "plano_mediana_cuerpo_s": 8.15,
+   "cortes_por_min": 5.2,
+   "cortes_intro_por_min": 19,
+   "zoom_golpe_por_min": 0.7,
+   "zoom_golpe_escala": 1.099,
+   "zoom_lento_pct_muestras": 5.3,
+   "tiempo_pct": {
+    "persona": 84.5,
+    "grafico_oscuro": 5.2,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 10.2
+   },
+   "tiempo_intro_pct": {
+    "persona": 49.2,
+    "grafico_oscuro": 40.8,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 10.0
+   },
+   "racha_persona_s": 5.5,
+   "racha_grafico_s": 2.5,
+   "idas_a_grafico_por_min": 2.1,
+   "cambio_a_corte_seco_pct": 39.5,
+   "animacion_pct_tiempo": 3.2,
+   "persona_con_texto_pct": 49.9,
+   "texto_alto_pct": 3.3,
+   "texto_cy": 0.33,
+   "texto_mayus_pct": 36.4,
+   "texto_palabras": 2.0,
+   "ppm": 245,
+   "pausas_por_min": 0.1,
+   "pausa_mediana_s": 0.46,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -18.6,
+   "pico_dbtp": -2.3,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 8.9,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    117
+   ],
+   "sfx_por_min": 0.6,
+   "sfx_intro": 5,
+   "sfx_tipos_pct": {
+    "golpe_grave": 42,
+    "click_o_pop": 33,
+    "pop_corto": 25
+   },
+   "sfx_con_cambio_visual_pct": 16.7,
+   "cortes_fuertes_con_sfx_pct": 0.5,
+   "paleta_graficos": [
+    {
+     "hex": "#1f1f20",
+     "pct": 78.5
+    },
+    {
+     "hex": "#322f31",
+     "pct": 14.4
+    },
+    {
+     "hex": "#575e61",
+     "pct": 2.4
+    },
+    {
+     "hex": "#bdb5aa",
+     "pct": 2.3
+    },
+    {
+     "hex": "#ac7964",
+     "pct": 1.3
+    },
+    {
+     "hex": "#dfe2dd",
+     "pct": 1.1
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#010101",
+     "pct": 38.3
+    },
+    {
+     "hex": "#27211f",
+     "pct": 16.6
+    },
+    {
+     "hex": "#878179",
+     "pct": 15.7
+    },
+    {
+     "hex": "#735345",
+     "pct": 14.2
+    },
+    {
+     "hex": "#afb4ad",
+     "pct": 11.7
+    },
+    {
+     "hex": "#eceff0",
+     "pct": 3.6
+    }
+   ]
+  },
+  "HEf1qdUgyRc": {
+   "canal": "alex",
+   "titulo": "pov: haces 51,190€ mientras viajas con tus amigos",
+   "vistas": 7507,
+   "min": 11.0,
+   "plano_mediana_s": 1.17,
+   "plano_p90_s": 4.5,
+   "plano_mediana_intro_s": 0.69,
+   "plano_mediana_cuerpo_s": 1.33,
+   "cortes_por_min": 28.3,
+   "cortes_intro_por_min": 53,
+   "zoom_golpe_por_min": 1.09,
+   "zoom_golpe_escala": 1.114,
+   "zoom_lento_pct_muestras": 48.1,
+   "tiempo_pct": {
+    "persona": 5.2,
+    "grafico_oscuro": 16.8,
+    "grafico_claro": 0.6,
+    "grafico_color": 0.4,
+    "otro_metraje": 77.0
+   },
+   "tiempo_intro_pct": {
+    "persona": 0.0,
+    "grafico_oscuro": 12.5,
+    "grafico_claro": 0.8,
+    "grafico_color": 0.0,
+    "otro_metraje": 86.7
+   },
+   "racha_persona_s": 1.0,
+   "racha_grafico_s": 20.0,
+   "idas_a_grafico_por_min": 0.8,
+   "cambio_a_corte_seco_pct": 43.8,
+   "animacion_pct_tiempo": 60.1,
+   "persona_con_texto_pct": 76.8,
+   "texto_alto_pct": 7.0,
+   "texto_cy": 0.8,
+   "texto_mayus_pct": 4.7,
+   "texto_palabras": 3.0,
+   "ppm": 189,
+   "pausas_por_min": 5.2,
+   "pausa_mediana_s": 0.33,
+   "pausas_largas_por_min": 1.55,
+   "lufs": -14.6,
+   "pico_dbtp": 2.5,
+   "musica_pct": 95.8,
+   "voz_sobre_musica_db": 18.9,
+   "sin_musica_tramos": 3,
+   "bpm": [
+    117,
+    172,
+    112,
+    96
+   ],
+   "sfx_por_min": 11.1,
+   "sfx_intro": 14,
+   "sfx_tipos_pct": {
+    "pop_corto": 29,
+    "click_o_pop": 28,
+    "tono_ding": 25,
+    "golpe_grave": 9,
+    "textura_ruido": 7,
+    "whoosh_o_subida": 2
+   },
+   "sfx_con_cambio_visual_pct": 36.9,
+   "cortes_fuertes_con_sfx_pct": 14.0,
+   "paleta_graficos": [
+    {
+     "hex": "#000000",
+     "pct": 53.1
+    },
+    {
+     "hex": "#0f0e0e",
+     "pct": 29.3
+    },
+    {
+     "hex": "#302c27",
+     "pct": 6.2
+    },
+    {
+     "hex": "#f3f0d8",
+     "pct": 4.9
+    },
+    {
+     "hex": "#bba789",
+     "pct": 3.3
+    },
+    {
+     "hex": "#716555",
+     "pct": 3.3
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#202a10",
+     "pct": 31.6
+    },
+    {
+     "hex": "#675e4e",
+     "pct": 28.1
+    },
+    {
+     "hex": "#4b432c",
+     "pct": 18.3
+    },
+    {
+     "hex": "#b67533",
+     "pct": 12.6
+    },
+    {
+     "hex": "#b09b81",
+     "pct": 4.9
+    },
+    {
+     "hex": "#e9d6bd",
+     "pct": 4.6
+    }
+   ]
+  },
+  "WJmCk_zT5yI": {
+   "canal": "alex",
+   "titulo": "dame 25 minutos y te haré asquerosamente bueno en YouTube.",
+   "vistas": 22083,
+   "min": 24.3,
+   "plano_mediana_s": 2.76,
+   "plano_p90_s": 15.6,
+   "plano_mediana_intro_s": 5.36,
+   "plano_mediana_cuerpo_s": 2.44,
+   "cortes_por_min": 10.4,
+   "cortes_intro_por_min": 10,
+   "zoom_golpe_por_min": 2.14,
+   "zoom_golpe_escala": 1.128,
+   "zoom_lento_pct_muestras": 19.3,
+   "tiempo_pct": {
+    "persona": 59.4,
+    "grafico_oscuro": 19.2,
+    "grafico_claro": 2.0,
+    "grafico_color": 0.1,
+    "otro_metraje": 19.3
+   },
+   "tiempo_intro_pct": {
+    "persona": 6.7,
+    "grafico_oscuro": 31.7,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 61.7
+   },
+   "racha_persona_s": 8.2,
+   "racha_grafico_s": 5.5,
+   "idas_a_grafico_por_min": 3.3,
+   "cambio_a_corte_seco_pct": 53.1,
+   "animacion_pct_tiempo": 28.2,
+   "persona_con_texto_pct": 10.4,
+   "texto_alto_pct": 4.4,
+   "texto_cy": 0.37,
+   "texto_mayus_pct": 2.6,
+   "texto_palabras": 2.0,
+   "ppm": 254,
+   "pausas_por_min": 0.8,
+   "pausa_mediana_s": 0.3,
+   "pausas_largas_por_min": 0.21,
+   "lufs": -21.7,
+   "pico_dbtp": 0.4,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 20.6,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    123
+   ],
+   "sfx_por_min": 16.0,
+   "sfx_intro": 34,
+   "sfx_tipos_pct": {
+    "click_o_pop": 42,
+    "golpe_grave": 41,
+    "tono_ding": 9,
+    "pop_corto": 6,
+    "textura_ruido": 2,
+    "whoosh_o_subida": 1
+   },
+   "sfx_con_cambio_visual_pct": 14.4,
+   "cortes_fuertes_con_sfx_pct": 15.1,
+   "paleta_graficos": [
+    {
+     "hex": "#040403",
+     "pct": 57.1
+    },
+    {
+     "hex": "#1f1e1f",
+     "pct": 24.8
+    },
+    {
+     "hex": "#f5f5f6",
+     "pct": 7.5
+    },
+    {
+     "hex": "#514a43",
+     "pct": 4.5
+    },
+    {
+     "hex": "#92877a",
+     "pct": 3.2
+    },
+    {
+     "hex": "#c7c8c5",
+     "pct": 2.9
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#17130e",
+     "pct": 35.2
+    },
+    {
+     "hex": "#423223",
+     "pct": 21.3
+    },
+    {
+     "hex": "#6f5942",
+     "pct": 19.9
+    },
+    {
+     "hex": "#a57451",
+     "pct": 14.4
+    },
+    {
+     "hex": "#d2a078",
+     "pct": 7.1
+    },
+    {
+     "hex": "#f1e3c3",
+     "pct": 2.1
+    }
+   ]
+  },
+  "Yds7l1qLkJo": {
+   "canal": "alex",
+   "titulo": "despedí a mi equipo de contenido y contraté a Claude Code (+300.000€ generados)",
+   "vistas": 9578,
+   "min": 9.9,
+   "plano_mediana_s": 4.76,
+   "plano_p90_s": 25.1,
+   "plano_mediana_intro_s": 1.68,
+   "plano_mediana_cuerpo_s": 7.4,
+   "cortes_por_min": 6.8,
+   "cortes_intro_por_min": 15,
+   "zoom_golpe_por_min": 1.32,
+   "zoom_golpe_escala": 1.176,
+   "zoom_lento_pct_muestras": 29.8,
+   "tiempo_pct": {
+    "persona": 61.5,
+    "grafico_oscuro": 27.1,
+    "grafico_claro": 1.2,
+    "grafico_color": 0.2,
+    "otro_metraje": 10.1
+   },
+   "tiempo_intro_pct": {
+    "persona": 46.7,
+    "grafico_oscuro": 21.7,
+    "grafico_claro": 1.7,
+    "grafico_color": 0.8,
+    "otro_metraje": 29.2
+   },
+   "racha_persona_s": 8.5,
+   "racha_grafico_s": 7.8,
+   "idas_a_grafico_por_min": 3.0,
+   "cambio_a_corte_seco_pct": 25.4,
+   "animacion_pct_tiempo": 31.7,
+   "persona_con_texto_pct": 34.6,
+   "texto_alto_pct": 7.8,
+   "texto_cy": 0.65,
+   "texto_mayus_pct": 87.0,
+   "texto_palabras": 1.0,
+   "ppm": 243,
+   "pausas_por_min": 0.0,
+   "pausa_mediana_s": null,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -23.0,
+   "pico_dbtp": -1.4,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 7.9,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    103
+   ],
+   "sfx_por_min": 3.8,
+   "sfx_intro": 3,
+   "sfx_tipos_pct": {
+    "golpe_grave": 70,
+    "tono_ding": 24,
+    "click_o_pop": 5
+   },
+   "sfx_con_cambio_visual_pct": 10.8,
+   "cortes_fuertes_con_sfx_pct": 3.6,
+   "paleta_graficos": [
+    {
+     "hex": "#010100",
+     "pct": 77.0
+    },
+    {
+     "hex": "#242121",
+     "pct": 7.9
+    },
+    {
+     "hex": "#605957",
+     "pct": 4.8
+    },
+    {
+     "hex": "#dac9b7",
+     "pct": 4.0
+    },
+    {
+     "hex": "#f4f1ec",
+     "pct": 3.7
+    },
+    {
+     "hex": "#a6917f",
+     "pct": 2.6
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#dbc5b0",
+     "pct": 24.9
+    },
+    {
+     "hex": "#dad4cd",
+     "pct": 22.6
+    },
+    {
+     "hex": "#8e6b4f",
+     "pct": 17.1
+    },
+    {
+     "hex": "#37323d",
+     "pct": 16.2
+    },
+    {
+     "hex": "#060506",
+     "pct": 11.6
+    },
+    {
+     "hex": "#b89987",
+     "pct": 7.6
+    }
+   ]
+  },
+  "aK0udh7eVAE": {
+   "canal": "alex",
+   "titulo": "mis +10.000 horas de YouTube explicados en 12 minutos",
+   "vistas": 9360,
+   "min": 12.8,
+   "plano_mediana_s": 2.16,
+   "plano_p90_s": 13.1,
+   "plano_mediana_intro_s": 1.36,
+   "plano_mediana_cuerpo_s": 2.88,
+   "cortes_por_min": 12.3,
+   "cortes_intro_por_min": 30,
+   "zoom_golpe_por_min": 2.19,
+   "zoom_golpe_escala": 1.152,
+   "zoom_lento_pct_muestras": 21.1,
+   "tiempo_pct": {
+    "persona": 70.7,
+    "grafico_oscuro": 5.8,
+    "grafico_claro": 3.8,
+    "grafico_color": 0.1,
+    "otro_metraje": 19.5
+   },
+   "tiempo_intro_pct": {
+    "persona": 50.8,
+    "grafico_oscuro": 0.8,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 48.3
+   },
+   "racha_persona_s": 5.0,
+   "racha_grafico_s": 4.0,
+   "idas_a_grafico_por_min": 4.1,
+   "cambio_a_corte_seco_pct": 64.8,
+   "animacion_pct_tiempo": 40.4,
+   "persona_con_texto_pct": 17.7,
+   "texto_alto_pct": 5.9,
+   "texto_cy": 0.42,
+   "texto_mayus_pct": 4.6,
+   "texto_palabras": 2.0,
+   "ppm": 250,
+   "pausas_por_min": 0.0,
+   "pausa_mediana_s": null,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -18.8,
+   "pico_dbtp": 0.3,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 8.2,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    161
+   ],
+   "sfx_por_min": 17.3,
+   "sfx_intro": 32,
+   "sfx_tipos_pct": {
+    "golpe_grave": 76,
+    "click_o_pop": 19,
+    "tono_ding": 4,
+    "pop_corto": 1
+   },
+   "sfx_con_cambio_visual_pct": 11.8,
+   "cortes_fuertes_con_sfx_pct": 14.7,
+   "paleta_graficos": [
+    {
+     "hex": "#040303",
+     "pct": 53.3
+    },
+    {
+     "hex": "#efefef",
+     "pct": 28.7
+    },
+    {
+     "hex": "#cececd",
+     "pct": 8.2
+    },
+    {
+     "hex": "#9e9894",
+     "pct": 4.9
+    },
+    {
+     "hex": "#3a3733",
+     "pct": 4.2
+    },
+    {
+     "hex": "#b6040c",
+     "pct": 0.7
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#13100c",
+     "pct": 40.5
+    },
+    {
+     "hex": "#322926",
+     "pct": 29.5
+    },
+    {
+     "hex": "#63452d",
+     "pct": 12.0
+    },
+    {
+     "hex": "#a06f52",
+     "pct": 8.1
+    },
+    {
+     "hex": "#d6a188",
+     "pct": 7.0
+    },
+    {
+     "hex": "#f7efe0",
+     "pct": 2.9
+    }
+   ]
+  },
+  "aU-vgp_qA_8": {
+   "canal": "alex",
+   "titulo": "la nueva era de las marcas personales ha empezado (y no estás preparado)",
+   "vistas": 7608,
+   "min": 7.4,
+   "plano_mediana_s": 3.14,
+   "plano_p90_s": 8.0,
+   "plano_mediana_intro_s": 3.8,
+   "plano_mediana_cuerpo_s": 3.08,
+   "cortes_por_min": 13.9,
+   "cortes_intro_por_min": 13,
+   "zoom_golpe_por_min": 4.86,
+   "zoom_golpe_escala": 1.123,
+   "zoom_lento_pct_muestras": 25.1,
+   "tiempo_pct": {
+    "persona": 72.2,
+    "grafico_oscuro": 16.6,
+    "grafico_claro": 2.6,
+    "grafico_color": 1.1,
+    "otro_metraje": 7.5
+   },
+   "tiempo_intro_pct": {
+    "persona": 60.0,
+    "grafico_oscuro": 19.2,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 20.8
+   },
+   "racha_persona_s": 7.0,
+   "racha_grafico_s": 4.0,
+   "idas_a_grafico_por_min": 4.7,
+   "cambio_a_corte_seco_pct": 70.0,
+   "animacion_pct_tiempo": 5.6,
+   "persona_con_texto_pct": 21.8,
+   "texto_alto_pct": 5.9,
+   "texto_cy": 0.46,
+   "texto_mayus_pct": 7.1,
+   "texto_palabras": 2.0,
+   "ppm": 250,
+   "pausas_por_min": 0.0,
+   "pausa_mediana_s": null,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -22.3,
+   "pico_dbtp": -2.9,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 10.1,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    152
+   ],
+   "sfx_por_min": 13.8,
+   "sfx_intro": 3,
+   "sfx_tipos_pct": {
+    "golpe_grave": 63,
+    "click_o_pop": 34,
+    "tono_ding": 2,
+    "pop_corto": 1
+   },
+   "sfx_con_cambio_visual_pct": 66.7,
+   "cortes_fuertes_con_sfx_pct": 3.2,
+   "paleta_graficos": [
+    {
+     "hex": "#1f1f21",
+     "pct": 56.1
+    },
+    {
+     "hex": "#2f2e2f",
+     "pct": 24.9
+    },
+    {
+     "hex": "#f9f9f9",
+     "pct": 12.6
+    },
+    {
+     "hex": "#c7beb0",
+     "pct": 3.5
+    },
+    {
+     "hex": "#6d6e77",
+     "pct": 2.1
+    },
+    {
+     "hex": "#ba293c",
+     "pct": 0.9
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#4d3f32",
+     "pct": 29.7
+    },
+    {
+     "hex": "#2c231a",
+     "pct": 26.9
+    },
+    {
+     "hex": "#0f0907",
+     "pct": 16.1
+    },
+    {
+     "hex": "#715d4e",
+     "pct": 12.9
+    },
+    {
+     "hex": "#a18270",
+     "pct": 9.2
+    },
+    {
+     "hex": "#e5bf9c",
+     "pct": 5.2
+    }
+   ]
+  },
+  "j2UXFEgME_U": {
+   "canal": "alex",
+   "titulo": "he invertido $105.640 en gurús de marca personal para que tú no tengas que hacerlo",
+   "vistas": 11125,
+   "min": 18.0,
+   "plano_mediana_s": 8.4,
+   "plano_p90_s": 26.9,
+   "plano_mediana_intro_s": 4.96,
+   "plano_mediana_cuerpo_s": 8.5,
+   "cortes_por_min": 6.3,
+   "cortes_intro_por_min": 12,
+   "zoom_golpe_por_min": 1.33,
+   "zoom_golpe_escala": 1.199,
+   "zoom_lento_pct_muestras": 13.8,
+   "tiempo_pct": {
+    "persona": 85.6,
+    "grafico_oscuro": 10.3,
+    "grafico_claro": 0.2,
+    "grafico_color": 0.0,
+    "otro_metraje": 3.9
+   },
+   "tiempo_intro_pct": {
+    "persona": 40.0,
+    "grafico_oscuro": 46.7,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 13.3
+   },
+   "racha_persona_s": 14.5,
+   "racha_grafico_s": 1.0,
+   "idas_a_grafico_por_min": 2.7,
+   "cambio_a_corte_seco_pct": 67.0,
+   "animacion_pct_tiempo": 14.4,
+   "persona_con_texto_pct": 11.5,
+   "texto_alto_pct": 7.4,
+   "texto_cy": 0.69,
+   "texto_mayus_pct": 95.7,
+   "texto_palabras": 2.0,
+   "ppm": 243,
+   "pausas_por_min": 1.0,
+   "pausa_mediana_s": 0.23,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -15.6,
+   "pico_dbtp": -0.0,
+   "musica_pct": 97.9,
+   "voz_sobre_musica_db": 26.6,
+   "sin_musica_tramos": 7,
+   "bpm": [
+    99,
+    108,
+    129,
+    172,
+    152,
+    199,
+    129
+   ],
+   "sfx_por_min": 6.7,
+   "sfx_intro": 14,
+   "sfx_tipos_pct": {
+    "click_o_pop": 39,
+    "tono_ding": 25,
+    "pop_corto": 23,
+    "golpe_grave": 10,
+    "whoosh_o_subida": 2,
+    "textura_ruido": 1
+   },
+   "sfx_con_cambio_visual_pct": 14.2,
+   "cortes_fuertes_con_sfx_pct": 11.0,
+   "paleta_graficos": [
+    {
+     "hex": "#020202",
+     "pct": 72.6
+    },
+    {
+     "hex": "#11100f",
+     "pct": 17.7
+    },
+    {
+     "hex": "#2f2b28",
+     "pct": 4.2
+    },
+    {
+     "hex": "#f7f7e3",
+     "pct": 2.3
+    },
+    {
+     "hex": "#6b6e67",
+     "pct": 1.8
+    },
+    {
+     "hex": "#baab98",
+     "pct": 1.4
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#100e0d",
+     "pct": 28.3
+    },
+    {
+     "hex": "#d6b789",
+     "pct": 18.1
+    },
+    {
+     "hex": "#bd8649",
+     "pct": 17.8
+    },
+    {
+     "hex": "#382b27",
+     "pct": 13.4
+    },
+    {
+     "hex": "#6f5142",
+     "pct": 12.9
+    },
+    {
+     "hex": "#928073",
+     "pct": 9.5
+    }
+   ]
+  },
+  "yr89gcIVYRM": {
+   "canal": "alex",
+   "titulo": "sobreanalizando el vídeo que le hizo 12,476€ a mi cliente",
+   "vistas": 7746,
+   "min": 20.4,
+   "plano_mediana_s": 4.76,
+   "plano_p90_s": 52.0,
+   "plano_mediana_intro_s": 1.76,
+   "plano_mediana_cuerpo_s": 5.2,
+   "cortes_por_min": 2.7,
+   "cortes_intro_por_min": 21,
+   "zoom_golpe_por_min": 0.83,
+   "zoom_golpe_escala": 1.12,
+   "zoom_lento_pct_muestras": 3.2,
+   "tiempo_pct": {
+    "persona": 87.3,
+    "grafico_oscuro": 8.3,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 4.4
+   },
+   "tiempo_intro_pct": {
+    "persona": 17.5,
+    "grafico_oscuro": 46.7,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 35.8
+   },
+   "racha_persona_s": 1.5,
+   "racha_grafico_s": 1.0,
+   "idas_a_grafico_por_min": 3.5,
+   "cambio_a_corte_seco_pct": 20.3,
+   "animacion_pct_tiempo": 8.7,
+   "persona_con_texto_pct": 54.5,
+   "texto_alto_pct": 3.4,
+   "texto_cy": 0.43,
+   "texto_mayus_pct": 3.8,
+   "texto_palabras": 2.0,
+   "ppm": 249,
+   "pausas_por_min": 0.0,
+   "pausa_mediana_s": null,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -24.8,
+   "pico_dbtp": -2.5,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 11.7,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    199
+   ],
+   "sfx_por_min": 0.8,
+   "sfx_intro": 7,
+   "sfx_tipos_pct": {
+    "golpe_grave": 65,
+    "click_o_pop": 24,
+    "pop_corto": 12
+   },
+   "sfx_con_cambio_visual_pct": 11.8,
+   "cortes_fuertes_con_sfx_pct": 0.0,
+   "paleta_graficos": [
+    {
+     "hex": "#222122",
+     "pct": 55.7
+    },
+    {
+     "hex": "#0f0d0e",
+     "pct": 25.9
+    },
+    {
+     "hex": "#8b7a6e",
+     "pct": 6.9
+    },
+    {
+     "hex": "#514641",
+     "pct": 6.3
+    },
+    {
+     "hex": "#c2a68e",
+     "pct": 3.2
+    },
+    {
+     "hex": "#efe3cb",
+     "pct": 1.9
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#0f0e0f",
+     "pct": 51.4
+    },
+    {
+     "hex": "#9e8778",
+     "pct": 13.0
+    },
+    {
+     "hex": "#3c2a22",
+     "pct": 11.6
+    },
+    {
+     "hex": "#c8b7a9",
+     "pct": 8.9
+    },
+    {
+     "hex": "#68574f",
+     "pct": 7.6
+    },
+    {
+     "hex": "#f8f7f5",
+     "pct": 7.5
+    }
+   ]
+  },
+  "IjrL4R933uE": {
+   "canal": "guillermo",
+   "titulo": "La psicología detrás de las marcas personales únicas",
+   "vistas": 11228,
+   "min": 10.0,
+   "plano_mediana_s": 2.12,
+   "plano_p90_s": 16.1,
+   "plano_mediana_intro_s": 2.52,
+   "plano_mediana_cuerpo_s": 2.04,
+   "cortes_por_min": 10.8,
+   "cortes_intro_por_min": 17,
+   "zoom_golpe_por_min": 0.9,
+   "zoom_golpe_escala": 1.044,
+   "zoom_lento_pct_muestras": 6.4,
+   "tiempo_pct": {
+    "persona": 72.3,
+    "grafico_oscuro": 4.9,
+    "grafico_claro": 8.0,
+    "grafico_color": 0.5,
+    "otro_metraje": 14.4
+   },
+   "tiempo_intro_pct": {
+    "persona": 47.5,
+    "grafico_oscuro": 13.3,
+    "grafico_claro": 10.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 29.2
+   },
+   "racha_persona_s": 11.0,
+   "racha_grafico_s": 5.5,
+   "idas_a_grafico_por_min": 2.9,
+   "cambio_a_corte_seco_pct": 73.7,
+   "animacion_pct_tiempo": 10.1,
+   "persona_con_texto_pct": 5.4,
+   "texto_alto_pct": 7.4,
+   "texto_cy": 0.79,
+   "texto_mayus_pct": 0.0,
+   "texto_palabras": 3.0,
+   "ppm": 214,
+   "pausas_por_min": 3.0,
+   "pausa_mediana_s": 0.26,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -21.2,
+   "pico_dbtp": -2.6,
+   "musica_pct": 99.2,
+   "voz_sobre_musica_db": 11.7,
+   "sin_musica_tramos": 1,
+   "bpm": [
+    99,
+    86
+   ],
+   "sfx_por_min": 5.0,
+   "sfx_intro": 20,
+   "sfx_tipos_pct": {
+    "click_o_pop": 64,
+    "golpe_grave": 22,
+    "tono_ding": 8,
+    "pop_corto": 6
+   },
+   "sfx_con_cambio_visual_pct": 40.0,
+   "cortes_fuertes_con_sfx_pct": 16.3,
+   "paleta_graficos": [
+    {
+     "hex": "#fbfbfb",
+     "pct": 38.8
+    },
+    {
+     "hex": "#151617",
+     "pct": 28.1
+    },
+    {
+     "hex": "#ececea",
+     "pct": 16.4
+    },
+    {
+     "hex": "#333132",
+     "pct": 9.6
+    },
+    {
+     "hex": "#736c63",
+     "pct": 3.8
+    },
+    {
+     "hex": "#a6aaa1",
+     "pct": 3.3
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#ecf5fa",
+     "pct": 39.5
+    },
+    {
+     "hex": "#1c1d26",
+     "pct": 20.9
+    },
+    {
+     "hex": "#7e7b84",
+     "pct": 13.8
+    },
+    {
+     "hex": "#613c34",
+     "pct": 10.8
+    },
+    {
+     "hex": "#c4cec0",
+     "pct": 8.5
+    },
+    {
+     "hex": "#b0b37f",
+     "pct": 6.4
+    }
+   ]
+  },
+  "RTae9jRYKXw": {
+   "canal": "guillermo",
+   "titulo": "desmonté el negocio millonario de Victtor",
+   "vistas": 53363,
+   "min": 20.6,
+   "plano_mediana_s": 1.32,
+   "plano_p90_s": 11.9,
+   "plano_mediana_intro_s": 2.88,
+   "plano_mediana_cuerpo_s": 1.28,
+   "cortes_por_min": 16.9,
+   "cortes_intro_por_min": 20,
+   "zoom_golpe_por_min": 9.28,
+   "zoom_golpe_escala": 1.121,
+   "zoom_lento_pct_muestras": 9.0,
+   "tiempo_pct": {
+    "persona": 18.0,
+    "grafico_oscuro": 48.6,
+    "grafico_claro": 0.1,
+    "grafico_color": 1.9,
+    "otro_metraje": 31.3
+   },
+   "tiempo_intro_pct": {
+    "persona": 19.2,
+    "grafico_oscuro": 4.2,
+    "grafico_claro": 2.5,
+    "grafico_color": 0.0,
+    "otro_metraje": 74.2
+   },
+   "racha_persona_s": 7.5,
+   "racha_grafico_s": 20.5,
+   "idas_a_grafico_por_min": 1.2,
+   "cambio_a_corte_seco_pct": 8.2,
+   "animacion_pct_tiempo": 7.9,
+   "persona_con_texto_pct": 3.1,
+   "texto_alto_pct": 10.5,
+   "texto_cy": 0.84,
+   "texto_mayus_pct": 0.0,
+   "texto_palabras": 2.0,
+   "ppm": 213,
+   "pausas_por_min": 0.0,
+   "pausa_mediana_s": 0.2,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -19.7,
+   "pico_dbtp": -4.6,
+   "musica_pct": 5.7,
+   "voz_sobre_musica_db": 15.8,
+   "sin_musica_tramos": 1,
+   "bpm": [
+    123
+   ],
+   "sfx_por_min": 1.9,
+   "sfx_intro": 6,
+   "sfx_tipos_pct": {
+    "pop_corto": 46,
+    "click_o_pop": 23,
+    "tono_ding": 13,
+    "golpe_grave": 8,
+    "whoosh_o_subida": 5,
+    "textura_ruido": 5
+   },
+   "sfx_con_cambio_visual_pct": 28.2,
+   "cortes_fuertes_con_sfx_pct": 2.0,
+   "paleta_graficos": [
+    {
+     "hex": "#171717",
+     "pct": 44.1
+    },
+    {
+     "hex": "#010101",
+     "pct": 41.4
+    },
+    {
+     "hex": "#f9f8f8",
+     "pct": 5.2
+    },
+    {
+     "hex": "#4e403c",
+     "pct": 4.2
+    },
+    {
+     "hex": "#7f716a",
+     "pct": 3.2
+    },
+    {
+     "hex": "#b6b5ae",
+     "pct": 2.0
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#151211",
+     "pct": 25.6
+    },
+    {
+     "hex": "#483831",
+     "pct": 21.6
+    },
+    {
+     "hex": "#fbfbfb",
+     "pct": 20.8
+    },
+    {
+     "hex": "#6e5a4f",
+     "pct": 17.3
+    },
+    {
+     "hex": "#9e908b",
+     "pct": 8.8
+    },
+    {
+     "hex": "#d7d5d4",
+     "pct": 5.9
+    }
+   ]
+  },
+  "VWMANUnuXTs": {
+   "canal": "guillermo",
+   "titulo": "Los 5 niveles de marca personal en 11 minutos",
+   "vistas": 10918,
+   "min": 10.9,
+   "plano_mediana_s": 5.46,
+   "plano_p90_s": 24.8,
+   "plano_mediana_intro_s": 5.4,
+   "plano_mediana_cuerpo_s": 5.3,
+   "cortes_por_min": 6.3,
+   "cortes_intro_por_min": 11,
+   "zoom_golpe_por_min": 1.19,
+   "zoom_golpe_escala": 1.055,
+   "zoom_lento_pct_muestras": 23.8,
+   "tiempo_pct": {
+    "persona": 74.0,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 26.0
+   },
+   "tiempo_intro_pct": {
+    "persona": 66.7,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 33.3
+   },
+   "racha_persona_s": 11.8,
+   "racha_grafico_s": 5.5,
+   "idas_a_grafico_por_min": 2.5,
+   "cambio_a_corte_seco_pct": 70.4,
+   "animacion_pct_tiempo": 9.4,
+   "persona_con_texto_pct": 3.2,
+   "texto_alto_pct": 7.8,
+   "texto_cy": 0.5,
+   "texto_mayus_pct": 2.7,
+   "texto_palabras": 2.0,
+   "ppm": 205,
+   "pausas_por_min": 1.6,
+   "pausa_mediana_s": 0.21,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -17.3,
+   "pico_dbtp": -2.4,
+   "musica_pct": 100.0,
+   "voz_sobre_musica_db": 30.2,
+   "sin_musica_tramos": 0,
+   "bpm": [
+    112
+   ],
+   "sfx_por_min": 4.3,
+   "sfx_intro": 23,
+   "sfx_tipos_pct": {
+    "pop_corto": 51,
+    "click_o_pop": 38,
+    "tono_ding": 11
+   },
+   "sfx_con_cambio_visual_pct": 14.9,
+   "cortes_fuertes_con_sfx_pct": 10.2,
+   "paleta_graficos": [],
+   "paleta_persona": [
+    {
+     "hex": "#040d11",
+     "pct": 49.3
+    },
+    {
+     "hex": "#22201b",
+     "pct": 16.8
+    },
+    {
+     "hex": "#483220",
+     "pct": 13.4
+    },
+    {
+     "hex": "#6b492b",
+     "pct": 12.9
+    },
+    {
+     "hex": "#9b6e48",
+     "pct": 6.3
+    },
+    {
+     "hex": "#e4cdb8",
+     "pct": 1.3
+    }
+   ]
+  },
+  "kjIgl9pz4YY": {
+   "canal": "guillermo",
+   "titulo": "La ridícula ingeniería del embudo de Alex Hormozi",
+   "vistas": 128899,
+   "min": 13.7,
+   "plano_mediana_s": 1.12,
+   "plano_p90_s": 9.4,
+   "plano_mediana_intro_s": 3.72,
+   "plano_mediana_cuerpo_s": 0.98,
+   "cortes_por_min": 19.4,
+   "cortes_intro_por_min": 13,
+   "zoom_golpe_por_min": 5.6,
+   "zoom_golpe_escala": 1.122,
+   "zoom_lento_pct_muestras": 3.5,
+   "tiempo_pct": {
+    "persona": 31.5,
+    "grafico_oscuro": 29.0,
+    "grafico_claro": 3.0,
+    "grafico_color": 6.9,
+    "otro_metraje": 29.5
+   },
+   "tiempo_intro_pct": {
+    "persona": 39.2,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 17.5,
+    "grafico_color": 0.0,
+    "otro_metraje": 43.3
+   },
+   "racha_persona_s": 8.0,
+   "racha_grafico_s": 6.0,
+   "idas_a_grafico_por_min": 2.0,
+   "cambio_a_corte_seco_pct": 53.7,
+   "animacion_pct_tiempo": 8.7,
+   "persona_con_texto_pct": 4.2,
+   "texto_alto_pct": 4.4,
+   "texto_cy": 0.86,
+   "texto_mayus_pct": 4.5,
+   "texto_palabras": 3.0,
+   "ppm": 199,
+   "pausas_por_min": 2.6,
+   "pausa_mediana_s": 0.23,
+   "pausas_largas_por_min": 0.07,
+   "lufs": -15.7,
+   "pico_dbtp": -0.1,
+   "musica_pct": 75.8,
+   "voz_sobre_musica_db": 35.6,
+   "sin_musica_tramos": 19,
+   "bpm": [
+    199,
+    96,
+    152,
+    123,
+    144,
+    112,
+    129,
+    99
+   ],
+   "sfx_por_min": 14.3,
+   "sfx_intro": 28,
+   "sfx_tipos_pct": {
+    "click_o_pop": 38,
+    "pop_corto": 30,
+    "tono_ding": 21,
+    "golpe_grave": 10,
+    "whoosh_o_subida": 1,
+    "textura_ruido": 1
+   },
+   "sfx_con_cambio_visual_pct": 28.4,
+   "cortes_fuertes_con_sfx_pct": 17.5,
+   "paleta_graficos": [
+    {
+     "hex": "#000000",
+     "pct": 41.0
+    },
+    {
+     "hex": "#2e2d2d",
+     "pct": 22.2
+    },
+    {
+     "hex": "#f7f7f7",
+     "pct": 18.6
+    },
+    {
+     "hex": "#161618",
+     "pct": 9.8
+    },
+    {
+     "hex": "#6b5c69",
+     "pct": 4.3
+    },
+    {
+     "hex": "#b3a99e",
+     "pct": 4.1
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#1c1a18",
+     "pct": 23.0
+    },
+    {
+     "hex": "#44423a",
+     "pct": 21.7
+    },
+    {
+     "hex": "#a19488",
+     "pct": 17.8
+    },
+    {
+     "hex": "#766d64",
+     "pct": 16.7
+    },
+    {
+     "hex": "#cbc3bd",
+     "pct": 11.5
+    },
+    {
+     "hex": "#f0f3f5",
+     "pct": 9.2
+    }
+   ]
+  },
+  "l3LR-fMlwHI": {
+   "canal": "guillermo",
+   "titulo": "Desmonté El Embudo Que Hizo Millonario a Jaquebuee",
+   "vistas": 15104,
+   "min": 16.6,
+   "plano_mediana_s": 3.57,
+   "plano_p90_s": 13.8,
+   "plano_mediana_intro_s": 6.59,
+   "plano_mediana_cuerpo_s": 3.46,
+   "cortes_por_min": 13.8,
+   "cortes_intro_por_min": 10,
+   "zoom_golpe_por_min": 7.18,
+   "zoom_golpe_escala": 1.146,
+   "zoom_lento_pct_muestras": null,
+   "tiempo_pct": {
+    "persona": 0.0,
+    "grafico_oscuro": 25.7,
+    "grafico_claro": 6.1,
+    "grafico_color": 5.0,
+    "otro_metraje": 63.3
+   },
+   "tiempo_intro_pct": {
+    "persona": 0.0,
+    "grafico_oscuro": 82.5,
+    "grafico_claro": 0.0,
+    "grafico_color": 0.0,
+    "otro_metraje": 17.5
+   },
+   "racha_persona_s": null,
+   "racha_grafico_s": 993.5,
+   "idas_a_grafico_por_min": 0.1,
+   "cambio_a_corte_seco_pct": 0.0,
+   "animacion_pct_tiempo": 7.5,
+   "persona_con_texto_pct": 0.0,
+   "texto_alto_pct": null,
+   "texto_cy": null,
+   "texto_mayus_pct": null,
+   "texto_palabras": null,
+   "ppm": 186,
+   "pausas_por_min": 8.5,
+   "pausa_mediana_s": 0.28,
+   "pausas_largas_por_min": 0.12,
+   "lufs": -28.4,
+   "pico_dbtp": -5.5,
+   "musica_pct": 6.5,
+   "voz_sobre_musica_db": 15.6,
+   "sin_musica_tramos": 1,
+   "bpm": [
+    112
+   ],
+   "sfx_por_min": 4.4,
+   "sfx_intro": 7,
+   "sfx_tipos_pct": {
+    "pop_corto": 52,
+    "click_o_pop": 30,
+    "textura_ruido": 11,
+    "whoosh_o_subida": 4,
+    "golpe_grave": 3
+   },
+   "sfx_con_cambio_visual_pct": 32.9,
+   "cortes_fuertes_con_sfx_pct": 7.8,
+   "paleta_graficos": [
+    {
+     "hex": "#020202",
+     "pct": 31.2
+    },
+    {
+     "hex": "#1b1a18",
+     "pct": 27.6
+    },
+    {
+     "hex": "#555954",
+     "pct": 19.4
+    },
+    {
+     "hex": "#e6e6e6",
+     "pct": 11.9
+    },
+    {
+     "hex": "#fcfcfc",
+     "pct": 7.6
+    },
+    {
+     "hex": "#9f9290",
+     "pct": 2.2
+    }
+   ],
+   "paleta_persona": []
+  },
+  "mMy8vhhOY4s": {
+   "canal": "guillermo",
+   "titulo": "1.000 horas analizando cómo escalan los mayores infoproductores, en 32 minutos",
+   "vistas": 19996,
+   "min": 32.2,
+   "plano_mediana_s": 14.27,
+   "plano_p90_s": 45.1,
+   "plano_mediana_intro_s": 20.27,
+   "plano_mediana_cuerpo_s": 13.93,
+   "cortes_por_min": 3.4,
+   "cortes_intro_por_min": 2,
+   "zoom_golpe_por_min": 0.62,
+   "zoom_golpe_escala": 1.081,
+   "zoom_lento_pct_muestras": 5.1,
+   "tiempo_pct": {
+    "persona": 54.2,
+    "grafico_oscuro": 12.4,
+    "grafico_claro": 3.1,
+    "grafico_color": 0.0,
+    "otro_metraje": 30.3
+   },
+   "tiempo_intro_pct": {
+    "persona": 0.0,
+    "grafico_oscuro": 20.8,
+    "grafico_claro": 3.3,
+    "grafico_color": 0.0,
+    "otro_metraje": 75.8
+   },
+   "racha_persona_s": 24.8,
+   "racha_grafico_s": 22.2,
+   "idas_a_grafico_por_min": 1.0,
+   "cambio_a_corte_seco_pct": 74.6,
+   "animacion_pct_tiempo": 4.8,
+   "persona_con_texto_pct": 16.3,
+   "texto_alto_pct": 4.1,
+   "texto_cy": 0.26,
+   "texto_mayus_pct": 0.0,
+   "texto_palabras": 1.0,
+   "ppm": 203,
+   "pausas_por_min": 0.1,
+   "pausa_mediana_s": 0.19,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -16.2,
+   "pico_dbtp": -4.7,
+   "musica_pct": 99.9,
+   "voz_sobre_musica_db": 24.3,
+   "sin_musica_tramos": 1,
+   "bpm": [
+    152,
+    112
+   ],
+   "sfx_por_min": 6.6,
+   "sfx_intro": 31,
+   "sfx_tipos_pct": {
+    "click_o_pop": 39,
+    "tono_ding": 36,
+    "pop_corto": 23,
+    "textura_ruido": 1,
+    "golpe_grave": 0
+   },
+   "sfx_con_cambio_visual_pct": 4.7,
+   "cortes_fuertes_con_sfx_pct": 3.4,
+   "paleta_graficos": [
+    {
+     "hex": "#141414",
+     "pct": 49.3
+    },
+    {
+     "hex": "#060606",
+     "pct": 30.4
+    },
+    {
+     "hex": "#f7f7f7",
+     "pct": 16.0
+    },
+    {
+     "hex": "#c9cbbe",
+     "pct": 1.8
+    },
+    {
+     "hex": "#8b8686",
+     "pct": 1.3
+    },
+    {
+     "hex": "#474145",
+     "pct": 1.3
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#000000",
+     "pct": 39.9
+    },
+    {
+     "hex": "#0f1216",
+     "pct": 17.1
+    },
+    {
+     "hex": "#c1c9cc",
+     "pct": 16.6
+    },
+    {
+     "hex": "#94a2a7",
+     "pct": 9.4
+    },
+    {
+     "hex": "#6c6b6e",
+     "pct": 8.5
+    },
+    {
+     "hex": "#3e3d3f",
+     "pct": 8.5
+    }
+   ]
+  },
+  "n8u5wn-fsVk": {
+   "canal": "guillermo",
+   "titulo": "Deja de Copiar a los Grandes Infoproductores, Mejor Copia a Estos",
+   "vistas": 47758,
+   "min": 11.1,
+   "plano_mediana_s": 4.08,
+   "plano_p90_s": 18.9,
+   "plano_mediana_intro_s": 1.24,
+   "plano_mediana_cuerpo_s": 4.98,
+   "cortes_por_min": 8.7,
+   "cortes_intro_por_min": 19,
+   "zoom_golpe_por_min": 0.54,
+   "zoom_golpe_escala": 1.09,
+   "zoom_lento_pct_muestras": 4.6,
+   "tiempo_pct": {
+    "persona": 76.5,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 8.2,
+    "grafico_color": 0.2,
+    "otro_metraje": 15.1
+   },
+   "tiempo_intro_pct": {
+    "persona": 51.7,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 8.3,
+    "grafico_color": 0.0,
+    "otro_metraje": 40.0
+   },
+   "racha_persona_s": 8.5,
+   "racha_grafico_s": 5.5,
+   "idas_a_grafico_por_min": 2.7,
+   "cambio_a_corte_seco_pct": 64.4,
+   "animacion_pct_tiempo": 10.0,
+   "persona_con_texto_pct": 27.2,
+   "texto_alto_pct": 4.2,
+   "texto_cy": 0.21,
+   "texto_mayus_pct": 5.7,
+   "texto_palabras": 2.0,
+   "ppm": 189,
+   "pausas_por_min": 3.1,
+   "pausa_mediana_s": 0.23,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -19.6,
+   "pico_dbtp": -2.9,
+   "musica_pct": 93.6,
+   "voz_sobre_musica_db": 25.1,
+   "sin_musica_tramos": 7,
+   "bpm": [
+    161,
+    172,
+    108
+   ],
+   "sfx_por_min": 4.9,
+   "sfx_intro": 8,
+   "sfx_tipos_pct": {
+    "golpe_grave": 40,
+    "tono_ding": 33,
+    "pop_corto": 18,
+    "click_o_pop": 9
+   },
+   "sfx_con_cambio_visual_pct": 36.4,
+   "cortes_fuertes_con_sfx_pct": 21.2,
+   "paleta_graficos": [
+    {
+     "hex": "#fefefe",
+     "pct": 84.4
+    },
+    {
+     "hex": "#1c1b21",
+     "pct": 5.0
+    },
+    {
+     "hex": "#7d7a75",
+     "pct": 3.9
+    },
+    {
+     "hex": "#b59892",
+     "pct": 2.5
+    },
+    {
+     "hex": "#dbcdc9",
+     "pct": 2.3
+    },
+    {
+     "hex": "#544947",
+     "pct": 1.9
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#0b0a0b",
+     "pct": 53.0
+    },
+    {
+     "hex": "#f8f8f6",
+     "pct": 11.9
+    },
+    {
+     "hex": "#382f2d",
+     "pct": 9.8
+    },
+    {
+     "hex": "#705b4d",
+     "pct": 9.6
+    },
+    {
+     "hex": "#ccc9b2",
+     "pct": 8.7
+    },
+    {
+     "hex": "#9c917f",
+     "pct": 7.0
+    }
+   ]
+  },
+  "xLQFiIeP5Ys": {
+   "canal": "guillermo",
+   "titulo": "después de estudiar +3000 ofertas, así crearía una de 100k/mes",
+   "vistas": 4944,
+   "min": 22.8,
+   "plano_mediana_s": 4.84,
+   "plano_p90_s": 75.1,
+   "plano_mediana_intro_s": 4.8,
+   "plano_mediana_cuerpo_s": 5.56,
+   "cortes_por_min": 2.2,
+   "cortes_intro_por_min": 12,
+   "zoom_golpe_por_min": 0.0,
+   "zoom_golpe_escala": null,
+   "zoom_lento_pct_muestras": 3.9,
+   "tiempo_pct": {
+    "persona": 90.8,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 0.5,
+    "grafico_color": 0.0,
+    "otro_metraje": 8.7
+   },
+   "tiempo_intro_pct": {
+    "persona": 34.2,
+    "grafico_oscuro": 0.0,
+    "grafico_claro": 0.8,
+    "grafico_color": 0.0,
+    "otro_metraje": 65.0
+   },
+   "racha_persona_s": 51.5,
+   "racha_grafico_s": 4.5,
+   "idas_a_grafico_por_min": 0.9,
+   "cambio_a_corte_seco_pct": 80.0,
+   "animacion_pct_tiempo": 2.7,
+   "persona_con_texto_pct": 10.2,
+   "texto_alto_pct": 3.3,
+   "texto_cy": 0.73,
+   "texto_mayus_pct": 0.7,
+   "texto_palabras": 2.0,
+   "ppm": 207,
+   "pausas_por_min": 1.7,
+   "pausa_mediana_s": 0.23,
+   "pausas_largas_por_min": 0.0,
+   "lufs": -13.4,
+   "pico_dbtp": 1.3,
+   "musica_pct": 80.2,
+   "voz_sobre_musica_db": 33.2,
+   "sin_musica_tramos": 22,
+   "bpm": [
+    108,
+    136,
+    172,
+    235,
+    96,
+    103,
+    185
+   ],
+   "sfx_por_min": 22.4,
+   "sfx_intro": 6,
+   "sfx_tipos_pct": {
+    "click_o_pop": 35,
+    "pop_corto": 27,
+    "tono_ding": 26,
+    "golpe_grave": 10,
+    "textura_ruido": 1,
+    "whoosh_o_subida": 1
+   },
+   "sfx_con_cambio_visual_pct": 9.2,
+   "cortes_fuertes_con_sfx_pct": 23.5,
+   "paleta_graficos": [
+    {
+     "hex": "#fefefe",
+     "pct": 80.2
+    },
+    {
+     "hex": "#e6e6e6",
+     "pct": 16.3
+    },
+    {
+     "hex": "#c7c6c7",
+     "pct": 1.4
+    },
+    {
+     "hex": "#0d0909",
+     "pct": 0.9
+    },
+    {
+     "hex": "#dc060a",
+     "pct": 0.8
+    },
+    {
+     "hex": "#706d6e",
+     "pct": 0.4
+    }
+   ],
+   "paleta_persona": [
+    {
+     "hex": "#f7f7f7",
+     "pct": 44.5
+    },
+    {
+     "hex": "#0c0a09",
+     "pct": 27.6
+    },
+    {
+     "hex": "#251d18",
+     "pct": 14.8
+    },
+    {
+     "hex": "#4f2b12",
+     "pct": 7.6
+    },
+    {
+     "hex": "#afaba4",
+     "pct": 3.3
+    },
+    {
+     "hex": "#856755",
+     "pct": 2.1
+    }
+   ]
+  }
+ }
+}

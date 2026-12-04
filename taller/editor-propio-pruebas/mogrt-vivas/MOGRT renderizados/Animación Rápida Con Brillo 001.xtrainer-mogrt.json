@@ -1,0 +1,25 @@
+{
+  "applied": [],
+  "format": "xtrainer-mogrt",
+  "mogrt": "/Users/luiyi/Library/Application Support/Adobe/Common/Motion Graphics Templates/Animación Rápida Con Brillo.mogrt",
+  "name": "Animación Rápida Con Brillo",
+  "status": {
+    "fixedControls": [
+      "Animation Control",
+      "Glow",
+      "#1 Shine Effect",
+      "#1 Position",
+      "#1 Angle",
+      "#1 Shape Of Light",
+      "#2 Shine Effect",
+      "#2 Position",
+      "#2 Angle",
+      "#2 Shape Of Light"
+    ],
+    "missingFonts": [],
+    "reasons": [],
+    "state": "ready"
+  },
+  "values": {},
+  "version": 1
+}

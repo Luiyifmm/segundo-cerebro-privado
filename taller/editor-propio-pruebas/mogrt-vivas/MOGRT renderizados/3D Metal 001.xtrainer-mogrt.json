@@ -1,0 +1,21 @@
+{
+  "applied": [],
+  "format": "xtrainer-mogrt",
+  "mogrt": "/Users/luiyi/Library/Application Support/Adobe/Common/Motion Graphics Templates/3D Metal.mogrt",
+  "name": "3D Metal",
+  "status": {
+    "fixedControls": [
+      "3D",
+      "Inclinar",
+      "Girar",
+      "Text"
+    ],
+    "missingFonts": [],
+    "reasons": [
+      "Comp 5: '3D Metal' has the effect '3D básico' (ADBE Basic 3D), kept without rendering"
+    ],
+    "state": "differences"
+  },
+  "values": {},
+  "version": 1
+}
