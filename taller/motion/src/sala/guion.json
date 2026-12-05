@@ -1,0 +1,27 @@
+{
+ "titulo": "11:47",
+ "lineas": [
+  {"id":"l01","quien":"narrador","plano":"cuarto","texto":"Son las once cuarenta y siete."},
+  {"id":"l02","quien":"narrador","plano":"chat","texto":"Hace tres horas escribiste: jaja sí, estuvo bueno."},
+  {"id":"l03","quien":"narrador","plano":"visto","texto":"Ella lo vio. Y ahí se acabó la civilización."},
+  {"id":"l04","quien":"ansiedad","plano":"sala","texto":"¡Código rojo! ¡Manda un signo de interrogación!"},
+  {"id":"l05","quien":"ego","plano":"sala","texto":"Mejor sube una foto riéndote. Con amigos."},
+  {"id":"l06","quien":"ego","plano":"sala","texto":"Amigos que haya que conseguir antes de las doce."},
+  {"id":"l07","quien":"memoria","plano":"sala","texto":"Traje todas tus vergüenzas desde primaria, ordenadas por intensidad."},
+  {"id":"l08","quien":"narrador","plano":"testamento","texto":"Y entonces escribes: ¿Todo bien? ¿Dije algo? Perdón si te molestó."},
+  {"id":"l09","quien":"narrador","plano":"testamento","texto":"Tres párrafos para pedir disculpas por existir."},
+  {"id":"l10","quien":"curiosidad","plano":"sala","texto":"Oigan. ¿Qué sabemos de verdad?"},
+  {"id":"l11","quien":"ansiedad","plano":"sala","texto":"¡Que lo vio!"},
+  {"id":"l12","quien":"curiosidad","plano":"sala","texto":"¿Y por qué no contestó?"},
+  {"id":"l13","quien":"curiosidad","plano":"pizarra","texto":"Entonces todo lo demás lo estamos inventando."},
+  {"id":"l14","quien":"narrador","plano":"pizarra","texto":"Eso se llama sobrepensar."},
+  {"id":"l15","quien":"curiosidad","plano":"chat","texto":"Pregunta honesta. ¿Qué se contesta a jaja sí, estuvo bueno?"},
+  {"id":"l16","quien":"ego","plano":"sinlentes","texto":"Pues... nada."},
+  {"id":"l17","quien":"narrador","plano":"borrar","texto":"Hoy no mandas nada. Y borras el testamento."},
+  {"id":"l18","quien":"narrador","plano":"nuevo","texto":"Mañana, si quieres, un mensaje que se pueda contestar: pasé por los tacos que dijiste. ¿Cuál se pide ahí?"},
+  {"id":"l19","quien":"narrador","plano":"dormir","texto":"Si responde, bien. Si no, también tienes respuesta, y no tuviste que arrastrarte para conseguirla."},
+  {"id":"l20","quien":"ansiedad","plano":"asoma","texto":"¿Y si mando solo un sticker?"},
+  {"id":"l21","quien":"todos","plano":"todos","texto":"¡No!"},
+  {"id":"l22","quien":"narrador","plano":"final","texto":"¿Quién maneja tu sala a las once cuarenta y siete?"}
+ ]
+}

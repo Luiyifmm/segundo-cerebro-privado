@@ -1,0 +1,17 @@
+{
+  "id": "prueba-medios",
+  "titulo": "Prueba técnica: imagen, vídeo, voz, música con atenuación, sonido por archivo, corte y fps propio",
+  "fps": 30,
+  "voz": { "archivo": "pruebas/voz.wav", "palabras": [
+    { "texto": "Voz", "inicio": 0.5, "fin": 0.9 }, { "texto": "medida", "inicio": 1.0, "fin": 1.6 }, { "texto": "de", "inicio": 1.7, "fin": 1.8 }, { "texto": "prueba.", "inicio": 1.9, "fin": 2.5 } ] },
+  "musica": { "archivo": "pruebas/musica.wav", "volumen": 0.6, "volumenConVoz": 0.06 },
+  "recursos": {
+    "foto": { "tipo": "imagen", "src": "pruebas/imagen.png", "credito": "Imagen generada de prueba" },
+    "clip": { "tipo": "video", "src": "pruebas/video.mp4", "credito": "Vídeo generado de prueba" }
+  },
+  "escenas": [
+    { "id": "imagen", "tipo": "medio", "duracion": 3, "narracion": "Voz medida de prueba.", "recurso": "foto", "texto": { "antetitulo": "Prueba", "titulo": "Una *imagen*" } },
+    { "id": "video", "tipo": "medio", "duracion": 3, "recurso": "clip", "texto": { "titulo": "Un *vídeo*" }, "animacion": { "transicion": "cortina", "camara": "fija" } },
+    { "id": "corte", "tipo": "frase", "duracion": 2, "texto": { "titulo": "Un título deliberadamente larguísimo para comprobar que el *ajuste automático* nunca se sale de la zona segura" }, "animacion": { "transicion": "corte" }, "sfx": [ { "archivo": "pruebas/clic.wav", "en": 1, "volumen": 0.8 } ] }
+  ]
+}

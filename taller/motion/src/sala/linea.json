@@ -1,0 +1,897 @@
+{
+ "duracion": 64.116,
+ "lineas": [
+  {
+   "id": "l01",
+   "quien": "narrador",
+   "plano": "cuarto",
+   "texto": "Son las once cuarenta y siete.",
+   "inicio": 0.35,
+   "fin": 1.929,
+   "palabras": [
+    {
+     "w": "Son",
+     "t": 0.554
+    },
+    {
+     "w": "las",
+     "t": 0.694
+    },
+    {
+     "w": "once",
+     "t": 0.874
+    },
+    {
+     "w": "cuarenta",
+     "t": 1.135
+    },
+    {
+     "w": "y",
+     "t": 1.495
+    },
+    {
+     "w": "siete.",
+     "t": 1.655
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "quien": "narrador",
+   "plano": "chat",
+   "texto": "Hace tres horas escribiste: jaja sí, estuvo bueno.",
+   "inicio": 2.149,
+   "fin": 5.203,
+   "palabras": [
+    {
+     "w": "Hace",
+     "t": 2.149
+    },
+    {
+     "w": "tres",
+     "t": 2.436
+    },
+    {
+     "w": "horas",
+     "t": 2.716
+    },
+    {
+     "w": "escribiste:",
+     "t": 2.976
+    },
+    {
+     "w": "jaja",
+     "t": 3.937
+    },
+    {
+     "w": "sí,",
+     "t": 4.217
+    },
+    {
+     "w": "estuvo",
+     "t": 4.598
+    },
+    {
+     "w": "bueno.",
+     "t": 4.958
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "quien": "narrador",
+   "plano": "visto",
+   "texto": "Ella lo vio. Y ahí se acabó la civilización.",
+   "inicio": 5.423,
+   "fin": 7.823,
+   "palabras": [
+    {
+     "w": "Ella",
+     "t": 5.458
+    },
+    {
+     "w": "lo",
+     "t": 5.659
+    },
+    {
+     "w": "vio.",
+     "t": 5.739
+    },
+    {
+     "w": "Y",
+     "t": 6.299
+    },
+    {
+     "w": "ahí",
+     "t": 6.419
+    },
+    {
+     "w": "se",
+     "t": 6.599
+    },
+    {
+     "w": "acabó",
+     "t": 6.74
+    },
+    {
+     "w": "la",
+     "t": 7.06
+    },
+    {
+     "w": "civilización.",
+     "t": 7.14
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "quien": "ansiedad",
+   "plano": "sala",
+   "texto": "¡Código rojo! ¡Manda un signo de interrogación!",
+   "inicio": 8.373,
+   "fin": 10.584,
+   "palabras": [
+    {
+     "w": "¡Código",
+     "t": 8.381
+    },
+    {
+     "w": "rojo!",
+     "t": 8.701
+    },
+    {
+     "w": "¡Manda",
+     "t": 9.029
+    },
+    {
+     "w": "un",
+     "t": 9.411
+    },
+    {
+     "w": "signo",
+     "t": 9.574
+    },
+    {
+     "w": "de",
+     "t": 9.902
+    },
+    {
+     "w": "interrogación!",
+     "t": 10.002
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "quien": "ego",
+   "plano": "sala",
+   "texto": "Mejor sube una foto riéndote. Con amigos.",
+   "inicio": 10.804,
+   "fin": 13.417,
+   "palabras": [
+    {
+     "w": "Mejor",
+     "t": 10.883
+    },
+    {
+     "w": "sube",
+     "t": 11.183
+    },
+    {
+     "w": "una",
+     "t": 11.464
+    },
+    {
+     "w": "foto",
+     "t": 11.644
+    },
+    {
+     "w": "riéndote.",
+     "t": 12.031
+    },
+    {
+     "w": "Con",
+     "t": 12.805
+    },
+    {
+     "w": "amigos.",
+     "t": 12.985
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "quien": "ego",
+   "plano": "sala",
+   "texto": "Amigos que haya que conseguir antes de las doce.",
+   "inicio": 13.637,
+   "fin": 15.875,
+   "palabras": [
+    {
+     "w": "Amigos",
+     "t": 13.686
+    },
+    {
+     "w": "que",
+     "t": 14.086
+    },
+    {
+     "w": "haya",
+     "t": 14.166
+    },
+    {
+     "w": "que",
+     "t": 14.446
+    },
+    {
+     "w": "conseguir",
+     "t": 14.626
+    },
+    {
+     "w": "antes",
+     "t": 15.147
+    },
+    {
+     "w": "de",
+     "t": 15.387
+    },
+    {
+     "w": "las",
+     "t": 15.487
+    },
+    {
+     "w": "doce.",
+     "t": 15.647
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "quien": "memoria",
+   "plano": "sala",
+   "texto": "Traje todas tus vergüenzas desde primaria, ordenadas por intensidad.",
+   "inicio": 16.095,
+   "fin": 19.672,
+   "palabras": [
+    {
+     "w": "Traje",
+     "t": 16.188
+    },
+    {
+     "w": "todas",
+     "t": 16.468
+    },
+    {
+     "w": "tus",
+     "t": 16.768
+    },
+    {
+     "w": "vergüenzas",
+     "t": 16.928
+    },
+    {
+     "w": "desde",
+     "t": 17.449
+    },
+    {
+     "w": "primaria,",
+     "t": 17.729
+    },
+    {
+     "w": "ordenadas",
+     "t": 18.47
+    },
+    {
+     "w": "por",
+     "t": 18.95
+    },
+    {
+     "w": "intensidad.",
+     "t": 19.11
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "quien": "narrador",
+   "plano": "testamento",
+   "texto": "Y entonces escribes: ¿Todo bien? ¿Dije algo? Perdón si te molestó.",
+   "inicio": 19.892,
+   "fin": 24.258,
+   "palabras": [
+    {
+     "w": "Y",
+     "t": 19.911
+    },
+    {
+     "w": "entonces",
+     "t": 20.071
+    },
+    {
+     "w": "escribes:",
+     "t": 20.412
+    },
+    {
+     "w": "¿Todo",
+     "t": 20.952
+    },
+    {
+     "w": "bien?",
+     "t": 21.653
+    },
+    {
+     "w": "¿Dije",
+     "t": 22.313
+    },
+    {
+     "w": "algo?",
+     "t": 22.613
+    },
+    {
+     "w": "Perdón",
+     "t": 23.274
+    },
+    {
+     "w": "si",
+     "t": 23.674
+    },
+    {
+     "w": "te",
+     "t": 23.774
+    },
+    {
+     "w": "molestó.",
+     "t": 23.875
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "quien": "narrador",
+   "plano": "testamento",
+   "texto": "Tres párrafos para pedir disculpas por existir.",
+   "inicio": 24.478,
+   "fin": 26.826,
+   "palabras": [
+    {
+     "w": "Tres",
+     "t": 24.515
+    },
+    {
+     "w": "párrafos",
+     "t": 24.755
+    },
+    {
+     "w": "para",
+     "t": 25.236
+    },
+    {
+     "w": "pedir",
+     "t": 25.436
+    },
+    {
+     "w": "disculpas",
+     "t": 25.696
+    },
+    {
+     "w": "por",
+     "t": 26.277
+    },
+    {
+     "w": "existir.",
+     "t": 26.417
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "quien": "curiosidad",
+   "plano": "sala",
+   "texto": "Oigan. ¿Qué sabemos de verdad?",
+   "inicio": 27.276,
+   "fin": 29.236,
+   "palabras": [
+    {
+     "w": "Oigan.",
+     "t": 27.358
+    },
+    {
+     "w": "¿Qué",
+     "t": 28.034
+    },
+    {
+     "w": "sabemos",
+     "t": 28.214
+    },
+    {
+     "w": "de",
+     "t": 28.374
+    },
+    {
+     "w": "verdad?",
+     "t": 28.914
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "quien": "ansiedad",
+   "plano": "sala",
+   "texto": "¡Que lo vio!",
+   "inicio": 29.456,
+   "fin": 29.748,
+   "palabras": [
+    {
+     "w": "¡Que",
+     "t": 29.456
+    },
+    {
+     "w": "lo",
+     "t": 29.568
+    },
+    {
+     "w": "vio!",
+     "t": 29.636
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "quien": "curiosidad",
+   "plano": "sala",
+   "texto": "¿Y por qué no contestó?",
+   "inicio": 29.968,
+   "fin": 31.272,
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t": 30.655
+    },
+    {
+     "w": "por",
+     "t": 30.715
+    },
+    {
+     "w": "qué",
+     "t": 30.795
+    },
+    {
+     "w": "no",
+     "t": 30.875
+    },
+    {
+     "w": "contestó?",
+     "t": 30.955
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "quien": "curiosidad",
+   "plano": "pizarra",
+   "texto": "Entonces todo lo demás lo estamos inventando.",
+   "inicio": 32.172,
+   "fin": 34.94,
+   "palabras": [
+    {
+     "w": "Entonces",
+     "t": 32.256
+    },
+    {
+     "w": "todo",
+     "t": 32.836
+    },
+    {
+     "w": "lo",
+     "t": 33.116
+    },
+    {
+     "w": "demás",
+     "t": 33.236
+    },
+    {
+     "w": "lo",
+     "t": 33.596
+    },
+    {
+     "w": "estamos",
+     "t": 33.816
+    },
+    {
+     "w": "inventando.",
+     "t": 34.297
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "quien": "narrador",
+   "plano": "pizarra",
+   "texto": "Eso se llama sobrepensar.",
+   "inicio": 35.16,
+   "fin": 36.47,
+   "palabras": [
+    {
+     "w": "Eso",
+     "t": 35.237
+    },
+    {
+     "w": "se",
+     "t": 35.437
+    },
+    {
+     "w": "llama",
+     "t": 35.537
+    },
+    {
+     "w": "sobrepensar.",
+     "t": 35.832
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "quien": "curiosidad",
+   "plano": "chat",
+   "texto": "Pregunta honesta. ¿Qué se contesta a jaja sí, estuvo bueno?",
+   "inicio": 37.02,
+   "fin": 41.172,
+   "palabras": [
+    {
+     "w": "Pregunta",
+     "t": 37.078
+    },
+    {
+     "w": "honesta.",
+     "t": 37.692
+    },
+    {
+     "w": "¿Qué",
+     "t": 38.306
+    },
+    {
+     "w": "se",
+     "t": 38.647
+    },
+    {
+     "w": "contesta",
+     "t": 38.852
+    },
+    {
+     "w": "a",
+     "t": 39.466
+    },
+    {
+     "w": "jaja",
+     "t": 39.603
+    },
+    {
+     "w": "sí,",
+     "t": 39.944
+    },
+    {
+     "w": "estuvo",
+     "t": 40.217
+    },
+    {
+     "w": "bueno?",
+     "t": 40.694
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "quien": "ego",
+   "plano": "sinlentes",
+   "texto": "Pues... nada.",
+   "inicio": 41.872,
+   "fin": 42.693,
+   "palabras": [
+    {
+     "w": "Pues...",
+     "t": 41.872
+    },
+    {
+     "w": "nada.",
+     "t": 42.341
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "quien": "narrador",
+   "plano": "borrar",
+   "texto": "Hoy no mandas nada. Y borras el testamento.",
+   "inicio": 43.142,
+   "fin": 45.466,
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t": 43.62
+    },
+    {
+     "w": "no",
+     "t": 43.7
+    },
+    {
+     "w": "mandas",
+     "t": 43.8
+    },
+    {
+     "w": "nada.",
+     "t": 44.321
+    },
+    {
+     "w": "Y",
+     "t": 44.461
+    },
+    {
+     "w": "borras",
+     "t": 44.501
+    },
+    {
+     "w": "el",
+     "t": 44.861
+    },
+    {
+     "w": "testamento.",
+     "t": 44.941
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "quien": "narrador",
+   "plano": "nuevo",
+   "texto": "Mañana, si quieres, un mensaje que se pueda contestar: pasé por los tacos que dijiste. ¿Cuál se pide ahí?",
+   "inicio": 45.686,
+   "fin": 51.796,
+   "palabras": [
+    {
+     "w": "Mañana,",
+     "t": 45.781
+    },
+    {
+     "w": "si",
+     "t": 46.341
+    },
+    {
+     "w": "quieres,",
+     "t": 46.501
+    },
+    {
+     "w": "un",
+     "t": 47.162
+    },
+    {
+     "w": "mensaje",
+     "t": 47.302
+    },
+    {
+     "w": "que",
+     "t": 47.722
+    },
+    {
+     "w": "se",
+     "t": 47.822
+    },
+    {
+     "w": "pueda",
+     "t": 47.942
+    },
+    {
+     "w": "contestar:",
+     "t": 48.242
+    },
+    {
+     "w": "pasé",
+     "t": 49.183
+    },
+    {
+     "w": "por",
+     "t": 49.463
+    },
+    {
+     "w": "los",
+     "t": 49.623
+    },
+    {
+     "w": "tacos",
+     "t": 49.763
+    },
+    {
+     "w": "que",
+     "t": 50.023
+    },
+    {
+     "w": "dijiste.",
+     "t": 50.183
+    },
+    {
+     "w": "¿Cuál",
+     "t": 50.583
+    },
+    {
+     "w": "se",
+     "t": 51.203
+    },
+    {
+     "w": "pide",
+     "t": 51.323
+    },
+    {
+     "w": "ahí?",
+     "t": 51.624
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "quien": "narrador",
+   "plano": "dormir",
+   "texto": "Si responde, bien. Si no, también tienes respuesta, y no tuviste que arrastrarte para conseguirla.",
+   "inicio": 52.016,
+   "fin": 57.588,
+   "palabras": [
+    {
+     "w": "Si",
+     "t": 52.064
+    },
+    {
+     "w": "responde,",
+     "t": 52.244
+    },
+    {
+     "w": "bien.",
+     "t": 52.904
+    },
+    {
+     "w": "Si",
+     "t": 53.604
+    },
+    {
+     "w": "no,",
+     "t": 53.704
+    },
+    {
+     "w": "también",
+     "t": 54.105
+    },
+    {
+     "w": "tienes",
+     "t": 54.465
+    },
+    {
+     "w": "respuesta,",
+     "t": 54.865
+    },
+    {
+     "w": "y",
+     "t": 55.285
+    },
+    {
+     "w": "no",
+     "t": 55.545
+    },
+    {
+     "w": "tuviste",
+     "t": 55.645
+    },
+    {
+     "w": "que",
+     "t": 56.005
+    },
+    {
+     "w": "arrastrarte",
+     "t": 56.165
+    },
+    {
+     "w": "para",
+     "t": 56.786
+    },
+    {
+     "w": "conseguirla.",
+     "t": 57.026
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "quien": "ansiedad",
+   "plano": "asoma",
+   "texto": "¿Y si mando solo un sticker?",
+   "inicio": 58.188,
+   "fin": 59.281,
+   "palabras": [
+    {
+     "w": "¿Y",
+     "t": 58.188
+    },
+    {
+     "w": "si",
+     "t": 58.338
+    },
+    {
+     "w": "mando",
+     "t": 58.438
+    },
+    {
+     "w": "solo",
+     "t": 58.659
+    },
+    {
+     "w": "un",
+     "t": 58.899
+    },
+    {
+     "w": "sticker?",
+     "t": 58.979
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "quien": "todos",
+   "plano": "todos",
+   "texto": "¡No!",
+   "inicio": 59.38,
+   "fin": 59.669,
+   "palabras": [
+    {
+     "w": "¡No!",
+     "t": 59.46
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "quien": "narrador",
+   "plano": "final",
+   "texto": "¿Quién maneja tu sala a las once cuarenta y siete?",
+   "inicio": 60.019,
+   "fin": 62.416,
+   "palabras": [
+    {
+     "w": "¿Quién",
+     "t": 60.019
+    },
+    {
+     "w": "maneja",
+     "t": 60.362
+    },
+    {
+     "w": "tu",
+     "t": 60.723
+    },
+    {
+     "w": "sala",
+     "t": 60.823
+    },
+    {
+     "w": "a",
+     "t": 61.103
+    },
+    {
+     "w": "las",
+     "t": 61.163
+    },
+    {
+     "w": "once",
+     "t": 61.349
+    },
+    {
+     "w": "cuarenta",
+     "t": 61.581
+    },
+    {
+     "w": "y",
+     "t": 61.998
+    },
+    {
+     "w": "siete?",
+     "t": 62.091
+    }
+   ]
+  }
+ ]
+}

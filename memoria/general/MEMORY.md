@@ -26,3 +26,6 @@
 - [Vídeos animados sin rodaje](explicativo-linea-virales-ia.md) — estilo 12 probado, 13/14 documentados, skill video-animado
 - [Editor de YouTube](editor-youtube.md) — skill youtube-editor; leer correcciones/referencias antes de cada vídeo; estilos DiLorenzo y Guillermo en propuesta
 - [Traspaso para otra IA](traspaso-otra-ia.md) — nota 04-12 en la bóveda; leer al retomar AMIN_1203_01
+- [Motor faceless por guion](motor-faceless-guion.md) — motion/src/motor, muestra 04-12 sin aprobar
+- [Canal de seducción con humor 3D](canal-seduccion-humor-3d.md) — sin groserías, historias inmersivas, informe revisado 04-12
+- [Abrir lo creado al terminar](abrir-al-terminar.md) — `open` del entregable final para revisión inmediata

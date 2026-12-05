@@ -32,6 +32,7 @@ actualizado: 2026-11-07
 | [[14 Y si… 3D toon (three.js)]] | «¿Y si…?» en 2.ª persona en un mundo 3D toon hecho con código (three.js), barras de cine, series largas | 16:9 cine | 🟡 documentado (02-12), prioridad baja | No es de Amin; canal propio o cliente nuevo |
 | [[15 YouTube · Alex DiLorenzo]] | YouTube educativo: noche dorada, clase con documento, vlog; 8 vídeos medidos y piezas Remotion · skill `youtube-editor` | 16:9 | 🟡 propuesta (03-12) | Alto ritmo; choca con «natural y elegante» salvo aprobación |
 | [[16 YouTube · Guillermo Hernández]] | YouTube de autoridad: plano luminoso, documento partido, tablero; 8 vídeos medidos y piezas Remotion · skill `youtube-editor` | 16:9 | 🟡 propuesta (03-12) | Para ticket alto, según `referencias.md` |
+| [[17 Fichas de movimiento (video-shotcraft)]] | Consulta: 13 movimientos candidatos (capítulos, destacados, datos, transiciones) de una biblioteca externa en Remotion | 16:9 | 🟡 propuesta (05-12), sin probar | No es un estilo; se adapta ficha a ficha |
 
 **Piloto 06-11:** las 3 pruebas con Amin están en `7 TRABAJOS EN CURSO/PILOTO HYPERFRAMES (fase 3).md`. Ninguna está aprobada todavía.
 

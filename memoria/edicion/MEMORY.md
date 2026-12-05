@@ -15,3 +15,4 @@
 - [Neon sin cuota (panel 500)](neon-cuota-panel-trainer10x.md) — 23-11 panel caído por cuota Neon; trabajador consulta cada 60 s
 - [Explicativo de línea / virales IA](explicativo-linea-virales-ia.md) — estilo 12 en biblioteca, código en motion/src/explicativo, familia B solo nube
 - [Editor propio (FilmCraft)](editor-propio-filmcraft.md) — app propia sin Adobe sobre fork de FilmCraft; clon en externos/filmcraft; Rust sin instalar
+- Al terminar de crear algo, abrírselo a Luis con `open` (04-12): `~/.claude/projects/-Users-luiyi/memory/abrir-al-terminar.md`
