@@ -13,7 +13,7 @@ for a in "$@"; do case "$a" in --seco) SECO="-n";; --subir) SUBIR=1;; --chats) C
 COMUN=(-a -m --max-size=10m
   --exclude='.DS_Store' --exclude='.git/' --exclude='node_modules/' --exclude='__pycache__/' --exclude='*.pyc'
   --exclude='.venv/' --exclude='venv/' --exclude='*-env/' --exclude='entornos/' --exclude='.cache/'
-  --exclude='build/' --exclude='dist/' --exclude='*.egg-info/' --exclude='synced/'
+  --exclude='build/' --exclude='dist/' --exclude='*.egg-info/' --exclude='synced/' --exclude='.trash/'
   --exclude='*.mp4' --exclude='*.mov' --exclude='*.m4v' --exclude='*.mxf' --exclude='*.wav' --exclude='*.aif*' --exclude='*.mp3' --exclude='*.m4a'
   --exclude='*.aep' --exclude='*.prproj' --exclude='*.prfpset' --exclude='*.zip'
   --exclude='.env*' --exclude='*cookies*' --exclude='*credential*' --exclude='*secret*' --exclude='alumnos.json' --exclude='env.json'
@@ -31,6 +31,7 @@ P="$HOME/EDICION/3 PROYECTOS/Alumnos Trainer10x/PLANES"
 
 paso "bóveda ($(cuenta --delete "$V/" boveda/) cambios)";            sync --delete --out-format='%o %n' "$V/" boveda/
 paso "skills ($(cuenta --delete "$HOME/.claude/skills/" skills/))";   sync --delete --out-format='%o %n' "$HOME/.claude/skills/" skills/
+paso "herramientas (editor de YouTube)";                              sync --delete --out-format='%o %n' "$HOME/.claude/herramientas/" herramientas-claude/
 paso "memoria general";                                              sync --delete --out-format='%o %n' "$G/" memoria/general/
 paso "memoria de ~/EDICION";                                         sync --delete --out-format='%o %n' "$E/" memoria/edicion/
 paso "CLAUDE.md global";                                             sync --out-format='%o %n' "$HOME/.claude/CLAUDE.md" claude/CLAUDE.md

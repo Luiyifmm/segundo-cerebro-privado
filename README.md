@@ -18,6 +18,7 @@ La versión pública y anonimizada es `Luiyifmm/segundo-cerebro-edicion`.
 | `ejemplos-premium/` | Planes y decisiones de los ejemplos premium | `~/Proyectos/amin/trabajos` |
 | `edicion-mac/` | Organización de ~/EDICION y LÉEME de materiales | `~/EDICION` |
 | `taller/` | Código del taller (Premiere, voz, sistema, motion, herramientas): solo código y textos | `~/Videos-Remotion` |
+| `herramientas-claude/` | Correcciones y canales de referencia del editor de YouTube | `~/.claude/herramientas` |
 | `editor-xtrainer/` | Editor propio (XTrainer Editor, fork de FilmCraft) y XTrainer Effects: fases, decisiones, scripts, nuestros parches y pruebas medidas. Actualizar: `editor-xtrainer/sincronizar.sh` | `~/Videos-Remotion/editor-propio`, `~/Videos-Remotion/x-effects` |
 
 Fuera a propósito: credenciales (`~/.config`), vídeos/audios/proyectos (.mp4 .wav .aep .prproj), archivos > 3–10 MB (salvo las 6 referencias favoritas en vídeo),
